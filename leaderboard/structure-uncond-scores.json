@@ -752,7 +752,7 @@
       },
       "family": "Native",
       "style": "ctrl",
-      "rank_label": "—",
+      "rank_label": "Ctrl",
       "source_role": "Native source backbone control (existing predicted structures)",
       "results_by_length": {
         "100": {
@@ -1040,7 +1040,7 @@
       },
       "family": "Native",
       "style": "ctrl",
-      "rank_label": "—",
+      "rank_label": "Ctrl",
       "source_role": "Native source backbone control (existing predicted structures)",
       "results_by_length": {
         "100": {
