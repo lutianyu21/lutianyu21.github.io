@@ -601,6 +601,159 @@
       "pass_rate": 87.8
     },
     {
+      "id": "official.prompteina",
+      "name": "Prompteina",
+      "family": "BakerLab",
+      "style": "gemini",
+      "tag_style": "gemini",
+      "control": false,
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "cluster_count": 327,
+      "qualified_cluster_count": 327,
+      "passing_count": 435,
+      "pass_rate": 87.0,
+      "score": 65.4,
+      "scores": {
+        "plddt_overall": 84.96186404824257,
+        "ptm": 0.8483897895216942,
+        "ppl": 7.712174537892609,
+        "repeat": 3.6020999999999996,
+        "rep2": 53.6815361382693,
+        "rep5": 7.86599196711524,
+        "seq_diversity": 327
+      },
+      "source": "official.prompteina.jsonl",
+      "source_sha256": "8db858f81c9ce6b9a4021548e083195012e8e886aff9abc19c20776c5147d2fc",
+      "sequence_origin": "Native jointly generated sequence; empty-text unconditional monomer; no ProteinMPNN redesign",
+      "generation_protocol": {
+        "steps": 400,
+        "guidance": 1,
+        "empty_text": true
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "score": 77.0,
+          "scores": {
+            "plddt_overall": 78.91028606891632,
+            "ptm": 0.7571314838528633,
+            "ppl": 9.635662540853136,
+            "repeat": 4.21,
+            "rep2": 34.81818181818182,
+            "rep5": 3.635416666666666,
+            "seq_diversity": 77
+          },
+          "qualified_cluster_count": 77,
+          "cluster_count": 77,
+          "pass_rate": 84
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 89,
+          "score": 75.0,
+          "scores": {
+            "plddt_overall": 88.95972421765327,
+            "ptm": 0.911177327632904,
+            "ppl": 8.45642375605712,
+            "repeat": 4.26,
+            "rep2": 46.63819095477387,
+            "rep5": 1.7448979591836726,
+            "seq_diversity": 75
+          },
+          "qualified_cluster_count": 75,
+          "cluster_count": 75,
+          "pass_rate": 89
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 94,
+          "score": 57.0,
+          "scores": {
+            "plddt_overall": 88.92315834760666,
+            "ptm": 0.9123258498311043,
+            "ppl": 6.679234072418975,
+            "repeat": 2.83,
+            "rep2": 55.11036789297658,
+            "rep5": 9.050675675675675,
+            "seq_diversity": 57
+          },
+          "qualified_cluster_count": 57,
+          "cluster_count": 57,
+          "pass_rate": 94
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "score": 66.0,
+          "scores": {
+            "plddt_overall": 85.42623710632324,
+            "ptm": 0.8558317896723747,
+            "ppl": 6.728604550886473,
+            "repeat": 3.0925000000000002,
+            "rep2": 63.51629072681705,
+            "rep5": 12.63888888888889,
+            "seq_diversity": 66
+          },
+          "qualified_cluster_count": 66,
+          "cluster_count": 66,
+          "pass_rate": 84
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "score": 61.0,
+          "scores": {
+            "plddt_overall": 82.58991450071335,
+            "ptm": 0.8054824966192246,
+            "ppl": 7.06094776924734,
+            "repeat": 3.618,
+            "rep2": 68.3246492985972,
+            "rep5": 12.26008064516129,
+            "seq_diversity": 61
+          },
+          "qualified_cluster_count": 61,
+          "cluster_count": 61,
+          "pass_rate": 84
+        }
+      },
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "cluster_count": 77
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 89,
+          "cluster_count": 75
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 94,
+          "cluster_count": 57
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "cluster_count": 66
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "cluster_count": 61
+        }
+      }
+    },
+    {
       "id": "official.dplm2.1",
       "name": "DPLM2.1",
       "family": "DPLM",
