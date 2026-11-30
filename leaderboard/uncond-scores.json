@@ -1998,7 +1998,7 @@
     },
     {
       "id": "ctrl.amix2_ar",
-      "name": "Amix2-AR",
+      "name": "Amix2-base(AR)",
       "family": "Amix",
       "style": "amix",
       "control": true,
