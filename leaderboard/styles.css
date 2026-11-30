@@ -100,3 +100,7 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 
 .fam-amix { background:#ffedd5; color:#9a3412; }
 .fill-amix { background:#ea580c; }
+
+/* Dedicated Genie family palette. */
+.fam-genie { background:#fee2e2; color:#991b1b; }
+.fill-genie { background:#dc2626; }

@@ -281,7 +281,7 @@
       "metric_note": "Cα-only scRMSD; Score uses the same Cα RMSD threshold. Secondary structure from P-SEA.",
       "selection": "minimum Cα RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
       "family": "Genie",
-      "style": "open",
+      "style": "genie",
       "results_by_length": {
         "100": {
           "sample_count": 100,
@@ -450,7 +450,7 @@
       "metric_note": "Cα-only scRMSD; Score uses the same Cα RMSD threshold. Secondary structure from P-SEA.",
       "selection": "minimum Cα RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
       "family": "Genie",
-      "style": "open",
+      "style": "genie",
       "results_by_length": {
         "100": {
           "sample_count": 100,
