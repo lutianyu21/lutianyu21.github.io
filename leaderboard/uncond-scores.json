@@ -10,6 +10,268 @@
   ],
   "models": [
     {
+      "id": "official.la_proteina_ld2",
+      "name": "LAProteina-LD2",
+      "family": "BakerLab",
+      "style": "gemini",
+      "tag_style": "gemini",
+      "control": false,
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "cluster_count": 343,
+      "diversity_by_length": {
+        "100": {
+          "sequence_count": 100,
+          "cluster_count": 96,
+          "seq_diversity": 96.0
+        },
+        "200": {
+          "sequence_count": 100,
+          "cluster_count": 71,
+          "seq_diversity": 71.0
+        },
+        "300": {
+          "sequence_count": 100,
+          "cluster_count": 54,
+          "seq_diversity": 54.0
+        },
+        "400": {
+          "sequence_count": 100,
+          "cluster_count": 40,
+          "seq_diversity": 40.0
+        },
+        "500": {
+          "sequence_count": 100,
+          "cluster_count": 82,
+          "seq_diversity": 82.0
+        }
+      },
+      "passing_count": 476,
+      "score": 95.2,
+      "scores": {
+        "plddt_overall": 91.55117433071136,
+        "ptm": 0.908694101691246,
+        "ppl": 9.498252851798213,
+        "repeat": 3.5899666666666663,
+        "rep2": 57.82455798198151,
+        "rep5": 1.9664187805316837,
+        "seq_diversity": 68.6
+      },
+      "source": "official.la_proteina_ld2.jsonl",
+      "source_sha256": "67394d352181f550e3c5d88e935b41b9f64294cdc592e744b1f4035580ca8a54",
+      "sequence_origin": "native jointly generated sequence; never replaced by ProteinMPNN candidate",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 92,
+          "score": 92.0,
+          "scores": {
+            "plddt_overall": 82.35617226362228,
+            "ptm": 0.8130747207999229,
+            "ppl": 10.781275706755,
+            "repeat": 3.94,
+            "rep2": 37.57575757575757,
+            "rep5": 0.45833333333333326,
+            "seq_diversity": 96.0
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 99.0,
+          "scores": {
+            "plddt_overall": 95.51655799150467,
+            "ptm": 0.9596128737926484,
+            "ppl": 9.652433166165261,
+            "repeat": 3.38,
+            "rep2": 51.65829145728643,
+            "rep5": 1.1785714285714275,
+            "seq_diversity": 71.0
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 99.0,
+          "scores": {
+            "plddt_overall": 94.76960104703903,
+            "ptm": 0.9440325057506561,
+            "ppl": 8.934600676869216,
+            "repeat": 3.163333333333333,
+            "rep2": 61.38795986622074,
+            "rep5": 1.6385135135135138,
+            "seq_diversity": 54.0
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 98,
+          "score": 98.0,
+          "scores": {
+            "plddt_overall": 94.8344869017601,
+            "ptm": 0.9348715126514435,
+            "ppl": 8.149192802716358,
+            "repeat": 3.2625,
+            "rep2": 67.55889724310778,
+            "rep5": 3.6111111111111107,
+            "seq_diversity": 40.0
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 88,
+          "score": 88.0,
+          "scores": {
+            "plddt_overall": 90.27905344963074,
+            "ptm": 0.8918788954615593,
+            "ppl": 9.973761906485224,
+            "repeat": 4.204,
+            "rep2": 70.94188376753507,
+            "rep5": 2.9455645161290334,
+            "seq_diversity": 82.0
+          }
+        }
+      }
+    },
+    {
+      "id": "official.la_proteina_ld1",
+      "name": "LAProteina-LD1",
+      "family": "BakerLab",
+      "style": "gemini",
+      "tag_style": "gemini",
+      "control": false,
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "cluster_count": 377,
+      "diversity_by_length": {
+        "100": {
+          "sequence_count": 100,
+          "cluster_count": 92,
+          "seq_diversity": 92.0
+        },
+        "200": {
+          "sequence_count": 100,
+          "cluster_count": 78,
+          "seq_diversity": 78.0
+        },
+        "300": {
+          "sequence_count": 100,
+          "cluster_count": 64,
+          "seq_diversity": 64.0
+        },
+        "400": {
+          "sequence_count": 100,
+          "cluster_count": 69,
+          "seq_diversity": 69.0
+        },
+        "500": {
+          "sequence_count": 100,
+          "cluster_count": 74,
+          "seq_diversity": 74.0
+        }
+      },
+      "passing_count": 455,
+      "score": 91.0,
+      "scores": {
+        "plddt_overall": 88.86558318734168,
+        "ptm": 0.8837575631141663,
+        "ppl": 9.220023819005263,
+        "repeat": 4.704833333333333,
+        "rep2": 61.05816141135345,
+        "rep5": 2.8861536741721068,
+        "seq_diversity": 75.4
+      },
+      "source": "official.la_proteina_ld1.jsonl",
+      "source_sha256": "3c0a3b5dbf231a1d640aef1c257a4da699c7e7fd863db6ebf31e0730178f48c1",
+      "sequence_origin": "native jointly generated sequence; never replaced by ProteinMPNN candidate",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 89,
+          "score": 89.0,
+          "scores": {
+            "plddt_overall": 80.2171516418457,
+            "ptm": 0.7809522983431816,
+            "ppl": 9.960077999202815,
+            "repeat": 4.109999999999999,
+            "rep2": 38.151515151515156,
+            "rep5": 0.6041666666666663,
+            "seq_diversity": 92.0
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 95,
+          "score": 95.0,
+          "scores": {
+            "plddt_overall": 93.12620037794113,
+            "ptm": 0.938496903181076,
+            "ppl": 9.618073132889506,
+            "repeat": 4.115,
+            "rep2": 54.50753768844221,
+            "rep5": 1.3520408163265292,
+            "seq_diversity": 78.0
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 95,
+          "score": 95.0,
+          "scores": {
+            "plddt_overall": 92.42617544531822,
+            "ptm": 0.9363096073269844,
+            "ppl": 9.433566094207226,
+            "repeat": 4.336666666666666,
+            "rep2": 65.0334448160535,
+            "rep5": 1.8175675675675678,
+            "seq_diversity": 64.0
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 94,
+          "score": 94.0,
+          "scores": {
+            "plddt_overall": 91.11273962259293,
+            "ptm": 0.9114433363080024,
+            "ppl": 8.690069607593243,
+            "repeat": 4.5425,
+            "rep2": 71.22556390977444,
+            "rep5": 4.1186868686868685,
+            "seq_diversity": 69.0
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 82,
+          "score": 82.0,
+          "scores": {
+            "plddt_overall": 87.44564884901047,
+            "ptm": 0.8515856704115867,
+            "ppl": 8.398332261133522,
+            "repeat": 6.419999999999999,
+            "rep2": 76.37274549098197,
+            "rep5": 6.538306451612903,
+            "seq_diversity": 74.0
+          }
+        }
+      }
+    },
+    {
       "id": "native.rcsb",
       "name": "RCSB",
       "family": "Native",
