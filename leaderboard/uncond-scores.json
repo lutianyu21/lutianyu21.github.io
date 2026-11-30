@@ -2067,11 +2067,158 @@
       "pass_rate": 19.6
     },
     {
+      "id": "offcial.amix2_bd",
+      "name": "Amix2-base(BD)",
+      "family": "Amix",
+      "style": "amix",
+      "tag_style": "amix",
+      "control": false,
+      "source": "offcial.amix2_bd.jsonl",
+      "source_sha256": "784e5d665d553b44de9e56b2e86567684ee6ee97a633bce942aa036d48fffedb",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "passing_count": 59,
+      "cluster_count": 58,
+      "qualified_cluster_count": 58,
+      "score": 11.6,
+      "pass_rate": 11.8,
+      "scores": {
+        "plddt_overall": 67.7666764318943,
+        "ptm": 0.3599720201641321,
+        "ppl": 6.178075502220248,
+        "repeat": 22.669266666666665,
+        "rep2": 64.99467634526333,
+        "rep5": 22.68610796033031,
+        "seq_diversity": 58
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 5,
+          "cluster_count": 5,
+          "qualified_cluster_count": 5,
+          "score": 5.0,
+          "pass_rate": 5.0,
+          "scores": {
+            "plddt_overall": 55.546988129615784,
+            "ptm": 0.3126040345430374,
+            "ppl": 8.236992889028079,
+            "repeat": 12.86,
+            "rep2": 38.05050505050505,
+            "rep5": 9.114583333333334,
+            "seq_diversity": 5
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 22,
+          "cluster_count": 22,
+          "qualified_cluster_count": 22,
+          "score": 22.0,
+          "pass_rate": 22.0,
+          "scores": {
+            "plddt_overall": 71.05088999867439,
+            "ptm": 0.4536696064472199,
+            "ppl": 6.477916000931267,
+            "repeat": 20.845,
+            "rep2": 59.38693467336683,
+            "rep5": 18.418367346938773,
+            "seq_diversity": 22
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 13,
+          "cluster_count": 13,
+          "qualified_cluster_count": 13,
+          "score": 13.0,
+          "pass_rate": 13.0,
+          "scores": {
+            "plddt_overall": 70.80067306756973,
+            "ptm": 0.3735456973314285,
+            "ppl": 5.924738517430104,
+            "repeat": 23.303333333333335,
+            "rep2": 69.64882943143813,
+            "rep5": 23.243243243243246,
+            "seq_diversity": 13
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 10,
+          "cluster_count": 10,
+          "qualified_cluster_count": 10,
+          "score": 10.0,
+          "pass_rate": 10.0,
+          "scores": {
+            "plddt_overall": 73.40833619236946,
+            "ptm": 0.35910684764385226,
+            "ppl": 5.043695765632477,
+            "repeat": 30.18,
+            "rep2": 76.67669172932331,
+            "rep5": 31.805555555555554,
+            "seq_diversity": 10
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 9,
+          "cluster_count": 9,
+          "qualified_cluster_count": 9,
+          "score": 9.0,
+          "pass_rate": 9.0,
+          "scores": {
+            "plddt_overall": 68.02649477124214,
+            "ptm": 0.30093391485512255,
+            "ppl": 5.207034338079315,
+            "repeat": 26.157999999999998,
+            "rep2": 81.21042084168336,
+            "rep5": 30.848790322580644,
+            "seq_diversity": 9
+          }
+        }
+      },
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 5,
+          "cluster_count": 5
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 22,
+          "cluster_count": 22
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 13,
+          "cluster_count": 13
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 10,
+          "cluster_count": 10
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 9,
+          "cluster_count": 9
+        }
+      }
+    },
+    {
       "id": "ctrl.amix2_ar",
       "name": "Amix2-base(AR)",
       "family": "Amix",
       "style": "amix",
-      "control": true,
+      "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
         "100": 100,
@@ -3095,7 +3242,7 @@
     }
   ],
   "status": "results_available",
-  "control_policy": "Native and Ctrl rows participate in sorting and display Ctrl instead of a numeric rank. Native rows participate in best-metric comparisons; other Ctrl rows do not. Development checkpoints display dev with a distinct color and remain unranked.",
+  "control_policy": "Native and Ctrl rows participate in sorting and display Ctrl instead of a numeric rank. Native participates in best-metric comparisons; other Ctrl rows do not. Dev rows remain unranked. Amix rows are ranked and participate in best-metric comparisons.",
   "metrics": [
     {
       "key": "plddt_overall",
