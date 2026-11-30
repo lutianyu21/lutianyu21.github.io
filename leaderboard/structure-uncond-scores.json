@@ -515,6 +515,310 @@
       }
     },
     {
+      "id": "official.prompteina",
+      "name": "Prompteina",
+      "family_name": "BakerLab",
+      "control": false,
+      "score": 79.8,
+      "passing_count": 399,
+      "scores": {
+        "scTM": 0.94204084,
+        "scRMSD": 1.9221222324720384,
+        "helix": 41.11663333333333,
+        "sheet": 23.0982,
+        "coil": 35.78516666666667
+      },
+      "sample_count": 500,
+      "source": "official.prompteina.jsonl",
+      "source_sha256": "06cfd7b6cf271e41f13bc9a3a8cfcd044a34c69e122a55c4c5f22d76e9b3e331",
+      "scRMSD_atoms": "N/CA/C/O",
+      "secondary_method": "DSSP",
+      "protocol": {
+        "mpnn": {
+          "model": "model_zoo/proteinmpnn/v_48_020.pt",
+          "candidates": 8,
+          "temperature": 0.1,
+          "seed": 38,
+          "batch": 1,
+          "ca_only": false
+        },
+        "fold": {
+          "model": "model_zoo/esm/esmfold2-fast",
+          "engine": "esmfold2-fast-reference-3x50-v1",
+          "loops": 3,
+          "steps": 50,
+          "seed": 0,
+          "esmc_precision": "bf16"
+        },
+        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+        "secondary": "Original MDTraj DSSP HGI/EB/TS-space fractions, verified and reused",
+        "sequence_origin": "Original co-designed sequence retained only as provenance; all 8 candidates are ProteinMPNN redesigns",
+        "generation": {
+          "job_name": "prompteina-uncond-np8-1130-r1",
+          "charged_group": "protfma_gpu",
+          "gpus": 8,
+          "replicas": 1,
+          "runtime": "tmp/1130/trion/pmu",
+          "output": "trion/outputs/inference/cpt_uncond/prompteina_uncond_1130",
+          "checkpoint": "model_zoo/jleechung/prompteina/prompteina-monomer.ckpt",
+          "autoencoder": "model_zoo/jleechung/prompteina/dependencies/complexa/complexa_ae.ckpt",
+          "source_commit": "92195dc791b613a3f81c47e9ac96f2a49b97c4de",
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "samples_per_length": 100,
+          "batch_size": 8,
+          "seed": 5,
+          "protocol": {
+            "generation": {
+              "text": "",
+              "text_embeddings": "exactly zero after official TextEncoder.forward",
+              "guidance_w": 1.0,
+              "nsteps": 400,
+              "self_cond": true,
+              "ag_ratio": 0.0,
+              "search": "single-pass",
+              "refinement": null,
+              "proteinmpnn": false,
+              "precision": "official default FP32 denoiser/autoencoder"
+            },
+            "ppl": {
+              "model": "model_zoo/progen2/progen2-base",
+              "precision": "float32",
+              "tf32": false,
+              "wrapping": false,
+              "formula": "exp(mean next-token NLL)"
+            },
+            "fold": {
+              "model": "model_zoo/esm/esmfold2-fast",
+              "engine": "esmfold2-fast-reference-3x50-v1",
+              "loops": 3,
+              "steps": 50,
+              "seed": 0,
+              "esmc_precision": "bf16"
+            },
+            "consistency": "native co-designed sequence refold vs original generated structure; N/CA/C/O Kabsch scRMSD; reference-normalized CA USalign scTM; no redesign",
+            "diversity": {
+              "workflow": "easy-linclust",
+              "parameters": [
+                "--min-seq-id",
+                "0.1",
+                "-c",
+                "0.7",
+                "--cov-mode",
+                "1",
+                "--threads",
+                "2",
+                "--createdb-mode",
+                "0"
+              ],
+              "quality": "plddt > 70 and ptm > 0.5 and repeat < 0.1",
+              "diversity": "successful sequence cluster count",
+              "score": "100 * successful cluster count / all generated sequences",
+              "aggregation": "overall and independent length-bin clustering",
+              "name": "laproteina_seq_success_v1"
+            }
+          }
+        },
+        "source_jsonl": "trion/experiments/cpt_uncond/sequence/prompteina/official.prompteina.jsonl",
+        "source_jsonl_sha256": "8db858f81c9ce6b9a4021548e083195012e8e886aff9abc19c20776c5147d2fc"
+      },
+      "family": "BakerLab",
+      "style": "gemini",
+      "tag_style": "gemini",
+      "source_role": "Unconditional generated backbone; eight redesigned sequences",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 99.0,
+          "scores": {
+            "scTM": 0.9798811,
+            "scRMSD": 0.5295092432350854,
+            "helix": 50.86000000000001,
+            "sheet": 19.17,
+            "coil": 29.970000000000002
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 92,
+          "score": 92.0,
+          "scores": {
+            "scTM": 0.968314,
+            "scRMSD": 1.0624783253216719,
+            "helix": 49.955,
+            "sheet": 17.560000000000002,
+            "coil": 32.485
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 96.0,
+          "scores": {
+            "scTM": 0.9667555,
+            "scRMSD": 1.3055501536629703,
+            "helix": 26.796666666666667,
+            "sheet": 34.12,
+            "coil": 39.08333333333333
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 67,
+          "score": 67.0,
+          "scores": {
+            "scTM": 0.9055853,
+            "scRMSD": 2.981592986740758,
+            "helix": 38.1975,
+            "sheet": 23.625,
+            "coil": 38.177499999999995
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 45,
+          "score": 45.0,
+          "scores": {
+            "scTM": 0.8896683,
+            "scRMSD": 3.7314804533997066,
+            "helix": 39.774,
+            "sheet": 21.016,
+            "coil": 39.21
+          }
+        }
+      }
+    },
+    {
+      "id": "native.afsp",
+      "name": "AF-SP",
+      "family_name": "Native",
+      "control": true,
+      "score": 76.6,
+      "passing_count": 383,
+      "scores": {
+        "scTM": 0.93073626,
+        "scRMSD": 2.063638952466205,
+        "helix": 46.41866666666667,
+        "sheet": 18.174433333333333,
+        "coil": 35.4069
+      },
+      "sample_count": 500,
+      "source": "native.afsp.jsonl",
+      "source_sha256": "35ec0c3d49e7f7be739268073b6d8a05a530b9da81f9d8f11c3bb35e887ae3d7",
+      "scRMSD_atoms": "N/CA/C/O",
+      "secondary_method": "DSSP",
+      "protocol": {
+        "mpnn": {
+          "model": "model_zoo/proteinmpnn/v_48_020.pt",
+          "candidates": 8,
+          "temperature": 0.1,
+          "seed": 38,
+          "batch": 1,
+          "ca_only": false
+        },
+        "fold": {
+          "model": "model_zoo/esm/esmfold2-fast",
+          "engine": "esmfold2-fast-reference-3x50-v1",
+          "loops": 3,
+          "steps": 50,
+          "seed": 0,
+          "esmc_precision": "bf16"
+        },
+        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+        "secondary": "MDTraj DSSP on original sampled full chain",
+        "sequence_origin": "Native source sequence retained as provenance; all eight candidates are ProteinMPNN redesigns",
+        "sampling": {
+          "seed": 20261130,
+          "source": "AFSP_v4 intersect current local SwissProt exact-length catalogs (2026_04)",
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "per_length": 100,
+          "crop": false,
+          "ordering": "seeded shuffle of source IDs; first 100 eligible unique sequences per length",
+          "filters": "single complete chain, AA20, finite unambiguous N/CA/C/O; no pLDDT or scoring threshold"
+        },
+        "source_role": "Native reference control; structures are existing predictions, not experimental coordinates"
+      },
+      "family": "Native",
+      "style": "ctrl",
+      "tag_style": "native",
+      "rank_label": "Native",
+      "source_role": "Native source backbone control (existing predicted structures)",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 57,
+          "score": 57.0,
+          "scores": {
+            "scTM": 0.8276747,
+            "scRMSD": 3.104892292286359,
+            "helix": 49.8,
+            "sheet": 16.939999999999998,
+            "coil": 33.26
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 73,
+          "score": 73.0,
+          "scores": {
+            "scTM": 0.9262753,
+            "scRMSD": 2.1558658192260283,
+            "helix": 44.24,
+            "sheet": 18.945,
+            "coil": 36.815
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 82,
+          "score": 82.0,
+          "scores": {
+            "scTM": 0.9579262,
+            "scRMSD": 1.5362311717532435,
+            "helix": 43.983333333333334,
+            "sheet": 20.326666666666668,
+            "coil": 35.69
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 88,
+          "score": 88.0,
+          "scores": {
+            "scTM": 0.9753007,
+            "scRMSD": 1.4631223484597178,
+            "helix": 45.94,
+            "sheet": 18.1525,
+            "coil": 35.9075
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 83,
+          "score": 83.0,
+          "scores": {
+            "scTM": 0.9665044,
+            "scRMSD": 2.0580831306056773,
+            "helix": 48.13,
+            "sheet": 16.508,
+            "coil": 35.362
+          }
+        }
+      }
+    },
+    {
       "id": "official.dplm2.1",
       "name": "DPLM2.1",
       "family_name": "DPLM",
@@ -677,6 +981,130 @@
           }
         }
       }
+    },
+    {
+      "id": "native.afesm",
+      "name": "AF-ESM",
+      "family_name": "Native",
+      "control": true,
+      "score": 30.0,
+      "passing_count": 150,
+      "scores": {
+        "scTM": 0.81819488,
+        "scRMSD": 6.384598303076005,
+        "helix": 41.58083333333333,
+        "sheet": 19.548666666666666,
+        "coil": 38.8705
+      },
+      "sample_count": 500,
+      "source": "native.afesm.jsonl",
+      "source_sha256": "d78322ac2548c5f44f548711b744e9554055e3df55b144abe7ff49d427713ad7",
+      "scRMSD_atoms": "N/CA/C/O",
+      "secondary_method": "DSSP",
+      "protocol": {
+        "mpnn": {
+          "model": "model_zoo/proteinmpnn/v_48_020.pt",
+          "candidates": 8,
+          "temperature": 0.1,
+          "seed": 38,
+          "batch": 1,
+          "ca_only": false
+        },
+        "fold": {
+          "model": "model_zoo/esm/esmfold2-fast",
+          "engine": "esmfold2-fast-reference-3x50-v1",
+          "loops": 3,
+          "steps": 50,
+          "seed": 0,
+          "esmc_precision": "bf16"
+        },
+        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+        "secondary": "MDTraj DSSP on original sampled full chain",
+        "sequence_origin": "Native source sequence retained as provenance; all eight candidates are ProteinMPNN redesigns",
+        "sampling": {
+          "seed": 20261130,
+          "source": "locally collected SimpleFold AFESM members: status=1 AND (mask&1)!=0; AFESM-E-only excluded",
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "per_length": 100,
+          "crop": false,
+          "ordering": "seeded shuffle of source IDs; first 100 eligible unique sequences per length",
+          "filters": "single complete chain, AA20, finite unambiguous N/CA/C/O; no pLDDT or scoring threshold"
+        },
+        "source_role": "Native reference control; structures are existing predictions, not experimental coordinates"
+      },
+      "family": "Native",
+      "style": "ctrl",
+      "tag_style": "native",
+      "rank_label": "Native",
+      "source_role": "Native source backbone control (existing predicted structures)",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 50,
+          "score": 50.0,
+          "scores": {
+            "scTM": 0.8232394,
+            "scRMSD": 3.453457515528039,
+            "helix": 46.410000000000004,
+            "sheet": 17.47,
+            "coil": 36.120000000000005
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 31,
+          "score": 31.0,
+          "scores": {
+            "scTM": 0.796357,
+            "scRMSD": 6.258500075590165,
+            "helix": 40.605000000000004,
+            "sheet": 19.03,
+            "coil": 40.365
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 27,
+          "score": 27.0,
+          "scores": {
+            "scTM": 0.83179,
+            "scRMSD": 6.536307775042768,
+            "helix": 44.016666666666666,
+            "sheet": 17.923333333333332,
+            "coil": 38.06
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 22,
+          "score": 22.0,
+          "scores": {
+            "scTM": 0.8246033,
+            "scRMSD": 7.775647869897342,
+            "helix": 39.9125,
+            "sheet": 20.57,
+            "coil": 39.5175
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 20,
+          "score": 20.0,
+          "scores": {
+            "scTM": 0.8149847,
+            "scRMSD": 7.899078279321708,
+            "helix": 36.96,
+            "sheet": 22.75,
+            "coil": 40.29
+          }
+        }
+      }
     }
   ],
   "length_views": {
@@ -693,5 +1121,6 @@
   },
   "metric_notes": {
     "†": "† Cα-only scRMSD (Genie2/Genie3); their Score uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA."
-  }
+  },
+  "native_control_note": "Native AF-SP / AF-ESM: 100 complete, uncropped chains per length from existing AFDB/ESM predictions; ProteinMPNN best-of-8 with ESMFold2, N/CA/C/O scRMSD. Native controls do not receive numeric ranks."
 }
