@@ -2,7 +2,7 @@
   "task": "B",
   "title": "Unconditional Structure Generation",
   "context": "Overall structures",
-  "score_note": "Score = % with scTM &gt; 0.7 and scRMSD &lt; 2 Å.",
+  "score_note": "Score = % with scTM &gt; 0.7 and scRMSD &lt; 2 Å. † Cα-only scRMSD (Genie2/Genie3); their Score uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA.",
   "metrics": [
     {
       "key": "scTM",
@@ -83,7 +83,11 @@
     "sheet": "E/B",
     "coil": "T/S/space",
     "aggregation": "Mean of per-structure residue fractions",
-    "ranking": "Composition only; no performance ranking"
+    "ranking": "Composition only; no performance ranking",
+    "model_overrides": {
+      "official.genie2": "P-SEA (Cα geometry)",
+      "official.genie3": "P-SEA (Cα geometry)"
+    }
   },
   "models": [
     {
@@ -255,6 +259,93 @@
       }
     },
     {
+      "id": "official.genie3",
+      "name": "Genie3",
+      "family_name": "Genie",
+      "control": false,
+      "score": 94.8,
+      "passing_count": 474,
+      "scores": {
+        "scTM": 0.9679978,
+        "scRMSD": 1.1234717011212392,
+        "helix": 75.20649982690811,
+        "sheet": 2.7452333331108094,
+        "coil": 22.04826683998108
+      },
+      "sample_count": 500,
+      "source": "official.genie3.jsonl",
+      "source_sha256": "d8bf74e9481162842b0b6b0c390a9ff87f88a2123e194053aa2c2e7916973700",
+      "scRMSD_atoms": "CA",
+      "scRMSD_marker": "†",
+      "secondary_method": "P-SEA",
+      "metric_note": "Cα-only scRMSD; Score uses the same Cα RMSD threshold. Secondary structure from P-SEA.",
+      "selection": "minimum Cα RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
+      "family": "Genie",
+      "style": "open",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 95,
+          "score": 95.0,
+          "scores": {
+            "scTM": 0.9644502,
+            "scRMSD": 0.7828101673863561,
+            "helix": 68.69999986886978,
+            "sheet": 4.7700000032782555,
+            "coil": 26.53000012785196
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 92,
+          "score": 92.0,
+          "scores": {
+            "scTM": 0.9770902,
+            "scRMSD": 0.8962245582761138,
+            "helix": 69.67499959468842,
+            "sheet": 4.6900000013411045,
+            "coil": 25.63500040397048
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 96.0,
+          "scores": {
+            "scTM": 0.970408,
+            "scRMSD": 1.1693640754014518,
+            "helix": 72.16999989748001,
+            "sheet": 4.056666662916541,
+            "coil": 23.773333439603448
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 95,
+          "score": 95.0,
+          "scores": {
+            "scTM": 0.9607178,
+            "scRMSD": 1.4345617234157555,
+            "helix": 82.61749970912933,
+            "sheet": 0.11749999690800907,
+            "coil": 17.265000293962657
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 96.0,
+          "scores": {
+            "scTM": 0.9673228,
+            "scRMSD": 1.334397981126518,
+            "helix": 82.87000006437302,
+            "sheet": 0.09200000111013651,
+            "coil": 17.037999934516847
+          }
+        }
+      }
+    },
+    {
       "id": "official.rfd4_proteina",
       "name": "RFD4",
       "family_name": "BakerLab",
@@ -332,6 +423,93 @@
             "helix": 68.47,
             "sheet": 11.696,
             "coil": 19.834
+          }
+        }
+      }
+    },
+    {
+      "id": "official.genie2",
+      "name": "Genie2",
+      "family_name": "Genie",
+      "control": false,
+      "score": 83.0,
+      "passing_count": 415,
+      "scores": {
+        "scTM": 0.94802078,
+        "scRMSD": 1.8014135702206346,
+        "helix": 65.85513321757317,
+        "sheet": 3.6730666676536203,
+        "coil": 30.471800114773213
+      },
+      "sample_count": 500,
+      "source": "official.genie2.jsonl",
+      "source_sha256": "18a6d3f04d5090e150ce11df4868d55ed9fa7babe43c3ece1be9b5010205d216",
+      "scRMSD_atoms": "CA",
+      "scRMSD_marker": "†",
+      "secondary_method": "P-SEA",
+      "metric_note": "Cα-only scRMSD; Score uses the same Cα RMSD threshold. Secondary structure from P-SEA.",
+      "selection": "minimum Cα RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
+      "family": "Genie",
+      "style": "open",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 96.0,
+          "scores": {
+            "scTM": 0.9577711,
+            "scRMSD": 0.8482171133955635,
+            "helix": 64.51000006496906,
+            "sheet": 5.500000048428774,
+            "coil": 29.989999886602163
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 98,
+          "score": 98.0,
+          "scores": {
+            "scTM": 0.9734328,
+            "scRMSD": 0.8945358177073934,
+            "helix": 66.72499975562096,
+            "sheet": 3.6899999696761365,
+            "coil": 29.585000274702907
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 92,
+          "score": 92.0,
+          "scores": {
+            "scTM": 0.9697578,
+            "scRMSD": 1.1551489920145734,
+            "helix": 64.35666652023792,
+            "sheet": 4.193333342671394,
+            "coil": 31.450000137090683
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "score": 84.0,
+          "scores": {
+            "scTM": 0.9592637,
+            "scRMSD": 1.6526325346265125,
+            "helix": 67.87000012397766,
+            "sheet": 2.5099999886006117,
+            "coil": 29.619999887421727
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 45,
+          "score": 45.0,
+          "scores": {
+            "scTM": 0.8798785,
+            "scRMSD": 4.4565333933591305,
+            "helix": 65.81399962306023,
+            "sheet": 2.4719999888911843,
+            "coil": 31.71400038804859
           }
         }
       }
@@ -512,5 +690,8 @@
     ],
     "aggregation": "Metrics computed within each target-length bin. Overall retains all-record means; Diversity is the equal-weight mean of per-length cluster ratios.",
     "rcsb_500": "Includes lengths 499–501 aa."
+  },
+  "metric_notes": {
+    "†": "† Cα-only scRMSD (Genie2/Genie3); their Score uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA."
   }
 }
