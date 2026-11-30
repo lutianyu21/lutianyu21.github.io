@@ -87,6 +87,174 @@
   },
   "models": [
     {
+      "id": "official.la_proteina_ld2",
+      "name": "LAProteina-LD2",
+      "family_name": "BakerLab",
+      "control": false,
+      "score": 97.6,
+      "passing_count": 488,
+      "scores": {
+        "scTM": 0.98477974,
+        "scRMSD": 0.7864980874640609,
+        "helix": 71.2142,
+        "sheet": 6.432200000000001,
+        "coil": 22.3536
+      },
+      "sample_count": 500,
+      "source": "official.la_proteina_ld2.jsonl",
+      "source_sha256": "cae2776c0ca16dc991ce43f6fb478c92140fe91020a5e6d6fb4fd949709f05e9",
+      "family": "BakerLab",
+      "style": "gemini",
+      "tag_style": "gemini",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 100,
+          "score": 100.0,
+          "scores": {
+            "scTM": 0.9900164,
+            "scRMSD": 0.3690530557184793,
+            "helix": 62.74999999999999,
+            "sheet": 13.22,
+            "coil": 24.03
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 100,
+          "score": 100.0,
+          "scores": {
+            "scTM": 0.9917144,
+            "scRMSD": 0.459576688294237,
+            "helix": 68.0,
+            "sheet": 8.075000000000001,
+            "coil": 23.925
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 99.0,
+          "scores": {
+            "scTM": 0.9914652,
+            "scRMSD": 0.5297527514766822,
+            "helix": 74.05000000000001,
+            "sheet": 4.17,
+            "coil": 21.78
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 96.0,
+          "scores": {
+            "scTM": 0.9814919,
+            "scRMSD": 0.9087032862972572,
+            "helix": 74.405,
+            "sheet": 2.7100000000000004,
+            "coil": 22.884999999999998
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 93,
+          "score": 93.0,
+          "scores": {
+            "scTM": 0.9692108,
+            "scRMSD": 1.6654046555336488,
+            "helix": 76.866,
+            "sheet": 3.9859999999999998,
+            "coil": 19.148
+          }
+        }
+      }
+    },
+    {
+      "id": "official.la_proteina_ld1",
+      "name": "LAProteina-LD1",
+      "family_name": "BakerLab",
+      "control": false,
+      "score": 95.8,
+      "passing_count": 479,
+      "scores": {
+        "scTM": 0.97996624,
+        "scRMSD": 0.9609378511291164,
+        "helix": 70.34946666666667,
+        "sheet": 7.009266666666666,
+        "coil": 22.641266666666667
+      },
+      "sample_count": 500,
+      "source": "official.la_proteina_ld1.jsonl",
+      "source_sha256": "b63c4d9aac41371ac055970adfb0d4785eeb91228d01cec96d966e0ed200ec85",
+      "family": "BakerLab",
+      "style": "gemini",
+      "tag_style": "gemini",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 100,
+          "score": 100.0,
+          "scores": {
+            "scTM": 0.9835254,
+            "scRMSD": 0.47837460895462486,
+            "helix": 60.95,
+            "sheet": 12.07,
+            "coil": 26.979999999999997
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 99.0,
+          "scores": {
+            "scTM": 0.9875676,
+            "scRMSD": 0.5774481931898883,
+            "helix": 70.11,
+            "sheet": 6.715,
+            "coil": 23.175
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 100,
+          "score": 100.0,
+          "scores": {
+            "scTM": 0.9923446,
+            "scRMSD": 0.5557222709541845,
+            "helix": 76.45333333333333,
+            "sheet": 3.733333333333334,
+            "coil": 19.813333333333333
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 97,
+          "score": 97.0,
+          "scores": {
+            "scTM": 0.9896968,
+            "scRMSD": 0.7046547134087,
+            "helix": 74.38,
+            "sheet": 4.63,
+            "coil": 20.990000000000002
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 83,
+          "score": 83.0,
+          "scores": {
+            "scTM": 0.9466968,
+            "scRMSD": 2.4884894691381843,
+            "helix": 69.854,
+            "sheet": 7.898,
+            "coil": 22.248
+          }
+        }
+      }
+    },
+    {
       "id": "official.rfd4_proteina",
       "name": "RFD4",
       "family_name": "BakerLab",
