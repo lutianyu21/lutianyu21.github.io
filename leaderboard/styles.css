@@ -97,3 +97,6 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 
 .fam-dev { background:#fce7f3; color:#9d174d; }
 .fill-dev { background:#db2777; }
+
+.fam-amix { background:#ffedd5; color:#9a3412; }
+.fill-amix { background:#ea580c; }
