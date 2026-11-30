@@ -65,7 +65,7 @@
         "seq_diversity": 445
       },
       "source": "official.la_proteina_ld1.jsonl",
-      "source_sha256": "3c0a3b5dbf231a1d640aef1c257a4da699c7e7fd863db6ebf31e0730178f48c1",
+      "source_sha256": "89740f3e646e461b1ec2c4547df59d8626c006022aee613e4367a7bc73a8d3fe",
       "sequence_origin": "native jointly generated sequence; never replaced by ProteinMPNN candidate",
       "results_by_length": {
         "100": {
@@ -213,7 +213,7 @@
         "seq_diversity": 441
       },
       "source": "official.la_proteina_ld2.jsonl",
-      "source_sha256": "67394d352181f550e3c5d88e935b41b9f64294cdc592e744b1f4035580ca8a54",
+      "source_sha256": "5e4176f7e9944dd6f3fbe0a062ee11303ef5228c18302854078287ff1398db7f",
       "sequence_origin": "native jointly generated sequence; never replaced by ProteinMPNN candidate",
       "results_by_length": {
         "100": {
@@ -334,7 +334,7 @@
         "seq_diversity": 352
       },
       "source": "official.rfd4_proteina.jsonl",
-      "source_sha256": "43be2620c9b9dceee40049fcf84da6bc299719f76d84cabff75f2f5f7577f2e5",
+      "source_sha256": "2029315dc7774e6685aa832bcd7ddac1c6ea540c843c217ef926f12acdf9df87",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -480,7 +480,7 @@
         "seq_diversity": 329
       },
       "source": "native.rcsb.jsonl",
-      "source_sha256": "4a29495b730f3db92c34e584e605f4c9e873ab1e2a08e3b519e9865fcfb4de77",
+      "source_sha256": "97839005634989a34ef221504b6c2811ae15e24d7154f0b3667f5c996f0fb1d0",
       "sampling_note": "500-aa target bin: 79 sequences of length 500, 11 of 499, 10 of 501; other target lengths exact.",
       "tag_style": "native",
       "diversity_by_length": {
@@ -627,8 +627,8 @@
         "rep5": 1.104052101805558,
         "seq_diversity": 325
       },
-      "source": "official.dplm2.1.jsonl",
-      "source_sha256": "51b9b48ee2bf5d542d3808b4d5b46e4368604f2b5c94e94c442923fc654859f2",
+      "source": "official.dplm2-1.jsonl",
+      "source_sha256": "669fa0963a9f42e2eabc07cea2fe14b55eb72e7761b6c096250d655f958a73d7",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -774,7 +774,7 @@
         "seq_diversity": 300
       },
       "source": "native.uniref50.jsonl",
-      "source_sha256": "c6cfca08b3851914604aa54336b7c2f5e512e69d69064efd1564a3a075fd6538",
+      "source_sha256": "7b8755ebdc9286a5e6416381aaa5662845c60e4605ae379b087bbe121d05124e",
       "tag_style": "native",
       "diversity_by_length": {
         "100": {
@@ -921,7 +921,7 @@
         "seq_diversity": 285
       },
       "source": "native.swissprot.jsonl",
-      "source_sha256": "f15aaa3f93b74927977df03571b7d8bc6e8cc8f0bc7e9fae99d3f156f1d08597",
+      "source_sha256": "31de803301ae42f90064792ae5fcb82b14ce61ecbc18f043994c74ca90d4d7be",
       "tag_style": "native",
       "diversity_by_length": {
         "100": {
@@ -1068,7 +1068,7 @@
         "seq_diversity": 213
       },
       "source": "official.dplm2_3b.jsonl",
-      "source_sha256": "e3e2afc2286350db9c1035040f4cada339e12a3d4a6a7dcc15279040899023e3",
+      "source_sha256": "af57dc597c3a75a06542a761d8d50667164eff6d137a1254a82ffde41d22ec9f",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -1214,7 +1214,7 @@
         "seq_diversity": 213
       },
       "source": "official.dplm1_3b.jsonl",
-      "source_sha256": "a2cac2ee9466c8a10336063ad4ce76586f8c07df22ab32dcdf915042c67bfddc",
+      "source_sha256": "54519bb8a85b303b3c30f33ba883fc8510a30ebadd96f11417840ce25adcdfb8",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -1360,7 +1360,7 @@
         "seq_diversity": 142
       },
       "source": "official.progen3.jsonl",
-      "source_sha256": "35f1e8bf297daaa9a1969620dd9b41435fbc5c4b04e5f67d2ffafc9984d31d73",
+      "source_sha256": "4e44a09b6fed36392fefb66cb7deb8769a4c9c483558c3b64fe6b728f69bc40b",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -1505,8 +1505,8 @@
         "rep5": 2.260494265736201,
         "seq_diversity": 141
       },
-      "source": "ctrl.dplm1_3b.greedy_naive.jsonl",
-      "source_sha256": "d90405ca56078aed017be1c1ad8636054c4066f74eaddc25d9c9e4669769ee50",
+      "source": "ctrl.dplm1_3b.greedy.jsonl",
+      "source_sha256": "dc2f66d10e9b208796ccb03b6bb6d96b64ed450468be6c8023cb2bfa3710d6ce",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -1680,7 +1680,7 @@
         "seq_diversity": 98
       },
       "source": "dev.baseline.jsonl",
-      "source_sha256": "a1fb983dccce1967e80385b853b5bb779f3551e60665943c0e24ff56a2363291",
+      "source_sha256": "31492b547a9ef3b8f7ed6540e9a08ac440fc3fb46862d0a68f07a695cc0dbf25",
       "rank_label": "Dev",
       "checkpoint_step": 7000,
       "sampling_note": "Trion adaptation of DPLM1 RDM; full-sequence 500 steps, AA20, shifted prediction; not bitwise native DPLM1 replay.",
@@ -1802,7 +1802,7 @@
         "seq_diversity": 94
       },
       "source": "ctrl.dplm1_3b.naive.jsonl",
-      "source_sha256": "21cc1701acf35792f7468d3039bc5bf009877516f54335b2b467d54232d68be0",
+      "source_sha256": "0e6b689d977b16d819385cc97ba3298a99bcdee5205b439250e931a2304107f6",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -1948,7 +1948,7 @@
         "seq_diversity": 92
       },
       "source": "official.progen2.jsonl",
-      "source_sha256": "f1f32c0b0c4185acdd4a64506b792343e07fdd4ed0305841154956a2f6e4b340",
+      "source_sha256": "e6ee335a50359a64f0fd4673650496a2dfaf0a43da612c9c527181d378d760da",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -2093,8 +2093,8 @@
         "rep5": 0.5734574428698854,
         "seq_diversity": 56
       },
-      "source": "ctrl.amix2_ar.jsonl",
-      "source_sha256": "827d88c20dbb9890589e0dbf0fc681271985d069dc1582fc7a37fd3f0ff6bf0f",
+      "source": "official.amix2_ar.jsonl",
+      "source_sha256": "6589c26c93e31c588ed0e39cc1c4d51f4790379b50c16c3f5fc9ad9877ee87cd",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -2240,8 +2240,8 @@
         "rep5": 10.146966522600163,
         "seq_diversity": 41
       },
-      "source": "ctrl.trion1_bdlm.dplm1.jsonl",
-      "source_sha256": "c6c9bc8b1977ea42bf7c1ee300fc4172606059ee161473a9f730000f7d1f6a8c",
+      "source": "ctrl.trion1_bdlm.rdm.jsonl",
+      "source_sha256": "7a0c25327108202715de08cec2bd2f13f792ff437287c4019a7f329fecd25e3b",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -2387,7 +2387,7 @@
         "seq_diversity": 26
       },
       "source": "offcial.esm3_unlock.jsonl",
-      "source_sha256": "b4ff19ea9308fd42fc395984d713a6916085c94eefccf2afd33e3e4fd6c49319",
+      "source_sha256": "eecf6dedc11632d84d05487972aae0f38ee4c40dbe89c9953d49e3c7ae7d15b8",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -2533,7 +2533,7 @@
         "seq_diversity": 17
       },
       "source": "offcial.esm3_open.jsonl",
-      "source_sha256": "1a3e8fed6823066ad3afbe71708f4d749f17d88a05f499d180250c263eb0f829",
+      "source_sha256": "087428e2d13760b2d164689a11f9dad75600484bd80f3aaefcca3c437fa31e29",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -2707,7 +2707,7 @@
         "seq_diversity": 11
       },
       "source": "dev.baseline.naive.jsonl",
-      "source_sha256": "b68d152fbac2949c888ca9a8504b7dca890a8cb8816d6897aae5d60086a13929",
+      "source_sha256": "d24cdf056844ddb92fb49ba20301f66b11070764015b42d450c0f40cdb85d4a8",
       "rank_label": "Dev",
       "results_by_length": {
         "100": {
@@ -2827,7 +2827,7 @@
         "seq_diversity": 9
       },
       "source": "ctrl.trion1_bdlm.greedy_naive.jsonl",
-      "source_sha256": "f57ac183722742e67268a8091221f22056801252c3272f731d8ddee2a211896b",
+      "source_sha256": "b768875a668fc32641ad22ec6e42fd446e1fac61e05674fb10902618d91a3bf5",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
