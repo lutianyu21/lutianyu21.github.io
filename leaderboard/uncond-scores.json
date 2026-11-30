@@ -1307,7 +1307,7 @@
     {
       "id": "dev.baseline",
       "name": "Trion1-M(RDM)",
-      "family": "DEV",
+      "family": "Dev",
       "style": "dev",
       "tag_style": "dev",
       "control": true,
@@ -1361,7 +1361,7 @@
       },
       "source": "dev.baseline.jsonl",
       "source_sha256": "a1fb983dccce1967e80385b853b5bb779f3551e60665943c0e24ff56a2363291",
-      "rank_label": "DEV",
+      "rank_label": "Dev",
       "checkpoint_step": 7000,
       "sampling_note": "Trion adaptation of DPLM1 RDM; full-sequence 500 steps, AA20, shifted prediction; not bitwise native DPLM1 replay.",
       "results_by_length": {
