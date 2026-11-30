@@ -2346,6 +2346,137 @@
       }
     },
     {
+      "id": "dev.baseline.naive",
+      "name": "Trion1-M(Naive)",
+      "family": "Dev",
+      "style": "dev",
+      "tag_style": "dev",
+      "control": true,
+      "folding_engine": "unspecified-in-source",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "cluster_count": 500,
+      "diversity_by_length": {
+        "100": {
+          "sequence_count": 100,
+          "cluster_count": 100,
+          "seq_diversity": 100.0
+        },
+        "200": {
+          "sequence_count": 100,
+          "cluster_count": 100,
+          "seq_diversity": 100.0
+        },
+        "300": {
+          "sequence_count": 100,
+          "cluster_count": 100,
+          "seq_diversity": 100.0
+        },
+        "400": {
+          "sequence_count": 100,
+          "cluster_count": 100,
+          "seq_diversity": 100.0
+        },
+        "500": {
+          "sequence_count": 100,
+          "cluster_count": 100,
+          "seq_diversity": 100.0
+        }
+      },
+      "passing_count": 11,
+      "score": 2.2,
+      "scores": {
+        "plddt_overall": 46.40182635188103,
+        "ptm": 0.23946968334913254,
+        "ppl": 16.604821673058684,
+        "repeat": 2.0476666666666667,
+        "rep2": 38.6989430976648,
+        "rep5": 0.10112957794409412,
+        "seq_diversity": 100.0
+      },
+      "source": "dev.baseline.naive.jsonl",
+      "source_sha256": "b68d152fbac2949c888ca9a8504b7dca890a8cb8816d6897aae5d60086a13929",
+      "rank_label": "Dev",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 0,
+          "score": 0.0,
+          "scores": {
+            "plddt_overall": 44.2808533012867,
+            "ptm": 0.21211511708796024,
+            "ppl": 17.213901625488937,
+            "repeat": 2.03,
+            "rep2": 19.565656565656568,
+            "rep5": 0.05208333333333326,
+            "seq_diversity": 100.0
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 6,
+          "score": 6.0,
+          "scores": {
+            "plddt_overall": 49.52774187922478,
+            "ptm": 0.2667332364618778,
+            "ppl": 16.449757287761532,
+            "repeat": 2.34,
+            "rep2": 32.47738693467337,
+            "rep5": 0.07142857142857129,
+            "seq_diversity": 100.0
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 2,
+          "score": 2.0,
+          "scores": {
+            "plddt_overall": 46.984913378953934,
+            "ptm": 0.24465347088873388,
+            "ppl": 16.615446473748435,
+            "repeat": 1.913333333333333,
+            "rep2": 40.05016722408027,
+            "rep5": 0.08108108108108125,
+            "seq_diversity": 100.0
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 2,
+          "score": 2.0,
+          "scores": {
+            "plddt_overall": 45.35288858413696,
+            "ptm": 0.24067653641104697,
+            "ppl": 16.261612375252604,
+            "repeat": 1.915,
+            "rep2": 48.40350877192983,
+            "rep5": 0.07323232323232265,
+            "seq_diversity": 100.0
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 1,
+          "score": 1.0,
+          "scores": {
+            "plddt_overall": 45.862734615802765,
+            "ptm": 0.23317005589604378,
+            "ppl": 16.483390603041915,
+            "repeat": 2.04,
+            "rep2": 52.99799599198397,
+            "rep5": 0.22782258064516211,
+            "seq_diversity": 100.0
+          }
+        }
+      }
+    },
+    {
       "id": "ctrl.trion1_bdlm.greedy_naive",
       "name": "Trion-B(GreedyNaive)",
       "family": "Ctrl",
