@@ -752,7 +752,7 @@
       },
       "family": "Native",
       "style": "ctrl",
-      "rank_label": "Native",
+      "rank_label": "—",
       "source_role": "Native source backbone control (existing predicted structures)",
       "results_by_length": {
         "100": {
@@ -816,7 +816,7 @@
           }
         }
       },
-      "hide_family_tag": true
+      "tag_style": "native"
     },
     {
       "id": "official.dplm2.1",
@@ -1040,7 +1040,7 @@
       },
       "family": "Native",
       "style": "ctrl",
-      "rank_label": "Native",
+      "rank_label": "—",
       "source_role": "Native source backbone control (existing predicted structures)",
       "results_by_length": {
         "100": {
@@ -1104,7 +1104,7 @@
           }
         }
       },
-      "hide_family_tag": true
+      "tag_style": "native"
     }
   ],
   "length_views": {
