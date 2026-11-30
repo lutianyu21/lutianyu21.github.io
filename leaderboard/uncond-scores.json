@@ -1305,6 +1305,139 @@
       }
     },
     {
+      "id": "dev.baseline",
+      "name": "Trion1-M(RDM)",
+      "family": "dev",
+      "style": "dev",
+      "tag_style": "dev",
+      "control": true,
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "cluster_count": 488,
+      "diversity_by_length": {
+        "100": {
+          "sequence_count": 100,
+          "cluster_count": 100,
+          "seq_diversity": 100.0
+        },
+        "200": {
+          "sequence_count": 100,
+          "cluster_count": 99,
+          "seq_diversity": 99.0
+        },
+        "300": {
+          "sequence_count": 100,
+          "cluster_count": 92,
+          "seq_diversity": 92.0
+        },
+        "400": {
+          "sequence_count": 100,
+          "cluster_count": 99,
+          "seq_diversity": 99.0
+        },
+        "500": {
+          "sequence_count": 100,
+          "cluster_count": 98,
+          "seq_diversity": 98.0
+        }
+      },
+      "passing_count": 103,
+      "score": 20.6,
+      "scores": {
+        "plddt_overall": 69.14829668402672,
+        "ptm": 0.4168617165237665,
+        "ppl": 9.09371453993528,
+        "repeat": 15.167533333333333,
+        "rep2": 52.564461478334735,
+        "rep5": 16.104453518019188,
+        "seq_diversity": 97.6
+      },
+      "source": "dev.baseline.jsonl",
+      "source_sha256": "a1fb983dccce1967e80385b853b5bb779f3551e60665943c0e24ff56a2363291",
+      "rank_label": "dev",
+      "checkpoint_step": 7000,
+      "sampling_note": "Trion adaptation of DPLM1 RDM; full-sequence 500 steps, AA20, shifted prediction; not bitwise native DPLM1 replay.",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 2,
+          "score": 2.0,
+          "scores": {
+            "plddt_overall": 53.34452936053276,
+            "ptm": 0.29410482600331306,
+            "ppl": 12.700191228258022,
+            "repeat": 7.8100000000000005,
+            "rep2": 27.19191919191919,
+            "rep5": 4.65625,
+            "seq_diversity": 100.0
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 24,
+          "score": 24.0,
+          "scores": {
+            "plddt_overall": 70.95181956887245,
+            "ptm": 0.43762455731630323,
+            "ppl": 9.561577306941304,
+            "repeat": 13.334999999999999,
+            "rep2": 47.15577889447236,
+            "rep5": 12.051020408163266,
+            "seq_diversity": 99.0
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 35,
+          "score": 35.0,
+          "scores": {
+            "plddt_overall": 73.9718037545681,
+            "ptm": 0.4881785589456558,
+            "ppl": 8.527221542475223,
+            "repeat": 11.066666666666666,
+            "rep2": 54.84280936454849,
+            "rep5": 12.324324324324325,
+            "seq_diversity": 92.0
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 25,
+          "score": 25.0,
+          "scores": {
+            "plddt_overall": 74.76402616500854,
+            "ptm": 0.4614038033038378,
+            "ppl": 7.551043096308512,
+            "repeat": 18.490000000000002,
+            "rep2": 63.07268170426066,
+            "rep5": 21.873737373737374,
+            "seq_diversity": 99.0
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 17,
+          "score": 17.0,
+          "scores": {
+            "plddt_overall": 72.70930457115173,
+            "ptm": 0.40299683704972267,
+            "ppl": 7.128539525693342,
+            "repeat": 25.135999999999996,
+            "rep2": 70.55911823647295,
+            "rep5": 29.61693548387097,
+            "seq_diversity": 98.0
+          }
+        }
+      }
+    },
+    {
       "id": "official.progen2",
       "name": "ProGen2",
       "family": "ProGen",
@@ -1428,135 +1561,6 @@
             "repeat": 8.286,
             "rep2": 65.436873747495,
             "rep5": 10.264112903225806,
-            "seq_diversity": 98.0
-          }
-        }
-      }
-    },
-    {
-      "id": "ctrl.trion1_mdlm.rdm",
-      "name": "Trion1-M(RDM)",
-      "family": "Ctrl",
-      "style": "ctrl",
-      "control": true,
-      "folding_engine": "esmfold2-fast-reference-3x50-v1",
-      "sample_counts": {
-        "100": 100,
-        "200": 100,
-        "300": 100,
-        "400": 100,
-        "500": 100,
-        "overall": 500
-      },
-      "cluster_count": 491,
-      "passing_count": 65,
-      "score": 13,
-      "scores": {
-        "plddt_overall": 65.47120409607888,
-        "ptm": 0.33266978830099103,
-        "ppl": 8.116603485253357,
-        "repeat": 23.67653333333333,
-        "rep2": 62.990056351724945,
-        "rep5": 25.129788008503446,
-        "seq_diversity": 98.2
-      },
-      "source": "ctrl.trion1_mdlm.rdm.jsonl",
-      "source_sha256": "37abbf681538fd7cce29f418a37c6195b74ec44d4bd85c09354688dbc53fa302",
-      "diversity_by_length": {
-        "100": {
-          "sequence_count": 100,
-          "cluster_count": 99,
-          "seq_diversity": 99.0
-        },
-        "200": {
-          "sequence_count": 100,
-          "cluster_count": 97,
-          "seq_diversity": 97.0
-        },
-        "300": {
-          "sequence_count": 100,
-          "cluster_count": 99,
-          "seq_diversity": 99.0
-        },
-        "400": {
-          "sequence_count": 100,
-          "cluster_count": 98,
-          "seq_diversity": 98.0
-        },
-        "500": {
-          "sequence_count": 100,
-          "cluster_count": 98,
-          "seq_diversity": 98.0
-        }
-      },
-      "results_by_length": {
-        "100": {
-          "sample_count": 100,
-          "passing_count": 5,
-          "score": 5.0,
-          "scores": {
-            "plddt_overall": 52.93273106217384,
-            "ptm": 0.25730488806962964,
-            "ppl": 10.926877973697167,
-            "repeat": 11.92,
-            "rep2": 39.63636363636363,
-            "rep5": 11.697916666666666,
-            "seq_diversity": 99.0
-          }
-        },
-        "200": {
-          "sample_count": 100,
-          "passing_count": 19,
-          "score": 19.0,
-          "scores": {
-            "plddt_overall": 69.52570992708206,
-            "ptm": 0.3801666853576899,
-            "ppl": 9.101063112268204,
-            "repeat": 18.13,
-            "rep2": 53.608040201005025,
-            "rep5": 14.862244897959185,
-            "seq_diversity": 97.0
-          }
-        },
-        "300": {
-          "sample_count": 100,
-          "passing_count": 23,
-          "score": 23.0,
-          "scores": {
-            "plddt_overall": 69.57966190576553,
-            "ptm": 0.39196153461933136,
-            "ppl": 7.846789333730178,
-            "repeat": 24.386666666666667,
-            "rep2": 65.0,
-            "rep5": 25.300675675675677,
-            "seq_diversity": 99.0
-          }
-        },
-        "400": {
-          "sample_count": 100,
-          "passing_count": 8,
-          "score": 8.0,
-          "scores": {
-            "plddt_overall": 65.51705726981163,
-            "ptm": 0.3216741196811199,
-            "ppl": 7.4456016498431685,
-            "repeat": 26.57,
-            "rep2": 73.93233082706767,
-            "rep5": 28.898989898989903,
-            "seq_diversity": 98.0
-          }
-        },
-        "500": {
-          "sample_count": 100,
-          "passing_count": 10,
-          "score": 10.0,
-          "scores": {
-            "plddt_overall": 69.8008603155613,
-            "ptm": 0.31224171377718446,
-            "ppl": 5.262685356728071,
-            "repeat": 37.376,
-            "rep2": 82.77354709418837,
-            "rep5": 44.88911290322581,
             "seq_diversity": 98.0
           }
         }
@@ -2209,7 +2213,7 @@
     }
   ],
   "status": "results_available",
-  "control_policy": "Native and Ctrl rows participate in sorting and display Ctrl instead of a numeric rank. Native rows participate in best-metric comparisons; other Ctrl rows do not.",
+  "control_policy": "Native and Ctrl rows participate in sorting and display Ctrl instead of a numeric rank. Native rows participate in best-metric comparisons; other Ctrl rows do not. Development checkpoints display dev with a distinct color and remain unranked.",
   "metrics": [
     {
       "key": "plddt_overall",

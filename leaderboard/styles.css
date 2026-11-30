@@ -94,3 +94,6 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 }
 
 .fam-native { background:#dcfce7; color:#166534; }
+
+.fam-dev { background:#fce7f3; color:#9d174d; }
+.fill-dev { background:#db2777; }
