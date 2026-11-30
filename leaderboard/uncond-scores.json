@@ -2656,7 +2656,7 @@
     },
     {
       "id": "offcial.esm3_unlock",
-      "name": "ESM3-1.4B(unlock)",
+      "name": "ESM3(unlock)",
       "family": "ESM",
       "style": "openai",
       "control": false,
@@ -2802,7 +2802,7 @@
     },
     {
       "id": "offcial.esm3_open",
-      "name": "ESM3-1.4B",
+      "name": "ESM3",
       "family": "ESM",
       "style": "openai",
       "control": false,
