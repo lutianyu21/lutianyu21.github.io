@@ -2221,7 +2221,7 @@
     },
     {
       "id": "offcial.amix2_bd",
-      "name": "Amix2-base(BD)",
+      "name": "Amix2-BD-base",
       "family": "Amix",
       "style": "amix",
       "tag_style": "amix",
@@ -2368,7 +2368,7 @@
     },
     {
       "id": "ctrl.amix2_ar",
-      "name": "Amix2-base(AR)",
+      "name": "Amix2-AR-base",
       "family": "Amix",
       "style": "amix",
       "control": false,
