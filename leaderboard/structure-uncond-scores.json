@@ -819,6 +819,202 @@
       "tag_style": "native"
     },
     {
+      "id": "native.rcsb",
+      "name": "RCSB",
+      "family_name": "Native",
+      "control": true,
+      "score": 65.8753709198813,
+      "passing_count": 222,
+      "scores": {
+        "scTM": 0.8954168545994066,
+        "scRMSD": 2.7905660185858037,
+        "helix": 29.334273351006278,
+        "sheet": 25.92620418246473,
+        "coil": 44.73952246652899
+      },
+      "sample_count": 337,
+      "source": "native.rcsb.jsonl",
+      "source_sha256": "fd5ec5850f9c6a3f9213d3826423a82d8345cfd7017961f94a105f2a88032c0a",
+      "family": "Native",
+      "style": "ctrl",
+      "tag_style": "native",
+      "rank_label": "Ctrl",
+      "scRMSD_atoms": "N/CA/C/O",
+      "secondary_method": "DSSP",
+      "source_role": "Native experimental-coordinate control from SimpleFold cleaned first biological assemblies; reconstructed mmCIF, not original PDB deposition",
+      "sampling": {
+        "status": "complete",
+        "count": 337,
+        "per_length": {
+          "100": 100,
+          "200": 100,
+          "300": 70,
+          "500": 24,
+          "400": 43
+        },
+        "actual_lengths": {
+          "100": 100,
+          "200": 37,
+          "300": 23,
+          "500": 8,
+          "400": 9,
+          "201": 30,
+          "199": 33,
+          "399": 12,
+          "299": 27,
+          "401": 22,
+          "499": 13,
+          "301": 20,
+          "501": 3
+        },
+        "candidate_count": 16762,
+        "examined": 8715,
+        "seed": 20261130,
+        "sampling": {
+          "seed": 20261130,
+          "source": "RCSB-derived SimpleFold cleaned first biological assemblies; local mmCIF reconstruction, not original deposited mmCIF",
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "per_length": 100,
+          "crop": false,
+          "ordering": "seeded shuffle of entry/chain IDs; exact target length first, then +/-1 aa supplementation; unique full sequences",
+          "filters": "match full AA20 SEQRES sequence within the same PDB entry; choose lexicographically first complete matching assembly chain; finite unambiguous N/CA/C/O; no resolution or metric threshold",
+          "sequence_catalog": "trion/experiments/homology_audit/SimpleFold/train_pdb.fasta",
+          "length_tolerance": 1,
+          "shortfall": "up to 100 per bin; disclose shortfall if +/-1 aa still insufficient; no replacement or cropping",
+          "chain_mapping": "original author chain names are unavailable in cleaned assemblies; explicit full-sequence matching, retain catalog chain ID and reconstructed chain ID",
+          "unknown_occupancy": "missing occupancy becomes 1 only for PDB export; missing B factor becomes 0; these are serialization defaults, not measured confidence"
+        },
+        "rejections": {
+          "no_full_sequence_match_in_cleaned_assembly": 5530,
+          "local_structure_unavailable": 1788,
+          "duplicate_sequence": 1004,
+          "missing_or_alternate_backbone_atom": 13
+        },
+        "example_errors": [],
+        "shortfalls": {
+          "300": 30,
+          "400": 57,
+          "500": 76
+        }
+      },
+      "variant": "n=337",
+      "protocol": {
+        "mpnn": {
+          "model": "model_zoo/proteinmpnn/v_48_020.pt",
+          "candidates": 8,
+          "temperature": 0.1,
+          "seed": 38,
+          "batch": 1,
+          "ca_only": false
+        },
+        "fold": {
+          "model": "model_zoo/esm/esmfold2-fast",
+          "engine": "esmfold2-fast-reference-3x50-v1",
+          "loops": 3,
+          "steps": 50,
+          "seed": 0,
+          "esmc_precision": "bf16"
+        },
+        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+        "secondary": "MDTraj DSSP on original sampled full chain",
+        "sequence_origin": "Native full-chain sequence retained as provenance; all eight candidates are ProteinMPNN redesigns",
+        "sampling": {
+          "seed": 20261130,
+          "source": "RCSB-derived SimpleFold cleaned first biological assemblies; local mmCIF reconstruction, not original deposited mmCIF",
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "per_length": 100,
+          "crop": false,
+          "ordering": "seeded shuffle of entry/chain IDs; exact target length first, then +/-1 aa supplementation; unique full sequences",
+          "filters": "match full AA20 SEQRES sequence within the same PDB entry; choose lexicographically first complete matching assembly chain; finite unambiguous N/CA/C/O; no resolution or metric threshold",
+          "sequence_catalog": "trion/experiments/homology_audit/SimpleFold/train_pdb.fasta",
+          "length_tolerance": 1,
+          "shortfall": "up to 100 per bin; disclose shortfall if +/-1 aa still insufficient; no replacement or cropping",
+          "chain_mapping": "original author chain names are unavailable in cleaned assemblies; explicit full-sequence matching, retain catalog chain ID and reconstructed chain ID",
+          "unknown_occupancy": "missing occupancy becomes 1 only for PDB export; missing B factor becomes 0; these are serialization defaults, not measured confidence"
+        },
+        "source_role": "Native experimental-coordinate control from SimpleFold cleaned first biological assemblies; reconstructed mmCIF, not original PDB deposition"
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 50,
+          "score": 50.0,
+          "scores": {
+            "scTM": 0.836452,
+            "scRMSD": 3.097059821804396,
+            "helix": 21.89,
+            "sheet": 29.82,
+            "coil": 48.29
+          },
+          "variant": "n=100"
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 67,
+          "score": 67.0,
+          "scores": {
+            "scTM": 0.908675,
+            "scRMSD": 2.3142908516751515,
+            "helix": 28.05255368884222,
+            "sheet": 27.35164916622916,
+            "coil": 44.595797144928625
+          },
+          "variant": "n=100"
+        },
+        "300": {
+          "sample_count": 70,
+          "passing_count": 52,
+          "score": 74.28571428571429,
+          "scores": {
+            "scTM": 0.9104215714285714,
+            "scRMSD": 3.149909459846403,
+            "helix": 37.04067981707733,
+            "sheet": 22.434635781667414,
+            "coil": 40.52468440125525
+          },
+          "variant": "n=70"
+        },
+        "400": {
+          "sample_count": 43,
+          "passing_count": 36,
+          "score": 83.72093023255815,
+          "scores": {
+            "scTM": 0.94901,
+            "scRMSD": 2.886867547333422,
+            "helix": 36.81894912279248,
+            "sheet": 19.763673668309263,
+            "coil": 43.41737720889825
+          },
+          "variant": "n=43"
+        },
+        "500": {
+          "sample_count": 24,
+          "passing_count": 17,
+          "score": 70.83333333333333,
+          "scores": {
+            "scTM": 0.9460766666666667,
+            "scRMSD": 2.2773630912864897,
+            "helix": 29.80551462205849,
+            "sheet": 24.987642517236736,
+            "coil": 45.206842860704775
+          },
+          "variant": "n=24"
+        }
+      }
+    },
+    {
       "id": "official.dplm2.1",
       "name": "DPLM2.1",
       "family_name": "DPLM",
@@ -1122,5 +1318,6 @@
   "metric_notes": {
     "†": "† Cα-only scRMSD (Genie2/Genie3); their Score uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA."
   },
-  "native_control_note": "Native AF-SP / AF-ESM: 100 complete, uncropped chains per length from existing AFDB/ESM predictions; ProteinMPNN best-of-8 with ESMFold2, N/CA/C/O scRMSD. Native controls do not receive numeric ranks."
+  "native_control_note": "Native AF-SP / AF-ESM: 100 complete, uncropped chains per length from existing AFDB/ESM predictions; ProteinMPNN best-of-8 with ESMFold2, N/CA/C/O scRMSD. Native controls do not receive numeric ranks.",
+  "rcsb_control_note": "RCSB: full-chain coordinates from SimpleFold-cleaned RCSB first biological assemblies (reconstructed mmCIF); exact target lengths first, supplemented with ±1 aa; no cropping. Actual sample counts shown as n. ProteinMPNN best-of-8 / ESMFold2, N/CA/C/O scRMSD; Native control, unranked."
 }
