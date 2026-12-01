@@ -104,3 +104,7 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 /* Dedicated Genie family palette. */
 .fam-genie { background:#fee2e2; color:#991b1b; }
 .fill-genie { background:#dc2626; }
+
+/* Footnote marks sit outside the number's alignment width. */
+.metric-value { position:relative; }
+.metric-value > sup { position:absolute; left:100%; top:-.25em; margin-left:.08em; line-height:1; }
