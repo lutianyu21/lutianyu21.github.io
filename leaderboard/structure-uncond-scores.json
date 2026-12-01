@@ -816,7 +816,202 @@
           }
         }
       },
-      "tag_style": "native"
+      "tag_style": "native",
+      "source_validation": {
+        "status": "complete",
+        "count": 500,
+        "uncropped_original_model_coordinates": true,
+        "receipt": "trion/outputs/inference/cpt_uncond/native_rcsb_original_1201/AF_NATIVE_SOURCE_AUDIT_FINAL.json",
+        "sequence_table_count": 500,
+        "whole_esm_atlas_member_count": 0
+      }
+    },
+    {
+      "id": "native.rcsb",
+      "name": "RCSB",
+      "family_name": "Native",
+      "control": true,
+      "score": 50.81967213114754,
+      "passing_count": 31,
+      "scores": {
+        "scTM": 0.8469891803278689,
+        "scRMSD": 3.428238471603322,
+        "helix": 28.0559074433019,
+        "sheet": 24.44291424378812,
+        "coil": 47.50117831290998
+      },
+      "sample_count": 61,
+      "source": "native.rcsb.jsonl",
+      "source_sha256": "18fc95b2df60c30111aa1ce1e9236523da163547c0e69df54909ea979b069d38",
+      "family": "Native",
+      "style": "ctrl",
+      "tag_style": "native",
+      "rank_label": "Ctrl",
+      "scRMSD_atoms": "N/CA/C/O",
+      "secondary_method": "DSSP",
+      "source_role": "Native original deposited RCSB chain coordinates, matched to frozen sequence-native identities",
+      "sampling": {
+        "status": "complete",
+        "count": 61,
+        "per_length": {
+          "100": 36,
+          "200": 6,
+          "300": 5,
+          "400": 5,
+          "500": 9
+        },
+        "actual_lengths": {
+          "100": 36,
+          "200": 6,
+          "300": 5,
+          "400": 5,
+          "500": 7,
+          "499": 2
+        },
+        "sampling": {
+          "source": "Original deposited RCSB mmCIF, same PDB entry / author chain / full sequence as sequence-native RCSB benchmark",
+          "sequence_manifest": "tmp/1126/trion/rcsbef2_relax500/input.combined.jsonl",
+          "sequence_jsonl": "trion/experiments/cpt_uncond/sequence/native/native.rcsb.jsonl",
+          "original_cif_root": "data_zoo/Prompteina/structure/RCSB_2026-01-28",
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "per_length": 100,
+          "length_tolerance": 1,
+          "crop": false,
+          "ordering": "exact frozen sequence benchmark identities; no replacement",
+          "filters": "full deposited canonical polymer sequence identical; first deposited model; complete positive-occupancy finite N/CA/C/O for every residue; exclude entire chain otherwise",
+          "missing_files": "all original files staged before GPU allocation; missing selected entries retrieved from official RCSB endpoint with URL and SHA256",
+          "shortfall": "report unavailable or incomplete full chains; never crop or fill missing coordinates"
+        },
+        "shortfalls": {
+          "100": 64,
+          "200": 94,
+          "300": 95,
+          "400": 95,
+          "500": 91
+        },
+        "rejections": {
+          "missing_coordinate_residues": 406,
+          "missing_or_alternate_backbone_atom": 24,
+          "nonstandard_or_mismatched_coordinate_sequence": 9
+        },
+        "sequence_benchmark_count": 500
+      },
+      "variant": "n=61",
+      "protocol": {
+        "mpnn": {
+          "model": "model_zoo/proteinmpnn/v_48_020.pt",
+          "candidates": 8,
+          "temperature": 0.1,
+          "seed": 38,
+          "batch": 1,
+          "ca_only": false
+        },
+        "fold": {
+          "model": "model_zoo/esm/esmfold2-fast",
+          "engine": "esmfold2-fast-reference-3x50-v1",
+          "loops": 3,
+          "steps": 50,
+          "seed": 0,
+          "esmc_precision": "bf16"
+        },
+        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+        "secondary": "MDTraj DSSP on original sampled full chain",
+        "sequence_origin": "Same full SEQRES sequence as sequence-native RCSB benchmark; ProteinMPNN8 redesign candidates",
+        "sampling": {
+          "source": "Original deposited RCSB mmCIF, same PDB entry / author chain / full sequence as sequence-native RCSB benchmark",
+          "sequence_manifest": "tmp/1126/trion/rcsbef2_relax500/input.combined.jsonl",
+          "sequence_jsonl": "trion/experiments/cpt_uncond/sequence/native/native.rcsb.jsonl",
+          "original_cif_root": "data_zoo/Prompteina/structure/RCSB_2026-01-28",
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "per_length": 100,
+          "length_tolerance": 1,
+          "crop": false,
+          "ordering": "exact frozen sequence benchmark identities; no replacement",
+          "filters": "full deposited canonical polymer sequence identical; first deposited model; complete positive-occupancy finite N/CA/C/O for every residue; exclude entire chain otherwise",
+          "missing_files": "all original files staged before GPU allocation; missing selected entries retrieved from official RCSB endpoint with URL and SHA256",
+          "shortfall": "report unavailable or incomplete full chains; never crop or fill missing coordinates"
+        },
+        "source_role": "Native original deposited RCSB chain coordinates, matched to frozen sequence-native identities"
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 36,
+          "passing_count": 13,
+          "score": 36.111111111111114,
+          "scores": {
+            "scTM": 0.7968947222222222,
+            "scRMSD": 3.9645015594309645,
+            "helix": 25.27777777777778,
+            "sheet": 25.805555555555554,
+            "coil": 48.916666666666664
+          },
+          "variant": "n=36"
+        },
+        "200": {
+          "sample_count": 6,
+          "passing_count": 3,
+          "score": 50.0,
+          "scores": {
+            "scTM": 0.8371183333333333,
+            "scRMSD": 3.0987547729733684,
+            "helix": 23.0,
+            "sheet": 26.833333333333332,
+            "coil": 50.16666666666667
+          },
+          "variant": "n=6"
+        },
+        "300": {
+          "sample_count": 5,
+          "passing_count": 4,
+          "score": 80.0,
+          "scores": {
+            "scTM": 0.930136,
+            "scRMSD": 3.6860961501249556,
+            "helix": 33.733333333333334,
+            "sheet": 21.733333333333334,
+            "coil": 44.53333333333334
+          },
+          "variant": "n=5"
+        },
+        "400": {
+          "sample_count": 5,
+          "passing_count": 4,
+          "score": 80.0,
+          "scores": {
+            "scTM": 0.9668,
+            "scRMSD": 1.4826020304240863,
+            "helix": 37.9,
+            "sheet": 18.0,
+            "coil": 44.1
+          },
+          "variant": "n=5"
+        },
+        "500": {
+          "sample_count": 9,
+          "passing_count": 7,
+          "score": 77.77777777777777,
+          "scores": {
+            "scTM": 0.9411933333333333,
+            "scRMSD": 2.4404967875225028,
+            "helix": 33.91596526386106,
+            "sheet": 22.483455800489867,
+            "coil": 43.600578935649075
+          },
+          "variant": "n=9"
+        }
+      }
     },
     {
       "id": "official.dplm2.1",
@@ -1104,7 +1299,15 @@
           }
         }
       },
-      "tag_style": "native"
+      "tag_style": "native",
+      "source_validation": {
+        "status": "complete",
+        "count": 500,
+        "uncropped_original_model_coordinates": true,
+        "receipt": "trion/outputs/inference/cpt_uncond/native_rcsb_original_1201/AF_NATIVE_SOURCE_AUDIT_FINAL.json",
+        "sequence_table_count": 318,
+        "whole_esm_atlas_member_count": 182
+      }
     }
   ],
   "length_views": {
@@ -1122,5 +1325,6 @@
   "metric_notes": {
     "†": "† Cα-only scRMSD (Genie2/Genie3); their Score uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA."
   },
-  "native_control_note": "Native AF-SP / AF-ESM: 100 complete, uncropped chains per length from existing AFDB/ESM predictions; ProteinMPNN best-of-8 with ESMFold2, N/CA/C/O scRMSD. Native controls do not receive numeric ranks."
+  "native_control_note": "Native AF-SP / AF-ESM: 100 complete, uncropped chains per length from existing AFDB/ESM predictions; ProteinMPNN best-of-8 with ESMFold2, N/CA/C/O scRMSD. Native controls do not receive numeric ranks.",
+  "rcsb_control_note": "RCSB: original deposited mmCIF, same full-protein identities as the sequence-native RCSB benchmark. Complete uncropped chains only; chains with missing coordinates are excluded without replacement. Actual sample counts shown as n. ProteinMPNN best-of-8 / ESMFold2; N/CA/C/O scRMSD; Native control, Ctrl."
 }
