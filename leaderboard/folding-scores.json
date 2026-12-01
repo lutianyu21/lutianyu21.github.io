@@ -909,7 +909,7 @@
     {
       "id": "biomatrix-4b-oracle-200",
       "name": "BioMatrix@200",
-      "family_name": "BioMatrix",
+      "family_name": "BioMat",
       "variant": "",
       "control": true,
       "group": "MMLLM-based",
@@ -947,7 +947,7 @@
     {
       "id": "biomatrix-4b-oracle-100",
       "name": "BioMatrix@100",
-      "family_name": "BioMatrix",
+      "family_name": "BioMat",
       "variant": "",
       "control": true,
       "group": "MMLLM-based",
@@ -985,7 +985,7 @@
     {
       "id": "biomatrix-4b-oracle-10",
       "name": "BioMatrix@10",
-      "family_name": "BioMatrix",
+      "family_name": "BioMat",
       "variant": "",
       "control": true,
       "group": "MMLLM-based",
@@ -1023,7 +1023,7 @@
     {
       "id": "biomatrix-4b-oracle-1",
       "name": "BioMatrix",
-      "family_name": "BioMatrix",
+      "family_name": "BioMat",
       "variant": "",
       "control": false,
       "group": "MMLLM-based",
@@ -1055,7 +1055,7 @@
       "protocol": "pomni-folding-v3",
       "tmus_algorithm": "USalign",
       "parameter_size": "4B",
-      "family": "BioMatrix",
+      "family": "BioMat",
       "style": "open",
       "tag_style": "biomatrix"
     }

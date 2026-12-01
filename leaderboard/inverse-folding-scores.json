@@ -125,7 +125,7 @@
       "source": "baseline/biomatrix/B2S_monomeric.json",
       "source_sha256": "ed3972d0b702c9bcc379d03a606bceee57ee113a3e41d461093ffd498dcc51ca",
       "parameter_size": "4B",
-      "family": "BioMatrix",
+      "family": "BioMat",
       "style": "open",
       "tag_style": "biomatrix"
     }

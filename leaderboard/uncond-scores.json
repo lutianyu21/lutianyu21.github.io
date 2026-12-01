@@ -2222,7 +2222,7 @@
     {
       "id": "official.biomatrix",
       "name": "BioMatrix",
-      "family": "BioMatrix",
+      "family": "BioMat",
       "style": "biomatrix",
       "tag_style": "biomatrix",
       "control": false,
@@ -2969,7 +2969,7 @@
     {
       "id": "official.biomatrix_base",
       "name": "BioMatrix-base",
-      "family": "BioMatrix",
+      "family": "BioMat",
       "style": "biomatrix",
       "tag_style": "biomatrix",
       "control": false,
