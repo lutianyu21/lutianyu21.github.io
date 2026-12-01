@@ -108,3 +108,7 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 /* Footnote marks sit outside the number's alignment width. */
 .metric-value { position:relative; }
 .metric-value > sup { position:absolute; left:100%; top:-.25em; margin-left:.08em; line-height:1; }
+
+/* BioMatrix family */
+.fam-biomatrix { background:#cffafe; color:#155e75; }
+.fill-biomatrix { background:#0891b2; }

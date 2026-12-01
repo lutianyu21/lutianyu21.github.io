@@ -2220,6 +2220,165 @@
       "pass_rate": 19.6
     },
     {
+      "id": "official.biomatrix",
+      "name": "BioMatrix",
+      "family": "BioMatrix",
+      "style": "biomatrix",
+      "tag_style": "biomatrix",
+      "control": false,
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "source": "offcial.biomatrix.jsonl",
+      "source_path": "trion/experiments/cpt_uncond/sequence/biomatrix/offcial.biomatrix.jsonl",
+      "source_sha256": "44497498e4414b3f063188d2566eecd2b7cc18ab55e7c1e7945605b73d2462f7",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 7,
+          "cluster_count": 7,
+          "qualified_cluster_count": 7,
+          "score": 7.0,
+          "pass_rate": 7.0,
+          "scores": {
+            "plddt_overall": 50.51426422595978,
+            "ptm": 0.3006433805078268,
+            "ppl": 13.240888691858434,
+            "seq_diversity": 7,
+            "repeat": 2.8899999999999997,
+            "rep2": 18.434343434343432,
+            "rep5": 1.0104166666666665
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 41,
+          "cluster_count": 41,
+          "qualified_cluster_count": 41,
+          "score": 41.0,
+          "pass_rate": 41.0,
+          "scores": {
+            "plddt_overall": 68.16859683394432,
+            "ptm": 0.5077785790711641,
+            "ppl": 11.941653496692075,
+            "seq_diversity": 41,
+            "repeat": 2.9000000000000004,
+            "rep2": 31.78391959798995,
+            "rep5": 0.9438775510204078
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 24,
+          "cluster_count": 24,
+          "qualified_cluster_count": 24,
+          "score": 24.0,
+          "pass_rate": 24.0,
+          "scores": {
+            "plddt_overall": 59.1848309636116,
+            "ptm": 0.36583966232836246,
+            "ppl": 13.105100514341709,
+            "seq_diversity": 24,
+            "repeat": 3.9933333333333336,
+            "rep2": 42.54849498327759,
+            "rep5": 1.3648648648648651
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 11,
+          "cluster_count": 11,
+          "qualified_cluster_count": 11,
+          "score": 11.0,
+          "pass_rate": 11.0,
+          "scores": {
+            "plddt_overall": 51.90951877832413,
+            "ptm": 0.2693789356201887,
+            "ppl": 14.657560898750774,
+            "seq_diversity": 11,
+            "repeat": 3.09,
+            "rep2": 48.50375939849624,
+            "rep5": 1.2424242424242422
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 12,
+          "cluster_count": 12,
+          "qualified_cluster_count": 12,
+          "score": 12.0,
+          "pass_rate": 12.0,
+          "scores": {
+            "plddt_overall": 55.40944591164589,
+            "ptm": 0.28622062399983406,
+            "ppl": 13.694480468614332,
+            "seq_diversity": 12,
+            "repeat": 3.734,
+            "rep2": 54.69539078156313,
+            "rep5": 2.909274193548388
+          }
+        }
+      },
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 7,
+          "cluster_count": 7
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 41,
+          "cluster_count": 41
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 24,
+          "cluster_count": 24
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 11,
+          "cluster_count": 11
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 12,
+          "cluster_count": 12
+        }
+      },
+      "sampling": {
+        "temperature": 1,
+        "top_p": 1,
+        "alphabet": "AA20",
+        "length": "exact target residue count; no post-generation selection",
+        "prompt": "native chat, explicit target length instruction, protein-start prefill",
+        "precision": "bfloat16",
+        "engine": "vLLM"
+      },
+      "cluster_protocol": "laproteina_seq_success_v1",
+      "sample_count": 500,
+      "passing_count": 95,
+      "cluster_count": 92,
+      "qualified_cluster_count": 92,
+      "score": 18.4,
+      "pass_rate": 19.0,
+      "scores": {
+        "plddt_overall": 57.037331342697144,
+        "ptm": 0.34597223630547524,
+        "ppl": 13.327936814051464,
+        "seq_diversity": 92,
+        "repeat": 3.321466666666667,
+        "rep2": 39.19318163913407,
+        "rep5": 1.494171503704914
+      }
+    },
+    {
       "id": "offcial.amix2_bd",
       "name": "Amix2-BD-base",
       "family": "Amix",
@@ -2806,6 +2965,165 @@
       },
       "qualified_cluster_count": 27,
       "pass_rate": 5.4
+    },
+    {
+      "id": "official.biomatrix_base",
+      "name": "BioMatrix-base",
+      "family": "BioMatrix",
+      "style": "biomatrix",
+      "tag_style": "biomatrix",
+      "control": false,
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "source": "official.biomatrix_base.jsonl",
+      "source_path": "trion/experiments/cpt_uncond/sequence/biomatrix/official.biomatrix_base.jsonl",
+      "source_sha256": "7fe11da2efb5627692b2b85b11670a902997f9fbfe9909595b331490d834f6e7",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 0,
+          "cluster_count": 0,
+          "qualified_cluster_count": 0,
+          "score": 0.0,
+          "pass_rate": 0.0,
+          "scores": {
+            "plddt_overall": 46.292781978845596,
+            "ptm": 0.2455742534995079,
+            "ppl": 15.2976088910227,
+            "seq_diversity": 0,
+            "repeat": 2.2399999999999998,
+            "rep2": 19.717171717171716,
+            "rep5": 0.04166666666666652
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 7,
+          "cluster_count": 7,
+          "qualified_cluster_count": 7,
+          "score": 7.0,
+          "pass_rate": 7.0,
+          "scores": {
+            "plddt_overall": 54.316163063049316,
+            "ptm": 0.28750347591936587,
+            "ppl": 15.569046773051257,
+            "seq_diversity": 7,
+            "repeat": 2.9499999999999997,
+            "rep2": 32.52261306532663,
+            "rep5": 0.8520408163265304
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 4,
+          "cluster_count": 4,
+          "qualified_cluster_count": 4,
+          "score": 4.0,
+          "pass_rate": 4.0,
+          "scores": {
+            "plddt_overall": 50.36121842265129,
+            "ptm": 0.24941688038408757,
+            "ppl": 15.743456616523314,
+            "seq_diversity": 4,
+            "repeat": 2.993333333333333,
+            "rep2": 41.91638795986622,
+            "rep5": 0.5979729729729731
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 7,
+          "cluster_count": 7,
+          "qualified_cluster_count": 7,
+          "score": 7.0,
+          "pass_rate": 7.0,
+          "scores": {
+            "plddt_overall": 48.51592355966568,
+            "ptm": 0.24891554266214372,
+            "ppl": 15.521051018094592,
+            "seq_diversity": 7,
+            "repeat": 2.5875,
+            "rep2": 48.27067669172933,
+            "rep5": 0.27272727272727226
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 3,
+          "cluster_count": 3,
+          "qualified_cluster_count": 3,
+          "score": 3.0,
+          "pass_rate": 3.0,
+          "scores": {
+            "plddt_overall": 48.251133754849434,
+            "ptm": 0.235400650203228,
+            "ppl": 15.301374634904715,
+            "seq_diversity": 3,
+            "repeat": 2.238,
+            "rep2": 53.96793587174349,
+            "rep5": 0.8467741935483876
+          }
+        }
+      },
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 0,
+          "cluster_count": 0
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 7,
+          "cluster_count": 7
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 4,
+          "cluster_count": 4
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 7,
+          "cluster_count": 7
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 3,
+          "cluster_count": 3
+        }
+      },
+      "sampling": {
+        "temperature": 1,
+        "top_p": 1,
+        "alphabet": "AA20",
+        "length": "exact target residue count; no post-generation selection",
+        "prompt": "protein-start prefix",
+        "precision": "bfloat16",
+        "engine": "vLLM"
+      },
+      "cluster_protocol": "laproteina_seq_success_v1",
+      "sample_count": 500,
+      "passing_count": 21,
+      "cluster_count": 20,
+      "qualified_cluster_count": 20,
+      "score": 4.0,
+      "pass_rate": 4.2,
+      "scores": {
+        "plddt_overall": 49.547444155812265,
+        "ptm": 0.2533621605336666,
+        "ppl": 15.486507586719316,
+        "seq_diversity": 20,
+        "repeat": 2.601766666666667,
+        "rep2": 39.278957061167475,
+        "rep5": 0.522236384448366
+      }
     },
     {
       "id": "offcial.esm3_open",
@@ -3397,5 +3715,6 @@
     "aggregation": "Overall pools successful sequences from all lengths for clustering; each length view clusters independently. Other metrics retain their original all-sample means.",
     "rcsb_500": "Includes lengths 499–501 aa."
   },
-  "score_note": "Diversity = successful sequence clusters; Score = Diversity / all samples (%)."
+  "score_note": "Diversity = successful sequence clusters; Score = Diversity / all samples (%).",
+  "biomatrix_protocol_note": "BioMatrix-base / BioMatrix: 500 generations each, exactly 100 samples at each length (100/200/300/400/500 aa). AA20-constrained vLLM decoding, T=1, top_p=1; no post-generation length or quality selection. Base uses a protein-start prefix; SFT uses an explicit target-length instruction and protein-start prefill. ESMFold2-Fast evaluation. These are fixed-length re-evaluations, not exact paper reproduction."
 }

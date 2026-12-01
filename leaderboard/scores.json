@@ -226,7 +226,8 @@
         31.33,
         25.0,
         24.18
-      ]
+      ],
+      "tag_style": "biomatrix"
     }
   ],
   "source": "benchmark/summary.html",

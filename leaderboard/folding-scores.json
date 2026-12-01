@@ -1056,7 +1056,8 @@
       "tmus_algorithm": "USalign",
       "parameter_size": "4B",
       "family": "BioMatrix",
-      "style": "open"
+      "style": "open",
+      "tag_style": "biomatrix"
     }
   ],
   "source": "trion/baseline/monomeric_folding/leaderboard_folding.html",
