@@ -831,45 +831,82 @@
       "name": "RCSB",
       "family_name": "Native",
       "control": true,
-      "score": 50.81967213114754,
-      "passing_count": 31,
+      "score": 69.2,
+      "passing_count": 346,
       "scores": {
-        "scTM": 0.8469891803278689,
-        "scRMSD": 3.428238471603322,
-        "helix": 28.0559074433019,
-        "sheet": 24.44291424378812,
-        "coil": 47.50117831290998
+        "scTM": 0.90253996,
+        "scRMSD": 2.911443753247559,
+        "helix": 30.3249092023443,
+        "sheet": 25.569291190063502,
+        "coil": 44.1057996075922
       },
-      "sample_count": 61,
+      "sample_count": 500,
       "source": "native.rcsb.jsonl",
-      "source_sha256": "18fc95b2df60c30111aa1ce1e9236523da163547c0e69df54909ea979b069d38",
+      "source_sha256": "a0ba2d9ce1e687902857ce2ba812a97c808d840119ea91e1ca8dd0d0616d9851",
       "family": "Native",
       "style": "ctrl",
       "tag_style": "native",
       "rank_label": "Ctrl",
       "scRMSD_atoms": "N/CA/C/O",
       "secondary_method": "DSSP",
-      "source_role": "Native original deposited RCSB chain coordinates, matched to frozen sequence-native identities",
+      "source_role": "Native original deposited RCSB complete chain coordinates",
       "sampling": {
         "status": "complete",
-        "count": 61,
+        "count": 500,
         "per_length": {
-          "100": 36,
-          "200": 6,
-          "300": 5,
-          "400": 5,
-          "500": 9
+          "100": 100,
+          "200": 100,
+          "300": 100,
+          "400": 100,
+          "500": 100
         },
         "actual_lengths": {
-          "100": 36,
-          "200": 6,
-          "300": 5,
-          "400": 5,
-          "500": 7,
-          "499": 2
+          "100": 77,
+          "200": 31,
+          "300": 11,
+          "400": 7,
+          "500": 8,
+          "499": 8,
+          "99": 18,
+          "401": 15,
+          "199": 22,
+          "101": 5,
+          "399": 8,
+          "301": 13,
+          "201": 22,
+          "299": 14,
+          "501": 4,
+          "298": 10,
+          "198": 18,
+          "498": 4,
+          "402": 8,
+          "398": 11,
+          "302": 13,
+          "202": 7,
+          "502": 1,
+          "497": 8,
+          "503": 2,
+          "397": 11,
+          "303": 16,
+          "403": 10,
+          "297": 23,
+          "396": 24,
+          "504": 7,
+          "496": 13,
+          "404": 6,
+          "495": 5,
+          "494": 8,
+          "493": 4,
+          "507": 4,
+          "508": 4,
+          "492": 2,
+          "491": 4,
+          "509": 6,
+          "510": 4,
+          "490": 4
         },
         "sampling": {
-          "source": "Original deposited RCSB mmCIF, same PDB entry / author chain / full sequence as sequence-native RCSB benchmark",
+          "source": "Original deposited local RCSB mmCIF; retain validated sequence-native matches and supplement independent complete original chains",
           "sequence_manifest": "tmp/1126/trion/rcsbef2_relax500/input.combined.jsonl",
           "sequence_jsonl": "trion/experiments/cpt_uncond/sequence/native/native.rcsb.jsonl",
           "original_cif_root": "data_zoo/Prompteina/structure/RCSB_2026-01-28",
@@ -881,28 +918,32 @@
             500
           ],
           "per_length": 100,
-          "length_tolerance": 1,
+          "length_tolerance": 10,
           "crop": false,
-          "ordering": "exact frozen sequence benchmark identities; no replacement",
+          "ordering": "Keep 61 validated chains; then smallest absolute length difference, deterministic SHA256 seed 38 order; exact sequence deduplication",
           "filters": "full deposited canonical polymer sequence identical; first deposited model; complete positive-occupancy finite N/CA/C/O for every residue; exclude entire chain otherwise",
-          "missing_files": "all original files staged before GPU allocation; missing selected entries retrieved from official RCSB endpoint with URL and SHA256",
-          "shortfall": "report unavailable or incomplete full chains; never crop or fill missing coordinates"
+          "missing_files": "Use already-local original deposited mmCIF only; no network",
+          "shortfall": "Fail before model inference unless 100 unique complete original chains per target length",
+          "catalog": "trion/experiments/homology_audit/SimpleFold/train_pdb.fasta"
         },
         "shortfalls": {
-          "100": 64,
-          "200": 94,
-          "300": 95,
-          "400": 95,
-          "500": 91
+          "100": 0,
+          "200": 0,
+          "300": 0,
+          "400": 0,
+          "500": 0
         },
+        "reused": 61,
+        "new": 439,
         "rejections": {
-          "missing_coordinate_residues": 406,
-          "missing_or_alternate_backbone_atom": 24,
-          "nonstandard_or_mismatched_coordinate_sequence": 9
-        },
-        "sequence_benchmark_count": 500
+          "missing_coordinate_residues": 14018,
+          "missing_or_alternate_backbone_atom": 369,
+          "invalid_backbone_coordinate_or_occupancy": 40,
+          "nonstandard_or_mismatched_coordinate_sequence": 251,
+          "author_chain_or_full_SEQRES_mismatch": 6
+        }
       },
-      "variant": "n=61",
+      "variant": "n=500",
       "protocol": {
         "mpnn": {
           "model": "model_zoo/proteinmpnn/v_48_020.pt",
@@ -922,9 +963,9 @@
         },
         "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
         "secondary": "MDTraj DSSP on original sampled full chain",
-        "sequence_origin": "Same full SEQRES sequence as sequence-native RCSB benchmark; ProteinMPNN8 redesign candidates",
+        "sequence_origin": "Original full deposited canonical polymer sequence; sequence-native matching preferred, additional original chains permitted",
         "sampling": {
-          "source": "Original deposited RCSB mmCIF, same PDB entry / author chain / full sequence as sequence-native RCSB benchmark",
+          "source": "Original deposited local RCSB mmCIF; retain validated sequence-native matches and supplement independent complete original chains",
           "sequence_manifest": "tmp/1126/trion/rcsbef2_relax500/input.combined.jsonl",
           "sequence_jsonl": "trion/experiments/cpt_uncond/sequence/native/native.rcsb.jsonl",
           "original_cif_root": "data_zoo/Prompteina/structure/RCSB_2026-01-28",
@@ -936,81 +977,98 @@
             500
           ],
           "per_length": 100,
-          "length_tolerance": 1,
+          "length_tolerance": 10,
           "crop": false,
-          "ordering": "exact frozen sequence benchmark identities; no replacement",
+          "ordering": "Keep 61 validated chains; then smallest absolute length difference, deterministic SHA256 seed 38 order; exact sequence deduplication",
           "filters": "full deposited canonical polymer sequence identical; first deposited model; complete positive-occupancy finite N/CA/C/O for every residue; exclude entire chain otherwise",
-          "missing_files": "all original files staged before GPU allocation; missing selected entries retrieved from official RCSB endpoint with URL and SHA256",
-          "shortfall": "report unavailable or incomplete full chains; never crop or fill missing coordinates"
+          "missing_files": "Use already-local original deposited mmCIF only; no network",
+          "shortfall": "Fail before model inference unless 100 unique complete original chains per target length",
+          "catalog": "trion/experiments/homology_audit/SimpleFold/train_pdb.fasta"
         },
-        "source_role": "Native original deposited RCSB chain coordinates, matched to frozen sequence-native identities"
+        "source_role": "Native original deposited RCSB complete chain coordinates"
       },
       "results_by_length": {
         "100": {
-          "sample_count": 36,
-          "passing_count": 13,
-          "score": 36.111111111111114,
+          "sample_count": 100,
+          "passing_count": 55,
+          "score": 55.0,
           "scores": {
-            "scTM": 0.7968947222222222,
-            "scRMSD": 3.9645015594309645,
-            "helix": 25.27777777777778,
-            "sheet": 25.805555555555554,
-            "coil": 48.916666666666664
+            "scTM": 0.8549669,
+            "scRMSD": 2.914672037864621,
+            "helix": 20.755688568856886,
+            "sheet": 32.21625662566257,
+            "coil": 47.028054805480544
           },
-          "variant": "n=36"
+          "variant": "n=100"
         },
         "200": {
-          "sample_count": 6,
-          "passing_count": 3,
-          "score": 50.0,
+          "sample_count": 100,
+          "passing_count": 71,
+          "score": 71.0,
           "scores": {
-            "scTM": 0.8371183333333333,
-            "scRMSD": 3.0987547729733684,
-            "helix": 23.0,
-            "sheet": 26.833333333333332,
-            "coil": 50.16666666666667
+            "scTM": 0.9132932,
+            "scRMSD": 2.153139824973322,
+            "helix": 26.134467397463514,
+            "sheet": 29.802372172340615,
+            "coil": 44.06316043019587
           },
-          "variant": "n=6"
+          "variant": "n=100"
         },
         "300": {
-          "sample_count": 5,
-          "passing_count": 4,
-          "score": 80.0,
+          "sample_count": 100,
+          "passing_count": 71,
+          "score": 71.0,
           "scores": {
-            "scTM": 0.930136,
-            "scRMSD": 3.6860961501249556,
-            "helix": 33.733333333333334,
-            "sheet": 21.733333333333334,
-            "coil": 44.53333333333334
+            "scTM": 0.8839884,
+            "scRMSD": 4.108539562511901,
+            "helix": 33.17292851552626,
+            "sheet": 23.918764801789045,
+            "coil": 42.908306682684696
           },
-          "variant": "n=5"
+          "variant": "n=100"
         },
         "400": {
-          "sample_count": 5,
-          "passing_count": 4,
-          "score": 80.0,
+          "sample_count": 100,
+          "passing_count": 83,
+          "score": 83.0,
           "scores": {
-            "scTM": 0.9668,
-            "scRMSD": 1.4826020304240863,
-            "helix": 37.9,
-            "sheet": 18.0,
-            "coil": 44.1
+            "scTM": 0.9426017,
+            "scRMSD": 2.1558587756591514,
+            "helix": 38.55964533807216,
+            "sheet": 19.135405961277456,
+            "coil": 42.304948700650385
           },
-          "variant": "n=5"
+          "variant": "n=100"
         },
         "500": {
-          "sample_count": 9,
-          "passing_count": 7,
-          "score": 77.77777777777777,
+          "sample_count": 100,
+          "passing_count": 66,
+          "score": 66.0,
           "scores": {
-            "scTM": 0.9411933333333333,
-            "scRMSD": 2.4404967875225028,
-            "helix": 33.91596526386106,
-            "sheet": 22.483455800489867,
-            "coil": 43.600578935649075
+            "scTM": 0.9178496,
+            "scRMSD": 3.225008565228801,
+            "helix": 33.00181619180268,
+            "sheet": 22.773656389247822,
+            "coil": 44.2245274189495
           },
-          "variant": "n=9"
+          "variant": "n=100"
         }
+      },
+      "source_validation": {
+        "status": "complete",
+        "count": 500,
+        "per_length": {
+          "100": 100,
+          "200": 100,
+          "300": 100,
+          "400": 100,
+          "500": 100
+        },
+        "original_deposited_coordinates": true,
+        "cropped": false,
+        "missing_coordinate_filling": false,
+        "exact_sequence_deduplication": true,
+        "receipt": "trion/outputs/inference/cpt_uncond/native_rcsb_500_original_1201/METRICS_VALIDATED.json"
       }
     },
     {
@@ -1320,11 +1378,11 @@
       "500"
     ],
     "aggregation": "Metrics computed within each target-length bin. Overall retains all-record means; Diversity is the equal-weight mean of per-length cluster ratios.",
-    "rcsb_500": "Includes lengths 499–501 aa."
+    "rcsb_500": "RCSB native structure control uses nearest available complete chains within ±10 aa for each target group; exactly 100 per group."
   },
   "metric_notes": {
     "†": "† Cα-only scRMSD (Genie2/Genie3); their Score uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA."
   },
   "native_control_note": "Native AF-SP / AF-ESM: 100 complete, uncropped chains per length from existing AFDB/ESM predictions; ProteinMPNN best-of-8 with ESMFold2, N/CA/C/O scRMSD. Native controls do not receive numeric ranks.",
-  "rcsb_control_note": "RCSB: original deposited mmCIF, same full-protein identities as the sequence-native RCSB benchmark. Complete uncropped chains only; chains with missing coordinates are excluded without replacement. Actual sample counts shown as n. ProteinMPNN best-of-8 / ESMFold2; N/CA/C/O scRMSD; Native control, Ctrl."
+  "rcsb_control_note": "RCSB: 500 complete original deposited chains, 100 per target length (100/200/300/400/500 aa). Nearest available full-chain lengths within ±10 aa; no cropping or missing-coordinate filling. Exact sequence deduplication; 61 validated sequence-native matches retained and 439 complete original chains added. Standard ProteinMPNN best-of-8 / ESMFold2-Fast; N/CA/C/O scRMSD and DSSP. Native control, Ctrl."
 }
