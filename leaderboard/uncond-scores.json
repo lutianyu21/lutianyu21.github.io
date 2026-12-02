@@ -1343,6 +1343,168 @@
       "pass_rate": 79.8
     },
     {
+      "id": "official.dplm2_3b_codesign",
+      "name": "DPLM2 (co-design)",
+      "family": "DPLM",
+      "style": "open",
+      "control": false,
+      "co_design": true,
+      "generation_task": "co_generation",
+      "sequence_origin": "Native jointly generated sequence and structure; evaluate sequence without ProteinMPNN redesign",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "source": "official.dplm2_3b_codesign.jsonl",
+      "source_path": "trion/experiments/cpt_uncond/sequence/dplm2/official.dplm2_3b_codesign.jsonl",
+      "source_sha256": "b63ebfd590e4c4993948b6c25432dd1105bcd575d27920af0f888ad739b89e11",
+      "results_source": "trion/outputs/inference/dplm2_3b_codesign_1202/codesign/results.json",
+      "cluster_protocol": "laproteina_seq_success_v1",
+      "generation_protocol": {
+        "steps": 500,
+        "sampling_strategy": "annealing@2.0:0.1",
+        "unmasking_strategy": "stochastic1.0",
+        "top_p": 0.95,
+        "precision": "float32",
+        "batch_size": 1,
+        "conditioning": "none; both sequence and structure fully masked"
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 25,
+          "cluster_count": 20,
+          "qualified_cluster_count": 20,
+          "score": 20.0,
+          "pass_rate": 25.0,
+          "scores": {
+            "plddt_overall": 67.81157478690147,
+            "ptm": 0.48055599167943003,
+            "ppl": 8.54326687218183,
+            "seq_diversity": 20,
+            "repeat": 8.08,
+            "rep2": 29.67676767676768,
+            "rep5": 4.916666666666666
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 71,
+          "cluster_count": 63,
+          "qualified_cluster_count": 63,
+          "score": 63.0,
+          "pass_rate": 71.0,
+          "scores": {
+            "plddt_overall": 92.33203965425491,
+            "ptm": 0.8312082454562187,
+            "ppl": 4.2823418556023425,
+            "seq_diversity": 63,
+            "repeat": 8.985,
+            "rep2": 43.84924623115578,
+            "rep5": 10.372448979591836
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 72,
+          "cluster_count": 56,
+          "qualified_cluster_count": 56,
+          "score": 56.0,
+          "pass_rate": 72.0,
+          "scores": {
+            "plddt_overall": 92.2633889913559,
+            "ptm": 0.8459680482745171,
+            "ppl": 3.609211811104965,
+            "seq_diversity": 56,
+            "repeat": 8.966666666666667,
+            "rep2": 51.24414715719063,
+            "rep5": 12.483108108108109
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 65,
+          "cluster_count": 44,
+          "qualified_cluster_count": 44,
+          "score": 44.0,
+          "pass_rate": 65.0,
+          "scores": {
+            "plddt_overall": 91.49450904130936,
+            "ptm": 0.8495459841191768,
+            "ppl": 3.8143069664731466,
+            "seq_diversity": 44,
+            "repeat": 9.4725,
+            "rep2": 57.02756892230577,
+            "rep5": 10.308080808080808
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 72,
+          "cluster_count": 51,
+          "qualified_cluster_count": 51,
+          "score": 51.0,
+          "pass_rate": 72.0,
+          "scores": {
+            "plddt_overall": 91.6989073753357,
+            "ptm": 0.847791441977024,
+            "ppl": 3.472859917983279,
+            "seq_diversity": 51,
+            "repeat": 6.894,
+            "rep2": 62.53907815631262,
+            "rep5": 16.139112903225808
+          }
+        }
+      },
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 25,
+          "cluster_count": 20
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 71,
+          "cluster_count": 63
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 72,
+          "cluster_count": 56
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 65,
+          "cluster_count": 44
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 72,
+          "cluster_count": 51
+        }
+      },
+      "sample_count": 500,
+      "passing_count": 305,
+      "cluster_count": 217,
+      "qualified_cluster_count": 217,
+      "score": 43.4,
+      "pass_rate": 61.0,
+      "scores": {
+        "plddt_overall": 87.12008396983147,
+        "ptm": 0.7710139423012733,
+        "ppl": 4.744397484669113,
+        "seq_diversity": 217,
+        "repeat": 8.479633333333334,
+        "rep2": 48.867361628746494,
+        "rep5": 10.843883493134646
+      }
+    },
+    {
       "id": "official.dplm2_3b",
       "name": "DPLM2",
       "family": "DPLM",
