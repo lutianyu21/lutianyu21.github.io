@@ -897,7 +897,9 @@
         }
       },
       "qualified_cluster_count": 325,
-      "pass_rate": 82.8
+      "pass_rate": 82.8,
+      "sequence_origin": "Native jointly generated sequence and structure; sequence evaluated without ProteinMPNN redesign",
+      "generation_task": "co_generation"
     },
     {
       "id": "official.genie3",
