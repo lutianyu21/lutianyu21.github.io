@@ -1344,7 +1344,7 @@
     },
     {
       "id": "official.dplm2_3b_codesign",
-      "name": "DPLM2 (co-design)",
+      "name": "DPLM2",
       "family": "DPLM",
       "style": "open",
       "control": false,
