@@ -900,6 +900,153 @@
       "pass_rate": 82.8
     },
     {
+      "id": "official.genie3",
+      "name": "Genie3",
+      "family": "Genie",
+      "style": "genie",
+      "tag_style": "genie",
+      "control": false,
+      "source": "official.genie3.jsonl",
+      "source_sha256": "a37cdd37a5ff586c761e739826e8b0fdf1cbd836a852f9b0788b8d00416a4111",
+      "folding_engine": "unspecified-in-source",
+      "passing_count": 324,
+      "cluster_count": 319,
+      "qualified_cluster_count": 319,
+      "score": 63.8,
+      "pass_rate": 64.8,
+      "scores": {
+        "plddt_overall": 79.06124280691147,
+        "ptm": 0.7119194997549056,
+        "ppl": 10.594018658885991,
+        "repeat": 6.331766666666666,
+        "rep2": 60.79149615929681,
+        "rep5": 2.118640616797298,
+        "seq_diversity": 319
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 52,
+          "cluster_count": 52,
+          "qualified_cluster_count": 52,
+          "score": 52.0,
+          "pass_rate": 52.0,
+          "scores": {
+            "plddt_overall": 70.47088986635208,
+            "ptm": 0.6012006953358651,
+            "ppl": 10.914518231444603,
+            "repeat": 6.88,
+            "rep2": 42.666666666666664,
+            "rep5": 1.5208333333333328,
+            "seq_diversity": 52
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 70,
+          "cluster_count": 70,
+          "qualified_cluster_count": 70,
+          "score": 70.0,
+          "pass_rate": 70.0,
+          "scores": {
+            "plddt_overall": 81.65501815080643,
+            "ptm": 0.7400076028704643,
+            "ppl": 11.4105202301348,
+            "repeat": 5.58,
+            "rep2": 52.778894472361806,
+            "rep5": 0.9744897959183658,
+            "seq_diversity": 70
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 60,
+          "cluster_count": 60,
+          "qualified_cluster_count": 60,
+          "score": 60.0,
+          "pass_rate": 60.0,
+          "scores": {
+            "plddt_overall": 77.44684797525406,
+            "ptm": 0.6887963756918907,
+            "ppl": 11.238187628925205,
+            "repeat": 5.983333333333333,
+            "rep2": 61.22073578595318,
+            "rep5": 1.4594594594594585,
+            "seq_diversity": 60
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 81,
+          "cluster_count": 79,
+          "qualified_cluster_count": 79,
+          "score": 79.0,
+          "pass_rate": 81.0,
+          "scores": {
+            "plddt_overall": 86.71192765235901,
+            "ptm": 0.8272309121489525,
+            "ppl": 9.94751151142597,
+            "repeat": 6.4775,
+            "rep2": 71.203007518797,
+            "rep5": 2.9065656565656566,
+            "seq_diversity": 79
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 61,
+          "cluster_count": 60,
+          "qualified_cluster_count": 60,
+          "score": 60.0,
+          "pass_rate": 61.0,
+          "scores": {
+            "plddt_overall": 79.02153038978577,
+            "ptm": 0.7023619127273559,
+            "ppl": 9.459355692499377,
+            "repeat": 6.7379999999999995,
+            "rep2": 76.0881763527054,
+            "rep5": 3.731854838709678,
+            "seq_diversity": 60
+          }
+        }
+      },
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 52,
+          "cluster_count": 52
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 70,
+          "cluster_count": 70
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 60,
+          "cluster_count": 60
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 81,
+          "cluster_count": 79
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 61,
+          "cluster_count": 60
+        }
+      }
+    },
+    {
       "id": "native.uniref50",
       "name": "UniRef50",
       "family": "Native",
