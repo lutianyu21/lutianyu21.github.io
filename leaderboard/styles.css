@@ -114,4 +114,4 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 .fill-biomatrix { background:#0891b2; }
 
 /* Identify sequence/structure co-design results without shifting layout. */
-#sequence-uncond .model-cell .co-design-name { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.2em; }
+#sequence-uncond .model-cell .co-design-name, #structure-uncond .model-cell .co-design-name { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.2em; }

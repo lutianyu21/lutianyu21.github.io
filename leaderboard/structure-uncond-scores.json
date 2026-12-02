@@ -172,7 +172,10 @@
             "coil": 19.148
           }
         }
-      }
+      },
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
       "id": "official.la_proteina_ld1",
@@ -256,7 +259,10 @@
             "coil": 22.248
           }
         }
-      }
+      },
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
       "id": "native.rcsb",
@@ -875,7 +881,10 @@
             "coil": 17.037999934516847
           }
         }
-      }
+      },
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
       "id": "official.rfd4_proteina",
@@ -957,7 +966,10 @@
             "coil": 19.834
           }
         }
-      }
+      },
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
       "id": "official.genie2",
@@ -1044,7 +1056,10 @@
             "coil": 31.71400038804859
           }
         }
-      }
+      },
+      "co_design": false,
+      "generation_task": "structure_only",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
       "id": "official.prompteina",
@@ -1224,7 +1239,10 @@
             "coil": 39.21
           }
         }
-      }
+      },
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
       "id": "native.afsp",
@@ -1438,7 +1456,10 @@
             "coil": 37.885999999999996
           }
         }
-      }
+      },
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
       "id": "official.dplm2_3b",
@@ -1520,7 +1541,10 @@
             "coil": 39.076
           }
         }
-      }
+      },
+      "co_design": false,
+      "generation_task": "structure_only",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
       "id": "native.afesm",
@@ -1671,5 +1695,6 @@
     "†": "† Cα-only scRMSD (Genie2/Genie3); their Score uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA."
   },
   "native_control_note": "Native AF-SP / AF-ESM: 100 complete, uncropped chains per length from existing AFDB/ESM predictions; ProteinMPNN best-of-8 with ESMFold2, N/CA/C/O scRMSD. Native controls do not receive numeric ranks.",
-  "rcsb_control_note": "RCSB(Mono): 500 complete original deposited monomeric chains, 100 per target length (100/200/300/400/500 aa). Exact monomeric assembly metadata; DSSP coil <50%, helix <100%; frozen length-conditioned radius-of-gyration filter. No cropping or missing-coordinate filling; exact sequence deduplication, no score-based selection. One-to-one nearest-length assignment within ±100 aa. Actual length ranges: 90–110, 188–211, 289–311, 361–416, 416–510 aa; the 500 group includes shorter chains. ProteinMPNN best-of-8 / ESMFold2-Fast, minimum N/CA/C/O scRMSD with same-candidate scTM; DSSP. Operationalized DPLM2 code filters, not an exact reproduction of the paper Native set. Native control, Ctrl."
+  "rcsb_control_note": "RCSB(Mono): 500 complete original deposited monomeric chains, 100 per target length (100/200/300/400/500 aa). Exact monomeric assembly metadata; DSSP coil <50%, helix <100%; frozen length-conditioned radius-of-gyration filter. No cropping or missing-coordinate filling; exact sequence deduplication, no score-based selection. One-to-one nearest-length assignment within ±100 aa. Actual length ranges: 90–110, 188–211, 289–311, 361–416, 416–510 aa; the 500 group includes shorter chains. ProteinMPNN best-of-8 / ESMFold2-Fast, minimum N/CA/C/O scRMSD with same-candidate scTM; DSSP. Operationalized DPLM2 code filters, not an exact reproduction of the paper Native set. Native control, Ctrl.",
+  "generation_note": "Underlined model names identify backbones from sequence–structure co-generation; all generated backbones use ProteinMPNN best-of-8 for structure evaluation."
 }
