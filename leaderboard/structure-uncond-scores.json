@@ -972,6 +972,93 @@
       "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
+      "id": "official.pallatom_ligand",
+      "name": "Pallatom-Ligand",
+      "family_name": "Pall",
+      "family": "Pall",
+      "style": "pall",
+      "tag_style": "pall",
+      "control": false,
+      "source": "official.pallatom_ligand.jsonl",
+      "source_sha256": "6c72cd403343b0a2113f452dea15874b36858e6fad9a6eb0b7d8515c844b96aa",
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_count": 500,
+      "passing_count": 454,
+      "score": 90.8,
+      "scores": {
+        "scTM": 0.9515252,
+        "scRMSD": 1.7965529264209106,
+        "helix": 35.59963333333334,
+        "sheet": 36.47356666666667,
+        "coil": 27.9268
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 98,
+          "score": 98.0,
+          "scores": {
+            "scTM": 0.978316,
+            "scRMSD": 0.5749232808604376,
+            "helix": 53.53,
+            "sheet": 23.32,
+            "coil": 23.150000000000002
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 96.0,
+          "scores": {
+            "scTM": 0.9565357,
+            "scRMSD": 1.2097502122640824,
+            "helix": 65.16499999999999,
+            "sheet": 12.735,
+            "coil": 22.1
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 90,
+          "score": 90.0,
+          "scores": {
+            "scTM": 0.9465713,
+            "scRMSD": 1.7646781068383415,
+            "helix": 30.47666666666667,
+            "sheet": 39.403333333333336,
+            "coil": 30.12
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 86,
+          "score": 86.0,
+          "scores": {
+            "scTM": 0.9478424,
+            "scRMSD": 2.3636219074408444,
+            "helix": 15.262500000000001,
+            "sheet": 51.8175,
+            "coil": 32.92
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "score": 84.0,
+          "scores": {
+            "scTM": 0.9283606,
+            "scRMSD": 3.0697911247008465,
+            "helix": 13.564000000000002,
+            "sheet": 55.092,
+            "coil": 31.344
+          }
+        }
+      }
+    },
+    {
       "id": "official.genie2",
       "name": "Genie2",
       "family_name": "Genie",
@@ -1374,6 +1461,93 @@
         "receipt": "trion/outputs/inference/cpt_uncond/native_rcsb_original_1201/AF_NATIVE_SOURCE_AUDIT_FINAL.json",
         "sequence_table_count": 500,
         "whole_esm_atlas_member_count": 0
+      }
+    },
+    {
+      "id": "official.pallatom",
+      "name": "Pallatom",
+      "family_name": "Pall",
+      "family": "Pall",
+      "style": "pall",
+      "tag_style": "pall",
+      "control": false,
+      "source": "official.pallatom.jsonl",
+      "source_sha256": "4eea7b83b4db03431794274c02185694743e6f20e7fec94b1c5f03f585c76225",
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_count": 500,
+      "passing_count": 318,
+      "score": 63.6,
+      "scores": {
+        "scTM": 0.80141758,
+        "scRMSD": 6.4836194008540815,
+        "helix": 59.0199,
+        "sheet": 16.403666666666666,
+        "coil": 24.576433333333334
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 99.0,
+          "scores": {
+            "scTM": 0.9768001,
+            "scRMSD": 0.5766671739946497,
+            "helix": 51.519999999999996,
+            "sheet": 24.97,
+            "coil": 23.51
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 99.0,
+          "scores": {
+            "scTM": 0.9863693,
+            "scRMSD": 0.6285561992593554,
+            "helix": 60.405,
+            "sheet": 16.650000000000002,
+            "coil": 22.945
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 93,
+          "score": 93.0,
+          "scores": {
+            "scTM": 0.9659103,
+            "scRMSD": 1.2506218188363234,
+            "helix": 62.949999999999996,
+            "sheet": 14.233333333333334,
+            "coil": 22.816666666666666
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 25,
+          "score": 25.0,
+          "scores": {
+            "scTM": 0.6880918,
+            "scRMSD": 9.779848275287394,
+            "helix": 60.5425,
+            "sheet": 14.045,
+            "coil": 25.412499999999998
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 2,
+          "score": 2.0,
+          "scores": {
+            "scTM": 0.3899164,
+            "scRMSD": 20.182403536892686,
+            "helix": 59.682,
+            "sheet": 12.120000000000001,
+            "coil": 28.198
+          }
+        }
       }
     },
     {
