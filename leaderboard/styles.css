@@ -115,3 +115,7 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 
 /* Identify sequence/structure co-design results without shifting layout. */
 #sequence-uncond .model-cell .co-design-name, #structure-uncond .model-cell .co-design-name { text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.2em; }
+
+/* Pall family: olive, distinct from existing blue/purple/red/cyan/green tags. */
+.fam-pall { background:#eef2cd; color:#525f16; }
+.fill-pall { background:#7a8b22; }
