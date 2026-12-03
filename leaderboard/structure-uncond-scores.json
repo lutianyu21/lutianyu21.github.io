@@ -1547,6 +1547,92 @@
       "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
     },
     {
+      "id": "official.dplm2_3b_codesign",
+      "name": "DPLM2 (co-gen)",
+      "family_name": "DPLM",
+      "control": false,
+      "score": 30.8,
+      "passing_count": 154,
+      "scores": {
+        "scTM": 0.81327544,
+        "scRMSD": 6.050400939225863,
+        "helix": 50.7925,
+        "sheet": 14.508266666666666,
+        "coil": 34.69923333333333
+      },
+      "sample_count": 500,
+      "source": "official.dplm2_3b_codesign.jsonl",
+      "source_sha256": "e97395e16e9c7a4fbd28fce14e9a3e3b483563edb1108c566da1878aea1e29d6",
+      "family": "DPLM",
+      "style": "open",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 31,
+          "score": 31.0,
+          "scores": {
+            "scTM": 0.7332339,
+            "scRMSD": 5.026622475054087,
+            "helix": 57.35,
+            "sheet": 11.14,
+            "coil": 31.509999999999998
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 39,
+          "score": 39.0,
+          "scores": {
+            "scTM": 0.8194603,
+            "scRMSD": 4.736184964242133,
+            "helix": 47.870000000000005,
+            "sheet": 16.59,
+            "coil": 35.54
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 31,
+          "score": 31.0,
+          "scores": {
+            "scTM": 0.8380229,
+            "scRMSD": 5.775749442554259,
+            "helix": 49.33,
+            "sheet": 15.303333333333333,
+            "coil": 35.36666666666667
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 34,
+          "score": 34.0,
+          "scores": {
+            "scTM": 0.837478,
+            "scRMSD": 7.484360821462504,
+            "helix": 51.112500000000004,
+            "sheet": 13.5,
+            "coil": 35.3875
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 19,
+          "score": 19.0,
+          "scores": {
+            "scTM": 0.8381821,
+            "scRMSD": 7.229086992816333,
+            "helix": 48.3,
+            "sheet": 16.008,
+            "coil": 35.692
+          }
+        }
+      },
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1"
+    },
+    {
       "id": "native.afesm",
       "name": "AF-ESM",
       "family_name": "Native",
