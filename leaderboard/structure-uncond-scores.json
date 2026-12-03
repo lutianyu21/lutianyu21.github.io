@@ -6,7 +6,7 @@
   "metrics": [
     {
       "key": "scTM",
-      "label": "scTMus",
+      "label": "scTM",
       "direction": "higher",
       "scale": [
         0,
@@ -15,13 +15,13 @@
     },
     {
       "key": "scRMSD",
-      "label": "scRMSDbb",
+      "label": "scRMSD(bb)",
       "direction": "lower",
       "unit": "angstrom"
     },
     {
       "key": "helix",
-      "label": "Helix (%)",
+      "label": "Helix",
       "direction": "none",
       "unit": "percent",
       "scale": [
@@ -31,7 +31,7 @@
     },
     {
       "key": "sheet",
-      "label": "Sheet (%)",
+      "label": "Sheet",
       "direction": "none",
       "unit": "percent",
       "scale": [
@@ -41,7 +41,7 @@
     },
     {
       "key": "coil",
-      "label": "Coil (%)",
+      "label": "Coil",
       "direction": "none",
       "unit": "percent",
       "scale": [
