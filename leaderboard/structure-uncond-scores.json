@@ -1548,7 +1548,7 @@
     },
     {
       "id": "official.dplm2_3b_codesign",
-      "name": "DPLM2 (co-gen)",
+      "name": "DPLM2",
       "family_name": "DPLM",
       "control": false,
       "score": 30.8,
