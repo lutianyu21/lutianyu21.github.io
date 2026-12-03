@@ -1937,6 +1937,153 @@
         "sequence_table_count": 318,
         "whole_esm_atlas_member_count": 182
       }
+    },
+    {
+      "id": "official.chroma",
+      "name": "Chroma",
+      "family": "Chroma",
+      "family_name": "Chroma",
+      "style": "chroma",
+      "tag_style": "chroma",
+      "control": false,
+      "co_design": false,
+      "generation_task": "backbone_then_sequence_design",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; native Chroma sequences retained but not used for sc metrics",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "scRMSD_atoms": "N/CA/C/O",
+      "secondary_method": "DSSP",
+      "selection": "minimum N/CA/C/O RMSD among eight candidates; same-candidate reference-normalized TMus",
+      "source": "official.chroma.jsonl",
+      "source_path": "trion/experiments/cpt_uncond/structure/official.chroma.jsonl",
+      "source_sha256": "ddc54e52febff44d76bccb44cb7812e286f67521c9e61d91857600d2c6782819",
+      "results_source": "trion/outputs/inference/cpt_uncond/chroma_structure_uncond_1203/results.json",
+      "protocol": {
+        "mpnn": {
+          "model": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/model_zoo/dauparas/ProteinMPNN/vanilla_model_weights/v_48_020.pt",
+          "candidates": 8,
+          "temperature": 0.1,
+          "seed": 38,
+          "batch": 1,
+          "ca_only": false
+        },
+        "fold": {
+          "model": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/model_zoo/biohub/ESMFold2-Fast",
+          "engine": "esmfold2-fast-reference-3x50-v1",
+          "loops": 3,
+          "steps": 50,
+          "seed": 0,
+          "esmc_precision": "bf16"
+        },
+        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+        "secondary": "MDTraj DSSP on original generated structure, using native residue identities",
+        "generation": {
+          "model": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/model_zoo/generatebio/chroma",
+          "code": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/tmp/1203/trion/pg/source/chroma",
+          "upstream": "https://github.com/generatebio/chroma",
+          "revision": "501f474a7e99ff3b359eb93f988665024c4e1493",
+          "environment": "chroma",
+          "count": 500,
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "samples_per_length": 100,
+          "seed": 38,
+          "seed_rule": "38 + target length * 1000 + index",
+          "batch_size": 1,
+          "conditions": null,
+          "precision": "FP32",
+          "sampling": "official sampler; exact requested length; no quality selection or cropping",
+          "steps": 500,
+          "langevin_factor": 2,
+          "inverse_temperature": 10,
+          "tspan": [
+            1.0,
+            0.001
+          ],
+          "sde_func": "reverse_sde",
+          "integrate_func": "euler_maruyama",
+          "design_method": "potts",
+          "generation_task": "backbone_then_sequence_design",
+          "official_default_design": true
+        },
+        "retention": "Keep original generated PDB/native sequence, references, all 8 MPNN sequences and metrics; remove only refold PDBs after identity/metrics/archive validation"
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 59,
+          "score": 59.0,
+          "scores": {
+            "scTM": 0.8315764999999999,
+            "scRMSD": 2.580873496251161,
+            "helix": 57.620000000000005,
+            "sheet": 17.18,
+            "coil": 25.2
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 44,
+          "score": 44.0,
+          "scores": {
+            "scTM": 0.7979372,
+            "scRMSD": 4.526783884822475,
+            "helix": 60.01499999999999,
+            "sheet": 16.400000000000002,
+            "coil": 23.585
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 19,
+          "score": 19.0,
+          "scores": {
+            "scTM": 0.7439707,
+            "scRMSD": 6.599341075599508,
+            "helix": 65.40666666666667,
+            "sheet": 11.626666666666667,
+            "coil": 22.966666666666665
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 1,
+          "score": 1.0,
+          "scores": {
+            "scTM": 0.6212607,
+            "scRMSD": 11.559124025074148,
+            "helix": 71.2525,
+            "sheet": 8.815000000000001,
+            "coil": 19.9325
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 0,
+          "score": 0.0,
+          "scores": {
+            "scTM": 0.5266542,
+            "scRMSD": 15.415225037469181,
+            "helix": 70.364,
+            "sheet": 8.959999999999999,
+            "coil": 20.676
+          }
+        }
+      },
+      "sample_count": 500,
+      "passing_count": 123,
+      "score": 24.6,
+      "scores": {
+        "scTM": 0.70427986,
+        "scRMSD": 8.136269503843295,
+        "helix": 64.93163333333334,
+        "sheet": 12.596333333333334,
+        "coil": 22.472033333333332
+      }
     }
   ],
   "length_views": {

@@ -119,3 +119,6 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 /* Pall family: olive, distinct from existing blue/purple/red/cyan/green tags. */
 .fam-pall { background:#eef2cd; color:#525f16; }
 .fill-pall { background:#7a8b22; }
+
+.fam-chroma { background:#fce7f3; color:#9d174d; }
+.fill-chroma { background:#db2777; }
