@@ -95,8 +95,8 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 
 .fam-native { background:#dcfce7; color:#166534; }
 
-.fam-dev { background:#fce7f3; color:#9d174d; }
-.fill-dev { background:#db2777; }
+.fam-trion { background:#e0e7ff; color:#3730a3; }
+.fill-trion { background:#4f46e5; }
 
 .fam-amix { background:#ffedd5; color:#9a3412; }
 .fill-amix { background:#ea580c; }

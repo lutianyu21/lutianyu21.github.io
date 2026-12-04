@@ -93,7 +93,7 @@
     {
       "id": "official.la_proteina_ld2",
       "name": "LAProteina-LD2",
-      "family_name": "BakerLab",
+      "family_name": "Baker",
       "control": false,
       "score": 97.6,
       "passing_count": 488,
@@ -107,7 +107,7 @@
       "sample_count": 500,
       "source": "official.la_proteina_ld2.jsonl",
       "source_sha256": "cae2776c0ca16dc991ce43f6fb478c92140fe91020a5e6d6fb4fd949709f05e9",
-      "family": "BakerLab",
+      "family": "Baker",
       "style": "gemini",
       "tag_style": "gemini",
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
@@ -180,7 +180,7 @@
     {
       "id": "official.la_proteina_ld1",
       "name": "LAProteina-LD1",
-      "family_name": "BakerLab",
+      "family_name": "Baker",
       "control": false,
       "score": 95.8,
       "passing_count": 479,
@@ -194,7 +194,7 @@
       "sample_count": 500,
       "source": "official.la_proteina_ld1.jsonl",
       "source_sha256": "b63c4d9aac41371ac055970adfb0d4785eeb91228d01cec96d966e0ed200ec85",
-      "family": "BakerLab",
+      "family": "Baker",
       "style": "gemini",
       "tag_style": "gemini",
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
@@ -889,7 +889,7 @@
     {
       "id": "official.rfd4_proteina",
       "name": "RFD4",
-      "family_name": "BakerLab",
+      "family_name": "Baker",
       "control": false,
       "score": 93,
       "passing_count": 465,
@@ -903,7 +903,7 @@
       "sample_count": 500,
       "source": "official.rfd4_proteina.jsonl",
       "source_sha256": "f79e5731fd65f61d5da70d09aa20ec632a5f7dd9b55f098a2aab0c15b939609f",
-      "family": "BakerLab",
+      "family": "Baker",
       "style": "gemini",
       "results_by_length": {
         "100": {
@@ -1151,7 +1151,7 @@
     {
       "id": "official.prompteina",
       "name": "Prompteina",
-      "family_name": "BakerLab",
+      "family_name": "Baker",
       "control": false,
       "score": 79.8,
       "passing_count": 399,
@@ -1261,7 +1261,7 @@
         "source_jsonl": "trion/experiments/cpt_uncond/sequence/prompteina/official.prompteina.jsonl",
         "source_jsonl_sha256": "8db858f81c9ce6b9a4021548e083195012e8e886aff9abc19c20776c5147d2fc"
       },
-      "family": "BakerLab",
+      "family": "Baker",
       "style": "gemini",
       "tag_style": "gemini",
       "source_role": "Unconditional generated backbone; eight redesigned sequences",
