@@ -2359,7 +2359,7 @@
     },
     {
       "id": "ctrl.dplm1_3b.greedy_naive",
-      "name": "DPLM1(GreedyNaive)",
+      "name": "DPLM1(ConfNaive)",
       "family": "Ctrl",
       "style": "ctrl",
       "control": true,
@@ -3572,12 +3572,12 @@
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
-        "overall": 287,
         "100": 100,
         "200": 91,
         "300": 43,
         "400": 32,
-        "500": 21
+        "500": 21,
+        "overall": 287
       },
       "source": "official.amix2_ar_budget500.jsonl",
       "source_path": "trion/experiments/cpt_uncond/sequence/Amix/official.amix2_ar_budget500.jsonl",
@@ -3645,7 +3645,7 @@
           "cluster_count": 3,
           "qualified_cluster_count": 3,
           "score": 3,
-          "pass_rate": 3.0,
+          "pass_rate": 3,
           "scores": {
             "plddt_overall": 49.40911144018173,
             "ptm": 0.26131412081420424,
@@ -3776,7 +3776,7 @@
     },
     {
       "id": "dev.baseline.greedy_naive",
-      "name": "Trion1-M(GreedyNaive)",
+      "name": "Trion1-M(ConfNaive)",
       "family": "Trion",
       "style": "trion",
       "tag_style": "trion",
