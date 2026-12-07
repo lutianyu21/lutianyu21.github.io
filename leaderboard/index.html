@@ -20,8 +20,9 @@
 <style id="folding-year-style">
 .folding-year-selector{width:390px}
 .folding-year-selector .folding-year-nodes,.folding-year-selector .folding-year-labels{position:relative;height:24px;margin:0}
-.folding-year-nodes button,.folding-year-labels button{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 6);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
+.folding-year-nodes button,.folding-year-labels button,.folding-year-labels .year-ellipsis{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 6);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
 .folding-year-nodes button[aria-pressed="true"],.folding-year-labels button[aria-pressed="true"]{color:#1d4ed8;background:#eff6ff;font-weight:700}
+.folding-year-labels .year-ellipsis{cursor:default}
 #folding-table tbody[hidden]{display:none}
 #folding-table .folding-empty{text-align:center;padding:36px 16px;color:#64748b}
 </style>
@@ -364,6 +365,7 @@
           </div>
           <input id="folding-year" type="range" min="0" max="6" step="1" value="0" aria-valuetext="Overall" aria-controls="folding-table">
           <div class="folding-year-labels">
+            <span class="year-ellipsis" style="--node:1" aria-hidden="true">...</span>
             <button type="button" data-year-index="1" style="--node:2" aria-pressed="false">2020</button>
             <button type="button" data-year-index="2" style="--node:3" aria-pressed="false">2021</button>
             <button type="button" data-year-index="3" style="--node:4" aria-pressed="false">2022</button>
