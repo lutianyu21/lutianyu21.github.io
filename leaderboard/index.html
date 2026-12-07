@@ -38,6 +38,19 @@
 .model-cell .model-source-link:hover { color:var(--blue); text-decoration:underline; text-underline-offset:.2em; }
 .model-cell .model-source-link:focus-visible { outline:2px solid var(--blue); outline-offset:3px; }
 </style>
+<style id="aligned-score-columns-style">
+/* Share the first three column widths across all benchmark sections. */
+.leaderboard-table { table-layout:fixed; min-width:1000px; }
+.leaderboard-table .rank-column { width:44px; }
+.leaderboard-table .model-column { width:300px; }
+.leaderboard-table .score-column { width:160px; }
+.leaderboard-table th[data-sort="0"], .leaderboard-table td:nth-child(3) { padding-left:8px; padding-right:104px; }
+.leaderboard-table.structure-table th[data-sort]:not([data-sort="0"]) { padding-left:8px; padding-right:8px; }
+.leaderboard-table .model-cell { max-width:100%; }
+@media (max-width:700px) {
+  .leaderboard-table .model-cell { flex-wrap:nowrap; white-space:nowrap; }
+}
+</style>
 </head>
 <body>
   <header class="site-header"><div class="nav-bar">
@@ -58,6 +71,7 @@
 <div aria-label="Unconditional Sequence Generation scores, scroll horizontally on small screens" class="table-wrap" role="region" tabindex="0">
 <table class="leaderboard-table" data-status="uncond-sort-status" id="uncond-table">
 <caption class="sr-only">Unconditional Sequence Generation qualified diverse-cluster Score, overall pLDDT and pTM. Higher Score, pLDDT, pTM and sequence diversity are better; lower PPL and lower Repeat, Rep2, and Rep5 percentages are better.</caption>
+<colgroup class="aligned-score-columns"><col class="rank-column"><col class="model-column"><col class="score-column"></colgroup>
 <thead><tr>
 <th class="num" scope="col">#</th><th scope="col">Model</th>
 <th aria-sort="descending" class="num" data-label="Score" data-sort="0" scope="col"><button aria-label="Sort by Score" type="button"><span class="metric-label">Score</span></button></th>
@@ -200,6 +214,7 @@
 <div aria-label="Unconditional Structure Generation scores, scroll horizontally on small screens" class="table-wrap" role="region" tabindex="0">
 <table class="leaderboard-table structure-table" data-status="structure-uncond-sort-status" id="structure-uncond-table">
 <caption class="sr-only">Unconditional Structure Generation. Per-protein mean metrics. Click a metric heading to sort.</caption>
+<colgroup class="aligned-score-columns"><col class="rank-column"><col class="model-column"><col class="score-column"></colgroup>
 <thead><tr><th class="num" scope="col">#</th><th scope="col">Model</th><th aria-sort="descending" class="num" data-direction="higher" data-label="Score" data-sort="0" scope="col"><button aria-label="Sort by Score" type="button"><span class="metric-label">Score</span></button></th><th aria-sort="none" class="num" data-direction="higher" data-label="scTM" data-sort="1" scope="col"><button aria-label="Sort by scTM" type="button"><span class="metric-label">scTM</span></button></th><th aria-sort="none" class="num" data-direction="lower" data-label="scRMSD(bb)" data-sort="2" scope="col"><button aria-label="Sort by scRMSD(bb)" type="button"><span class="metric-label">scRMSD(bb)</span></button></th><th class="num" scope="col"><span class="metric-label">Helix</span></th><th class="num" scope="col"><span class="metric-label">Sheet</span></th><th class="num" scope="col"><span class="metric-label">Coil</span></th></tr></thead>
 <tbody><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-gemini">Baker</span><strong class="co-design-name"><a class="model-source-link" href="https://arxiv.org/abs/2507.09466" target="_blank" rel="noopener noreferrer">LAProteina-LD2</a></strong></div></th><td class="num" data-value="97.6"><span class="lb-score-cell"><span class="metric-value"><strong>97.60</strong></span><span aria-hidden="true" class="lb-inline-track"><span class="lb-inline-fill fill-gemini" style="width:97.6%"></span></span></span></td><td class="num" data-value="0.98477974"><span class="metric-value"><strong>0.985</strong></span></td><td class="num" data-value="0.7864980874640609"><span class="metric-value">0.786</span></td><td class="num" data-value="71.2142"><span class="metric-value">71.21</span></td><td class="num" data-value="6.432200000000001"><span class="metric-value">6.43</span></td><td class="num" data-value="22.3536"><span class="metric-value">22.35</span></td></tr>
 <tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-gemini">Baker</span><strong class="co-design-name"><a class="model-source-link" href="https://arxiv.org/abs/2507.09466" target="_blank" rel="noopener noreferrer">LAProteina-LD1</a></strong></div></th><td class="num" data-value="95.8"><span class="lb-score-cell"><span class="metric-value">95.80</span><span aria-hidden="true" class="lb-inline-track"><span class="lb-inline-fill fill-gemini" style="width:95.8%"></span></span></span></td><td class="num" data-value="0.97996624"><span class="metric-value">0.980</span></td><td class="num" data-value="0.9609378511291164"><span class="metric-value">0.961</span></td><td class="num" data-value="70.34946666666667"><span class="metric-value">70.35</span></td><td class="num" data-value="7.009266666666666"><span class="metric-value">7.01</span></td><td class="num" data-value="22.641266666666667"><span class="metric-value">22.64</span></td></tr>
@@ -333,6 +348,7 @@
       <div class="table-wrap" tabindex="0" role="region" aria-label="Monomer Folding metrics, scroll horizontally on small screens">
         <table id="folding-table" class="leaderboard-table structure-table" data-edition="PDB">
           <caption class="sr-only" id="folding-caption">PDB monomer folding metrics</caption>
+<colgroup class="aligned-score-columns"><col class="rank-column"><col class="model-column"><col class="score-column"></colgroup>
           <thead><tr>
             <th class="num" scope="col">#</th>
             <th scope="col">Model</th>
@@ -373,6 +389,7 @@
     <div class="table-wrap" tabindex="0" role="region" aria-label="Protein understanding scores, scroll horizontally on small screens">
       <table id="lb-table" class="leaderboard-table" data-status="sort-status">
         <caption class="sr-only">AMIX2 S2T accuracy (%). Higher is better. Click a metric heading to sort.</caption>
+<colgroup class="aligned-score-columns"><col class="rank-column"><col class="model-column"><col class="score-column"></colgroup>
         <thead><tr>
           <th class="num" scope="col">#</th><th scope="col">Model</th>
           <th class="num" scope="col" data-sort="0" data-label="Score" aria-sort="descending"><button type="button" aria-label="Sort by Score"><span class="metric-label">Score</span></button></th>
@@ -409,6 +426,7 @@
       <div class="table-wrap" tabindex="0" role="region" aria-label="Inverse Folding scores, scroll horizontally on small screens">
         <table id="inverse-folding-table" class="leaderboard-table structure-table" data-status="inverse-folding-sort-status">
           <caption class="sr-only">Inverse Folding. Per-protein mean metrics. Click a metric heading to sort.</caption>
+<colgroup class="aligned-score-columns"><col class="rank-column"><col class="model-column"><col class="score-column"></colgroup>
           <thead><tr><th class="num" scope="col">#</th><th scope="col">Model</th><th class="num" scope="col" data-sort="0" data-label="Score" data-direction="higher" aria-sort="descending"><button type="button" aria-label="Sort by Score"><span class="metric-label">Score</span></button></th><th class="num" scope="col" data-sort="1" data-label="AAR (%)" data-direction="higher" aria-sort="none"><button type="button" aria-label="Sort by AAR (%)"><span class="metric-label">AAR (%)</span></button></th><th class="num" scope="col" data-sort="2" data-label="scTMbb" data-direction="higher" aria-sort="none"><button type="button" aria-label="Sort by scTMbb"><span class="metric-label">scTMbb</span></button></th></tr></thead>
           <tbody><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong><a class="model-source-link" href="https://proceedings.mlr.press/v162/hsu22a.html" target="_blank" rel="noopener noreferrer">ESM-IF1</a></strong></div></th><td class="num" data-value="89.86288686611068"><span class="lb-score-cell"><span class="metric-value"><strong>89.86</strong></span><span aria-hidden="true" class="lb-inline-track"><span class="lb-inline-fill fill-openai" style="width:89.86288686611068%"></span></span></span></td><td class="num" data-value="52.96388988585966"><span class="metric-value"><strong>52.96</strong></span></td><td class="num" data-value="0.8986288686611068"><span class="metric-value"><strong>0.899</strong></span></td></tr>
 <tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong><a class="model-source-link" href="https://www.biorxiv.org/content/10.1101/2024.07.01.600583v1" target="_blank" rel="noopener noreferrer">ESM3</a></strong></div></th><td class="num" data-value="89.60849173738312"><span class="lb-score-cell"><span class="metric-value">89.61</span><span aria-hidden="true" class="lb-inline-track"><span class="lb-inline-fill fill-openai" style="width:89.60849173738312%"></span></span></span></td><td class="num" data-value="48.526519781684634"><span class="metric-value">48.53</span></td><td class="num" data-value="0.8960849173738312"><span class="metric-value">0.896</span></td></tr>
