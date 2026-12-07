@@ -27,8 +27,6 @@
 .folding-year-ticks span{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 5);top:50%;transform:translate(-50%,-50%);width:5px;height:5px;border-radius:50%;background:#94a3b8}
 .folding-year-ticks span.active{background:#2563eb}
 #folding-table tbody[hidden]{display:none}
-#folding-table{min-width:660px}
-#folding-table th,#folding-table td{padding:12px 16px}
 #folding-table .folding-empty{text-align:center;padding:36px 16px;color:#64748b}
 </style>
 </head>
@@ -379,18 +377,18 @@
           </div>
         </div>
       </div>
-      <div class="lb-top-bar"><span class="view-label" id="folding-edition-label" aria-live="polite">Overall</span></div>
+      <span class="sr-only" id="folding-edition-label" aria-live="polite">Overall</span>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Monomer Folding metrics, scroll horizontally on small screens">
         <table id="folding-table" class="leaderboard-table structure-table" data-pending="true" data-edition="Overall">
           <caption class="sr-only" id="folding-caption">Overall monomer folding metrics</caption>
           <thead><tr>
             <th class="num" scope="col">#</th>
             <th scope="col">Model</th>
-            <th class="num" scope="col">Score ↑</th>
-            <th class="num" scope="col">TMus ↑</th>
-            <th class="num" scope="col">GDT-TS ↑</th>
-            <th class="num" scope="col">LDDT ↑</th>
-            <th class="num" scope="col">RMSD ↓</th>
+            <th aria-sort="descending" class="num" data-direction="higher" data-label="Score" data-sort="0" scope="col"><button aria-label="Sort by Score" aria-disabled="true" type="button"><span class="metric-label">Score</span></button></th>
+            <th aria-sort="none" class="num" data-direction="higher" data-label="TMus" data-sort="1" scope="col"><button aria-label="Sort by TMus" aria-disabled="true" type="button"><span class="metric-label">TMus</span></button></th>
+            <th aria-sort="none" class="num" data-direction="higher" data-label="GDT-TS" data-sort="2" scope="col"><button aria-label="Sort by GDT-TS" aria-disabled="true" type="button"><span class="metric-label">GDT-TS</span></button></th>
+            <th aria-sort="none" class="num" data-direction="higher" data-label="LDDT" data-sort="3" scope="col"><button aria-label="Sort by LDDT" aria-disabled="true" type="button"><span class="metric-label">LDDT</span></button></th>
+            <th aria-sort="none" class="num" data-direction="lower" data-label="RMSD" data-sort="4" scope="col"><button aria-label="Sort by RMSD" aria-disabled="true" type="button"><span class="metric-label">RMSD</span></button></th>
           </tr></thead>
           <tbody id="folding-view-overall" data-folding-view="overall"><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
           <tbody id="folding-view-2020" data-folding-view="2020" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
