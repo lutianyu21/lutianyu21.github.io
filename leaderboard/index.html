@@ -325,7 +325,6 @@
 <button type="button" data-view="casp14" style="--node:1" aria-pressed="false" aria-label="CASP14 2020">CASP14</button>
 <button type="button" data-view="casp15" style="--node:3" aria-pressed="false" aria-label="CASP15 2022">CASP15</button>
 <button type="button" data-view="casp16" style="--node:5" aria-pressed="false" aria-label="CASP16 2024">CASP16</button>
-<button type="button" data-view="casp17" style="--node:7" aria-pressed="false" aria-label="CASP17 2026">CASP17</button>
 <button type="button" data-view="casp" style="--node:8" aria-pressed="false" aria-label="CASP overall">CASP</button>
 </div>
 </div></div>
@@ -364,7 +363,6 @@
         <tbody id="folding-view-pdb-2022" data-folding-view="pdb-2022" hidden><tr><td class="folding-empty" colspan="9">Results pending.</td></tr></tbody>
 <tbody id="folding-view-pdb-2024" data-folding-view="pdb-2024" hidden><tr><td class="folding-empty" colspan="9">Results pending.</td></tr></tbody>
 <tbody id="folding-view-pdb-2026" data-folding-view="pdb-2026" hidden><tr><td class="folding-empty" colspan="9">Results pending.</td></tr></tbody>
-<tbody id="folding-view-casp17" data-folding-view="casp17" hidden><tr><td class="folding-empty" colspan="9">Dataset pending.</td></tr></tbody>
 </table>
       </div>
       <p class="sr-only" id="folding-sort-status" role="status" aria-live="polite">Sorted by TMus · highest first.</p>
@@ -552,7 +550,7 @@
       if (index > 0) heading.querySelector('button').addEventListener('click', () => sortFolding(index, true));
     });
 
-    const foldingEditions = [{"id":"PDB","key":"pdb","label":"PDBdate","year":null,"family":"pdb","position":0},{"id":"PDB-date-2021","key":"pdb-2021","label":"PDB21","year":2021,"family":"pdb","position":2},{"id":"PDB-date-2022","key":"pdb-2022","label":"PDB22","year":2022,"family":"pdb","position":3},{"id":"PDB-date-2023","key":"pdb-2023","label":"PDB23","year":2023,"family":"pdb","position":4},{"id":"PDB-date-2024","key":"pdb-2024","label":"PDB24","year":2024,"family":"pdb","position":5},{"id":"PDB-date-2025","key":"pdb-2025","label":"PDB25","year":2025,"family":"pdb","position":6},{"id":"PDB-date-2026","key":"pdb-2026","label":"PDB26","year":2026,"family":"pdb","position":7},{"id":"CASP","key":"casp","label":"CASP","year":null,"family":"casp","position":8},{"id":"CASP14","key":"casp14","label":"CASP14","year":2020,"family":"casp","position":1},{"id":"CASP15","key":"casp15","label":"CASP15","year":2022,"family":"casp","position":3},{"id":"CASP16","key":"casp16","label":"CASP16","year":2024,"family":"casp","position":5},{"id":"CASP17","key":"casp17","label":"CASP17","year":2026,"family":"casp","position":7}];
+    const foldingEditions = [{"id":"PDB","key":"pdb","label":"PDBdate","year":null,"family":"pdb","position":0},{"id":"PDB-date-2021","key":"pdb-2021","label":"PDB21","year":2021,"family":"pdb","position":2},{"id":"PDB-date-2022","key":"pdb-2022","label":"PDB22","year":2022,"family":"pdb","position":3},{"id":"PDB-date-2023","key":"pdb-2023","label":"PDB23","year":2023,"family":"pdb","position":4},{"id":"PDB-date-2024","key":"pdb-2024","label":"PDB24","year":2024,"family":"pdb","position":5},{"id":"PDB-date-2025","key":"pdb-2025","label":"PDB25","year":2025,"family":"pdb","position":6},{"id":"PDB-date-2026","key":"pdb-2026","label":"PDB26","year":2026,"family":"pdb","position":7},{"id":"CASP","key":"casp","label":"CASP","year":null,"family":"casp","position":8},{"id":"CASP14","key":"casp14","label":"CASP14","year":2020,"family":"casp","position":1},{"id":"CASP15","key":"casp15","label":"CASP15","year":2022,"family":"casp","position":3},{"id":"CASP16","key":"casp16","label":"CASP16","year":2024,"family":"casp","position":5}];
     const foldingNodes = Array.from(document.querySelectorAll('.folding-year-selector button'));
     const foldingSlider = document.getElementById('folding-year');
     let foldingFamily = 'pdb';

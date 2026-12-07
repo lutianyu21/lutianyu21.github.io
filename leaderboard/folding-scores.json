@@ -342,19 +342,6 @@
       "label": "CASP16",
       "family": "casp",
       "position": 5
-    },
-    {
-      "id": "CASP17",
-      "key": "casp17",
-      "label": "CASP17",
-      "year": 2026,
-      "family": "casp",
-      "position": 7,
-      "results": [],
-      "case_count": null,
-      "dataset_status": "pending",
-      "evaluation_status": "unpublished",
-      "url": "?folding-year=casp17#folding"
     }
   ],
   "score_definition": null,
@@ -797,19 +784,6 @@
       "label": "CASP16",
       "family": "casp",
       "position": 5
-    },
-    {
-      "id": "CASP17",
-      "key": "casp17",
-      "label": "CASP17",
-      "year": 2026,
-      "family": "casp",
-      "position": 7,
-      "results": [],
-      "case_count": null,
-      "dataset_status": "pending",
-      "evaluation_status": "unpublished",
-      "url": "?folding-year=casp17#folding"
     }
   ],
   "name": "Monomer Folding",
