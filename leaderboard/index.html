@@ -18,8 +18,9 @@
 </style>
 
 <style id="folding-year-style">
+.folding-year-selector{width:330px}
 .folding-year-selector .folding-year-nodes,.folding-year-selector .folding-year-labels{position:relative;height:24px;margin:0}
-.folding-year-nodes button,.folding-year-labels button{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 5);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
+.folding-year-nodes button,.folding-year-labels button{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 6);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
 .folding-year-nodes button[aria-pressed="true"],.folding-year-labels button[aria-pressed="true"]{color:#1d4ed8;background:#eff6ff;font-weight:700}
 #folding-table tbody[hidden]{display:none}
 #folding-table .folding-empty{text-align:center;padding:36px 16px;color:#64748b}
@@ -355,17 +356,17 @@
           <label class="sr-only" for="folding-year">Monomer Folding benchmark year</label>
           <div class="folding-year-nodes">
             <button type="button" data-year-index="0" style="--node:0" aria-pressed="true">Overall</button>
-            <button type="button" data-year-index="1" style="--node:1" aria-pressed="false">CASP14</button>
-            <button type="button" data-year-index="3" style="--node:3" aria-pressed="false">CASP15</button>
-            <button type="button" data-year-index="5" style="--node:5" aria-pressed="false">CASP16</button>
+            <button type="button" data-year-index="1" style="--node:2" aria-pressed="false">CASP14</button>
+            <button type="button" data-year-index="3" style="--node:4" aria-pressed="false">CASP15</button>
+            <button type="button" data-year-index="5" style="--node:6" aria-pressed="false">CASP16</button>
           </div>
-          <input id="folding-year" type="range" min="0" max="5" step="1" value="0" aria-valuetext="Overall" aria-controls="folding-table">
+          <input id="folding-year" type="range" min="0" max="6" step="1" value="0" aria-valuetext="Overall" aria-controls="folding-table">
           <div class="folding-year-labels">
-            <button type="button" data-year-index="1" style="--node:1" aria-pressed="false">2020</button>
-            <button type="button" data-year-index="2" style="--node:2" aria-pressed="false">2021</button>
-            <button type="button" data-year-index="3" style="--node:3" aria-pressed="false">2022</button>
-            <button type="button" data-year-index="4" style="--node:4" aria-pressed="false">2023</button>
-            <button type="button" data-year-index="5" style="--node:5" aria-pressed="false">2024</button>
+            <button type="button" data-year-index="1" style="--node:2" aria-pressed="false">2020</button>
+            <button type="button" data-year-index="2" style="--node:3" aria-pressed="false">2021</button>
+            <button type="button" data-year-index="3" style="--node:4" aria-pressed="false">2022</button>
+            <button type="button" data-year-index="4" style="--node:5" aria-pressed="false">2023</button>
+            <button type="button" data-year-index="5" style="--node:6" aria-pressed="false">2024</button>
           </div>
         </div>
       </div>
@@ -551,8 +552,14 @@
     const foldingEditions = [{"id":"Overall","year":null},{"id":"CASP14","year":2020},{"id":"2021","year":2021},{"id":"CASP15","year":2022},{"id":"2023","year":2023},{"id":"CASP16","year":2024}];
     const foldingYear = document.getElementById('folding-year');
     const foldingNodes = Array.from(document.querySelectorAll('.folding-year-selector button'));
+    const foldingPositions = [0, 2, 3, 4, 5, 6];
+    let foldingIndex = 0;
     function changeFoldingYear(updateUrl = false) {
-      const index = Number(foldingYear.value);
+      let position = Number(foldingYear.value);
+      if (position === 1) position = foldingIndex === 0 ? 2 : 0;
+      const index = foldingPositions.indexOf(position);
+      foldingIndex = index;
+      foldingYear.value = position;
       const edition = foldingEditions[index];
       const label = edition.year && edition.id !== String(edition.year) ? edition.id + ' · ' + edition.year : edition.id;
       foldingYear.setAttribute('aria-valuetext', label);
@@ -573,13 +580,13 @@
     }
     foldingYear.addEventListener('input', () => changeFoldingYear(true));
     foldingNodes.forEach(button => button.addEventListener('click', () => {
-      foldingYear.value = button.dataset.yearIndex;
+      foldingYear.value = foldingPositions[Number(button.dataset.yearIndex)];
       changeFoldingYear(true);
     }));
     function restoreFoldingYear() {
       const key = new URL(window.location.href).searchParams.get('folding-year') || 'overall';
       const index = foldingEditions.findIndex(edition => (edition.year ? String(edition.year) : 'overall') === key);
-      foldingYear.value = index < 0 ? 0 : index;
+      foldingYear.value = foldingPositions[index < 0 ? 0 : index];
       changeFoldingYear();
     }
     window.addEventListener('popstate', restoreFoldingYear);
