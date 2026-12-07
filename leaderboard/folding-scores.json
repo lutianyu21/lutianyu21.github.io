@@ -668,7 +668,7 @@
       "key": "casp",
       "label": "CASP",
       "family": "casp",
-      "position": 0.4
+      "position": 7
     },
     {
       "id": "CASP14",
@@ -918,7 +918,7 @@
     }
   },
   "navigation": {
-    "layout": "two_rows",
+    "layout": "single_slider",
     "rows": [
       "pdb",
       "casp"
@@ -930,6 +930,7 @@
       "2023": "pdb-2023",
       "2024": "casp16",
       "2025": "pdb-2025"
-    }
+    },
+    "year_labels": false
   }
 }

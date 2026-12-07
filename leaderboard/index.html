@@ -18,15 +18,11 @@
 </style>
 
 <style id="folding-year-style">
-.folding-year-selector{width:660px;padding:0;max-width:100%}
-.folding-timelines{padding:0 30px;min-width:480px;box-sizing:border-box}
-.folding-year-selector{overflow-x:auto}
-.folding-timeline + .folding-timeline{margin-top:12px}
-.folding-year-selector .folding-year-nodes,.folding-year-selector .folding-year-labels{position:relative;height:24px;margin:0}
-.folding-year-nodes button,.folding-year-labels button{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 7);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
-.folding-year-nodes button[aria-pressed="true"],.folding-year-labels button[aria-pressed="true"]{color:#1d4ed8;background:#eff6ff;font-weight:700}
-.folding-timeline[data-family="casp"] input{width:calc(16px + (100% - 16px) * 4.6 / 7);margin-left:calc((100% - 16px) * .4 / 7)}
-.folding-timeline[data-active="false"] input{opacity:.45}
+.folding-year-selector{width:660px;padding:0;max-width:100%;overflow-x:auto}
+.folding-timeline{padding:0 30px;min-width:480px;box-sizing:border-box}
+.folding-year-selector .folding-year-nodes{position:relative;height:28px;margin:0}
+.folding-year-nodes button{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 7);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
+.folding-year-nodes button[aria-pressed="true"]{color:#1d4ed8;background:#eff6ff;font-weight:700}
 #folding-table tbody[hidden]{display:none}
 #folding-table .folding-empty{text-align:center;padding:36px 16px;color:#64748b}
 </style>
@@ -308,18 +304,24 @@
     <section id="folding" class="benchmark-section" aria-labelledby="folding-title">
       <div class="generation-heading">
         <h2 id="folding-title">Monomer Folding</h2>
-        <div class="length-selector folding-year-selector"><div class="folding-timelines">
-<div class="folding-timeline" data-family="pdb" data-active="true">
-<label class="sr-only" for="folding-pdb-year">PDB benchmark</label>
-<div class="folding-year-nodes"><button type="button" data-view="pdb" style="--node:0" aria-pressed="true" aria-label="PDBdate overall">PDBdate</button><button type="button" data-view="pdb-2020" style="--node:1" aria-pressed="false" aria-label="PDB20 · 2020">PDB20</button><button type="button" data-view="pdb-2021" style="--node:2" aria-pressed="false" aria-label="PDB21 · 2021">PDB21</button><button type="button" data-view="pdb-2022" style="--node:3" aria-pressed="false" aria-label="PDB22 · 2022">PDB22</button><button type="button" data-view="pdb-2023" style="--node:4" aria-pressed="false" aria-label="PDB23 · 2023">PDB23</button><button type="button" data-view="pdb-2024" style="--node:5" aria-pressed="false" aria-label="PDB24 · 2024">PDB24</button><button type="button" data-view="pdb-2025" style="--node:6" aria-pressed="false" aria-label="PDB25 · 2025">PDB25</button><button type="button" data-view="pdb-2026" style="--node:7" aria-pressed="false" aria-label="PDB26 · 2026">PDB26</button></div>
-<input id="folding-pdb-year" type="range" min="0" max="7" step="1" value="0" aria-controls="folding-table" aria-valuetext="PDBdate">
-<div class="folding-year-labels"><button type="button" data-view="pdb-2020" style="--node:1" aria-pressed="false" aria-label="PDB20 · 2020">2020</button><button type="button" data-view="pdb-2021" style="--node:2" aria-pressed="false" aria-label="PDB21 · 2021">2021</button><button type="button" data-view="pdb-2022" style="--node:3" aria-pressed="false" aria-label="PDB22 · 2022">2022</button><button type="button" data-view="pdb-2023" style="--node:4" aria-pressed="false" aria-label="PDB23 · 2023">2023</button><button type="button" data-view="pdb-2024" style="--node:5" aria-pressed="false" aria-label="PDB24 · 2024">2024</button><button type="button" data-view="pdb-2025" style="--node:6" aria-pressed="false" aria-label="PDB25 · 2025">2025</button><button type="button" data-view="pdb-2026" style="--node:7" aria-pressed="false" aria-label="PDB26 · 2026">2026</button></div>
+        <div class="length-selector folding-year-selector"><div class="folding-timeline">
+<div class="folding-year-nodes" data-family="pdb">
+<button type="button" data-view="pdb" style="--node:0" aria-pressed="true" aria-label="PDBdate overall">PDBdate</button>
+<button type="button" data-view="pdb-2020" style="--node:1" aria-pressed="false" aria-label="PDB20 2020">PDB20</button>
+<button type="button" data-view="pdb-2021" style="--node:2" aria-pressed="false" aria-label="PDB21 2021">PDB21</button>
+<button type="button" data-view="pdb-2022" style="--node:3" aria-pressed="false" aria-label="PDB22 2022">PDB22</button>
+<button type="button" data-view="pdb-2023" style="--node:4" aria-pressed="false" aria-label="PDB23 2023">PDB23</button>
+<button type="button" data-view="pdb-2024" style="--node:5" aria-pressed="false" aria-label="PDB24 2024">PDB24</button>
+<button type="button" data-view="pdb-2025" style="--node:6" aria-pressed="false" aria-label="PDB25 2025">PDB25</button>
+<button type="button" data-view="pdb-2026" style="--node:7" aria-pressed="false" aria-label="PDB26 2026">PDB26</button>
 </div>
-<div class="folding-timeline" data-family="casp" data-active="false">
-<label class="sr-only" for="folding-casp-year">CASP benchmark</label>
-<div class="folding-year-nodes"><button type="button" data-view="casp" style="--node:0.4" aria-pressed="false" aria-label="CASP overall">CASP</button><button type="button" data-view="casp14" style="--node:1" aria-pressed="false" aria-label="CASP14 · 2020">CASP14</button><button type="button" data-view="casp15" style="--node:3" aria-pressed="false" aria-label="CASP15 · 2022">CASP15</button><button type="button" data-view="casp16" style="--node:5" aria-pressed="false" aria-label="CASP16 · 2024">CASP16</button></div>
-<input id="folding-casp-year" type="range" min="0" max="46" step="1" value="0" aria-controls="folding-table" aria-valuetext="CASP">
-<div class="folding-year-labels"><button type="button" data-view="casp14" style="--node:1" aria-pressed="false" aria-label="CASP14 · 2020">2020</button><button type="button" data-view="casp15" style="--node:3" aria-pressed="false" aria-label="CASP15 · 2022">2022</button><button type="button" data-view="casp16" style="--node:5" aria-pressed="false" aria-label="CASP16 · 2024">2024</button></div>
+<label class="sr-only" for="folding-year">Monomer Folding benchmark</label>
+<input id="folding-year" type="range" min="0" max="7" step="1" value="0" aria-controls="folding-table" aria-valuetext="PDBdate">
+<div class="folding-year-nodes" data-family="casp">
+<button type="button" data-view="casp14" style="--node:1" aria-pressed="false" aria-label="CASP14 2020">CASP14</button>
+<button type="button" data-view="casp15" style="--node:3" aria-pressed="false" aria-label="CASP15 2022">CASP15</button>
+<button type="button" data-view="casp16" style="--node:5" aria-pressed="false" aria-label="CASP16 2024">CASP16</button>
+<button type="button" data-view="casp" style="--node:7" aria-pressed="false" aria-label="CASP overall">CASP</button>
 </div>
 </div></div>
       </div>
@@ -545,16 +547,16 @@
       if (index > 0) heading.querySelector('button').addEventListener('click', () => sortFolding(index, true));
     });
 
-    const foldingEditions = [{"id": "PDB", "key": "pdb", "label": "PDBdate", "year": null, "family": "pdb", "position": 0}, {"id": "PDB-date-2020", "key": "pdb-2020", "label": "PDB20", "year": 2020, "family": "pdb", "position": 1}, {"id": "PDB-date-2021", "key": "pdb-2021", "label": "PDB21", "year": 2021, "family": "pdb", "position": 2}, {"id": "PDB-date-2022", "key": "pdb-2022", "label": "PDB22", "year": 2022, "family": "pdb", "position": 3}, {"id": "PDB-date-2023", "key": "pdb-2023", "label": "PDB23", "year": 2023, "family": "pdb", "position": 4}, {"id": "PDB-date-2024", "key": "pdb-2024", "label": "PDB24", "year": 2024, "family": "pdb", "position": 5}, {"id": "PDB-date-2025", "key": "pdb-2025", "label": "PDB25", "year": 2025, "family": "pdb", "position": 6}, {"id": "PDB-date-2026", "key": "pdb-2026", "label": "PDB26", "year": 2026, "family": "pdb", "position": 7}, {"id": "CASP", "key": "casp", "label": "CASP", "year": null, "family": "casp", "position": 0.4}, {"id": "CASP14", "key": "casp14", "label": "CASP14", "year": 2020, "family": "casp", "position": 1}, {"id": "CASP15", "key": "casp15", "label": "CASP15", "year": 2022, "family": "casp", "position": 3}, {"id": "CASP16", "key": "casp16", "label": "CASP16", "year": 2024, "family": "casp", "position": 5}];
+    const foldingEditions = [{"id": "PDB", "key": "pdb", "label": "PDBdate", "year": null, "family": "pdb", "position": 0}, {"id": "PDB-date-2020", "key": "pdb-2020", "label": "PDB20", "year": 2020, "family": "pdb", "position": 1}, {"id": "PDB-date-2021", "key": "pdb-2021", "label": "PDB21", "year": 2021, "family": "pdb", "position": 2}, {"id": "PDB-date-2022", "key": "pdb-2022", "label": "PDB22", "year": 2022, "family": "pdb", "position": 3}, {"id": "PDB-date-2023", "key": "pdb-2023", "label": "PDB23", "year": 2023, "family": "pdb", "position": 4}, {"id": "PDB-date-2024", "key": "pdb-2024", "label": "PDB24", "year": 2024, "family": "pdb", "position": 5}, {"id": "PDB-date-2025", "key": "pdb-2025", "label": "PDB25", "year": 2025, "family": "pdb", "position": 6}, {"id": "PDB-date-2026", "key": "pdb-2026", "label": "PDB26", "year": 2026, "family": "pdb", "position": 7}, {"id": "CASP", "key": "casp", "label": "CASP", "year": null, "family": "casp", "position": 7}, {"id": "CASP14", "key": "casp14", "label": "CASP14", "year": 2020, "family": "casp", "position": 1}, {"id": "CASP15", "key": "casp15", "label": "CASP15", "year": 2022, "family": "casp", "position": 3}, {"id": "CASP16", "key": "casp16", "label": "CASP16", "year": 2024, "family": "casp", "position": 5}];
     const foldingNodes = Array.from(document.querySelectorAll('.folding-year-selector button'));
-    const foldingSliders = {pdb:document.getElementById('folding-pdb-year'),casp:document.getElementById('folding-casp-year')};
-    function changeFoldingView(key, updateUrl = false) {
+    const foldingSlider = document.getElementById('folding-year');
+    let foldingFamily = 'pdb';
+    function changeFoldingView(key, updateUrl = false, chooseFamily = true) {
       const edition = foldingEditions.find(e => e.key === key) || foldingEditions[0];
-      const label = edition.label + (edition.year ? ' · ' + edition.year : '');
-      const slider = foldingSliders[edition.family];
-      slider.value = edition.family === 'pdb' ? edition.position : Math.round((edition.position - .4) * 10);
-      slider.setAttribute('aria-valuetext', label);
-      document.querySelectorAll('.folding-timeline').forEach(row => row.dataset.active = String(row.dataset.family === edition.family));
+      if (chooseFamily) foldingFamily = edition.family;
+      const label = edition.label;
+      foldingSlider.value = edition.position;
+      foldingSlider.setAttribute('aria-valuetext', label);
       foldingNodes.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.view === edition.key)));
       document.getElementById('folding-edition-label').textContent = label;
       foldingTable.dataset.edition = edition.id;
@@ -568,22 +570,24 @@
         if (url.href !== window.location.href) history.pushState(null, '', url);
       }
     }
-    for (const [family, slider] of Object.entries(foldingSliders)) {
-      const editions = foldingEditions.filter(e => e.family === family);
-      const position = e => family === 'pdb' ? e.position : Math.round((e.position - .4) * 10);
-      slider.addEventListener('input', () => {
-        const closest = editions.reduce((best,e) => Math.abs(position(e)-Number(slider.value)) < Math.abs(position(best)-Number(slider.value)) ? e : best);
-        changeFoldingView(closest.key, true);
-      });
-      slider.addEventListener('keydown', event => {
-        const direction = {ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[event.key];
-        if (!direction && !['Home','End'].includes(event.key)) return;
-        event.preventDefault();
-        const current = editions.findIndex(e => position(e) === Number(slider.value));
-        const next = event.key === 'Home' ? 0 : event.key === 'End' ? editions.length-1 : Math.max(0,Math.min(editions.length-1,current+direction));
-        changeFoldingView(editions[next].key, true);
-      });
+    function selectFoldingPosition(position) {
+      const candidates = foldingEditions.filter(e => e.position === position);
+      const edition = candidates.find(e => e.family === foldingFamily) || candidates[0];
+      changeFoldingView(edition.key, true, false);
     }
+    foldingSlider.addEventListener('input', () => selectFoldingPosition(Number(foldingSlider.value)));
+    foldingSlider.addEventListener('keydown', event => {
+      if (event.key === 'ArrowUp' || event.key === 'ArrowDown') {
+        event.preventDefault();
+        const family = event.key === 'ArrowUp' ? 'pdb' : 'casp';
+        const edition = foldingEditions.find(e => e.position === Number(foldingSlider.value) && e.family === family);
+        if (edition) changeFoldingView(edition.key, true);
+      } else if (['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) {
+        event.preventDefault();
+        const position = event.key === 'Home' ? 0 : event.key === 'End' ? 7 : Math.max(0,Math.min(7,Number(foldingSlider.value)+(event.key === 'ArrowLeft' ? -1 : 1)));
+        selectFoldingPosition(position);
+      }
+    });
     foldingNodes.forEach(button => button.addEventListener('click', () => changeFoldingView(button.dataset.view, true)));
     function restoreFoldingYear() {
       const aliases = {"2020": "casp14", "2021": "pdb-2021", "2022": "casp15", "2023": "pdb-2023", "2024": "casp16", "2025": "pdb-2025"};
@@ -596,5 +600,6 @@
   </script>
 </body>
 </html>
+
 
 
