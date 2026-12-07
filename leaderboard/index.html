@@ -378,26 +378,34 @@
       </div>
       <span class="sr-only" id="folding-edition-label" aria-live="polite">Overall</span>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Monomer Folding metrics, scroll horizontally on small screens">
-        <table id="folding-table" class="leaderboard-table structure-table" data-pending="true" data-edition="Overall">
+        <table id="folding-table" class="leaderboard-table structure-table" data-edition="Overall">
           <caption class="sr-only" id="folding-caption">Overall monomer folding metrics</caption>
           <thead><tr>
             <th class="num" scope="col">#</th>
             <th scope="col">Model</th>
-            <th aria-sort="descending" class="num" data-direction="higher" data-label="Score" data-sort="0" scope="col"><button aria-label="Sort by Score" aria-disabled="true" type="button"><span class="metric-label">Score</span></button></th>
-            <th aria-sort="none" class="num" data-direction="higher" data-label="TMus" data-sort="1" scope="col"><button aria-label="Sort by TMus" aria-disabled="true" type="button"><span class="metric-label">TMus</span></button></th>
-            <th aria-sort="none" class="num" data-direction="higher" data-label="GDT-TS" data-sort="2" scope="col"><button aria-label="Sort by GDT-TS" aria-disabled="true" type="button"><span class="metric-label">GDT-TS</span></button></th>
-            <th aria-sort="none" class="num" data-direction="higher" data-label="LDDT" data-atom-selection="ca" data-value-format="scalar" data-sort="3" scope="col"><button aria-label="Sort by C-alpha LDDT" aria-disabled="true" type="button"><span class="metric-label">LDDT</span></button></th>
-            <th aria-sort="none" class="num" data-direction="lower" data-label="RMSD" data-atom-order="ca,bb,aa" data-value-format="triplet" data-sort="4" scope="col"><button aria-label="RMSD in C-alpha, backbone, all-heavy-atom order" aria-disabled="true" type="button"><span class="metric-label">RMSD</span></button></th>
+            <th aria-sort="none" class="num" data-direction="higher" data-label="Score" data-sort="0" scope="col"><button aria-label="Score is not defined" aria-disabled="true" disabled type="button"><span class="metric-label">Score</span></button></th>
+            <th aria-sort="descending" class="num" data-direction="higher" data-label="TMus" data-sort="1" scope="col"><button aria-label="Sort by TMus" type="button"><span class="metric-label">TMus</span></button></th>
+            <th aria-sort="none" class="num" data-direction="higher" data-label="GDT-TS" data-sort="2" scope="col"><button aria-label="Sort by GDT-TS" type="button"><span class="metric-label">GDT-TS</span></button></th>
+            <th aria-sort="none" class="num" data-direction="higher" data-label="LDDT" data-atom-selection="ca" data-value-format="scalar" data-sort="3" scope="col"><button aria-label="Sort by C-alpha LDDT" type="button"><span class="metric-label">LDDT</span></button></th>
+            <th aria-sort="none" class="num" data-direction="lower" data-label="RMSD" data-atom-order="ca,bb,aa" data-value-format="triplet" data-sort="4" scope="col"><button aria-label="Sort by C-alpha RMSD; values in C-alpha, backbone, all-heavy-atom order, in angstroms" type="button"><span class="metric-label">RMSD</span></button></th>
           </tr></thead>
-          <tbody id="folding-view-overall" data-folding-view="overall"><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
-          <tbody id="folding-view-2020" data-folding-view="2020" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
-          <tbody id="folding-view-2021" data-folding-view="2021" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
-          <tbody id="folding-view-2022" data-folding-view="2022" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
-          <tbody id="folding-view-2023" data-folding-view="2023" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
-          <tbody id="folding-view-2024" data-folding-view="2024" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
-          <tbody id="folding-view-2025" data-folding-view="2025" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
+          <tbody id="folding-view-overall" data-folding-view="overall"><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.8569286553030303"><span class="metric-value"><strong>0.857</strong></span></td><td class="num" data-value="0.829691535085094"><span class="metric-value"><strong>0.830</strong></span></td><td class="num" data-value="0.868949709469518"><span class="metric-value"><strong>0.869</strong></span></td><td class="num" data-value="4.903635346880422"><span class="metric-value"><strong>4.904</strong> / <strong>4.890</strong> / <strong>5.344</strong></span></td></tr>
+<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.833039090909091"><span class="metric-value">0.833</span></td><td class="num" data-value="0.7989437618667177"><span class="metric-value">0.799</span></td><td class="num" data-value="0.8389451302907781"><span class="metric-value">0.839</span></td><td class="num" data-value="5.393883163709907"><span class="metric-value">5.394 / 5.373 / 5.850</span></td></tr></tbody>
+          <tbody id="folding-view-2020" data-folding-view="2020" hidden><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.6651834285714285"><span class="metric-value"><strong>0.665</strong></span></td><td class="num" data-value="0.5997685418558136"><span class="metric-value"><strong>0.600</strong></span></td><td class="num" data-value="0.7072656637886614"><span class="metric-value"><strong>0.707</strong></span></td><td class="num" data-value="8.89791435011607"><span class="metric-value"><strong>8.898</strong> / <strong>8.865</strong> / <strong>9.302</strong></span></td></tr>
+<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.6250062857142856"><span class="metric-value">0.625</span></td><td class="num" data-value="0.5494786300691429"><span class="metric-value">0.549</span></td><td class="num" data-value="0.6541391036491535"><span class="metric-value">0.654</span></td><td class="num" data-value="10.324033411034643"><span class="metric-value">10.324 / 10.266 / 10.796</span></td></tr></tbody>
+          <tbody id="folding-view-2021" data-folding-view="2021" hidden><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.8910176315789474"><span class="metric-value"><strong>0.891</strong></span></td><td class="num" data-value="0.8693247294892936"><span class="metric-value"><strong>0.869</strong></span></td><td class="num" data-value="0.8836274930470703"><span class="metric-value"><strong>0.884</strong></span></td><td class="num" data-value="2.928056651545755"><span class="metric-value"><strong>2.928</strong> / <strong>2.921</strong> / <strong>3.417</strong></span></td></tr>
+<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.8758107236842104"><span class="metric-value">0.876</span></td><td class="num" data-value="0.8517838663950151"><span class="metric-value">0.852</span></td><td class="num" data-value="0.861446196794074"><span class="metric-value">0.861</span></td><td class="num" data-value="3.3601356501712947"><span class="metric-value">3.360 / 3.348 / 3.869</span></td></tr></tbody>
+          <tbody id="folding-view-2022" data-folding-view="2022" hidden><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.7419179591836734"><span class="metric-value"><strong>0.742</strong></span></td><td class="num" data-value="0.691012746874679"><span class="metric-value"><strong>0.691</strong></span></td><td class="num" data-value="0.828947736889044"><span class="metric-value"><strong>0.829</strong></span></td><td class="num" data-value="14.70382678012272"><span class="metric-value">14.704 / 14.680 / 15.056</span></td></tr>
+<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.7057020408163265"><span class="metric-value">0.706</span></td><td class="num" data-value="0.6470207744408009"><span class="metric-value">0.647</span></td><td class="num" data-value="0.7859650050797147"><span class="metric-value">0.786</span></td><td class="num" data-value="13.94127697732485"><span class="metric-value"><strong>13.941</strong> / <strong>13.915</strong> / <strong>14.247</strong></span></td></tr></tbody>
+          <tbody id="folding-view-2023" data-folding-view="2023" hidden><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.9125558333333335"><span class="metric-value"><strong>0.913</strong></span></td><td class="num" data-value="0.903790387107155"><span class="metric-value"><strong>0.904</strong></span></td><td class="num" data-value="0.9067856678884663"><span class="metric-value"><strong>0.907</strong></span></td><td class="num" data-value="2.2068059920827565"><span class="metric-value"><strong>2.207</strong> / <strong>2.197</strong> / <strong>2.683</strong></span></td></tr>
+<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.8853006818181818"><span class="metric-value">0.885</span></td><td class="num" data-value="0.8663557056542419"><span class="metric-value">0.866</span></td><td class="num" data-value="0.8770252522330776"><span class="metric-value">0.877</span></td><td class="num" data-value="2.8065688779264257"><span class="metric-value">2.807 / 2.787 / 3.295</span></td></tr></tbody>
+          <tbody id="folding-view-2024" data-folding-view="2024" hidden><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.7177625"><span class="metric-value"><strong>0.718</strong></span></td><td class="num" data-value="0.6482739809472153"><span class="metric-value"><strong>0.648</strong></span></td><td class="num" data-value="0.7917628843533103"><span class="metric-value"><strong>0.792</strong></span></td><td class="num" data-value="11.073732016389132"><span class="metric-value"><strong>11.074</strong> / <strong>11.055</strong> / <strong>11.414</strong></span></td></tr>
+<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.6858221428571429"><span class="metric-value">0.686</span></td><td class="num" data-value="0.608930522433699"><span class="metric-value">0.609</span></td><td class="num" data-value="0.7532121808336587"><span class="metric-value">0.753</span></td><td class="num" data-value="12.511110922326381"><span class="metric-value">12.511 / 12.484 / 12.861</span></td></tr></tbody>
+          <tbody id="folding-view-2025" data-folding-view="2025" hidden><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.9301555769230768"><span class="metric-value"><strong>0.930</strong></span></td><td class="num" data-value="0.918120904322651"><span class="metric-value"><strong>0.918</strong></span></td><td class="num" data-value="0.9142971214569383"><span class="metric-value"><strong>0.914</strong></span></td><td class="num" data-value="1.929932247741521"><span class="metric-value"><strong>1.930</strong> / <strong>1.915</strong> / <strong>2.363</strong></span></td></tr>
+<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.9134717307692307"><span class="metric-value">0.913</span></td><td class="num" data-value="0.8940031362588295"><span class="metric-value">0.894</span></td><td class="num" data-value="0.8910465152187885"><span class="metric-value">0.891</span></td><td class="num" data-value="2.1315062192413117"><span class="metric-value">2.132 / 2.113 / 2.594</span></td></tr></tbody>
         </table>
       </div>
+      <p class="sr-only" id="folding-sort-status" role="status" aria-live="polite">Sorted by TMus · highest first.</p>
     </section>
     <section id="sequence-understanding" class="benchmark-section" aria-labelledby="sequence-understanding-title">
     <h2 id="sequence-understanding-title">Sequence Understanding</h2>
@@ -555,7 +563,33 @@
       }
 
     }
-    document.querySelectorAll('.leaderboard-table:not([data-pending])').forEach(enableScoreboard);
+    document.querySelectorAll('.leaderboard-table:not([data-pending]):not(#folding-table)').forEach(enableScoreboard);
+
+    const foldingTable = document.getElementById('folding-table');
+    const foldingHeadings = Array.from(foldingTable.querySelectorAll('th[data-sort]'));
+    let foldingMetric = 1;
+    let foldingAscending = false;
+    function sortFolding(metric = foldingMetric, toggle = false) {
+      if (metric === 0) return;
+      const lower = foldingHeadings[metric].dataset.direction === 'lower';
+      foldingAscending = toggle && metric === foldingMetric ? !foldingAscending : lower;
+      foldingMetric = metric;
+      const body = Array.from(foldingTable.tBodies).find(body => !body.hidden);
+      const rows = Array.from(body.rows);
+      const value = row => Number(row.cells[metric + 2].dataset.value);
+      const ranking = rows.map(value).sort((a,b) => lower ? a-b : b-a);
+      rows.sort((a,b) => compareValues(value(a), value(b), foldingAscending));
+      rows.forEach(row => {
+        row.cells[0].textContent = String(ranking.indexOf(value(row)) + 1);
+        body.appendChild(row);
+      });
+      foldingHeadings.forEach((heading,index) => heading.setAttribute('aria-sort', index === metric ? (foldingAscending ? 'ascending' : 'descending') : 'none'));
+      document.getElementById('folding-sort-status').textContent = 'Sorted by ' + foldingHeadings[metric].dataset.label + ' · ' + (foldingAscending ? 'lowest' : 'highest') + ' first. Equal scores share a rank.';
+    }
+    foldingHeadings.forEach((heading,index) => {
+      if (index > 0) heading.querySelector('button').addEventListener('click', () => sortFolding(index, true));
+    });
+
     const foldingEditions = [{"id":"Overall","year":null},{"id":"CASP14","year":2020},{"id":"PDB-date-2021","label":"PDB","year":2021},{"id":"CASP15","year":2022},{"id":"PDB-date-2023","label":"PDB","year":2023},{"id":"CASP16","year":2024},{"id":"PDB-date-2025","label":"PDB","year":2025}];
     const foldingYear = document.getElementById('folding-year');
     const foldingNodes = Array.from(document.querySelectorAll('.folding-year-selector button'));
@@ -579,6 +613,7 @@
       document.querySelectorAll('[data-folding-view]').forEach(view => {
         view.hidden = view.dataset.foldingView !== key;
       });
+      sortFolding(1);
       if (updateUrl) {
         const url = new URL(window.location.href);
         url.searchParams.set('folding-year', key);

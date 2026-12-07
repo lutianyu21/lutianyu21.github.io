@@ -1,5 +1,5 @@
 {
-  "status": "awaiting_results",
+  "status": "complete",
   "metrics": [
     "Score",
     "TMus",
@@ -11,12 +11,85 @@
     {
       "id": "CASP14",
       "year": 2020,
-      "results": []
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 35,
+          "successful": 35,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.6651834285714285,
+            "GDT-TS": 0.5997685418558136,
+            "LDDT": 0.7072656637886614,
+            "RMSD": [
+              8.89791435011607,
+              8.865013651903713,
+              9.301639936509554
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 35,
+          "successful": 35,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.6250062857142856,
+            "GDT-TS": 0.5494786300691429,
+            "LDDT": 0.6541391036491535,
+            "RMSD": [
+              10.324033411034643,
+              10.26600470380412,
+              10.795755132743734
+            ]
+          }
+        }
+      ],
+      "case_count": 35,
+      "dataset_status": "ready",
+      "url": "?folding-year=2020#folding"
     },
     {
       "id": "PDB-date-2021",
       "year": 2021,
-      "results": [],
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8910176315789474,
+            "GDT-TS": 0.8693247294892936,
+            "LDDT": 0.8836274930470703,
+            "RMSD": [
+              2.928056651545755,
+              2.9209506168053703,
+              3.4167513892843657
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8758107236842104,
+            "GDT-TS": 0.8517838663950151,
+            "LDDT": 0.861446196794074,
+            "RMSD": [
+              3.3601356501712947,
+              3.348013245596113,
+              3.868691782792277
+            ]
+          }
+        }
+      ],
       "url": "?folding-year=2021#folding",
       "label": "PDB",
       "case_count": 152,
@@ -30,12 +103,85 @@
     {
       "id": "CASP15",
       "year": 2022,
-      "results": []
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 49,
+          "successful": 49,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.7419179591836734,
+            "GDT-TS": 0.691012746874679,
+            "LDDT": 0.828947736889044,
+            "RMSD": [
+              14.70382678012272,
+              14.68001375967111,
+              15.055674766665819
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 49,
+          "successful": 49,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.7057020408163265,
+            "GDT-TS": 0.6470207744408009,
+            "LDDT": 0.7859650050797147,
+            "RMSD": [
+              13.94127697732485,
+              13.914508410674465,
+              14.24739560943804
+            ]
+          }
+        }
+      ],
+      "case_count": 49,
+      "dataset_status": "ready",
+      "url": "?folding-year=2022#folding"
     },
     {
       "id": "PDB-date-2023",
       "year": 2023,
-      "results": [],
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9125558333333335,
+            "GDT-TS": 0.903790387107155,
+            "LDDT": 0.9067856678884663,
+            "RMSD": [
+              2.2068059920827565,
+              2.1972343711469975,
+              2.682980595437267
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8853006818181818,
+            "GDT-TS": 0.8663557056542419,
+            "LDDT": 0.8770252522330776,
+            "RMSD": [
+              2.8065688779264257,
+              2.787401623337819,
+              3.2950588729229304
+            ]
+          }
+        }
+      ],
       "url": "?folding-year=2023#folding",
       "label": "PDB",
       "case_count": 132,
@@ -49,19 +195,93 @@
     {
       "id": "CASP16",
       "year": 2024,
-      "results": []
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 56,
+          "successful": 56,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.7177625,
+            "GDT-TS": 0.6482739809472153,
+            "LDDT": 0.7917628843533103,
+            "RMSD": [
+              11.073732016389132,
+              11.055430373435971,
+              11.413660977053478
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 56,
+          "successful": 56,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.6858221428571429,
+            "GDT-TS": 0.608930522433699,
+            "LDDT": 0.7532121808336587,
+            "RMSD": [
+              12.511110922326381,
+              12.48377239079471,
+              12.860845022979179
+            ]
+          }
+        }
+      ],
+      "case_count": 56,
+      "dataset_status": "ready",
+      "url": "?folding-year=2024#folding"
     },
     {
       "id": "PDB-date-2025",
       "label": "PDB",
       "year": 2025,
-      "results": [],
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9301555769230768,
+            "GDT-TS": 0.918120904322651,
+            "LDDT": 0.9142971214569383,
+            "RMSD": [
+              1.929932247741521,
+              1.9147829479705838,
+              2.362924622597461
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9134717307692307,
+            "GDT-TS": 0.8940031362588295,
+            "LDDT": 0.8910465152187885,
+            "RMSD": [
+              2.1315062192413117,
+              2.1133322302186346,
+              2.59370826633353
+            ]
+          }
+        }
+      ],
       "url": "?folding-year=2025#folding",
       "release_window": [
         "2025-01-01",
         "2025-12-31"
       ],
-      "dataset_status": "pending"
+      "dataset_status": "ready",
+      "case_count": 104
     }
   ],
   "score_definition": null,
@@ -69,19 +289,128 @@
     {
       "id": "Overall",
       "year": null,
-      "results": [],
-      "url": "?folding-year=overall#folding"
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 528,
+          "successful": 528,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8569286553030303,
+            "GDT-TS": 0.829691535085094,
+            "LDDT": 0.868949709469518,
+            "RMSD": [
+              4.903635346880422,
+              4.889880890696383,
+              5.344117967004799
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 528,
+          "successful": 528,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.833039090909091,
+            "GDT-TS": 0.7989437618667177,
+            "LDDT": 0.8389451302907781,
+            "RMSD": [
+              5.393883163709907,
+              5.372791496580749,
+              5.8502191623186945
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=overall#folding",
+      "case_count": 528,
+      "dataset_status": "ready"
     },
     {
       "id": "CASP14",
       "year": 2020,
-      "results": [],
-      "url": "?folding-year=2020#folding"
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 35,
+          "successful": 35,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.6651834285714285,
+            "GDT-TS": 0.5997685418558136,
+            "LDDT": 0.7072656637886614,
+            "RMSD": [
+              8.89791435011607,
+              8.865013651903713,
+              9.301639936509554
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 35,
+          "successful": 35,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.6250062857142856,
+            "GDT-TS": 0.5494786300691429,
+            "LDDT": 0.6541391036491535,
+            "RMSD": [
+              10.324033411034643,
+              10.26600470380412,
+              10.795755132743734
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=2020#folding",
+      "case_count": 35,
+      "dataset_status": "ready"
     },
     {
       "id": "PDB-date-2021",
       "year": 2021,
-      "results": [],
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8910176315789474,
+            "GDT-TS": 0.8693247294892936,
+            "LDDT": 0.8836274930470703,
+            "RMSD": [
+              2.928056651545755,
+              2.9209506168053703,
+              3.4167513892843657
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8758107236842104,
+            "GDT-TS": 0.8517838663950151,
+            "LDDT": 0.861446196794074,
+            "RMSD": [
+              3.3601356501712947,
+              3.348013245596113,
+              3.868691782792277
+            ]
+          }
+        }
+      ],
       "url": "?folding-year=2021#folding",
       "label": "PDB",
       "case_count": 152,
@@ -95,13 +424,85 @@
     {
       "id": "CASP15",
       "year": 2022,
-      "results": [],
-      "url": "?folding-year=2022#folding"
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 49,
+          "successful": 49,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.7419179591836734,
+            "GDT-TS": 0.691012746874679,
+            "LDDT": 0.828947736889044,
+            "RMSD": [
+              14.70382678012272,
+              14.68001375967111,
+              15.055674766665819
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 49,
+          "successful": 49,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.7057020408163265,
+            "GDT-TS": 0.6470207744408009,
+            "LDDT": 0.7859650050797147,
+            "RMSD": [
+              13.94127697732485,
+              13.914508410674465,
+              14.24739560943804
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=2022#folding",
+      "case_count": 49,
+      "dataset_status": "ready"
     },
     {
       "id": "PDB-date-2023",
       "year": 2023,
-      "results": [],
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9125558333333335,
+            "GDT-TS": 0.903790387107155,
+            "LDDT": 0.9067856678884663,
+            "RMSD": [
+              2.2068059920827565,
+              2.1972343711469975,
+              2.682980595437267
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8853006818181818,
+            "GDT-TS": 0.8663557056542419,
+            "LDDT": 0.8770252522330776,
+            "RMSD": [
+              2.8065688779264257,
+              2.787401623337819,
+              3.2950588729229304
+            ]
+          }
+        }
+      ],
       "url": "?folding-year=2023#folding",
       "label": "PDB",
       "case_count": 132,
@@ -115,20 +516,93 @@
     {
       "id": "CASP16",
       "year": 2024,
-      "results": [],
-      "url": "?folding-year=2024#folding"
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 56,
+          "successful": 56,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.7177625,
+            "GDT-TS": 0.6482739809472153,
+            "LDDT": 0.7917628843533103,
+            "RMSD": [
+              11.073732016389132,
+              11.055430373435971,
+              11.413660977053478
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 56,
+          "successful": 56,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.6858221428571429,
+            "GDT-TS": 0.608930522433699,
+            "LDDT": 0.7532121808336587,
+            "RMSD": [
+              12.511110922326381,
+              12.48377239079471,
+              12.860845022979179
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=2024#folding",
+      "case_count": 56,
+      "dataset_status": "ready"
     },
     {
       "id": "PDB-date-2025",
       "label": "PDB",
       "year": 2025,
-      "results": [],
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9301555769230768,
+            "GDT-TS": 0.918120904322651,
+            "LDDT": 0.9142971214569383,
+            "RMSD": [
+              1.929932247741521,
+              1.9147829479705838,
+              2.362924622597461
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9134717307692307,
+            "GDT-TS": 0.8940031362588295,
+            "LDDT": 0.8910465152187885,
+            "RMSD": [
+              2.1315062192413117,
+              2.1133322302186346,
+              2.59370826633353
+            ]
+          }
+        }
+      ],
       "url": "?folding-year=2025#folding",
       "release_window": [
         "2025-01-01",
         "2025-12-31"
       ],
-      "dataset_status": "pending"
+      "dataset_status": "ready",
+      "case_count": 104
     }
   ],
   "name": "Monomer Folding",
@@ -136,7 +610,16 @@
     "LDDT": {
       "atom_selection": "ca",
       "value_format": "scalar",
-      "direction": "higher"
+      "direction": "higher",
+      "reference_distance_cutoff_angstrom": 15,
+      "thresholds_angstrom": [
+        0.5,
+        1,
+        2,
+        4
+      ],
+      "aggregation": "pair-weighted",
+      "scale": "0-1"
     },
     "RMSD": {
       "atom_order": [
@@ -147,7 +630,66 @@
       "value_format": "triplet",
       "display_separator": " / ",
       "single_cell": true,
-      "direction": "lower"
+      "direction": "lower",
+      "alignment": "Independent proper-rotation Kabsch fit for each atom selection, fixed residue and atom-name correspondence",
+      "units": "angstrom",
+      "sort_component": "ca",
+      "backbone_atoms": [
+        "N",
+        "CA",
+        "C",
+        "O"
+      ],
+      "all_atom_selection": "Common named heavy atoms, no symmetry renaming"
+    },
+    "TMus": {
+      "program": "US-align",
+      "alignment": "sequence-independent structural alignment",
+      "normalization": "observed reference CA length",
+      "direction": "higher",
+      "scale": "0-1"
+    },
+    "GDT-TS": {
+      "program": "TMscore",
+      "alignment": "fixed target residue correspondence",
+      "thresholds_angstrom": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "direction": "higher",
+      "scale": "0-1"
     }
-  }
+  },
+  "published_date": "2026-12-07",
+  "default_sort": {
+    "metric": "TMus",
+    "direction": "descending"
+  },
+  "aggregation": "Arithmetic mean over cases; Overall pools all 528 cases.",
+  "reference_protocol": {
+    "coverage": "Only observed reference residues and matched atoms are scored; predictions use full input sequences.",
+    "excluded_cases_without_reference": 75,
+    "partially_observed_reference_cases": 119,
+    "exception": "CASP15 T1146: input C94/reference A94; backbone included, side-chain atoms excluded."
+  },
+  "models": [
+    {
+      "name": "ESMFold1",
+      "implementation": "Official fair-esm ESMFold v1",
+      "recycling": "official default",
+      "chunk_size": 128,
+      "results_sha256": "853df6112eff7f48e5002299cc674732ed18f99d46f89205ed7c8163c37f9e59"
+    },
+    {
+      "name": "ESMFold2-Fast",
+      "implementation": "ESMFold2-Fast",
+      "num_loops": 3,
+      "num_steps": 50,
+      "seed": 0,
+      "msa": false,
+      "results_sha256": "aa074f6465a498792f9865c7a5758020f39d0bf87295583e8004e4e87a6dfdf9"
+    }
+  ]
 }
