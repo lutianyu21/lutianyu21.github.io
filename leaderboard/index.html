@@ -18,20 +18,11 @@
 </style>
 
 <style id="folding-year-style">
-.folding-year-selector{width:360px;max-width:100%;padding:0 26px;box-sizing:border-box}
-#folding-year{display:block;width:100%;height:6px;margin:12px 0 0;appearance:none;border-radius:3px;background:linear-gradient(to right,#2563eb 0%,#2563eb var(--year-progress,0%),#dbe3ed var(--year-progress,0%),#dbe3ed 100%);cursor:pointer}
-#folding-year::-webkit-slider-thumb{appearance:none;width:18px;height:18px;border:3px solid white;border-radius:50%;background:#2563eb;box-shadow:0 0 0 1px #2563eb}
-#folding-year::-moz-range-thumb{width:12px;height:12px;border:3px solid white;border-radius:50%;background:#2563eb;box-shadow:0 0 0 1px #2563eb}
-.folding-year-nodes{display:flex;justify-content:space-between;margin:10px -26px 0}
-.folding-year-nodes button{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;width:52px;padding:7px 0 3px;border:0;background:transparent;color:#64748b;font:inherit;font-size:12px;cursor:pointer;border-radius:5px}
-.folding-year-nodes button::before{content:"";position:absolute;top:-15px;left:calc(50% - 3px);width:6px;height:6px;border-radius:50%;background:#94a3b8;pointer-events:none}
-.folding-year-nodes button[aria-pressed="true"]{color:#1d4ed8;font-weight:700}
-.folding-year-nodes button[aria-pressed="true"]::before{background:#2563eb}
-.folding-year-nodes small{font-size:11px;font-weight:400}
-.folding-year-selector :focus-visible{outline:2px solid #2563eb;outline-offset:5px}
+.folding-year-selector .folding-year-nodes,.folding-year-selector .folding-year-labels{position:relative;height:24px;margin:0}
+.folding-year-nodes button,.folding-year-labels button{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 5);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
+.folding-year-nodes button[aria-pressed="true"],.folding-year-labels button[aria-pressed="true"]{color:#1d4ed8;background:#eff6ff;font-weight:700}
 #folding-table{min-width:660px}
 #folding-table th,#folding-table td{padding:12px 16px}
-#folding-table .folding-atom-order{display:block;margin-top:4px;font-size:11px;font-weight:400;color:#64748b}
 #folding-table .folding-empty{text-align:center;padding:36px 16px;color:#64748b}
 </style>
 </head>
@@ -361,29 +352,38 @@
     <section id="folding" class="benchmark-section" aria-labelledby="folding-title">
       <div class="generation-heading">
         <h2 id="folding-title">Folding</h2>
-        <div class="folding-year-selector">
-          <label class="sr-only" for="folding-year">CASP edition</label>
-          <input id="folding-year" type="range" min="0" max="2" step="1" value="0" aria-valuetext="CASP14, 2020">
+        <div class="length-selector folding-year-selector">
+          <label class="sr-only" for="folding-year">Folding benchmark year</label>
           <div class="folding-year-nodes">
-            <button type="button" data-casp="14" aria-pressed="true"><span>CASP14</span><small>2020</small></button>
-            <button type="button" data-casp="15" aria-pressed="false"><span>CASP15</span><small>2022</small></button>
-            <button type="button" data-casp="16" aria-pressed="false"><span>CASP16</span><small>2024</small></button>
+            <button type="button" data-year-index="0" style="--node:0" aria-pressed="true">Overall</button>
+            <button type="button" data-year-index="1" style="--node:1" aria-pressed="false">CASP14</button>
+            <button type="button" data-year-index="3" style="--node:3" aria-pressed="false">CASP15</button>
+            <button type="button" data-year-index="5" style="--node:5" aria-pressed="false">CASP16</button>
+          </div>
+          <input id="folding-year" type="range" min="0" max="5" step="1" value="0" aria-valuetext="Overall">
+          <div class="folding-year-labels">
+            <button type="button" data-year-index="1" style="--node:1" aria-pressed="false">2020</button>
+            <button type="button" data-year-index="2" style="--node:2" aria-pressed="false">2021</button>
+            <button type="button" data-year-index="3" style="--node:3" aria-pressed="false">2022</button>
+            <button type="button" data-year-index="4" style="--node:4" aria-pressed="false">2023</button>
+            <button type="button" data-year-index="5" style="--node:5" aria-pressed="false">2024</button>
           </div>
         </div>
       </div>
-      <div class="lb-top-bar"><span class="view-label" id="folding-edition-label" aria-live="polite">CASP14 · 2020</span></div>
+      <div class="lb-top-bar"><span class="view-label" id="folding-edition-label" aria-live="polite">Overall</span></div>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Folding metrics, scroll horizontally on small screens">
-        <table id="folding-table" class="leaderboard-table structure-table" data-pending="true" data-edition="CASP14">
-          <caption class="sr-only" id="folding-caption">CASP14 folding metrics</caption>
+        <table id="folding-table" class="leaderboard-table structure-table" data-pending="true" data-edition="Overall">
+          <caption class="sr-only" id="folding-caption">Overall folding metrics</caption>
           <thead><tr>
             <th class="num" scope="col">#</th>
             <th scope="col">Model</th>
+            <th class="num" scope="col">Score ↑</th>
             <th class="num" scope="col">TMus ↑</th>
             <th class="num" scope="col">GDT-TS ↑</th>
-            <th class="num" scope="col">LDDT ↑<span class="folding-atom-order">ca / bb / aa</span></th>
-            <th class="num" scope="col">RMSD ↓<span class="folding-atom-order">ca / bb / aa</span></th>
+            <th class="num" scope="col">LDDT ↑</th>
+            <th class="num" scope="col">RMSD ↓</th>
           </tr></thead>
-          <tbody><tr><td colspan="6" class="folding-empty" id="folding-empty" role="status">No results yet.</td></tr></tbody>
+          <tbody><tr><td colspan="7" class="folding-empty" id="folding-empty" role="status">No results yet.</td></tr></tbody>
         </table>
       </div>
     </section>
@@ -544,27 +544,23 @@
 
     }
     document.querySelectorAll('.leaderboard-table:not([data-pending])').forEach(enableScoreboard);
-    const foldingEditions = [
-      { id: 'CASP14', year: 2020 },
-      { id: 'CASP15', year: 2022 },
-      { id: 'CASP16', year: 2024 }
-    ];
+    const foldingEditions = [{"id":"Overall","year":null},{"id":"CASP14","year":2020},{"id":"2021","year":2021},{"id":"CASP15","year":2022},{"id":"2023","year":2023},{"id":"CASP16","year":2024}];
     const foldingYear = document.getElementById('folding-year');
-    const foldingNodes = Array.from(document.querySelectorAll('.folding-year-nodes button'));
+    const foldingNodes = Array.from(document.querySelectorAll('.folding-year-selector button'));
     function changeFoldingYear() {
       const index = Number(foldingYear.value);
       const edition = foldingEditions[index];
-      foldingYear.setAttribute('aria-valuetext', edition.id + ', ' + edition.year);
-      foldingYear.style.setProperty('--year-progress', (index / (foldingEditions.length - 1) * 100) + '%');
-      foldingNodes.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
-      document.getElementById('folding-edition-label').textContent = edition.id + ' · ' + edition.year;
+      const label = edition.year && edition.id !== String(edition.year) ? edition.id + ' · ' + edition.year : edition.id;
+      foldingYear.setAttribute('aria-valuetext', label);
+      foldingNodes.forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.yearIndex) === index)));
+      document.getElementById('folding-edition-label').textContent = label;
       document.getElementById('folding-table').dataset.edition = edition.id;
       document.getElementById('folding-caption').textContent = edition.id + ' folding metrics';
       document.getElementById('folding-empty').textContent = 'No results yet.';
     }
     foldingYear.addEventListener('input', changeFoldingYear);
-    foldingNodes.forEach((button, index) => button.addEventListener('click', () => {
-      foldingYear.value = index;
+    foldingNodes.forEach(button => button.addEventListener('click', () => {
+      foldingYear.value = button.dataset.yearIndex;
       changeFoldingYear();
     }));
     changeFoldingYear();

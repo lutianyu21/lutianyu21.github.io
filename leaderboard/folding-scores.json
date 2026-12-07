@@ -1,6 +1,7 @@
 {
   "status": "awaiting_results",
   "metrics": [
+    "Score",
     "TMus",
     "GDT-TS",
     "LDDT",
@@ -20,6 +21,39 @@
     {
       "id": "CASP15",
       "year": 2022,
+      "results": []
+    },
+    {
+      "id": "CASP16",
+      "year": 2024,
+      "results": []
+    }
+  ],
+  "score_definition": null,
+  "views": [
+    {
+      "id": "Overall",
+      "year": null,
+      "results": []
+    },
+    {
+      "id": "CASP14",
+      "year": 2020,
+      "results": []
+    },
+    {
+      "id": "2021",
+      "year": 2021,
+      "results": []
+    },
+    {
+      "id": "CASP15",
+      "year": 2022,
+      "results": []
+    },
+    {
+      "id": "2023",
+      "year": 2023,
       "results": []
     },
     {
