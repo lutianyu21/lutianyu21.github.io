@@ -20,9 +20,8 @@
 <style id="folding-year-style">
 .folding-year-selector{width:520px}
 .folding-year-selector .folding-year-nodes,.folding-year-selector .folding-year-labels{position:relative;height:24px;margin:0}
-.folding-year-nodes button,.folding-year-labels button,.folding-year-labels .year-ellipsis{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 8);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
+.folding-year-nodes button,.folding-year-labels button{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 7);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
 .folding-year-nodes button[aria-pressed="true"],.folding-year-labels button[aria-pressed="true"]{color:#1d4ed8;background:#eff6ff;font-weight:700}
-.folding-year-labels .year-ellipsis{cursor:default;font-size:18px;font-weight:700;line-height:16px}
 #folding-table tbody[hidden]{display:none}
 #folding-table .folding-empty{text-align:center;padding:36px 16px;color:#64748b}
 </style>
@@ -358,22 +357,21 @@
           <div class="folding-year-nodes">
             <button type="button" data-year-index="0" style="--node:0" aria-pressed="true" aria-label="PDB">PDB</button>
             <button type="button" data-year-index="1" style="--node:1" aria-pressed="false" aria-label="CASP">CASP</button>
-            <button type="button" data-year-index="2" style="--node:3" aria-pressed="false" aria-label="CASP14 2020">CASP14</button>
-            <button type="button" data-year-index="3" style="--node:4" aria-pressed="false" aria-label="PDB 2021">PDB</button>
-            <button type="button" data-year-index="4" style="--node:5" aria-pressed="false" aria-label="CASP15 2022">CASP15</button>
-            <button type="button" data-year-index="5" style="--node:6" aria-pressed="false" aria-label="PDB 2023">PDB</button>
-            <button type="button" data-year-index="6" style="--node:7" aria-pressed="false" aria-label="CASP16 2024">CASP16</button>
-            <button type="button" data-year-index="7" style="--node:8" aria-pressed="false" aria-label="PDB 2025">PDB</button>
+            <button type="button" data-year-index="2" style="--node:2" aria-pressed="false" aria-label="CASP14 2020">CASP14</button>
+            <button type="button" data-year-index="3" style="--node:3" aria-pressed="false" aria-label="PDB 2021">PDB</button>
+            <button type="button" data-year-index="4" style="--node:4" aria-pressed="false" aria-label="CASP15 2022">CASP15</button>
+            <button type="button" data-year-index="5" style="--node:5" aria-pressed="false" aria-label="PDB 2023">PDB</button>
+            <button type="button" data-year-index="6" style="--node:6" aria-pressed="false" aria-label="CASP16 2024">CASP16</button>
+            <button type="button" data-year-index="7" style="--node:7" aria-pressed="false" aria-label="PDB 2025">PDB</button>
           </div>
-          <input id="folding-year" type="range" min="0" max="8" step="1" value="0" aria-valuetext="PDB" aria-controls="folding-table">
+          <input id="folding-year" type="range" min="0" max="7" step="1" value="0" aria-valuetext="PDB" aria-controls="folding-table">
           <div class="folding-year-labels">
-            <span class="year-ellipsis" style="--node:2" aria-hidden="true">...</span>
-            <button type="button" data-year-index="2" style="--node:3" aria-pressed="false" aria-label="CASP14 2020">2020</button>
-            <button type="button" data-year-index="3" style="--node:4" aria-pressed="false" aria-label="PDB 2021">2021</button>
-            <button type="button" data-year-index="4" style="--node:5" aria-pressed="false" aria-label="CASP15 2022">2022</button>
-            <button type="button" data-year-index="5" style="--node:6" aria-pressed="false" aria-label="PDB 2023">2023</button>
-            <button type="button" data-year-index="6" style="--node:7" aria-pressed="false" aria-label="CASP16 2024">2024</button>
-            <button type="button" data-year-index="7" style="--node:8" aria-pressed="false" aria-label="PDB 2025">2025</button>
+            <button type="button" data-year-index="2" style="--node:2" aria-pressed="false" aria-label="CASP14 2020">2020</button>
+            <button type="button" data-year-index="3" style="--node:3" aria-pressed="false" aria-label="PDB 2021">2021</button>
+            <button type="button" data-year-index="4" style="--node:4" aria-pressed="false" aria-label="CASP15 2022">2022</button>
+            <button type="button" data-year-index="5" style="--node:5" aria-pressed="false" aria-label="PDB 2023">2023</button>
+            <button type="button" data-year-index="6" style="--node:6" aria-pressed="false" aria-label="CASP16 2024">2024</button>
+            <button type="button" data-year-index="7" style="--node:7" aria-pressed="false" aria-label="PDB 2025">2025</button>
           </div>
         </div>
       </div>
@@ -598,13 +596,10 @@
     const foldingEditions = [{"id":"PDB","year":null},{"id":"CASP","year":null},{"id":"CASP14","year":2020},{"id":"PDB-date-2021","label":"PDB","year":2021},{"id":"CASP15","year":2022},{"id":"PDB-date-2023","label":"PDB","year":2023},{"id":"CASP16","year":2024},{"id":"PDB-date-2025","label":"PDB","year":2025}];
     const foldingYear = document.getElementById('folding-year');
     const foldingNodes = Array.from(document.querySelectorAll('.folding-year-selector button'));
-    const foldingPositions = [0, 1, 3, 4, 5, 6, 7, 8];
-    let foldingIndex = 0;
+    const foldingPositions = [0, 1, 2, 3, 4, 5, 6, 7];
     function changeFoldingYear(updateUrl = false) {
       let position = Number(foldingYear.value);
-      if (position === 2) position = foldingIndex <= 1 ? 3 : 1;
       const index = foldingPositions.indexOf(position);
-      foldingIndex = index;
       foldingYear.value = position;
       const edition = foldingEditions[index];
       const name = edition.label || edition.id;
