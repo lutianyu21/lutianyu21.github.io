@@ -19,9 +19,37 @@
       "results": []
     },
     {
+      "id": "PDB-date-2021",
+      "year": 2021,
+      "results": [],
+      "url": "?folding-year=2021#folding",
+      "label": "PDB-date",
+      "case_count": 152,
+      "release_window": [
+        "2021-01-01",
+        "2021-12-31"
+      ],
+      "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
+      "dataset_status": "ready"
+    },
+    {
       "id": "CASP15",
       "year": 2022,
       "results": []
+    },
+    {
+      "id": "PDB-date-2023",
+      "year": 2023,
+      "results": [],
+      "url": "?folding-year=2023#folding",
+      "label": "PDB-date",
+      "case_count": 132,
+      "release_window": [
+        "2023-01-01",
+        "2023-12-31"
+      ],
+      "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
+      "dataset_status": "ready"
     },
     {
       "id": "CASP16",
@@ -44,10 +72,18 @@
       "url": "?folding-year=2020#folding"
     },
     {
-      "id": "2021",
+      "id": "PDB-date-2021",
       "year": 2021,
       "results": [],
-      "url": "?folding-year=2021#folding"
+      "url": "?folding-year=2021#folding",
+      "label": "PDB-date",
+      "case_count": 152,
+      "release_window": [
+        "2021-01-01",
+        "2021-12-31"
+      ],
+      "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
+      "dataset_status": "ready"
     },
     {
       "id": "CASP15",
@@ -56,10 +92,18 @@
       "url": "?folding-year=2022#folding"
     },
     {
-      "id": "2023",
+      "id": "PDB-date-2023",
       "year": 2023,
       "results": [],
-      "url": "?folding-year=2023#folding"
+      "url": "?folding-year=2023#folding",
+      "label": "PDB-date",
+      "case_count": 132,
+      "release_window": [
+        "2023-01-01",
+        "2023-12-31"
+      ],
+      "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
+      "dataset_status": "ready"
     },
     {
       "id": "CASP16",
