@@ -34,32 +34,39 @@
     {
       "id": "Overall",
       "year": null,
-      "results": []
+      "results": [],
+      "url": "?folding-year=overall#folding"
     },
     {
       "id": "CASP14",
       "year": 2020,
-      "results": []
+      "results": [],
+      "url": "?folding-year=2020#folding"
     },
     {
       "id": "2021",
       "year": 2021,
-      "results": []
+      "results": [],
+      "url": "?folding-year=2021#folding"
     },
     {
       "id": "CASP15",
       "year": 2022,
-      "results": []
+      "results": [],
+      "url": "?folding-year=2022#folding"
     },
     {
       "id": "2023",
       "year": 2023,
-      "results": []
+      "results": [],
+      "url": "?folding-year=2023#folding"
     },
     {
       "id": "CASP16",
       "year": 2024,
-      "results": []
+      "results": [],
+      "url": "?folding-year=2024#folding"
     }
-  ]
+  ],
+  "name": "Monomer Folding"
 }

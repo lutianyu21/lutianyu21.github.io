@@ -21,6 +21,12 @@
 .folding-year-selector .folding-year-nodes,.folding-year-selector .folding-year-labels{position:relative;height:24px;margin:0}
 .folding-year-nodes button,.folding-year-labels button{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 5);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
 .folding-year-nodes button[aria-pressed="true"],.folding-year-labels button[aria-pressed="true"]{color:#1d4ed8;background:#eff6ff;font-weight:700}
+.folding-range{position:relative}
+.folding-range input{position:relative;z-index:1;background:transparent}
+.folding-year-ticks{position:absolute;inset:0;pointer-events:none;z-index:2}
+.folding-year-ticks span{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 5);top:50%;transform:translate(-50%,-50%);width:5px;height:5px;border-radius:50%;background:#94a3b8}
+.folding-year-ticks span.active{background:#2563eb}
+#folding-table tbody[hidden]{display:none}
 #folding-table{min-width:660px}
 #folding-table th,#folding-table td{padding:12px 16px}
 #folding-table .folding-empty{text-align:center;padding:36px 16px;color:#64748b}
@@ -36,7 +42,7 @@
     <nav class="benchmark-tabs" aria-label="Benchmark sections">
       <a href="#sequence-uncond" aria-current="location" aria-label="S: Unconditional Sequence Generation" title="Unconditional Sequence Generation">S</a>
       <a href="#structure-uncond" aria-label="B: Unconditional Structure Generation" title="Unconditional Structure Generation">B</a>
-      <a href="#folding" aria-label="S2B: Folding" title="Folding">S2B</a>
+      <a href="#folding" aria-label="S2B: Monomer Folding" title="Monomer Folding">S2B</a>
       <a href="#sequence-understanding" aria-label="S2T: Sequence Understanding" title="Sequence Understanding">S2T</a>
       <a href="#inverse-folding" aria-label="B2S: Inverse Folding" title="Inverse Folding">B2S</a>
     </nav>
@@ -351,16 +357,19 @@
 
     <section id="folding" class="benchmark-section" aria-labelledby="folding-title">
       <div class="generation-heading">
-        <h2 id="folding-title">Folding</h2>
+        <h2 id="folding-title">Monomer Folding</h2>
         <div class="length-selector folding-year-selector">
-          <label class="sr-only" for="folding-year">Folding benchmark year</label>
+          <label class="sr-only" for="folding-year">Monomer Folding benchmark year</label>
           <div class="folding-year-nodes">
             <button type="button" data-year-index="0" style="--node:0" aria-pressed="true">Overall</button>
             <button type="button" data-year-index="1" style="--node:1" aria-pressed="false">CASP14</button>
             <button type="button" data-year-index="3" style="--node:3" aria-pressed="false">CASP15</button>
             <button type="button" data-year-index="5" style="--node:5" aria-pressed="false">CASP16</button>
           </div>
-          <input id="folding-year" type="range" min="0" max="5" step="1" value="0" aria-valuetext="Overall">
+          <div class="folding-range">
+            <input id="folding-year" type="range" min="0" max="5" step="1" value="0" aria-valuetext="Overall" aria-controls="folding-table">
+            <div class="folding-year-ticks" aria-hidden="true"><span style="--node:0" class="active"></span><span style="--node:1"></span><span style="--node:2"></span><span style="--node:3"></span><span style="--node:4"></span><span style="--node:5"></span></div>
+          </div>
           <div class="folding-year-labels">
             <button type="button" data-year-index="1" style="--node:1" aria-pressed="false">2020</button>
             <button type="button" data-year-index="2" style="--node:2" aria-pressed="false">2021</button>
@@ -371,9 +380,9 @@
         </div>
       </div>
       <div class="lb-top-bar"><span class="view-label" id="folding-edition-label" aria-live="polite">Overall</span></div>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Folding metrics, scroll horizontally on small screens">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Monomer Folding metrics, scroll horizontally on small screens">
         <table id="folding-table" class="leaderboard-table structure-table" data-pending="true" data-edition="Overall">
-          <caption class="sr-only" id="folding-caption">Overall folding metrics</caption>
+          <caption class="sr-only" id="folding-caption">Overall monomer folding metrics</caption>
           <thead><tr>
             <th class="num" scope="col">#</th>
             <th scope="col">Model</th>
@@ -383,7 +392,12 @@
             <th class="num" scope="col">LDDT ↑</th>
             <th class="num" scope="col">RMSD ↓</th>
           </tr></thead>
-          <tbody><tr><td colspan="7" class="folding-empty" id="folding-empty" role="status">No results yet.</td></tr></tbody>
+          <tbody id="folding-view-overall" data-folding-view="overall"><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
+          <tbody id="folding-view-2020" data-folding-view="2020" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
+          <tbody id="folding-view-2021" data-folding-view="2021" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
+          <tbody id="folding-view-2022" data-folding-view="2022" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
+          <tbody id="folding-view-2023" data-folding-view="2023" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
+          <tbody id="folding-view-2024" data-folding-view="2024" hidden><tr><td colspan="7" class="folding-empty" role="status">No results yet.</td></tr></tbody>
         </table>
       </div>
     </section>
@@ -547,7 +561,7 @@
     const foldingEditions = [{"id":"Overall","year":null},{"id":"CASP14","year":2020},{"id":"2021","year":2021},{"id":"CASP15","year":2022},{"id":"2023","year":2023},{"id":"CASP16","year":2024}];
     const foldingYear = document.getElementById('folding-year');
     const foldingNodes = Array.from(document.querySelectorAll('.folding-year-selector button'));
-    function changeFoldingYear() {
+    function changeFoldingYear(updateUrl = false) {
       const index = Number(foldingYear.value);
       const edition = foldingEditions[index];
       const label = edition.year && edition.id !== String(edition.year) ? edition.id + ' · ' + edition.year : edition.id;
@@ -555,15 +569,32 @@
       foldingNodes.forEach(button => button.setAttribute('aria-pressed', String(Number(button.dataset.yearIndex) === index)));
       document.getElementById('folding-edition-label').textContent = label;
       document.getElementById('folding-table').dataset.edition = edition.id;
-      document.getElementById('folding-caption').textContent = edition.id + ' folding metrics';
-      document.getElementById('folding-empty').textContent = 'No results yet.';
+      document.getElementById('folding-caption').textContent = label + ' monomer folding metrics';
+      const key = edition.year ? String(edition.year) : 'overall';
+      document.querySelectorAll('[data-folding-view]').forEach(view => {
+        view.hidden = view.dataset.foldingView !== key;
+      });
+      document.querySelectorAll('.folding-year-ticks span').forEach((tick, i) => tick.classList.toggle('active', i === index));
+      if (updateUrl) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('folding-year', key);
+        url.hash = 'folding';
+        if (url.href !== window.location.href) history.pushState(null, '', url);
+      }
     }
-    foldingYear.addEventListener('input', changeFoldingYear);
+    foldingYear.addEventListener('input', () => changeFoldingYear(true));
     foldingNodes.forEach(button => button.addEventListener('click', () => {
       foldingYear.value = button.dataset.yearIndex;
-      changeFoldingYear();
+      changeFoldingYear(true);
     }));
-    changeFoldingYear();
+    function restoreFoldingYear() {
+      const key = new URL(window.location.href).searchParams.get('folding-year') || 'overall';
+      const index = foldingEditions.findIndex(edition => (edition.year ? String(edition.year) : 'overall') === key);
+      foldingYear.value = index < 0 ? 0 : index;
+      changeFoldingYear();
+    }
+    window.addEventListener('popstate', restoreFoldingYear);
+    restoreFoldingYear();
 
   </script>
 </body>
