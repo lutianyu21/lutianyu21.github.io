@@ -7,11 +7,6 @@
     "LDDT",
     "RMSD"
   ],
-  "atom_order": [
-    "ca",
-    "bb",
-    "aa"
-  ],
   "editions": [
     {
       "id": "CASP14",
@@ -136,5 +131,23 @@
       "dataset_status": "pending"
     }
   ],
-  "name": "Monomer Folding"
+  "name": "Monomer Folding",
+  "metric_definitions": {
+    "LDDT": {
+      "atom_selection": "ca",
+      "value_format": "scalar",
+      "direction": "higher"
+    },
+    "RMSD": {
+      "atom_order": [
+        "ca",
+        "bb",
+        "aa"
+      ],
+      "value_format": "triplet",
+      "display_separator": " / ",
+      "single_cell": true,
+      "direction": "lower"
+    }
+  }
 }
