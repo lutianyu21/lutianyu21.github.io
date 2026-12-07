@@ -357,9 +357,9 @@
           <div class="folding-year-nodes">
             <button type="button" data-year-index="0" style="--node:0" aria-pressed="true">Overall</button>
             <button type="button" data-year-index="1" style="--node:2" aria-pressed="false">CASP14</button>
-            <button type="button" data-year-index="2" style="--node:3" aria-pressed="false" aria-label="PDB-date 2021">PDB-date</button>
+            <button type="button" data-year-index="2" style="--node:3" aria-pressed="false" aria-label="PDB 2021">PDB</button>
             <button type="button" data-year-index="3" style="--node:4" aria-pressed="false">CASP15</button>
-            <button type="button" data-year-index="4" style="--node:5" aria-pressed="false" aria-label="PDB-date 2023">PDB-date</button>
+            <button type="button" data-year-index="4" style="--node:5" aria-pressed="false" aria-label="PDB 2023">PDB</button>
             <button type="button" data-year-index="5" style="--node:6" aria-pressed="false">CASP16</button>
           </div>
           <input id="folding-year" type="range" min="0" max="6" step="1" value="0" aria-valuetext="Overall" aria-controls="folding-table">
@@ -551,7 +551,7 @@
 
     }
     document.querySelectorAll('.leaderboard-table:not([data-pending])').forEach(enableScoreboard);
-    const foldingEditions = [{"id":"Overall","year":null},{"id":"CASP14","year":2020},{"id":"PDB-date-2021","label":"PDB-date","year":2021},{"id":"CASP15","year":2022},{"id":"PDB-date-2023","label":"PDB-date","year":2023},{"id":"CASP16","year":2024}];
+    const foldingEditions = [{"id":"Overall","year":null},{"id":"CASP14","year":2020},{"id":"PDB-date-2021","label":"PDB","year":2021},{"id":"CASP15","year":2022},{"id":"PDB-date-2023","label":"PDB","year":2023},{"id":"CASP16","year":2024}];
     const foldingYear = document.getElementById('folding-year');
     const foldingNodes = Array.from(document.querySelectorAll('.folding-year-selector button'));
     const foldingPositions = [0, 2, 3, 4, 5, 6];
