@@ -1,5 +1,5 @@
 {
-  "status": "complete",
+  "status": "partial",
   "metrics": [
     "Score",
     "TMus",
@@ -9,47 +9,17 @@
   ],
   "editions": [
     {
-      "id": "CASP14",
+      "id": "PDB-date-2020",
       "year": 2020,
-      "results": [
-        {
-          "model": "ESMFold2-Fast",
-          "case_count": 35,
-          "successful": 35,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.6651834285714285,
-            "GDT-TS": 0.5997685418558136,
-            "LDDT": 0.7072656637886614,
-            "RMSD": [
-              8.89791435011607,
-              8.865013651903713,
-              9.301639936509554
-            ]
-          }
-        },
-        {
-          "model": "ESMFold1",
-          "case_count": 35,
-          "successful": 35,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.6250062857142856,
-            "GDT-TS": 0.5494786300691429,
-            "LDDT": 0.6541391036491535,
-            "RMSD": [
-              10.324033411034643,
-              10.26600470380412,
-              10.795755132743734
-            ]
-          }
-        }
-      ],
-      "case_count": 35,
-      "dataset_status": "ready",
-      "url": "?folding-year=2020#folding"
+      "results": [],
+      "case_count": null,
+      "dataset_status": "pending",
+      "evaluation_status": "unpublished",
+      "key": "pdb-2020",
+      "label": "PDB20",
+      "family": "pdb",
+      "position": 1,
+      "url": "?folding-year=pdb-2020#folding"
     },
     {
       "id": "PDB-date-2021",
@@ -90,58 +60,31 @@
           }
         }
       ],
-      "url": "?folding-year=2021#folding",
-      "label": "PDB",
+      "url": "?folding-year=pdb-2021#folding",
+      "label": "PDB21",
       "case_count": 152,
       "release_window": [
         "2021-01-01",
         "2021-12-31"
       ],
       "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
-      "dataset_status": "ready"
+      "dataset_status": "ready",
+      "key": "pdb-2021",
+      "family": "pdb",
+      "position": 2
     },
     {
-      "id": "CASP15",
+      "id": "PDB-date-2022",
       "year": 2022,
-      "results": [
-        {
-          "model": "ESMFold2-Fast",
-          "case_count": 49,
-          "successful": 49,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.7419179591836734,
-            "GDT-TS": 0.691012746874679,
-            "LDDT": 0.828947736889044,
-            "RMSD": [
-              14.70382678012272,
-              14.68001375967111,
-              15.055674766665819
-            ]
-          }
-        },
-        {
-          "model": "ESMFold1",
-          "case_count": 49,
-          "successful": 49,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.7057020408163265,
-            "GDT-TS": 0.6470207744408009,
-            "LDDT": 0.7859650050797147,
-            "RMSD": [
-              13.94127697732485,
-              13.914508410674465,
-              14.24739560943804
-            ]
-          }
-        }
-      ],
-      "case_count": 49,
+      "results": [],
+      "case_count": 107,
       "dataset_status": "ready",
-      "url": "?folding-year=2022#folding"
+      "evaluation_status": "unpublished",
+      "key": "pdb-2022",
+      "label": "PDB22",
+      "family": "pdb",
+      "position": 3,
+      "url": "?folding-year=pdb-2022#folding"
     },
     {
       "id": "PDB-date-2023",
@@ -182,15 +125,189 @@
           }
         }
       ],
-      "url": "?folding-year=2023#folding",
-      "label": "PDB",
+      "url": "?folding-year=pdb-2023#folding",
+      "label": "PDB23",
       "case_count": 132,
       "release_window": [
         "2023-01-01",
         "2023-12-31"
       ],
       "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
-      "dataset_status": "ready"
+      "dataset_status": "ready",
+      "key": "pdb-2023",
+      "family": "pdb",
+      "position": 4
+    },
+    {
+      "id": "PDB-date-2024",
+      "year": 2024,
+      "results": [],
+      "case_count": 110,
+      "dataset_status": "ready",
+      "evaluation_status": "unpublished",
+      "key": "pdb-2024",
+      "label": "PDB24",
+      "family": "pdb",
+      "position": 5,
+      "url": "?folding-year=pdb-2024#folding"
+    },
+    {
+      "id": "PDB-date-2025",
+      "label": "PDB25",
+      "year": 2025,
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9301555769230768,
+            "GDT-TS": 0.918120904322651,
+            "LDDT": 0.9142971214569383,
+            "RMSD": [
+              1.929932247741521,
+              1.9147829479705838,
+              2.362924622597461
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9134717307692307,
+            "GDT-TS": 0.8940031362588295,
+            "LDDT": 0.8910465152187885,
+            "RMSD": [
+              2.1315062192413117,
+              2.1133322302186346,
+              2.59370826633353
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=pdb-2025#folding",
+      "release_window": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "dataset_status": "ready",
+      "case_count": 104,
+      "key": "pdb-2025",
+      "family": "pdb",
+      "position": 6
+    },
+    {
+      "id": "PDB-date-2026",
+      "year": 2026,
+      "results": [],
+      "case_count": 109,
+      "dataset_status": "ready",
+      "evaluation_status": "unpublished",
+      "key": "pdb-2026",
+      "label": "PDB26",
+      "family": "pdb",
+      "position": 7,
+      "url": "?folding-year=pdb-2026#folding"
+    },
+    {
+      "id": "CASP14",
+      "year": 2020,
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 35,
+          "successful": 35,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.6651834285714285,
+            "GDT-TS": 0.5997685418558136,
+            "LDDT": 0.7072656637886614,
+            "RMSD": [
+              8.89791435011607,
+              8.865013651903713,
+              9.301639936509554
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 35,
+          "successful": 35,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.6250062857142856,
+            "GDT-TS": 0.5494786300691429,
+            "LDDT": 0.6541391036491535,
+            "RMSD": [
+              10.324033411034643,
+              10.26600470380412,
+              10.795755132743734
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=casp14#folding",
+      "case_count": 35,
+      "dataset_status": "ready",
+      "key": "casp14",
+      "label": "CASP14",
+      "family": "casp",
+      "position": 1
+    },
+    {
+      "id": "CASP15",
+      "year": 2022,
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 49,
+          "successful": 49,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.7419179591836734,
+            "GDT-TS": 0.691012746874679,
+            "LDDT": 0.828947736889044,
+            "RMSD": [
+              14.70382678012272,
+              14.68001375967111,
+              15.055674766665819
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 49,
+          "successful": 49,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.7057020408163265,
+            "GDT-TS": 0.6470207744408009,
+            "LDDT": 0.7859650050797147,
+            "RMSD": [
+              13.94127697732485,
+              13.914508410674465,
+              14.24739560943804
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=casp15#folding",
+      "case_count": 49,
+      "dataset_status": "ready",
+      "key": "casp15",
+      "label": "CASP15",
+      "family": "casp",
+      "position": 3
     },
     {
       "id": "CASP16",
@@ -231,57 +348,13 @@
           }
         }
       ],
+      "url": "?folding-year=casp16#folding",
       "case_count": 56,
       "dataset_status": "ready",
-      "url": "?folding-year=2024#folding"
-    },
-    {
-      "id": "PDB-date-2025",
-      "label": "PDB",
-      "year": 2025,
-      "results": [
-        {
-          "model": "ESMFold2-Fast",
-          "case_count": 104,
-          "successful": 104,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.9301555769230768,
-            "GDT-TS": 0.918120904322651,
-            "LDDT": 0.9142971214569383,
-            "RMSD": [
-              1.929932247741521,
-              1.9147829479705838,
-              2.362924622597461
-            ]
-          }
-        },
-        {
-          "model": "ESMFold1",
-          "case_count": 104,
-          "successful": 104,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.9134717307692307,
-            "GDT-TS": 0.8940031362588295,
-            "LDDT": 0.8910465152187885,
-            "RMSD": [
-              2.1315062192413117,
-              2.1133322302186346,
-              2.59370826633353
-            ]
-          }
-        }
-      ],
-      "url": "?folding-year=2025#folding",
-      "release_window": [
-        "2025-01-01",
-        "2025-12-31"
-      ],
-      "dataset_status": "ready",
-      "case_count": 104
+      "key": "casp16",
+      "label": "CASP16",
+      "family": "casp",
+      "position": 5
     }
   ],
   "score_definition": null,
@@ -332,7 +405,218 @@
         "PDB-date-2021",
         "PDB-date-2023",
         "PDB-date-2025"
-      ]
+      ],
+      "key": "pdb",
+      "label": "PDBdate",
+      "family": "pdb",
+      "position": 0
+    },
+    {
+      "id": "PDB-date-2020",
+      "year": 2020,
+      "results": [],
+      "case_count": null,
+      "dataset_status": "pending",
+      "evaluation_status": "unpublished",
+      "key": "pdb-2020",
+      "label": "PDB20",
+      "family": "pdb",
+      "position": 1,
+      "url": "?folding-year=pdb-2020#folding"
+    },
+    {
+      "id": "PDB-date-2021",
+      "year": 2021,
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8910176315789474,
+            "GDT-TS": 0.8693247294892936,
+            "LDDT": 0.8836274930470703,
+            "RMSD": [
+              2.928056651545755,
+              2.9209506168053703,
+              3.4167513892843657
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8758107236842104,
+            "GDT-TS": 0.8517838663950151,
+            "LDDT": 0.861446196794074,
+            "RMSD": [
+              3.3601356501712947,
+              3.348013245596113,
+              3.868691782792277
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=pdb-2021#folding",
+      "label": "PDB21",
+      "case_count": 152,
+      "release_window": [
+        "2021-01-01",
+        "2021-12-31"
+      ],
+      "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
+      "dataset_status": "ready",
+      "key": "pdb-2021",
+      "family": "pdb",
+      "position": 2
+    },
+    {
+      "id": "PDB-date-2022",
+      "year": 2022,
+      "results": [],
+      "case_count": 107,
+      "dataset_status": "ready",
+      "evaluation_status": "unpublished",
+      "key": "pdb-2022",
+      "label": "PDB22",
+      "family": "pdb",
+      "position": 3,
+      "url": "?folding-year=pdb-2022#folding"
+    },
+    {
+      "id": "PDB-date-2023",
+      "year": 2023,
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9125558333333335,
+            "GDT-TS": 0.903790387107155,
+            "LDDT": 0.9067856678884663,
+            "RMSD": [
+              2.2068059920827565,
+              2.1972343711469975,
+              2.682980595437267
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.8853006818181818,
+            "GDT-TS": 0.8663557056542419,
+            "LDDT": 0.8770252522330776,
+            "RMSD": [
+              2.8065688779264257,
+              2.787401623337819,
+              3.2950588729229304
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=pdb-2023#folding",
+      "label": "PDB23",
+      "case_count": 132,
+      "release_window": [
+        "2023-01-01",
+        "2023-12-31"
+      ],
+      "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
+      "dataset_status": "ready",
+      "key": "pdb-2023",
+      "family": "pdb",
+      "position": 4
+    },
+    {
+      "id": "PDB-date-2024",
+      "year": 2024,
+      "results": [],
+      "case_count": 110,
+      "dataset_status": "ready",
+      "evaluation_status": "unpublished",
+      "key": "pdb-2024",
+      "label": "PDB24",
+      "family": "pdb",
+      "position": 5,
+      "url": "?folding-year=pdb-2024#folding"
+    },
+    {
+      "id": "PDB-date-2025",
+      "label": "PDB25",
+      "year": 2025,
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9301555769230768,
+            "GDT-TS": 0.918120904322651,
+            "LDDT": 0.9142971214569383,
+            "RMSD": [
+              1.929932247741521,
+              1.9147829479705838,
+              2.362924622597461
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.9134717307692307,
+            "GDT-TS": 0.8940031362588295,
+            "LDDT": 0.8910465152187885,
+            "RMSD": [
+              2.1315062192413117,
+              2.1133322302186346,
+              2.59370826633353
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=pdb-2025#folding",
+      "release_window": [
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "dataset_status": "ready",
+      "case_count": 104,
+      "key": "pdb-2025",
+      "family": "pdb",
+      "position": 6
+    },
+    {
+      "id": "PDB-date-2026",
+      "year": 2026,
+      "results": [],
+      "case_count": 109,
+      "dataset_status": "ready",
+      "evaluation_status": "unpublished",
+      "key": "pdb-2026",
+      "label": "PDB26",
+      "family": "pdb",
+      "position": 7,
+      "url": "?folding-year=pdb-2026#folding"
     },
     {
       "id": "CASP",
@@ -380,7 +664,11 @@
         "CASP14",
         "CASP15",
         "CASP16"
-      ]
+      ],
+      "key": "casp",
+      "label": "CASP",
+      "family": "casp",
+      "position": 0.4
     },
     {
       "id": "CASP14",
@@ -421,58 +709,13 @@
           }
         }
       ],
-      "url": "?folding-year=2020#folding",
+      "url": "?folding-year=casp14#folding",
       "case_count": 35,
-      "dataset_status": "ready"
-    },
-    {
-      "id": "PDB-date-2021",
-      "year": 2021,
-      "results": [
-        {
-          "model": "ESMFold2-Fast",
-          "case_count": 152,
-          "successful": 152,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.8910176315789474,
-            "GDT-TS": 0.8693247294892936,
-            "LDDT": 0.8836274930470703,
-            "RMSD": [
-              2.928056651545755,
-              2.9209506168053703,
-              3.4167513892843657
-            ]
-          }
-        },
-        {
-          "model": "ESMFold1",
-          "case_count": 152,
-          "successful": 152,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.8758107236842104,
-            "GDT-TS": 0.8517838663950151,
-            "LDDT": 0.861446196794074,
-            "RMSD": [
-              3.3601356501712947,
-              3.348013245596113,
-              3.868691782792277
-            ]
-          }
-        }
-      ],
-      "url": "?folding-year=2021#folding",
-      "label": "PDB",
-      "case_count": 152,
-      "release_window": [
-        "2021-01-01",
-        "2021-12-31"
-      ],
-      "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
-      "dataset_status": "ready"
+      "dataset_status": "ready",
+      "key": "casp14",
+      "label": "CASP14",
+      "family": "casp",
+      "position": 1
     },
     {
       "id": "CASP15",
@@ -513,58 +756,13 @@
           }
         }
       ],
-      "url": "?folding-year=2022#folding",
+      "url": "?folding-year=casp15#folding",
       "case_count": 49,
-      "dataset_status": "ready"
-    },
-    {
-      "id": "PDB-date-2023",
-      "year": 2023,
-      "results": [
-        {
-          "model": "ESMFold2-Fast",
-          "case_count": 132,
-          "successful": 132,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.9125558333333335,
-            "GDT-TS": 0.903790387107155,
-            "LDDT": 0.9067856678884663,
-            "RMSD": [
-              2.2068059920827565,
-              2.1972343711469975,
-              2.682980595437267
-            ]
-          }
-        },
-        {
-          "model": "ESMFold1",
-          "case_count": 132,
-          "successful": 132,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.8853006818181818,
-            "GDT-TS": 0.8663557056542419,
-            "LDDT": 0.8770252522330776,
-            "RMSD": [
-              2.8065688779264257,
-              2.787401623337819,
-              3.2950588729229304
-            ]
-          }
-        }
-      ],
-      "url": "?folding-year=2023#folding",
-      "label": "PDB",
-      "case_count": 132,
-      "release_window": [
-        "2023-01-01",
-        "2023-12-31"
-      ],
-      "clustering": "RCSB official 30% sequence identity (DIAMOND), retrieved 2026-12-07",
-      "dataset_status": "ready"
+      "dataset_status": "ready",
+      "key": "casp15",
+      "label": "CASP15",
+      "family": "casp",
+      "position": 3
     },
     {
       "id": "CASP16",
@@ -605,57 +803,13 @@
           }
         }
       ],
-      "url": "?folding-year=2024#folding",
+      "url": "?folding-year=casp16#folding",
       "case_count": 56,
-      "dataset_status": "ready"
-    },
-    {
-      "id": "PDB-date-2025",
-      "label": "PDB",
-      "year": 2025,
-      "results": [
-        {
-          "model": "ESMFold2-Fast",
-          "case_count": 104,
-          "successful": 104,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.9301555769230768,
-            "GDT-TS": 0.918120904322651,
-            "LDDT": 0.9142971214569383,
-            "RMSD": [
-              1.929932247741521,
-              1.9147829479705838,
-              2.362924622597461
-            ]
-          }
-        },
-        {
-          "model": "ESMFold1",
-          "case_count": 104,
-          "successful": 104,
-          "failed": 0,
-          "metrics": {
-            "Score": null,
-            "TMus": 0.9134717307692307,
-            "GDT-TS": 0.8940031362588295,
-            "LDDT": 0.8910465152187885,
-            "RMSD": [
-              2.1315062192413117,
-              2.1133322302186346,
-              2.59370826633353
-            ]
-          }
-        }
-      ],
-      "url": "?folding-year=2025#folding",
-      "release_window": [
-        "2025-01-01",
-        "2025-12-31"
-      ],
       "dataset_status": "ready",
-      "case_count": 104
+      "key": "casp16",
+      "label": "CASP16",
+      "family": "casp",
+      "position": 5
     }
   ],
   "name": "Monomer Folding",
@@ -761,6 +915,21 @@
     "ESMFold2-Fast": {
       "metrics_file": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/arena_esmfold2_fast_20261207/metrics.jsonl",
       "sha256": "81cfc1f156edba78a59ad877ae83cd276f4286349d9ccb00e010fe0926f9acf9"
+    }
+  },
+  "navigation": {
+    "layout": "two_rows",
+    "rows": [
+      "pdb",
+      "casp"
+    ],
+    "legacy_year_aliases": {
+      "2020": "casp14",
+      "2021": "pdb-2021",
+      "2022": "casp15",
+      "2023": "pdb-2023",
+      "2024": "casp16",
+      "2025": "pdb-2025"
     }
   }
 }
