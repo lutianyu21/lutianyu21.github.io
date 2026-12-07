@@ -287,47 +287,100 @@
   "score_definition": null,
   "views": [
     {
-      "id": "Overall",
+      "id": "PDB",
       "year": null,
       "results": [
         {
           "model": "ESMFold2-Fast",
-          "case_count": 528,
-          "successful": 528,
+          "case_count": 388,
+          "successful": 388,
           "failed": 0,
           "metrics": {
             "Score": null,
-            "TMus": 0.8569286553030303,
-            "GDT-TS": 0.829691535085094,
-            "LDDT": 0.868949709469518,
+            "TMus": 0.9088356443298969,
+            "GDT-TS": 0.8941295464692598,
+            "LDDT": 0.8997267725153448,
             "RMSD": [
-              4.903635346880422,
-              4.889880890696383,
-              5.344117967004799
+              2.4151442158633936,
+              2.405043446739074,
+              2.8846489961831923
             ]
           }
         },
         {
           "model": "ESMFold1",
-          "case_count": 528,
-          "successful": 528,
+          "case_count": 388,
+          "successful": 388,
           "failed": 0,
           "metrics": {
             "Score": null,
-            "TMus": 0.833039090909091,
-            "GDT-TS": 0.7989437618667177,
-            "LDDT": 0.8389451302907781,
+            "TMus": 0.8891339690721649,
+            "GDT-TS": 0.8680578015704137,
+            "LDDT": 0.8746803937892256,
             "RMSD": [
-              5.393883163709907,
-              5.372791496580749,
-              5.8502191623186945
+              2.8424854575088174,
+              2.826344277200875,
+              3.331790159559124
             ]
           }
         }
       ],
-      "url": "?folding-year=overall#folding",
-      "case_count": 528,
-      "dataset_status": "ready"
+      "url": "?folding-year=pdb#folding",
+      "case_count": 388,
+      "dataset_status": "ready",
+      "included_editions": [
+        "PDB-date-2021",
+        "PDB-date-2023",
+        "PDB-date-2025"
+      ]
+    },
+    {
+      "id": "CASP",
+      "year": null,
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 140,
+          "successful": 140,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.7130721428571428,
+            "GDT-TS": 0.6511061892489771,
+            "LDDT": 0.7836532775996549,
+            "RMSD": [
+              11.800310767127618,
+              11.776430378235206,
+              12.160360543281817
+            ]
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 140,
+          "successful": 140,
+          "failed": 0,
+          "metrics": {
+            "Score": null,
+            "TMus": 0.6775761428571428,
+            "GDT-TS": 0.6073991375450456,
+            "LDDT": 0.7399074000236521,
+            "RMSD": [
+              12.464899663752913,
+              12.430088076004973,
+              12.829865255680918
+            ]
+          }
+        }
+      ],
+      "url": "?folding-year=casp#folding",
+      "case_count": 140,
+      "dataset_status": "ready",
+      "included_editions": [
+        "CASP14",
+        "CASP15",
+        "CASP16"
+      ]
     },
     {
       "id": "CASP14",
@@ -628,19 +681,27 @@
         "aa"
       ],
       "value_format": "triplet",
-      "display_separator": " / ",
-      "single_cell": true,
+      "single_cell": false,
       "direction": "lower",
       "alignment": "Independent proper-rotation Kabsch fit for each atom selection, fixed residue and atom-name correspondence",
       "units": "angstrom",
-      "sort_component": "ca",
       "backbone_atoms": [
         "N",
         "CA",
         "C",
         "O"
       ],
-      "all_atom_selection": "Common named heavy atoms, no symmetry renaming"
+      "all_atom_selection": "Common named heavy atoms, no symmetry renaming",
+      "display_columns": [
+        "RMSD(ca)",
+        "RMSD(bb)",
+        "RMSD(aa)"
+      ],
+      "sort_components": [
+        "ca",
+        "bb",
+        "aa"
+      ]
     },
     "TMus": {
       "program": "US-align",
@@ -667,7 +728,7 @@
     "metric": "TMus",
     "direction": "descending"
   },
-  "aggregation": "Arithmetic mean over cases; Overall pools all 528 cases.",
+  "aggregation": "Arithmetic mean over cases within each family: PDB pools 388 evaluated cases from 2021/2023/2025; CASP pools 140 evaluated cases from CASP14/15/16. No mixed-family aggregate. Year views retain their own case means.",
   "reference_protocol": {
     "coverage": "Only observed reference residues and matched atoms are scored; predictions use full input sequences.",
     "excluded_cases_without_reference": 75,
@@ -691,5 +752,15 @@
       "msa": false,
       "results_sha256": "aa074f6465a498792f9865c7a5758020f39d0bf87295583e8004e4e87a6dfdf9"
     }
-  ]
+  ],
+  "aggregate_provenance": {
+    "ESMFold1": {
+      "metrics_file": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/arena_esmfold_v1_20261207/metrics.jsonl",
+      "sha256": "2a41b62091e626e337aac042e1341406d5de99eb88b73e94df488d0ae03edff4"
+    },
+    "ESMFold2-Fast": {
+      "metrics_file": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/arena_esmfold2_fast_20261207/metrics.jsonl",
+      "sha256": "81cfc1f156edba78a59ad877ae83cd276f4286349d9ccb00e010fe0926f9acf9"
+    }
+  }
 }

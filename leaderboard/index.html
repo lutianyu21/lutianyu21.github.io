@@ -18,9 +18,9 @@
 </style>
 
 <style id="folding-year-style">
-.folding-year-selector{width:450px}
+.folding-year-selector{width:520px}
 .folding-year-selector .folding-year-nodes,.folding-year-selector .folding-year-labels{position:relative;height:24px;margin:0}
-.folding-year-nodes button,.folding-year-labels button,.folding-year-labels .year-ellipsis{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 7);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
+.folding-year-nodes button,.folding-year-labels button,.folding-year-labels .year-ellipsis{position:absolute;left:calc(8px + (100% - 16px) * var(--node) / 8);transform:translateX(-50%);white-space:nowrap;font:inherit;font-size:11px;border:0;background:transparent;color:#64748b;padding:4px 6px;cursor:pointer;border-radius:5px}
 .folding-year-nodes button[aria-pressed="true"],.folding-year-labels button[aria-pressed="true"]{color:#1d4ed8;background:#eff6ff;font-weight:700}
 .folding-year-labels .year-ellipsis{cursor:default;font-size:18px;font-weight:700;line-height:16px}
 #folding-table tbody[hidden]{display:none}
@@ -356,30 +356,31 @@
         <div class="length-selector folding-year-selector">
           <label class="sr-only" for="folding-year">Monomer Folding benchmark year</label>
           <div class="folding-year-nodes">
-            <button type="button" data-year-index="0" style="--node:0" aria-pressed="true">Overall</button>
-            <button type="button" data-year-index="1" style="--node:2" aria-pressed="false">CASP14</button>
-            <button type="button" data-year-index="2" style="--node:3" aria-pressed="false" aria-label="PDB 2021">PDB</button>
-            <button type="button" data-year-index="3" style="--node:4" aria-pressed="false">CASP15</button>
-            <button type="button" data-year-index="4" style="--node:5" aria-pressed="false" aria-label="PDB 2023">PDB</button>
-            <button type="button" data-year-index="5" style="--node:6" aria-pressed="false">CASP16</button>
-            <button type="button" data-year-index="6" style="--node:7" aria-pressed="false" aria-label="PDB 2025">PDB</button>
+            <button type="button" data-year-index="0" style="--node:0" aria-pressed="true" aria-label="PDB">PDB</button>
+            <button type="button" data-year-index="1" style="--node:1" aria-pressed="false" aria-label="CASP">CASP</button>
+            <button type="button" data-year-index="2" style="--node:3" aria-pressed="false" aria-label="CASP14 2020">CASP14</button>
+            <button type="button" data-year-index="3" style="--node:4" aria-pressed="false" aria-label="PDB 2021">PDB</button>
+            <button type="button" data-year-index="4" style="--node:5" aria-pressed="false" aria-label="CASP15 2022">CASP15</button>
+            <button type="button" data-year-index="5" style="--node:6" aria-pressed="false" aria-label="PDB 2023">PDB</button>
+            <button type="button" data-year-index="6" style="--node:7" aria-pressed="false" aria-label="CASP16 2024">CASP16</button>
+            <button type="button" data-year-index="7" style="--node:8" aria-pressed="false" aria-label="PDB 2025">PDB</button>
           </div>
-          <input id="folding-year" type="range" min="0" max="7" step="1" value="0" aria-valuetext="Overall" aria-controls="folding-table">
+          <input id="folding-year" type="range" min="0" max="8" step="1" value="0" aria-valuetext="PDB" aria-controls="folding-table">
           <div class="folding-year-labels">
-            <span class="year-ellipsis" style="--node:1" aria-hidden="true">...</span>
-            <button type="button" data-year-index="1" style="--node:2" aria-pressed="false">2020</button>
-            <button type="button" data-year-index="2" style="--node:3" aria-pressed="false">2021</button>
-            <button type="button" data-year-index="3" style="--node:4" aria-pressed="false">2022</button>
-            <button type="button" data-year-index="4" style="--node:5" aria-pressed="false">2023</button>
-            <button type="button" data-year-index="5" style="--node:6" aria-pressed="false">2024</button>
-            <button type="button" data-year-index="6" style="--node:7" aria-pressed="false">2025</button>
+            <span class="year-ellipsis" style="--node:2" aria-hidden="true">...</span>
+            <button type="button" data-year-index="2" style="--node:3" aria-pressed="false" aria-label="CASP14 2020">2020</button>
+            <button type="button" data-year-index="3" style="--node:4" aria-pressed="false" aria-label="PDB 2021">2021</button>
+            <button type="button" data-year-index="4" style="--node:5" aria-pressed="false" aria-label="CASP15 2022">2022</button>
+            <button type="button" data-year-index="5" style="--node:6" aria-pressed="false" aria-label="PDB 2023">2023</button>
+            <button type="button" data-year-index="6" style="--node:7" aria-pressed="false" aria-label="CASP16 2024">2024</button>
+            <button type="button" data-year-index="7" style="--node:8" aria-pressed="false" aria-label="PDB 2025">2025</button>
           </div>
         </div>
       </div>
-      <span class="sr-only" id="folding-edition-label" aria-live="polite">Overall</span>
+      <span class="sr-only" id="folding-edition-label" aria-live="polite">PDB</span>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Monomer Folding metrics, scroll horizontally on small screens">
-        <table id="folding-table" class="leaderboard-table structure-table" data-edition="Overall">
-          <caption class="sr-only" id="folding-caption">Overall monomer folding metrics</caption>
+        <table id="folding-table" class="leaderboard-table structure-table" data-edition="PDB">
+          <caption class="sr-only" id="folding-caption">PDB monomer folding metrics</caption>
           <thead><tr>
             <th class="num" scope="col">#</th>
             <th scope="col">Model</th>
@@ -391,8 +392,10 @@
             <th aria-sort="none" class="num" data-direction="lower" data-label="RMSD(bb)" data-atom-selection="bb" data-value-format="scalar" data-sort="5" scope="col"><button aria-label="Sort by backbone RMSD in angstroms" type="button"><span class="metric-label">RMSD(bb)</span></button></th>
             <th aria-sort="none" class="num" data-direction="lower" data-label="RMSD(aa)" data-atom-selection="aa" data-value-format="scalar" data-sort="6" scope="col"><button aria-label="Sort by all-heavy-atom RMSD in angstroms" type="button"><span class="metric-label">RMSD(aa)</span></button></th>
           </tr></thead>
-          <tbody id="folding-view-overall" data-folding-view="overall"><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.8569286553030303"><span class="metric-value"><strong>0.857</strong></span></td><td class="num" data-value="0.829691535085094"><span class="metric-value"><strong>0.830</strong></span></td><td class="num" data-value="0.868949709469518"><span class="metric-value"><strong>0.869</strong></span></td><td class="num" data-value="4.903635346880422"><span class="metric-value"><strong>4.904</strong></span></td><td class="num" data-value="4.889880890696383"><span class="metric-value"><strong>4.890</strong></span></td><td class="num" data-value="5.344117967004799"><span class="metric-value"><strong>5.344</strong></span></td></tr>
-<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.833039090909091"><span class="metric-value">0.833</span></td><td class="num" data-value="0.7989437618667177"><span class="metric-value">0.799</span></td><td class="num" data-value="0.8389451302907781"><span class="metric-value">0.839</span></td><td class="num" data-value="5.393883163709907"><span class="metric-value">5.394</span></td><td class="num" data-value="5.372791496580749"><span class="metric-value">5.373</span></td><td class="num" data-value="5.8502191623186945"><span class="metric-value">5.850</span></td></tr></tbody>
+          <tbody id="folding-view-pdb" data-folding-view="pdb"><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.9088356443298969"><span class="metric-value"><strong>0.909</strong></span></td><td class="num" data-value="0.8941295464692598"><span class="metric-value"><strong>0.894</strong></span></td><td class="num" data-value="0.8997267725153448"><span class="metric-value"><strong>0.900</strong></span></td><td class="num" data-value="2.4151442158633936"><span class="metric-value"><strong>2.415</strong></span></td><td class="num" data-value="2.405043446739074"><span class="metric-value"><strong>2.405</strong></span></td><td class="num" data-value="2.8846489961831923"><span class="metric-value"><strong>2.885</strong></span></td></tr>
+<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.8891339690721649"><span class="metric-value">0.889</span></td><td class="num" data-value="0.8680578015704137"><span class="metric-value">0.868</span></td><td class="num" data-value="0.8746803937892256"><span class="metric-value">0.875</span></td><td class="num" data-value="2.8424854575088174"><span class="metric-value">2.842</span></td><td class="num" data-value="2.826344277200875"><span class="metric-value">2.826</span></td><td class="num" data-value="3.331790159559124"><span class="metric-value">3.332</span></td></tr></tbody>
+          <tbody id="folding-view-casp" data-folding-view="casp" hidden><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.7130721428571428"><span class="metric-value"><strong>0.713</strong></span></td><td class="num" data-value="0.6511061892489771"><span class="metric-value"><strong>0.651</strong></span></td><td class="num" data-value="0.7836532775996549"><span class="metric-value"><strong>0.784</strong></span></td><td class="num" data-value="11.800310767127618"><span class="metric-value"><strong>11.800</strong></span></td><td class="num" data-value="11.776430378235206"><span class="metric-value"><strong>11.776</strong></span></td><td class="num" data-value="12.160360543281817"><span class="metric-value"><strong>12.160</strong></span></td></tr>
+<tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.6775761428571428"><span class="metric-value">0.678</span></td><td class="num" data-value="0.6073991375450456"><span class="metric-value">0.607</span></td><td class="num" data-value="0.7399074000236521"><span class="metric-value">0.740</span></td><td class="num" data-value="12.464899663752913"><span class="metric-value">12.465</span></td><td class="num" data-value="12.430088076004973"><span class="metric-value">12.430</span></td><td class="num" data-value="12.829865255680918"><span class="metric-value">12.830</span></td></tr></tbody>
           <tbody id="folding-view-2020" data-folding-view="2020" hidden><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.6651834285714285"><span class="metric-value"><strong>0.665</strong></span></td><td class="num" data-value="0.5997685418558136"><span class="metric-value"><strong>0.600</strong></span></td><td class="num" data-value="0.7072656637886614"><span class="metric-value"><strong>0.707</strong></span></td><td class="num" data-value="8.89791435011607"><span class="metric-value"><strong>8.898</strong></span></td><td class="num" data-value="8.865013651903713"><span class="metric-value"><strong>8.865</strong></span></td><td class="num" data-value="9.301639936509554"><span class="metric-value"><strong>9.302</strong></span></td></tr>
 <tr class="lead-row"><td class="num rank">2</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold1</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.6250062857142856"><span class="metric-value">0.625</span></td><td class="num" data-value="0.5494786300691429"><span class="metric-value">0.549</span></td><td class="num" data-value="0.6541391036491535"><span class="metric-value">0.654</span></td><td class="num" data-value="10.324033411034643"><span class="metric-value">10.324</span></td><td class="num" data-value="10.26600470380412"><span class="metric-value">10.266</span></td><td class="num" data-value="10.795755132743734"><span class="metric-value">10.796</span></td></tr></tbody>
           <tbody id="folding-view-2021" data-folding-view="2021" hidden><tr class="lead-row"><td class="num rank">1</td><th scope="row"><div class="model-cell"><span class="fam-pill fam-openai">ESM</span><strong>ESMFold2-Fast</strong></div></th><td class="num" data-value=""><span class="metric-value">—</span></td><td class="num" data-value="0.8910176315789474"><span class="metric-value"><strong>0.891</strong></span></td><td class="num" data-value="0.8693247294892936"><span class="metric-value"><strong>0.869</strong></span></td><td class="num" data-value="0.8836274930470703"><span class="metric-value"><strong>0.884</strong></span></td><td class="num" data-value="2.928056651545755"><span class="metric-value"><strong>2.928</strong></span></td><td class="num" data-value="2.9209506168053703"><span class="metric-value"><strong>2.921</strong></span></td><td class="num" data-value="3.4167513892843657"><span class="metric-value"><strong>3.417</strong></span></td></tr>
@@ -592,14 +595,14 @@
       if (index > 0) heading.querySelector('button').addEventListener('click', () => sortFolding(index, true));
     });
 
-    const foldingEditions = [{"id":"Overall","year":null},{"id":"CASP14","year":2020},{"id":"PDB-date-2021","label":"PDB","year":2021},{"id":"CASP15","year":2022},{"id":"PDB-date-2023","label":"PDB","year":2023},{"id":"CASP16","year":2024},{"id":"PDB-date-2025","label":"PDB","year":2025}];
+    const foldingEditions = [{"id":"PDB","year":null},{"id":"CASP","year":null},{"id":"CASP14","year":2020},{"id":"PDB-date-2021","label":"PDB","year":2021},{"id":"CASP15","year":2022},{"id":"PDB-date-2023","label":"PDB","year":2023},{"id":"CASP16","year":2024},{"id":"PDB-date-2025","label":"PDB","year":2025}];
     const foldingYear = document.getElementById('folding-year');
     const foldingNodes = Array.from(document.querySelectorAll('.folding-year-selector button'));
-    const foldingPositions = [0, 2, 3, 4, 5, 6, 7];
+    const foldingPositions = [0, 1, 3, 4, 5, 6, 7, 8];
     let foldingIndex = 0;
     function changeFoldingYear(updateUrl = false) {
       let position = Number(foldingYear.value);
-      if (position === 1) position = foldingIndex === 0 ? 2 : 0;
+      if (position === 2) position = foldingIndex <= 1 ? 3 : 1;
       const index = foldingPositions.indexOf(position);
       foldingIndex = index;
       foldingYear.value = position;
@@ -611,7 +614,7 @@
       document.getElementById('folding-edition-label').textContent = label;
       document.getElementById('folding-table').dataset.edition = edition.id;
       document.getElementById('folding-caption').textContent = label + ' monomer folding metrics';
-      const key = edition.year ? String(edition.year) : 'overall';
+      const key = edition.year ? String(edition.year) : edition.id.toLowerCase();
       document.querySelectorAll('[data-folding-view]').forEach(view => {
         view.hidden = view.dataset.foldingView !== key;
       });
@@ -629,8 +632,8 @@
       changeFoldingYear(true);
     }));
     function restoreFoldingYear() {
-      const key = new URL(window.location.href).searchParams.get('folding-year') || 'overall';
-      const index = foldingEditions.findIndex(edition => (edition.year ? String(edition.year) : 'overall') === key);
+      const key = new URL(window.location.href).searchParams.get('folding-year') || 'pdb';
+      const index = foldingEditions.findIndex(edition => (edition.year ? String(edition.year) : edition.id.toLowerCase()) === key);
       foldingYear.value = foldingPositions[index < 0 ? 0 : index];
       changeFoldingYear();
     }
@@ -640,3 +643,4 @@
   </script>
 </body>
 </html>
+
