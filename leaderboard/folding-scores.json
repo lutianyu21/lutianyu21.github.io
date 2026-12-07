@@ -9,19 +9,6 @@
   ],
   "editions": [
     {
-      "id": "PDB-date-2020",
-      "year": 2020,
-      "results": [],
-      "case_count": null,
-      "dataset_status": "pending",
-      "evaluation_status": "unpublished",
-      "key": "pdb-2020",
-      "label": "PDB20",
-      "family": "pdb",
-      "position": 1,
-      "url": "?folding-year=pdb-2020#folding"
-    },
-    {
       "id": "PDB-date-2021",
       "year": 2021,
       "results": [
@@ -423,19 +410,6 @@
       "label": "PDBdate",
       "family": "pdb",
       "position": 0
-    },
-    {
-      "id": "PDB-date-2020",
-      "year": 2020,
-      "results": [],
-      "case_count": null,
-      "dataset_status": "pending",
-      "evaluation_status": "unpublished",
-      "key": "pdb-2020",
-      "label": "PDB20",
-      "family": "pdb",
-      "position": 1,
-      "url": "?folding-year=pdb-2020#folding"
     },
     {
       "id": "PDB-date-2021",
