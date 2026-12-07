@@ -3565,6 +3565,216 @@
       "pass_rate": 12.4
     },
     {
+      "id": "ctrl.amix2_ar_budget500",
+      "name": "Amix2-AR-base†",
+      "family": "Amix",
+      "style": "amix",
+      "control": false,
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 287,
+        "100": 100,
+        "200": 91,
+        "300": 43,
+        "400": 32,
+        "500": 21
+      },
+      "source": "official.amix2_ar_budget500.jsonl",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Amix/official.amix2_ar_budget500.jsonl",
+      "source_sha256": "e96c717611d9a8d1b6eb39ac1ef6c33fe73b52a037319a77602b404a9bd39af2",
+      "results_source": "trion/outputs/inference/amix2_ar_natural_budget500_1207/results.json",
+      "length_mode": "natural_eos_budget500_cap100",
+      "length_bins": {
+        "100": {
+          "min_inclusive": 50,
+          "max_exclusive": 150
+        },
+        "200": {
+          "min_inclusive": 150,
+          "max_exclusive": 250
+        },
+        "300": {
+          "min_inclusive": 250,
+          "max_exclusive": 350
+        },
+        "400": {
+          "min_inclusive": 350,
+          "max_exclusive": 450
+        },
+        "500": {
+          "min_inclusive": 450,
+          "max_exclusive": 550
+        }
+      },
+      "generation_protocol": {
+        "generation": "Original causal Qwen3 checkpoint; BF16 SDPA KV cache, full vocabulary; T=1 top_p=1, no repetition penalty; stop on sampled </protein> or native EOS, safety cap 2048 new tokens. No length instruction or AA mask.",
+        "budget": "Exactly 500 generation attempts, global attempt_index ascending; per-attempt seed=123+attempt_index; no replacements",
+        "selection": "First 100 complete AA20 sequences in each half-open bin [50,150),[150,250),[250,350),[350,450),[450,550); invalid, truncated, out-of-range and overflow attempts consume budget",
+        "score": "Each bin independently clusters successes, score=K with fixed denominator100; macro_score=mean of five K. Independent pooled Diversity additionally recorded.",
+        "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
+        "clustering": "laproteina_seq_success_v1; easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1",
+        "comparison": "Same checkpoint, prompt, sampling temperature and backend as original fixed-length run; removes AA20 mask and fixed token count."
+      },
+      "score_protocol": "macro mean of independent per-bin successful-cluster counts K; fixed 100 slots/bin, total 500 generation attempts; no replacement",
+      "score_denominator": 500,
+      "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins",
+      "cluster_protocol": "laproteina_seq_success_v1",
+      "collection_counts": {
+        "attempted": 500,
+        "selected": 287,
+        "selection_reasons": {
+          "outside_bins": 156,
+          "accepted": 287,
+          "token_cap": 6,
+          "invalid_sequence": 19,
+          "bin_cap_reached": 32
+        },
+        "bin_counts": {
+          "100": 100,
+          "200": 91,
+          "300": 43,
+          "400": 32,
+          "500": 21
+        }
+      },
+      "attempt_count": 500,
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 3,
+          "cluster_count": 3,
+          "qualified_cluster_count": 3,
+          "score": 3,
+          "pass_rate": 3.0,
+          "scores": {
+            "plddt_overall": 49.40911144018173,
+            "ptm": 0.26131412081420424,
+            "ppl": 15.916009948602968,
+            "seq_diversity": 3,
+            "repeat": 2.349696215671106,
+            "rep2": 19.2495513987191,
+            "rep5": 0.1539262609411559
+          },
+          "score_denominator": 100
+        },
+        "200": {
+          "sample_count": 91,
+          "passing_count": 22,
+          "cluster_count": 14,
+          "qualified_cluster_count": 14,
+          "score": 14,
+          "pass_rate": 24.175824175824175,
+          "scores": {
+            "plddt_overall": 58.52331974349179,
+            "ptm": 0.39653535121744804,
+            "ppl": 14.001384241763244,
+            "seq_diversity": 14,
+            "repeat": 2.240570670465413,
+            "rep2": 31.06037744862989,
+            "rep5": 0.1384174315146694
+          },
+          "score_denominator": 100
+        },
+        "300": {
+          "sample_count": 43,
+          "passing_count": 13,
+          "cluster_count": 13,
+          "qualified_cluster_count": 13,
+          "score": 13,
+          "pass_rate": 30.232558139534884,
+          "scores": {
+            "plddt_overall": 60.266698446384694,
+            "ptm": 0.42324144479840303,
+            "ppl": 13.177490715458124,
+            "seq_diversity": 13,
+            "repeat": 2.2875321264398507,
+            "rep2": 41.19873919030338,
+            "rep5": 0.21544195893957496
+          },
+          "score_denominator": 100
+        },
+        "400": {
+          "sample_count": 32,
+          "passing_count": 7,
+          "cluster_count": 7,
+          "qualified_cluster_count": 7,
+          "score": 7,
+          "pass_rate": 21.875,
+          "scores": {
+            "plddt_overall": 56.57055461779237,
+            "ptm": 0.4112035562284291,
+            "ppl": 13.172129133105317,
+            "seq_diversity": 7,
+            "repeat": 2.1829203816568654,
+            "rep2": 47.425507351275456,
+            "rep5": 0.11013329160231879
+          },
+          "score_denominator": 100
+        },
+        "500": {
+          "sample_count": 21,
+          "passing_count": 7,
+          "cluster_count": 6,
+          "qualified_cluster_count": 6,
+          "score": 6,
+          "pass_rate": 33.333333333333336,
+          "scores": {
+            "plddt_overall": 62.50065380618686,
+            "ptm": 0.47243822188604445,
+            "ppl": 11.115672546966499,
+            "seq_diversity": 6,
+            "repeat": 3.006216568071581,
+            "rep2": 54.143132317521435,
+            "rep5": 1.3260185489096636
+          },
+          "score_denominator": 100
+        }
+      },
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 3,
+          "cluster_count": 3
+        },
+        "200": {
+          "sample_count": 91,
+          "passing_count": 22,
+          "cluster_count": 14
+        },
+        "300": {
+          "sample_count": 43,
+          "passing_count": 13,
+          "cluster_count": 13
+        },
+        "400": {
+          "sample_count": 32,
+          "passing_count": 7,
+          "cluster_count": 7
+        },
+        "500": {
+          "sample_count": 21,
+          "passing_count": 7,
+          "cluster_count": 6
+        }
+      },
+      "sample_count": 287,
+      "passing_count": 52,
+      "cluster_count": 42,
+      "qualified_cluster_count": 42,
+      "score": 8.6,
+      "pass_rate": 18.118466898954704,
+      "scores": {
+        "plddt_overall": 55.68213502289111,
+        "ptm": 0.360610549224586,
+        "ppl": 14.241450583174627,
+        "seq_diversity": 42,
+        "repeat": 2.335224509264459,
+        "rep2": 31.97776058114648,
+        "rep5": 0.23910547545201868
+      },
+      "tag_style": "amix"
+    },
+    {
       "id": "dev.baseline.greedy_naive",
       "name": "Trion1-M(GreedyNaive)",
       "family": "Trion",
