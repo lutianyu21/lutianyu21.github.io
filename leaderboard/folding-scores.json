@@ -5485,9 +5485,10 @@
       "Anthropic": "#d97706",
       "OpenAI": "#0d9488",
       "Google": "#1a73e8",
-      "ESM": "#e11d48",
+      "ESM": "#0d9488",
       "DPLM": "#7c3aed",
       "Apple": "#71717a"
-    }
+    },
+    "color_policy": "Reuse the same family tag and score-bar colors across leaderboard sections; ESM uses the established teal."
   }
 }
