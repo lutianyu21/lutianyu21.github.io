@@ -1563,11 +1563,11 @@
         "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
         "clustering": "easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1; independently for each bin",
         "bin_score": "100*K/100 = K",
-        "macro_score": "Mean of five bin K values; distinct from independent pooled Overall"
+        "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100."
       },
-      "score_protocol": "macro mean of independent per-bin successful-cluster counts K; fixed 100 slots/bin, total 500 generation attempts; no replacement",
-      "score_denominator": 500,
-      "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins",
+      "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+      "score_denominator": 445,
+      "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
       "cluster_protocol": "laproteina_seq_success_v1",
       "collection_counts": {
         "outside_bins": 48,
@@ -1699,7 +1699,7 @@
       "passing_count": 217,
       "cluster_count": 214,
       "qualified_cluster_count": 214,
-      "score": 42.8,
+      "score": 48.08988764044944,
       "pass_rate": 59.94475138121547,
       "scores": {
         "plddt_overall": 77.5846016588132,
@@ -1709,7 +1709,35 @@
         "repeat": 2.9407070076521213,
         "rep2": 42.61186595407665,
         "rep5": 0.44995218931618425
-      }
+      },
+      "score_history": [
+        {
+          "date": "2026-12-08",
+          "score": 42.8,
+          "score_denominator": 500,
+          "score_protocol": "macro mean of independent per-bin successful-cluster counts K; fixed 100 slots/bin, total 500 generation attempts; no replacement",
+          "generation_protocol": {
+            "attempt_budget": 500,
+            "bin_cap": 100,
+            "ordering": "attempt_index ascending, then rank ascending",
+            "bin_edges": [
+              50,
+              150,
+              250,
+              350,
+              450,
+              550
+            ],
+            "selection": "First 100 native-terminated AA20 samples in each bin within first 500 attempts; no quality selection, replacements or deduplication",
+            "failure_budget": "Truncations, invalid format, outside bins and bin overflow all consume attempts",
+            "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
+            "clustering": "easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1; independently for each bin",
+            "bin_score": "100*K/100 = K",
+            "macro_score": "Mean of five bin K values; distinct from independent pooled Overall"
+          },
+          "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins"
+        }
+      ]
     },
     {
       "id": "official.dplm2_3b",
@@ -2062,11 +2090,11 @@
         "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
         "clustering": "easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1; independently for each bin",
         "bin_score": "100*K/100 = K",
-        "macro_score": "Mean of five bin K values; distinct from independent pooled Overall"
+        "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100."
       },
-      "score_protocol": "macro mean of independent per-bin successful-cluster counts K; fixed 100 slots/bin, total 500 generation attempts; no replacement",
-      "score_denominator": 500,
-      "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins",
+      "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+      "score_denominator": 399,
+      "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
       "cluster_protocol": "laproteina_seq_success_v1",
       "collection_counts": {
         "accepted": 387,
@@ -2198,7 +2226,7 @@
       "passing_count": 195,
       "cluster_count": 188,
       "qualified_cluster_count": 188,
-      "score": 37.6,
+      "score": 47.11779448621554,
       "pass_rate": 50.3875968992248,
       "scores": {
         "plddt_overall": 69.7787718717442,
@@ -2209,7 +2237,35 @@
         "rep2": 35.12067651265633,
         "rep5": 0.3370368594925824
       },
-      "tag_style": "biomatrix"
+      "tag_style": "biomatrix",
+      "score_history": [
+        {
+          "date": "2026-12-08",
+          "score": 37.6,
+          "score_denominator": 500,
+          "score_protocol": "macro mean of independent per-bin successful-cluster counts K; fixed 100 slots/bin, total 500 generation attempts; no replacement",
+          "generation_protocol": {
+            "attempt_budget": 500,
+            "bin_cap": 100,
+            "ordering": "attempt_index ascending, then rank ascending",
+            "bin_edges": [
+              50,
+              150,
+              250,
+              350,
+              450,
+              550
+            ],
+            "selection": "First 100 native-terminated AA20 samples in each bin within first 500 attempts; no quality selection, replacements or deduplication",
+            "failure_budget": "Truncations, invalid format, outside bins and bin overflow all consume attempts",
+            "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
+            "clustering": "easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1; independently for each bin",
+            "bin_score": "100*K/100 = K",
+            "macro_score": "Mean of five bin K values; distinct from independent pooled Overall"
+          },
+          "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins"
+        }
+      ]
     },
     {
       "id": "official.progen3",
@@ -3610,14 +3666,16 @@
         "generation": "Original causal Qwen3 checkpoint; BF16 SDPA KV cache, full vocabulary; T=1 top_p=1, no repetition penalty; stop on sampled </protein> or native EOS, safety cap 2048 new tokens. No length instruction or AA mask.",
         "budget": "Exactly 500 generation attempts, global attempt_index ascending; per-attempt seed=123+attempt_index; no replacements",
         "selection": "First 100 complete AA20 sequences in each half-open bin [50,150),[150,250),[250,350),[350,450),[450,550); invalid, truncated, out-of-range and overflow attempts consume budget",
-        "score": "Each bin independently clusters successes, score=K with fixed denominator100; macro_score=mean of five K. Independent pooled Diversity additionally recorded.",
+        "score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
         "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
         "clustering": "laproteina_seq_success_v1; easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1",
-        "comparison": "Same checkpoint, prompt, sampling temperature and backend as original fixed-length run; removes AA20 mask and fixed token count."
+        "comparison": "Same checkpoint, prompt, sampling temperature and backend as original fixed-length run; removes AA20 mask and fixed token count.",
+        "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+        "format_validation": "Balanced internal <motif>...</motif> wrappers around AA20 residues are valid; remove wrappers and retain all residues in order. Unmatched tags, prose, unknown residues and other markup remain invalid. All 500 original outputs rechecked; zero selection changes."
       },
-      "score_protocol": "macro mean of independent per-bin successful-cluster counts K; fixed 100 slots/bin, total 500 generation attempts; no replacement",
-      "score_denominator": 500,
-      "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins",
+      "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+      "score_denominator": 312,
+      "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
       "cluster_protocol": "laproteina_seq_success_v1",
       "collection_counts": {
         "attempted": 500,
@@ -3761,7 +3819,7 @@
       "passing_count": 52,
       "cluster_count": 42,
       "qualified_cluster_count": 42,
-      "score": 8.6,
+      "score": 13.461538461538462,
       "pass_rate": 18.118466898954704,
       "scores": {
         "plddt_overall": 55.68213502289111,
@@ -3772,7 +3830,25 @@
         "rep2": 31.97776058114648,
         "rep5": 0.23910547545201868
       },
-      "tag_style": "amix"
+      "tag_style": "amix",
+      "score_history": [
+        {
+          "date": "2026-12-08",
+          "score": 8.6,
+          "score_denominator": 500,
+          "score_protocol": "macro mean of independent per-bin successful-cluster counts K; fixed 100 slots/bin, total 500 generation attempts; no replacement",
+          "generation_protocol": {
+            "generation": "Original causal Qwen3 checkpoint; BF16 SDPA KV cache, full vocabulary; T=1 top_p=1, no repetition penalty; stop on sampled </protein> or native EOS, safety cap 2048 new tokens. No length instruction or AA mask.",
+            "budget": "Exactly 500 generation attempts, global attempt_index ascending; per-attempt seed=123+attempt_index; no replacements",
+            "selection": "First 100 complete AA20 sequences in each half-open bin [50,150),[150,250),[250,350),[350,450),[450,550); invalid, truncated, out-of-range and overflow attempts consume budget",
+            "score": "Each bin independently clusters successes, score=K with fixed denominator100; macro_score=mean of five K. Independent pooled Diversity additionally recorded.",
+            "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
+            "clustering": "laproteina_seq_success_v1; easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1",
+            "comparison": "Same checkpoint, prompt, sampling temperature and backend as original fixed-length run; removes AA20 mask and fixed token count."
+          },
+          "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins"
+        }
+      ]
     },
     {
       "id": "dev.baseline.greedy_naive",
