@@ -2,10 +2,12 @@
   "status": "complete",
   "metrics": [
     "Score",
-    "TMus",
+    "TM-score",
     "GDT-TS",
-    "LDDT",
-    "RMSD"
+    "lDDT(ca)",
+    "lDDT(aa)",
+    "RMSD(ca)",
+    "RMSD(aa)"
   ],
   "editions": [
     {
@@ -13,37 +15,99 @@
       "year": 2021,
       "results": [
         {
-          "model": "ESMFold2-Fast",
+          "model": "SimpleFold",
           "case_count": 152,
+          "target_count": 152,
           "successful": 152,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8910176315789474,
+            "Score": 94.13814398572895,
+            "GDT-TS": 0.9413814398572895,
+            "LDDT_ca": 0.9394003555170203,
+            "LDDT_aa": null,
+            "RMSD_ca": 1.4135595444989062,
+            "RMSD_aa": 1.7812728949137147,
+            "TMus": 0.9477763815789473
+          }
+        },
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 86.93247294892937,
             "GDT-TS": 0.8693247294892936,
-            "LDDT": 0.8836274930470703,
-            "RMSD": [
-              2.928056651545755,
-              2.9209506168053703,
-              3.4167513892843657
-            ]
+            "LDDT_ca": 0.8836274930470703,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.928056651545756,
+            "RMSD_aa": 3.416751389284365,
+            "TMus": 0.8910176315789473
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 152,
+          "target_count": 152,
           "successful": 152,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8758107236842104,
+            "Score": 85.17838663950153,
             "GDT-TS": 0.8517838663950151,
-            "LDDT": 0.861446196794074,
-            "RMSD": [
-              3.3601356501712947,
-              3.348013245596113,
-              3.868691782792277
-            ]
+            "LDDT_ca": 0.861446196794074,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.3601356501712942,
+            "RMSD_aa": 3.868691782792278,
+            "TMus": 0.8758107236842105
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.531981160624,
+            "GDT-TS": 0.76531981160624,
+            "LDDT_ca": 0.7799553899904255,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.7096179518728984,
+            "RMSD_aa": null,
+            "TMus": 0.8095074342105263
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 75.64222414409329,
+            "GDT-TS": 0.7564222414409328,
+            "LDDT_ca": 0.775792387401233,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.3010182367362715,
+            "RMSD_aa": null,
+            "TMus": 0.8151590789473684
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 71.8297913139396,
+            "GDT-TS": 0.7182979131393958,
+            "LDDT_ca": 0.7525599355986115,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.882128605170742,
+            "RMSD_aa": null,
+            "TMus": 0.7904021052631579
           }
         }
       ],
@@ -59,44 +123,113 @@
       "key": "pdb-2021",
       "family": "pdb",
       "position": 2,
-      "evaluation_status": "complete"
+      "evaluation_status": "complete",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2022",
       "year": 2022,
       "results": [
         {
-          "model": "ESMFold2-Fast",
+          "model": "SimpleFold",
           "case_count": 107,
+          "target_count": 107,
           "successful": 107,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8897579439252337,
-            "GDT-TS": 0.8787661656264908,
-            "LDDT": 0.8849060126750006,
-            "RMSD": [
-              2.607809441057452,
-              2.599073123122361,
-              3.076572201901672
-            ]
+            "Score": 89.44359336888212,
+            "GDT-TS": 0.8944359336888212,
+            "LDDT_ca": 0.8927427273127884,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.1773390346760113,
+            "RMSD_aa": 2.6532500438113162,
+            "TMus": 0.9054411214953271
+          }
+        },
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 87.8766165626491,
+            "GDT-TS": 0.8787661656264909,
+            "LDDT_ca": 0.8849060126750006,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.607809441057452,
+            "RMSD_aa": 3.076572201901672,
+            "TMus": 0.8897579439252337
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 107,
+          "target_count": 107,
           "successful": 107,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8755652336448598,
+            "Score": 85.85422198361476,
             "GDT-TS": 0.8585422198361475,
-            "LDDT": 0.8610953829376266,
-            "RMSD": [
-              2.919338189711003,
-              2.9056660388412827,
-              3.3916522922985295
-            ]
+            "LDDT_ca": 0.8610953829376266,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.9193381897110027,
+            "RMSD_aa": 3.391652292298529,
+            "TMus": 0.8755652336448598
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 81.31750092365276,
+            "GDT-TS": 0.8131750092365276,
+            "LDDT_ca": 0.8137840515451549,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.114595230561794,
+            "RMSD_aa": null,
+            "TMus": 0.8605771028037383
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 79.22148234105975,
+            "GDT-TS": 0.7922148234105976,
+            "LDDT_ca": 0.7934668416597198,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.044867213713277,
+            "RMSD_aa": null,
+            "TMus": 0.8313154205607477
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.66171473207811,
+            "GDT-TS": 0.7666171473207811,
+            "LDDT_ca": 0.777838044851503,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.8935988598887135,
+            "RMSD_aa": null,
+            "TMus": 0.8298256074766356
           }
         }
       ],
@@ -107,7 +240,14 @@
       "label": "PDB22",
       "family": "pdb",
       "position": 3,
-      "url": "?folding-year=pdb-2022#folding"
+      "url": "?folding-year=pdb-2022#folding",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2023",
@@ -116,35 +256,97 @@
         {
           "model": "ESMFold2-Fast",
           "case_count": 132,
+          "target_count": 132,
           "successful": 132,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9125558333333335,
-            "GDT-TS": 0.903790387107155,
-            "LDDT": 0.9067856678884663,
-            "RMSD": [
-              2.2068059920827565,
-              2.1972343711469975,
-              2.682980595437267
-            ]
+            "Score": 90.3790387107155,
+            "GDT-TS": 0.9037903871071551,
+            "LDDT_ca": 0.9067856678884663,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.2068059920827556,
+            "RMSD_aa": 2.6829805954372676,
+            "TMus": 0.9125558333333333
+          }
+        },
+        {
+          "model": "SimpleFold",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 87.45417304826323,
+            "GDT-TS": 0.8745417304826323,
+            "LDDT_ca": 0.8830272390806309,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.567969913936844,
+            "RMSD_aa": 3.0413991168787082,
+            "TMus": 0.8904636363636363
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 132,
+          "target_count": 132,
           "successful": 132,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8853006818181818,
-            "GDT-TS": 0.8663557056542419,
-            "LDDT": 0.8770252522330776,
-            "RMSD": [
-              2.8065688779264257,
-              2.787401623337819,
-              3.2950588729229304
-            ]
+            "Score": 86.63557056542419,
+            "GDT-TS": 0.8663557056542418,
+            "LDDT_ca": 0.8770252522330776,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.8065688779264253,
+            "RMSD_aa": 3.29505887292293,
+            "TMus": 0.8853006818181818
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 78.19534869361252,
+            "GDT-TS": 0.7819534869361253,
+            "LDDT_ca": 0.7963891944019418,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.219655438596385,
+            "RMSD_aa": null,
+            "TMus": 0.8253790909090909
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.80170966400306,
+            "GDT-TS": 0.7680170966400306,
+            "LDDT_ca": 0.7831343598995618,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.844146639411793,
+            "RMSD_aa": null,
+            "TMus": 0.8298068939393939
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 74.70945997524494,
+            "GDT-TS": 0.7470945997524493,
+            "LDDT_ca": 0.7700434215254018,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.167395009677364,
+            "RMSD_aa": null,
+            "TMus": 0.8144777272727273
           }
         }
       ],
@@ -160,44 +362,113 @@
       "key": "pdb-2023",
       "family": "pdb",
       "position": 4,
-      "evaluation_status": "complete"
+      "evaluation_status": "complete",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2024",
       "year": 2024,
       "results": [
         {
-          "model": "ESMFold2-Fast",
+          "model": "SimpleFold",
           "case_count": 110,
+          "target_count": 110,
           "successful": 110,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8833902727272729,
+            "Score": 86.9266145851848,
+            "GDT-TS": 0.8692661458518479,
+            "LDDT_ca": 0.8766355140864663,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.7648023939142568,
+            "RMSD_aa": 3.1628963563002523,
+            "TMus": 0.8907266363636364
+          }
+        },
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 86.1196693681318,
             "GDT-TS": 0.8611966936813178,
-            "LDDT": 0.8732495460196978,
-            "RMSD": [
-              2.894754605766249,
-              2.8838614948,
-              3.308551818695428
-            ]
+            "LDDT_ca": 0.8732495460196976,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.8947546057662494,
+            "RMSD_aa": 3.3085518186954275,
+            "TMus": 0.8833902727272727
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 110,
+          "target_count": 110,
           "successful": 110,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.876618909090909,
-            "GDT-TS": 0.8485709839673041,
-            "LDDT": 0.8568770016454752,
-            "RMSD": [
-              2.993983337721772,
-              2.9792940800243874,
-              3.427903895821814
-            ]
+            "Score": 84.85709839673041,
+            "GDT-TS": 0.848570983967304,
+            "LDDT_ca": 0.8568770016454752,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.9939833377217715,
+            "RMSD_aa": 3.4279038958218147,
+            "TMus": 0.876618909090909
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 73.9088563697861,
+            "GDT-TS": 0.739088563697861,
+            "LDDT_ca": 0.75563133918438,
+            "LDDT_aa": null,
+            "RMSD_ca": 5.035317548619455,
+            "RMSD_aa": null,
+            "TMus": 0.7913905454545455
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 73.66635673297708,
+            "GDT-TS": 0.7366635673297708,
+            "LDDT_ca": 0.7590550147574389,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.472811137288795,
+            "RMSD_aa": null,
+            "TMus": 0.8092791818181818
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 71.64492901669519,
+            "GDT-TS": 0.7164492901669519,
+            "LDDT_ca": 0.7466083618183563,
+            "LDDT_aa": null,
+            "RMSD_ca": 5.084098193943602,
+            "RMSD_aa": null,
+            "TMus": 0.7866646363636363
           }
         }
       ],
@@ -208,7 +479,14 @@
       "label": "PDB24",
       "family": "pdb",
       "position": 5,
-      "url": "?folding-year=pdb-2024#folding"
+      "url": "?folding-year=pdb-2024#folding",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2025",
@@ -218,35 +496,97 @@
         {
           "model": "ESMFold2-Fast",
           "case_count": 104,
+          "target_count": 104,
           "successful": 104,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9301555769230768,
+            "Score": 91.8120904322651,
             "GDT-TS": 0.918120904322651,
-            "LDDT": 0.9142971214569383,
-            "RMSD": [
-              1.929932247741521,
-              1.9147829479705838,
-              2.362924622597461
-            ]
+            "LDDT_ca": 0.9142971214569382,
+            "LDDT_aa": null,
+            "RMSD_ca": 1.9299322477415202,
+            "RMSD_aa": 2.3629246225974603,
+            "TMus": 0.9301555769230769
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 104,
+          "target_count": 104,
           "successful": 104,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9134717307692307,
+            "Score": 89.40031362588296,
             "GDT-TS": 0.8940031362588295,
-            "LDDT": 0.8910465152187885,
-            "RMSD": [
-              2.1315062192413117,
-              2.1133322302186346,
-              2.59370826633353
-            ]
+            "LDDT_ca": 0.8910465152187885,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.1315062192413112,
+            "RMSD_aa": 2.59370826633353,
+            "TMus": 0.9134717307692307
+          }
+        },
+        {
+          "model": "SimpleFold",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 88.94366239684807,
+            "GDT-TS": 0.8894366239684806,
+            "LDDT_ca": 0.8878162829506153,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.121418045618525,
+            "RMSD_aa": 2.556893216753056,
+            "TMus": 0.9105782692307692
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 80.6316038405141,
+            "GDT-TS": 0.806316038405141,
+            "LDDT_ca": 0.8120089978825816,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.65237449446833,
+            "RMSD_aa": null,
+            "TMus": 0.8478390384615384
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.10506882032688,
+            "GDT-TS": 0.7610506882032687,
+            "LDDT_ca": 0.7717969635852858,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.058267636581708,
+            "RMSD_aa": null,
+            "TMus": 0.8265876923076922
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 74.3563222635985,
+            "GDT-TS": 0.7435632226359851,
+            "LDDT_ca": 0.7634780516185468,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.858874098841142,
+            "RMSD_aa": null,
+            "TMus": 0.8234807692307692
           }
         }
       ],
@@ -260,7 +600,14 @@
       "key": "pdb-2025",
       "family": "pdb",
       "position": 6,
-      "evaluation_status": "complete"
+      "evaluation_status": "complete",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2026",
@@ -269,35 +616,97 @@
         {
           "model": "ESMFold2-Fast",
           "case_count": 109,
+          "target_count": 109,
           "successful": 109,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9182954128440367,
-            "GDT-TS": 0.8957987953471906,
-            "LDDT": 0.9026821951324506,
-            "RMSD": [
-              2.248955782761743,
-              2.2398853038844395,
-              2.710090806949181
-            ]
+            "Score": 89.57987953471905,
+            "GDT-TS": 0.8957987953471905,
+            "LDDT_ca": 0.9026821951324508,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.248955782761742,
+            "RMSD_aa": 2.710090806949181,
+            "TMus": 0.9182954128440367
+          }
+        },
+        {
+          "model": "SimpleFold",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 89.45138321587929,
+            "GDT-TS": 0.8945138321587929,
+            "LDDT_ca": 0.8927822947217231,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.15934427728683,
+            "RMSD_aa": 2.580911114288246,
+            "TMus": 0.9168299082568807
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 109,
+          "target_count": 109,
           "successful": 109,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9165517431192659,
+            "Score": 88.88767817231685,
             "GDT-TS": 0.8888767817231685,
-            "LDDT": 0.8909536651327038,
-            "RMSD": [
-              2.334705951894451,
-              2.3163211970999575,
-              2.7905580790431004
-            ]
+            "LDDT_ca": 0.8909536651327038,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.334705951894451,
+            "RMSD_aa": 2.7905580790431004,
+            "TMus": 0.916551743119266
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 77.8120370307516,
+            "GDT-TS": 0.7781203703075158,
+            "LDDT_ca": 0.7922614304479988,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.184424646575919,
+            "RMSD_aa": null,
+            "TMus": 0.8363506422018349
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.19452822487945,
+            "GDT-TS": 0.7619452822487944,
+            "LDDT_ca": 0.7785065958984159,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.049649923027623,
+            "RMSD_aa": null,
+            "TMus": 0.8362973394495412
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 73.1310309479114,
+            "GDT-TS": 0.731310309479114,
+            "LDDT_ca": 0.7595604226121427,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.293794100886525,
+            "RMSD_aa": null,
+            "TMus": 0.8161314678899083
           }
         }
       ],
@@ -310,7 +719,14 @@
       "position": 7,
       "url": "?folding-year=pdb-2026#folding",
       "snapshot_as_of": "2026-12-07",
-      "calendar_year_complete": false
+      "calendar_year_complete": false,
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "CASP14",
@@ -323,26 +739,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 71.09207894736842,
-            "TMus": 0.7109207894736842,
-            "GDT-TS": 0.6631512586157231,
-            "LDDT": 0.7261280179089455,
-            "RMSD": [
-              7.6699993719466,
-              7.647017039156843,
-              8.133272274903856
-            ]
-          },
-          "median_metrics": {
-            "Score": 82.55600000000001,
-            "TMus": 0.8255600000000001,
-            "GDT-TS": 0.8144915254237288,
-            "LDDT": 0.8250387657417413,
-            "RMSD": [
-              3.788787821669162,
-              3.671012596952856,
-              4.28405714473454
-            ]
+            "Score": 66.315,
+            "TM-score": 0.6927,
+            "GDT-TS": 0.66315,
+            "LDDT_ca": 0.7261315789473685,
+            "LDDT_aa": 0.6657368421052631,
+            "RMSD_ca": 7.6699993719466,
+            "RMSD_aa": 8.133272274903856
           }
         },
         {
@@ -352,26 +755,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 70.95405263157895,
-            "TMus": 0.7095405263157895,
-            "GDT-TS": 0.6552395193410452,
-            "LDDT": 0.7239525471852172,
-            "RMSD": [
-              7.364548537358683,
-              7.335237683762719,
-              7.862483187475472
-            ]
-          },
-          "median_metrics": {
-            "Score": 81.1525,
-            "TMus": 0.811525,
-            "GDT-TS": 0.748059866962306,
-            "LDDT": 0.8485919421158321,
-            "RMSD": [
-              3.460952435447772,
-              3.445466707040639,
-              4.026938817961332
-            ]
+            "Score": 65.52394736842105,
+            "TM-score": 0.6865105263157895,
+            "GDT-TS": 0.6552394736842105,
+            "LDDT_ca": 0.7239552631578947,
+            "LDDT_aa": 0.6651052631578948,
+            "RMSD_ca": 7.364548537358683,
+            "RMSD_aa": 7.862483187475472
           }
         },
         {
@@ -381,26 +771,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 65.47263157894737,
-            "TMus": 0.6547263157894737,
-            "GDT-TS": 0.5957090549237504,
-            "LDDT": 0.6643934380918386,
-            "RMSD": [
-              9.276861768551157,
-              9.220553315059897,
-              9.807031023297572
-            ]
-          },
-          "median_metrics": {
-            "Score": 73.6775,
-            "TMus": 0.736775,
-            "GDT-TS": 0.7094397475589427,
-            "LDDT": 0.7594042770241214,
-            "RMSD": [
-              4.926218290193697,
-              4.87319015321105,
-              5.391523766816399
-            ]
+            "Score": 59.571052631578944,
+            "TM-score": 0.6270078947368422,
+            "GDT-TS": 0.5957105263157895,
+            "LDDT_ca": 0.6643973684210526,
+            "LDDT_aa": 0.6047473684210526,
+            "RMSD_ca": 9.276861768551157,
+            "RMSD_aa": 9.807031023297572
           }
         },
         {
@@ -410,26 +787,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 56.919342105263155,
-            "TMus": 0.5691934210526316,
-            "GDT-TS": 0.4854360584279245,
-            "LDDT": 0.558679210848135,
-            "RMSD": [
-              11.400383499114124,
-              11.343115198120387,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 51.8,
-            "TMus": 0.518,
-            "GDT-TS": 0.4532120743034056,
-            "LDDT": 0.5145086340789493,
-            "RMSD": [
-              10.859029156878643,
-              10.730540203832643,
-              null
-            ]
+            "Score": 48.54315789473684,
+            "TM-score": 0.5307263157894737,
+            "GDT-TS": 0.48543157894736844,
+            "LDDT_ca": 0.5586815789473685,
+            "LDDT_aa": 0.15109999999999998,
+            "RMSD_ca": 11.400383499114124,
+            "RMSD_aa": null
           }
         },
         {
@@ -439,26 +803,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 54.06686842105264,
-            "TMus": 0.5406686842105263,
-            "GDT-TS": 0.43430044968735043,
-            "LDDT": 0.5359258964097794,
-            "RMSD": [
-              12.052337445775471,
-              12.015865324568065,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 51.682500000000005,
-            "TMus": 0.5168250000000001,
-            "GDT-TS": 0.37028896271264106,
-            "LDDT": 0.5130425238335261,
-            "RMSD": [
-              10.950370990181453,
-              10.955988898152153,
-              null
-            ]
+            "Score": 43.429736842105264,
+            "TM-score": 0.4869105263157895,
+            "GDT-TS": 0.4342973684210526,
+            "LDDT_ca": 0.5359368421052632,
+            "LDDT_aa": 0.21563684210526315,
+            "RMSD_ca": 12.052337445775471,
+            "RMSD_aa": null
           }
         },
         {
@@ -468,26 +819,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 49.75236842105263,
-            "TMus": 0.4975236842105263,
-            "GDT-TS": 0.4152718367794188,
-            "LDDT": 0.5215583075777199,
-            "RMSD": [
-              12.02948883934459,
-              11.987293404978624,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 36.322,
-            "TMus": 0.36322,
-            "GDT-TS": 0.31166666666666665,
-            "LDDT": 0.5049793428772524,
-            "RMSD": [
-              13.174106668331941,
-              13.128017302584894,
-              null
-            ]
+            "Score": 41.52657894736842,
+            "TM-score": 0.4656526315789474,
+            "GDT-TS": 0.41526578947368425,
+            "LDDT_ca": 0.5215684210526316,
+            "LDDT_aa": 0.20967368421052632,
+            "RMSD_ca": 12.02948883934459,
+            "RMSD_aa": null
           }
         }
       ],
@@ -502,9 +840,13 @@
       "unit_count": 38,
       "evaluation_unit": "domain",
       "evaluation_status": "complete",
-      "aggregation": "Unweighted mean and median over official domains; full-target inference",
-      "score_definition": "100 * TMus",
-      "protocol": "arena_casp_official_domains_v1"
+      "aggregation": "equal-weight mean over official domains; full-target inference",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "arena_dream_casp_v1",
+      "display": "mean only",
+      "metric_status": {
+        "LDDT_aa": "available"
+      }
     },
     {
       "id": "CASP15",
@@ -517,26 +859,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 76.31657627118643,
-            "TMus": 0.7631657627118644,
-            "GDT-TS": 0.7236502735386793,
-            "LDDT": 0.8266559720336314,
-            "RMSD": [
-              8.438456005820942,
-              8.403732590657036,
-              8.836002544379404
-            ]
-          },
-          "median_metrics": {
-            "Score": 90.716,
-            "TMus": 0.90716,
-            "GDT-TS": 0.8642384105960265,
-            "LDDT": 0.8920212765957447,
-            "RMSD": [
-              2.1337543365341802,
-              2.1231438950941435,
-              2.520906555349195
-            ]
+            "Score": 72.36457627118645,
+            "TM-score": 0.7540966101694916,
+            "GDT-TS": 0.7236457627118644,
+            "LDDT_ca": 0.8266559322033898,
+            "LDDT_aa": 0.7602457627118644,
+            "RMSD_ca": 8.438456005820942,
+            "RMSD_aa": 8.836002544379404
           }
         },
         {
@@ -546,26 +875,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 72.88657627118644,
-            "TMus": 0.7288657627118643,
-            "GDT-TS": 0.6899431841358793,
-            "LDDT": 0.7891328674265013,
-            "RMSD": [
-              9.8044327138725,
-              9.771936662696731,
-              10.160192641067832
-            ]
-          },
-          "median_metrics": {
-            "Score": 84.03500000000001,
-            "TMus": 0.84035,
-            "GDT-TS": 0.7996688741721855,
-            "LDDT": 0.863252673044457,
-            "RMSD": [
-              3.861373773574457,
-              3.832573130962073,
-              4.150808755515451
-            ]
+            "Score": 68.99457627118643,
+            "TM-score": 0.7214220338983051,
+            "GDT-TS": 0.6899457627118645,
+            "LDDT_ca": 0.789128813559322,
+            "LDDT_aa": 0.7236457627118643,
+            "RMSD_ca": 9.8044327138725,
+            "RMSD_aa": 10.160192641067832
           }
         },
         {
@@ -575,26 +891,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 71.14976271186441,
-            "TMus": 0.7114976271186441,
-            "GDT-TS": 0.6590776177115467,
-            "LDDT": 0.7742414569740569,
-            "RMSD": [
-              10.103806620166164,
-              10.063252950147938,
-              10.472445883630108
-            ]
-          },
-          "median_metrics": {
-            "Score": 81.569,
-            "TMus": 0.81569,
-            "GDT-TS": 0.775,
-            "LDDT": 0.8539759351294794,
-            "RMSD": [
-              3.6942534160585376,
-              3.666090283217442,
-              4.319082303792203
-            ]
+            "Score": 65.90830508474576,
+            "TM-score": 0.6976830508474576,
+            "GDT-TS": 0.6590830508474577,
+            "LDDT_ca": 0.7742406779661016,
+            "LDDT_aa": 0.7012915254237287,
+            "RMSD_ca": 10.103806620166164,
+            "RMSD_aa": 10.472445883630108
           }
         },
         {
@@ -604,26 +907,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 71.1251186440678,
-            "TMus": 0.711251186440678,
-            "GDT-TS": 0.6482050831797264,
-            "LDDT": 0.7478135023282334,
-            "RMSD": [
-              9.084422825730362,
-              9.052370675116677,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 80.821,
-            "TMus": 0.80821,
-            "GDT-TS": 0.7223502304147466,
-            "LDDT": 0.8061442184611008,
-            "RMSD": [
-              5.00776353865227,
-              4.945336564860819,
-              null
-            ]
+            "Score": 64.82050847457627,
+            "TM-score": 0.6971491525423729,
+            "GDT-TS": 0.6482050847457628,
+            "LDDT_ca": 0.7478169491525424,
+            "LDDT_aa": 0.2096491525423729,
+            "RMSD_ca": 9.084422825730362,
+            "RMSD_aa": null
           }
         },
         {
@@ -633,26 +923,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 59.989847457627114,
-            "TMus": 0.5998984745762712,
-            "GDT-TS": 0.516146763612659,
-            "LDDT": 0.667516849445182,
-            "RMSD": [
-              12.992565527187034,
-              12.957541493125902,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 64.183,
-            "TMus": 0.64183,
-            "GDT-TS": 0.5711920529801324,
-            "LDDT": 0.7152864259028643,
-            "RMSD": [
-              9.21904089534294,
-              9.146008993631938,
-              null
-            ]
+            "Score": 51.614576271186436,
+            "TM-score": 0.5803728813559321,
+            "GDT-TS": 0.5161457627118644,
+            "LDDT_ca": 0.6675186440677966,
+            "LDDT_aa": 0.2788050847457627,
+            "RMSD_ca": 12.992565527187034,
+            "RMSD_aa": null
           }
         },
         {
@@ -662,26 +939,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 58.24761016949152,
-            "TMus": 0.5824761016949153,
-            "GDT-TS": 0.492865527491879,
-            "LDDT": 0.6188838762746098,
-            "RMSD": [
-              14.543857777006332,
-              14.491250618729376,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 61.388,
-            "TMus": 0.61388,
-            "GDT-TS": 0.46875,
-            "LDDT": 0.6581843191196699,
-            "RMSD": [
-              11.18523814906411,
-              11.078022548579474,
-              null
-            ]
+            "Score": 49.286610169491524,
+            "TM-score": 0.5538203389830509,
+            "GDT-TS": 0.49286610169491524,
+            "LDDT_ca": 0.6188847457627119,
+            "LDDT_aa": 0.25803898305084744,
+            "RMSD_ca": 14.543857777006332,
+            "RMSD_aa": null
           }
         }
       ],
@@ -696,9 +960,13 @@
       "unit_count": 59,
       "evaluation_unit": "domain",
       "evaluation_status": "complete",
-      "aggregation": "Unweighted mean and median over official domains; full-target inference",
-      "score_definition": "100 * TMus",
-      "protocol": "arena_casp_official_domains_v1"
+      "aggregation": "equal-weight mean over official domains; full-target inference",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "arena_dream_casp_v1",
+      "display": "mean only",
+      "metric_status": {
+        "LDDT_aa": "available"
+      }
     },
     {
       "id": "CASP16",
@@ -711,26 +979,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 82.56086666666666,
-            "TMus": 0.8256086666666667,
-            "GDT-TS": 0.7757574248953695,
-            "LDDT": 0.8199661502973955,
-            "RMSD": [
-              6.420040768983001,
-              6.407666773760137,
-              6.907101964128656
-            ]
-          },
-          "median_metrics": {
-            "Score": 92.15100000000001,
-            "TMus": 0.92151,
-            "GDT-TS": 0.8522304832713755,
-            "LDDT": 0.8807236631444124,
-            "RMSD": [
-              2.181548209255699,
-              2.183669891723047,
-              2.7329142207167054
-            ]
+            "Score": 77.5756,
+            "TM-score": 0.8199346666666667,
+            "GDT-TS": 0.775756,
+            "LDDT_ca": 0.8199613333333334,
+            "LDDT_aa": 0.7545040000000001,
+            "RMSD_ca": 6.420040768983001,
+            "RMSD_aa": 6.907101964128656
           }
         },
         {
@@ -740,26 +995,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 79.95796,
-            "TMus": 0.7995796000000001,
-            "GDT-TS": 0.7427199467940983,
-            "LDDT": 0.7853575398481697,
-            "RMSD": [
-              6.909430176665521,
-              6.885122864976682,
-              7.391788812493986
-            ]
-          },
-          "median_metrics": {
-            "Score": 86.99,
-            "TMus": 0.8699,
-            "GDT-TS": 0.79375,
-            "LDDT": 0.8274165953806673,
-            "RMSD": [
-              2.732663379045379,
-              2.6853598960825904,
-              3.470768664061512
-            ]
+            "Score": 74.27146666666667,
+            "TM-score": 0.7929933333333333,
+            "GDT-TS": 0.7427146666666666,
+            "LDDT_ca": 0.7853573333333334,
+            "LDDT_aa": 0.7180786666666666,
+            "RMSD_ca": 6.909430176665521,
+            "RMSD_aa": 7.391788812493986
           }
         },
         {
@@ -769,26 +1011,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 73.75369333333333,
-            "TMus": 0.7375369333333333,
-            "GDT-TS": 0.6764931328409474,
-            "LDDT": 0.7459428578704775,
-            "RMSD": [
-              8.641581899322208,
-              8.623786084181837,
-              9.08327787512671
-            ]
-          },
-          "median_metrics": {
-            "Score": 78.29899999999999,
-            "TMus": 0.78299,
-            "GDT-TS": 0.7473002159827213,
-            "LDDT": 0.7694877505567929,
-            "RMSD": [
-              4.066319256780856,
-              4.013146596846879,
-              4.524536777506475
-            ]
+            "Score": 67.64946666666667,
+            "TM-score": 0.7297453333333334,
+            "GDT-TS": 0.6764946666666667,
+            "LDDT_ca": 0.7459413333333333,
+            "LDDT_aa": 0.6754733333333334,
+            "RMSD_ca": 8.641581899322208,
+            "RMSD_aa": 9.08327787512671
           }
         },
         {
@@ -798,26 +1027,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 68.21074666666667,
-            "TMus": 0.6821074666666667,
-            "GDT-TS": 0.6028499180459913,
-            "LDDT": 0.6605650542953418,
-            "RMSD": [
-              11.166687296905364,
-              11.149983904122145,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 74.534,
-            "TMus": 0.74534,
-            "GDT-TS": 0.6478758169934641,
-            "LDDT": 0.6965523791433185,
-            "RMSD": [
-              5.776916930946578,
-              5.82337406584777,
-              null
-            ]
+            "Score": 60.2852,
+            "TM-score": 0.6704546666666666,
+            "GDT-TS": 0.602852,
+            "LDDT_ca": 0.6605613333333333,
+            "LDDT_aa": 0.17935600000000002,
+            "RMSD_ca": 11.166687296905364,
+            "RMSD_aa": null
           }
         },
         {
@@ -827,26 +1043,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 58.81282666666667,
-            "TMus": 0.5881282666666666,
-            "GDT-TS": 0.4870679791549179,
-            "LDDT": 0.5848355499130563,
-            "RMSD": [
-              12.669580204327247,
-              12.654249892315518,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 58.440999999999995,
-            "TMus": 0.58441,
-            "GDT-TS": 0.46747352496217853,
-            "LDDT": 0.6123982467125861,
-            "RMSD": [
-              9.301539965155465,
-              9.368790271604352,
-              null
-            ]
+            "Score": 48.70733333333334,
+            "TM-score": 0.5730653333333333,
+            "GDT-TS": 0.48707333333333336,
+            "LDDT_ca": 0.5848293333333333,
+            "LDDT_aa": 0.23598399999999997,
+            "RMSD_ca": 12.669580204327247,
+            "RMSD_aa": null
           }
         },
         {
@@ -856,26 +1059,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 57.115759999999995,
-            "TMus": 0.5711576,
-            "GDT-TS": 0.4610234986479264,
-            "LDDT": 0.5523597312104693,
-            "RMSD": [
-              13.687131756504439,
-              13.660636881878839,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 62.635,
-            "TMus": 0.62635,
-            "GDT-TS": 0.45454545454545453,
-            "LDDT": 0.5756484149855908,
-            "RMSD": [
-              10.201001632929911,
-              10.156782974180468,
-              null
-            ]
+            "Score": 46.10306666666667,
+            "TM-score": 0.544188,
+            "GDT-TS": 0.4610306666666667,
+            "LDDT_ca": 0.5523626666666667,
+            "LDDT_aa": 0.22218533333333335,
+            "RMSD_ca": 13.687131756504439,
+            "RMSD_aa": null
           }
         }
       ],
@@ -890,49 +1080,115 @@
       "unit_count": 75,
       "evaluation_unit": "domain",
       "evaluation_status": "complete",
-      "aggregation": "Unweighted mean and median over official domains; full-target inference",
-      "score_definition": "100 * TMus",
-      "protocol": "arena_casp_official_domains_v1"
+      "aggregation": "equal-weight mean over official domains; full-target inference",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "arena_dream_casp_v1",
+      "display": "mean only",
+      "metric_status": {
+        "LDDT_aa": "available"
+      }
     }
   ],
-  "score_definition": "100 * TMus",
+  "score_definition": "100 * GDT-TS",
   "views": [
     {
       "id": "PDB",
       "year": null,
       "results": [
         {
-          "model": "ESMFold2-Fast",
+          "model": "SimpleFold",
           "case_count": 714,
+          "target_count": 714,
           "successful": 714,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9035006442577032,
+            "Score": 89.6158017967021,
+            "GDT-TS": 0.896158017967021,
+            "LDDT_ca": 0.8976862626340921,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.166572300298305,
+            "RMSD_aa": 2.592816139125279,
+            "TMus": 0.9119046778711484
+          }
+        },
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 714,
+          "target_count": 714,
+          "successful": 714,
+          "failed": 0,
+          "metrics": {
+            "Score": 88.70083315824876,
             "GDT-TS": 0.8870083315824875,
-            "LDDT": 0.8938777877083791,
-            "RMSD": [
-              2.4925360684922464,
-              2.482674991681031,
-              2.9520695155973606
-            ]
+            "LDDT_ca": 0.8938777877083791,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.492536068492243,
+            "RMSD_aa": 2.95206951559736,
+            "TMus": 0.9035006442577032
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 714,
+          "target_count": 714,
           "successful": 714,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8893580952380954,
+            "Score": 86.68078739159904,
             "GDT-TS": 0.8668078739159903,
-            "LDDT": 0.87238602023111,
-            "RMSD": [
-              2.799824453387099,
-              2.783934460779461,
-              3.2729434682646756
-            ]
+            "LDDT_ca": 0.87238602023111,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.7998244533870986,
+            "RMSD_aa": 3.272943468264678,
+            "TMus": 0.8893580952380952
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 714,
+          "target_count": 714,
+          "successful": 714,
+          "failed": 0,
+          "metrics": {
+            "Score": 77.63097872676043,
+            "GDT-TS": 0.7763097872676044,
+            "LDDT_ca": 0.7878185210169373,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.335422132627935,
+            "RMSD_aa": null,
+            "TMus": 0.8225999439775911
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 714,
+          "target_count": 714,
+          "successful": 714,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.55440660901226,
+            "GDT-TS": 0.7655440660901227,
+            "LDDT_ca": 0.7800969561571099,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.9914912030429384,
+            "RMSD_aa": null,
+            "TMus": 0.8286592156862745
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 714,
+          "target_count": 714,
+          "successful": 714,
+          "failed": 0,
+          "metrics": {
+            "Score": 73.62445735764224,
+            "GDT-TS": 0.7362445735764225,
+            "LDDT_ca": 0.761322459222023,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.3941064872288,
+            "RMSD_aa": null,
+            "TMus": 0.8089313165266107
           }
         }
       ],
@@ -951,44 +1207,113 @@
       "label": "PDBdate",
       "family": "pdb",
       "position": 0,
-      "evaluation_status": "complete"
+      "evaluation_status": "complete",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2021",
       "year": 2021,
       "results": [
         {
-          "model": "ESMFold2-Fast",
+          "model": "SimpleFold",
           "case_count": 152,
+          "target_count": 152,
           "successful": 152,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8910176315789474,
+            "Score": 94.13814398572895,
+            "GDT-TS": 0.9413814398572895,
+            "LDDT_ca": 0.9394003555170203,
+            "LDDT_aa": null,
+            "RMSD_ca": 1.4135595444989062,
+            "RMSD_aa": 1.7812728949137147,
+            "TMus": 0.9477763815789473
+          }
+        },
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 86.93247294892937,
             "GDT-TS": 0.8693247294892936,
-            "LDDT": 0.8836274930470703,
-            "RMSD": [
-              2.928056651545755,
-              2.9209506168053703,
-              3.4167513892843657
-            ]
+            "LDDT_ca": 0.8836274930470703,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.928056651545756,
+            "RMSD_aa": 3.416751389284365,
+            "TMus": 0.8910176315789473
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 152,
+          "target_count": 152,
           "successful": 152,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8758107236842104,
+            "Score": 85.17838663950153,
             "GDT-TS": 0.8517838663950151,
-            "LDDT": 0.861446196794074,
-            "RMSD": [
-              3.3601356501712947,
-              3.348013245596113,
-              3.868691782792277
-            ]
+            "LDDT_ca": 0.861446196794074,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.3601356501712942,
+            "RMSD_aa": 3.868691782792278,
+            "TMus": 0.8758107236842105
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.531981160624,
+            "GDT-TS": 0.76531981160624,
+            "LDDT_ca": 0.7799553899904255,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.7096179518728984,
+            "RMSD_aa": null,
+            "TMus": 0.8095074342105263
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 75.64222414409329,
+            "GDT-TS": 0.7564222414409328,
+            "LDDT_ca": 0.775792387401233,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.3010182367362715,
+            "RMSD_aa": null,
+            "TMus": 0.8151590789473684
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 71.8297913139396,
+            "GDT-TS": 0.7182979131393958,
+            "LDDT_ca": 0.7525599355986115,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.882128605170742,
+            "RMSD_aa": null,
+            "TMus": 0.7904021052631579
           }
         }
       ],
@@ -1004,44 +1329,113 @@
       "key": "pdb-2021",
       "family": "pdb",
       "position": 2,
-      "evaluation_status": "complete"
+      "evaluation_status": "complete",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2022",
       "year": 2022,
       "results": [
         {
-          "model": "ESMFold2-Fast",
+          "model": "SimpleFold",
           "case_count": 107,
+          "target_count": 107,
           "successful": 107,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8897579439252337,
-            "GDT-TS": 0.8787661656264908,
-            "LDDT": 0.8849060126750006,
-            "RMSD": [
-              2.607809441057452,
-              2.599073123122361,
-              3.076572201901672
-            ]
+            "Score": 89.44359336888212,
+            "GDT-TS": 0.8944359336888212,
+            "LDDT_ca": 0.8927427273127884,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.1773390346760113,
+            "RMSD_aa": 2.6532500438113162,
+            "TMus": 0.9054411214953271
+          }
+        },
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 87.8766165626491,
+            "GDT-TS": 0.8787661656264909,
+            "LDDT_ca": 0.8849060126750006,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.607809441057452,
+            "RMSD_aa": 3.076572201901672,
+            "TMus": 0.8897579439252337
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 107,
+          "target_count": 107,
           "successful": 107,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8755652336448598,
+            "Score": 85.85422198361476,
             "GDT-TS": 0.8585422198361475,
-            "LDDT": 0.8610953829376266,
-            "RMSD": [
-              2.919338189711003,
-              2.9056660388412827,
-              3.3916522922985295
-            ]
+            "LDDT_ca": 0.8610953829376266,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.9193381897110027,
+            "RMSD_aa": 3.391652292298529,
+            "TMus": 0.8755652336448598
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 81.31750092365276,
+            "GDT-TS": 0.8131750092365276,
+            "LDDT_ca": 0.8137840515451549,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.114595230561794,
+            "RMSD_aa": null,
+            "TMus": 0.8605771028037383
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 79.22148234105975,
+            "GDT-TS": 0.7922148234105976,
+            "LDDT_ca": 0.7934668416597198,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.044867213713277,
+            "RMSD_aa": null,
+            "TMus": 0.8313154205607477
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.66171473207811,
+            "GDT-TS": 0.7666171473207811,
+            "LDDT_ca": 0.777838044851503,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.8935988598887135,
+            "RMSD_aa": null,
+            "TMus": 0.8298256074766356
           }
         }
       ],
@@ -1052,7 +1446,14 @@
       "label": "PDB22",
       "family": "pdb",
       "position": 3,
-      "url": "?folding-year=pdb-2022#folding"
+      "url": "?folding-year=pdb-2022#folding",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2023",
@@ -1061,35 +1462,97 @@
         {
           "model": "ESMFold2-Fast",
           "case_count": 132,
+          "target_count": 132,
           "successful": 132,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9125558333333335,
-            "GDT-TS": 0.903790387107155,
-            "LDDT": 0.9067856678884663,
-            "RMSD": [
-              2.2068059920827565,
-              2.1972343711469975,
-              2.682980595437267
-            ]
+            "Score": 90.3790387107155,
+            "GDT-TS": 0.9037903871071551,
+            "LDDT_ca": 0.9067856678884663,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.2068059920827556,
+            "RMSD_aa": 2.6829805954372676,
+            "TMus": 0.9125558333333333
+          }
+        },
+        {
+          "model": "SimpleFold",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 87.45417304826323,
+            "GDT-TS": 0.8745417304826323,
+            "LDDT_ca": 0.8830272390806309,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.567969913936844,
+            "RMSD_aa": 3.0413991168787082,
+            "TMus": 0.8904636363636363
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 132,
+          "target_count": 132,
           "successful": 132,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8853006818181818,
-            "GDT-TS": 0.8663557056542419,
-            "LDDT": 0.8770252522330776,
-            "RMSD": [
-              2.8065688779264257,
-              2.787401623337819,
-              3.2950588729229304
-            ]
+            "Score": 86.63557056542419,
+            "GDT-TS": 0.8663557056542418,
+            "LDDT_ca": 0.8770252522330776,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.8065688779264253,
+            "RMSD_aa": 3.29505887292293,
+            "TMus": 0.8853006818181818
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 78.19534869361252,
+            "GDT-TS": 0.7819534869361253,
+            "LDDT_ca": 0.7963891944019418,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.219655438596385,
+            "RMSD_aa": null,
+            "TMus": 0.8253790909090909
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.80170966400306,
+            "GDT-TS": 0.7680170966400306,
+            "LDDT_ca": 0.7831343598995618,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.844146639411793,
+            "RMSD_aa": null,
+            "TMus": 0.8298068939393939
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 74.70945997524494,
+            "GDT-TS": 0.7470945997524493,
+            "LDDT_ca": 0.7700434215254018,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.167395009677364,
+            "RMSD_aa": null,
+            "TMus": 0.8144777272727273
           }
         }
       ],
@@ -1105,44 +1568,113 @@
       "key": "pdb-2023",
       "family": "pdb",
       "position": 4,
-      "evaluation_status": "complete"
+      "evaluation_status": "complete",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2024",
       "year": 2024,
       "results": [
         {
-          "model": "ESMFold2-Fast",
+          "model": "SimpleFold",
           "case_count": 110,
+          "target_count": 110,
           "successful": 110,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.8833902727272729,
+            "Score": 86.9266145851848,
+            "GDT-TS": 0.8692661458518479,
+            "LDDT_ca": 0.8766355140864663,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.7648023939142568,
+            "RMSD_aa": 3.1628963563002523,
+            "TMus": 0.8907266363636364
+          }
+        },
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 86.1196693681318,
             "GDT-TS": 0.8611966936813178,
-            "LDDT": 0.8732495460196978,
-            "RMSD": [
-              2.894754605766249,
-              2.8838614948,
-              3.308551818695428
-            ]
+            "LDDT_ca": 0.8732495460196976,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.8947546057662494,
+            "RMSD_aa": 3.3085518186954275,
+            "TMus": 0.8833902727272727
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 110,
+          "target_count": 110,
           "successful": 110,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.876618909090909,
-            "GDT-TS": 0.8485709839673041,
-            "LDDT": 0.8568770016454752,
-            "RMSD": [
-              2.993983337721772,
-              2.9792940800243874,
-              3.427903895821814
-            ]
+            "Score": 84.85709839673041,
+            "GDT-TS": 0.848570983967304,
+            "LDDT_ca": 0.8568770016454752,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.9939833377217715,
+            "RMSD_aa": 3.4279038958218147,
+            "TMus": 0.876618909090909
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 73.9088563697861,
+            "GDT-TS": 0.739088563697861,
+            "LDDT_ca": 0.75563133918438,
+            "LDDT_aa": null,
+            "RMSD_ca": 5.035317548619455,
+            "RMSD_aa": null,
+            "TMus": 0.7913905454545455
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 73.66635673297708,
+            "GDT-TS": 0.7366635673297708,
+            "LDDT_ca": 0.7590550147574389,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.472811137288795,
+            "RMSD_aa": null,
+            "TMus": 0.8092791818181818
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 71.64492901669519,
+            "GDT-TS": 0.7164492901669519,
+            "LDDT_ca": 0.7466083618183563,
+            "LDDT_aa": null,
+            "RMSD_ca": 5.084098193943602,
+            "RMSD_aa": null,
+            "TMus": 0.7866646363636363
           }
         }
       ],
@@ -1153,7 +1685,14 @@
       "label": "PDB24",
       "family": "pdb",
       "position": 5,
-      "url": "?folding-year=pdb-2024#folding"
+      "url": "?folding-year=pdb-2024#folding",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2025",
@@ -1163,35 +1702,97 @@
         {
           "model": "ESMFold2-Fast",
           "case_count": 104,
+          "target_count": 104,
           "successful": 104,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9301555769230768,
+            "Score": 91.8120904322651,
             "GDT-TS": 0.918120904322651,
-            "LDDT": 0.9142971214569383,
-            "RMSD": [
-              1.929932247741521,
-              1.9147829479705838,
-              2.362924622597461
-            ]
+            "LDDT_ca": 0.9142971214569382,
+            "LDDT_aa": null,
+            "RMSD_ca": 1.9299322477415202,
+            "RMSD_aa": 2.3629246225974603,
+            "TMus": 0.9301555769230769
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 104,
+          "target_count": 104,
           "successful": 104,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9134717307692307,
+            "Score": 89.40031362588296,
             "GDT-TS": 0.8940031362588295,
-            "LDDT": 0.8910465152187885,
-            "RMSD": [
-              2.1315062192413117,
-              2.1133322302186346,
-              2.59370826633353
-            ]
+            "LDDT_ca": 0.8910465152187885,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.1315062192413112,
+            "RMSD_aa": 2.59370826633353,
+            "TMus": 0.9134717307692307
+          }
+        },
+        {
+          "model": "SimpleFold",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 88.94366239684807,
+            "GDT-TS": 0.8894366239684806,
+            "LDDT_ca": 0.8878162829506153,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.121418045618525,
+            "RMSD_aa": 2.556893216753056,
+            "TMus": 0.9105782692307692
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 80.6316038405141,
+            "GDT-TS": 0.806316038405141,
+            "LDDT_ca": 0.8120089978825816,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.65237449446833,
+            "RMSD_aa": null,
+            "TMus": 0.8478390384615384
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.10506882032688,
+            "GDT-TS": 0.7610506882032687,
+            "LDDT_ca": 0.7717969635852858,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.058267636581708,
+            "RMSD_aa": null,
+            "TMus": 0.8265876923076922
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 74.3563222635985,
+            "GDT-TS": 0.7435632226359851,
+            "LDDT_ca": 0.7634780516185468,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.858874098841142,
+            "RMSD_aa": null,
+            "TMus": 0.8234807692307692
           }
         }
       ],
@@ -1205,7 +1806,14 @@
       "key": "pdb-2025",
       "family": "pdb",
       "position": 6,
-      "evaluation_status": "complete"
+      "evaluation_status": "complete",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "PDB-date-2026",
@@ -1214,35 +1822,97 @@
         {
           "model": "ESMFold2-Fast",
           "case_count": 109,
+          "target_count": 109,
           "successful": 109,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9182954128440367,
-            "GDT-TS": 0.8957987953471906,
-            "LDDT": 0.9026821951324506,
-            "RMSD": [
-              2.248955782761743,
-              2.2398853038844395,
-              2.710090806949181
-            ]
+            "Score": 89.57987953471905,
+            "GDT-TS": 0.8957987953471905,
+            "LDDT_ca": 0.9026821951324508,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.248955782761742,
+            "RMSD_aa": 2.710090806949181,
+            "TMus": 0.9182954128440367
+          }
+        },
+        {
+          "model": "SimpleFold",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 89.45138321587929,
+            "GDT-TS": 0.8945138321587929,
+            "LDDT_ca": 0.8927822947217231,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.15934427728683,
+            "RMSD_aa": 2.580911114288246,
+            "TMus": 0.9168299082568807
           }
         },
         {
           "model": "ESMFold1",
           "case_count": 109,
+          "target_count": 109,
           "successful": 109,
           "failed": 0,
           "metrics": {
-            "Score": null,
-            "TMus": 0.9165517431192659,
+            "Score": 88.88767817231685,
             "GDT-TS": 0.8888767817231685,
-            "LDDT": 0.8909536651327038,
-            "RMSD": [
-              2.334705951894451,
-              2.3163211970999575,
-              2.7905580790431004
-            ]
+            "LDDT_ca": 0.8909536651327038,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.334705951894451,
+            "RMSD_aa": 2.7905580790431004,
+            "TMus": 0.916551743119266
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 77.8120370307516,
+            "GDT-TS": 0.7781203703075158,
+            "LDDT_ca": 0.7922614304479988,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.184424646575919,
+            "RMSD_aa": null,
+            "TMus": 0.8363506422018349
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 76.19452822487945,
+            "GDT-TS": 0.7619452822487944,
+            "LDDT_ca": 0.7785065958984159,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.049649923027623,
+            "RMSD_aa": null,
+            "TMus": 0.8362973394495412
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 73.1310309479114,
+            "GDT-TS": 0.731310309479114,
+            "LDDT_ca": 0.7595604226121427,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.293794100886525,
+            "RMSD_aa": null,
+            "TMus": 0.8161314678899083
           }
         }
       ],
@@ -1255,7 +1925,14 @@
       "position": 7,
       "url": "?folding-year=pdb-2026#folding",
       "snapshot_as_of": "2026-12-07",
-      "calendar_year_complete": false
+      "calendar_year_complete": false,
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "legacy_monomer_folding",
+      "evaluation_unit": "case",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      }
     },
     {
       "id": "CASP",
@@ -1268,26 +1945,13 @@
           "successful": 172,
           "failed": 0,
           "metrics": {
-            "Score": 77.88512790697675,
-            "TMus": 0.7788512790697675,
-            "GDT-TS": 0.7330053536821644,
-            "LDDT": 0.8015292343187723,
-            "RMSD": [
-              7.388557779948439,
-              7.366173711446136,
-              7.839657813223142
-            ]
-          },
-          "median_metrics": {
-            "Score": 90.382,
-            "TMus": 0.9038200000000001,
-            "GDT-TS": 0.8514110996238534,
-            "LDDT": 0.882960982342185,
-            "RMSD": [
-              2.299848400962182,
-              2.27795650969916,
-              2.9384435151405333
-            ]
+            "Score": 73.30029069767441,
+            "TM-score": 0.7692406976744187,
+            "GDT-TS": 0.7330029069767442,
+            "LDDT_ca": 0.8015279069767441,
+            "LDDT_aa": 0.7368622093023256,
+            "RMSD_ca": 7.388557779948439,
+            "RMSD_aa": 7.839657813223142
           }
         },
         {
@@ -1297,26 +1961,13 @@
           "successful": 172,
           "failed": 0,
           "metrics": {
-            "Score": 74.33206395348837,
-            "TMus": 0.7433206395348837,
-            "GDT-TS": 0.6921371393062603,
-            "LDDT": 0.7599279378736405,
-            "RMSD": [
-              8.425520584728694,
-              8.391334325259502,
-              8.875015730496271
-            ]
-          },
-          "median_metrics": {
-            "Score": 84.176,
-            "TMus": 0.8417600000000001,
-            "GDT-TS": 0.7924901832460733,
-            "LDDT": 0.8395889460960496,
-            "RMSD": [
-              3.5282423952915316,
-              3.49699837532937,
-              4.201952932854858
-            ]
+            "Score": 69.21360465116278,
+            "TM-score": 0.731771511627907,
+            "GDT-TS": 0.6921360465116279,
+            "LDDT_ca": 0.7599273255813954,
+            "LDDT_aa": 0.6949500000000001,
+            "RMSD_ca": 8.425520584728694,
+            "RMSD_aa": 8.875015730496271
           }
         },
         {
@@ -1326,26 +1977,13 @@
           "successful": 172,
           "failed": 0,
           "metrics": {
-            "Score": 72.24195930232558,
-            "TMus": 0.7224195930232558,
-            "GDT-TS": 0.665823640366349,
-            "LDDT": 0.7507916110162408,
-            "RMSD": [
-              8.861023706154647,
-              8.832877397414823,
-              9.290084354027602
-            ]
-          },
-          "median_metrics": {
-            "Score": 79.64599999999999,
-            "TMus": 0.79646,
-            "GDT-TS": 0.7508116883116883,
-            "LDDT": 0.8295053851233325,
-            "RMSD": [
-              3.8203385834144195,
-              3.7255427177762543,
-              4.335232130050038
-            ]
+            "Score": 66.58261627906977,
+            "TM-score": 0.7091953488372092,
+            "GDT-TS": 0.6658261627906976,
+            "LDDT_ca": 0.7507912790697674,
+            "LDDT_aa": 0.6820389534883721,
+            "RMSD_ca": 8.861023706154647,
+            "RMSD_aa": 9.290084354027602
           }
         },
         {
@@ -1355,26 +1993,13 @@
           "successful": 172,
           "failed": 0,
           "metrics": {
-            "Score": 66.71583139534883,
-            "TMus": 0.6671583139534883,
-            "GDT-TS": 0.5924675231471763,
-            "LDDT": 0.6679836379171252,
-            "RMSD": [
-              10.50405271483913,
-              10.473122326567557,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 74.758,
-            "TMus": 0.7475799999999999,
-            "GDT-TS": 0.6669900154430404,
-            "LDDT": 0.7375481245166389,
-            "RMSD": [
-              6.010416005453829,
-              6.032901396868088,
-              null
-            ]
+            "Score": 59.24674418604651,
+            "TM-score": 0.6487412790697674,
+            "GDT-TS": 0.5924674418604651,
+            "LDDT_ca": 0.6679837209302326,
+            "LDDT_aa": 0.1835046511627907,
+            "RMSD_ca": 10.50405271483913,
+            "RMSD_aa": null
           }
         },
         {
@@ -1384,26 +2009,13 @@
           "successful": 172,
           "failed": 0,
           "metrics": {
-            "Score": 57.21484302325581,
-            "TMus": 0.5721484302325581,
-            "GDT-TS": 0.48118074004292816,
-            "LDDT": 0.5992173026087111,
-            "RMSD": [
-              12.638956147230656,
-              12.61093511283302,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 61.0445,
-            "TMus": 0.610445,
-            "GDT-TS": 0.48931830880983423,
-            "LDDT": 0.6374663511062174,
-            "RMSD": [
-              9.753254707571791,
-              9.707281228411034,
-              null
-            ]
+            "Score": 48.11813953488372,
+            "TM-score": 0.5518412790697674,
+            "GDT-TS": 0.4811813953488372,
+            "LDDT_ca": 0.5992174418604651,
+            "LDDT_aa": 0.24485988372093026,
+            "RMSD_ca": 12.638956147230656,
+            "RMSD_aa": null
           }
         },
         {
@@ -1413,26 +2025,13 @@
           "successful": 172,
           "failed": 0,
           "metrics": {
-            "Score": 56.830418604651165,
-            "TMus": 0.5683041860465117,
-            "GDT-TS": 0.4660421256321783,
-            "LDDT": 0.5715483290962721,
-            "RMSD": [
-              13.619833218143455,
-              13.582176947555423,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 58.4735,
-            "TMus": 0.584735,
-            "GDT-TS": 0.45594919786096255,
-            "LDDT": 0.5662467630101364,
-            "RMSD": [
-              10.648203272492745,
-              10.632876028498053,
-              null
-            ]
+            "Score": 46.60447674418605,
+            "TM-score": 0.5348377906976743,
+            "GDT-TS": 0.46604476744186046,
+            "LDDT_ca": 0.5715523255813953,
+            "LDDT_aa": 0.23303720930232558,
+            "RMSD_ca": 13.619833218143455,
+            "RMSD_aa": null
           }
         }
       ],
@@ -1452,9 +2051,13 @@
       "unit_count": 172,
       "evaluation_unit": "domain",
       "evaluation_status": "complete",
-      "aggregation": "Unweighted mean and median over official domains; full-target inference",
-      "score_definition": "100 * TMus",
-      "protocol": "arena_casp_official_domains_v1"
+      "aggregation": "equal-weight mean over official domains; full-target inference",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "arena_dream_casp_v1",
+      "display": "mean only",
+      "metric_status": {
+        "LDDT_aa": "available"
+      }
     },
     {
       "id": "CASP14",
@@ -1467,26 +2070,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 71.09207894736842,
-            "TMus": 0.7109207894736842,
-            "GDT-TS": 0.6631512586157231,
-            "LDDT": 0.7261280179089455,
-            "RMSD": [
-              7.6699993719466,
-              7.647017039156843,
-              8.133272274903856
-            ]
-          },
-          "median_metrics": {
-            "Score": 82.55600000000001,
-            "TMus": 0.8255600000000001,
-            "GDT-TS": 0.8144915254237288,
-            "LDDT": 0.8250387657417413,
-            "RMSD": [
-              3.788787821669162,
-              3.671012596952856,
-              4.28405714473454
-            ]
+            "Score": 66.315,
+            "TM-score": 0.6927,
+            "GDT-TS": 0.66315,
+            "LDDT_ca": 0.7261315789473685,
+            "LDDT_aa": 0.6657368421052631,
+            "RMSD_ca": 7.6699993719466,
+            "RMSD_aa": 8.133272274903856
           }
         },
         {
@@ -1496,26 +2086,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 70.95405263157895,
-            "TMus": 0.7095405263157895,
-            "GDT-TS": 0.6552395193410452,
-            "LDDT": 0.7239525471852172,
-            "RMSD": [
-              7.364548537358683,
-              7.335237683762719,
-              7.862483187475472
-            ]
-          },
-          "median_metrics": {
-            "Score": 81.1525,
-            "TMus": 0.811525,
-            "GDT-TS": 0.748059866962306,
-            "LDDT": 0.8485919421158321,
-            "RMSD": [
-              3.460952435447772,
-              3.445466707040639,
-              4.026938817961332
-            ]
+            "Score": 65.52394736842105,
+            "TM-score": 0.6865105263157895,
+            "GDT-TS": 0.6552394736842105,
+            "LDDT_ca": 0.7239552631578947,
+            "LDDT_aa": 0.6651052631578948,
+            "RMSD_ca": 7.364548537358683,
+            "RMSD_aa": 7.862483187475472
           }
         },
         {
@@ -1525,26 +2102,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 65.47263157894737,
-            "TMus": 0.6547263157894737,
-            "GDT-TS": 0.5957090549237504,
-            "LDDT": 0.6643934380918386,
-            "RMSD": [
-              9.276861768551157,
-              9.220553315059897,
-              9.807031023297572
-            ]
-          },
-          "median_metrics": {
-            "Score": 73.6775,
-            "TMus": 0.736775,
-            "GDT-TS": 0.7094397475589427,
-            "LDDT": 0.7594042770241214,
-            "RMSD": [
-              4.926218290193697,
-              4.87319015321105,
-              5.391523766816399
-            ]
+            "Score": 59.571052631578944,
+            "TM-score": 0.6270078947368422,
+            "GDT-TS": 0.5957105263157895,
+            "LDDT_ca": 0.6643973684210526,
+            "LDDT_aa": 0.6047473684210526,
+            "RMSD_ca": 9.276861768551157,
+            "RMSD_aa": 9.807031023297572
           }
         },
         {
@@ -1554,26 +2118,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 56.919342105263155,
-            "TMus": 0.5691934210526316,
-            "GDT-TS": 0.4854360584279245,
-            "LDDT": 0.558679210848135,
-            "RMSD": [
-              11.400383499114124,
-              11.343115198120387,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 51.8,
-            "TMus": 0.518,
-            "GDT-TS": 0.4532120743034056,
-            "LDDT": 0.5145086340789493,
-            "RMSD": [
-              10.859029156878643,
-              10.730540203832643,
-              null
-            ]
+            "Score": 48.54315789473684,
+            "TM-score": 0.5307263157894737,
+            "GDT-TS": 0.48543157894736844,
+            "LDDT_ca": 0.5586815789473685,
+            "LDDT_aa": 0.15109999999999998,
+            "RMSD_ca": 11.400383499114124,
+            "RMSD_aa": null
           }
         },
         {
@@ -1583,26 +2134,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 54.06686842105264,
-            "TMus": 0.5406686842105263,
-            "GDT-TS": 0.43430044968735043,
-            "LDDT": 0.5359258964097794,
-            "RMSD": [
-              12.052337445775471,
-              12.015865324568065,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 51.682500000000005,
-            "TMus": 0.5168250000000001,
-            "GDT-TS": 0.37028896271264106,
-            "LDDT": 0.5130425238335261,
-            "RMSD": [
-              10.950370990181453,
-              10.955988898152153,
-              null
-            ]
+            "Score": 43.429736842105264,
+            "TM-score": 0.4869105263157895,
+            "GDT-TS": 0.4342973684210526,
+            "LDDT_ca": 0.5359368421052632,
+            "LDDT_aa": 0.21563684210526315,
+            "RMSD_ca": 12.052337445775471,
+            "RMSD_aa": null
           }
         },
         {
@@ -1612,26 +2150,13 @@
           "successful": 38,
           "failed": 0,
           "metrics": {
-            "Score": 49.75236842105263,
-            "TMus": 0.4975236842105263,
-            "GDT-TS": 0.4152718367794188,
-            "LDDT": 0.5215583075777199,
-            "RMSD": [
-              12.02948883934459,
-              11.987293404978624,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 36.322,
-            "TMus": 0.36322,
-            "GDT-TS": 0.31166666666666665,
-            "LDDT": 0.5049793428772524,
-            "RMSD": [
-              13.174106668331941,
-              13.128017302584894,
-              null
-            ]
+            "Score": 41.52657894736842,
+            "TM-score": 0.4656526315789474,
+            "GDT-TS": 0.41526578947368425,
+            "LDDT_ca": 0.5215684210526316,
+            "LDDT_aa": 0.20967368421052632,
+            "RMSD_ca": 12.02948883934459,
+            "RMSD_aa": null
           }
         }
       ],
@@ -1646,9 +2171,13 @@
       "unit_count": 38,
       "evaluation_unit": "domain",
       "evaluation_status": "complete",
-      "aggregation": "Unweighted mean and median over official domains; full-target inference",
-      "score_definition": "100 * TMus",
-      "protocol": "arena_casp_official_domains_v1"
+      "aggregation": "equal-weight mean over official domains; full-target inference",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "arena_dream_casp_v1",
+      "display": "mean only",
+      "metric_status": {
+        "LDDT_aa": "available"
+      }
     },
     {
       "id": "CASP15",
@@ -1661,26 +2190,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 76.31657627118643,
-            "TMus": 0.7631657627118644,
-            "GDT-TS": 0.7236502735386793,
-            "LDDT": 0.8266559720336314,
-            "RMSD": [
-              8.438456005820942,
-              8.403732590657036,
-              8.836002544379404
-            ]
-          },
-          "median_metrics": {
-            "Score": 90.716,
-            "TMus": 0.90716,
-            "GDT-TS": 0.8642384105960265,
-            "LDDT": 0.8920212765957447,
-            "RMSD": [
-              2.1337543365341802,
-              2.1231438950941435,
-              2.520906555349195
-            ]
+            "Score": 72.36457627118645,
+            "TM-score": 0.7540966101694916,
+            "GDT-TS": 0.7236457627118644,
+            "LDDT_ca": 0.8266559322033898,
+            "LDDT_aa": 0.7602457627118644,
+            "RMSD_ca": 8.438456005820942,
+            "RMSD_aa": 8.836002544379404
           }
         },
         {
@@ -1690,26 +2206,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 72.88657627118644,
-            "TMus": 0.7288657627118643,
-            "GDT-TS": 0.6899431841358793,
-            "LDDT": 0.7891328674265013,
-            "RMSD": [
-              9.8044327138725,
-              9.771936662696731,
-              10.160192641067832
-            ]
-          },
-          "median_metrics": {
-            "Score": 84.03500000000001,
-            "TMus": 0.84035,
-            "GDT-TS": 0.7996688741721855,
-            "LDDT": 0.863252673044457,
-            "RMSD": [
-              3.861373773574457,
-              3.832573130962073,
-              4.150808755515451
-            ]
+            "Score": 68.99457627118643,
+            "TM-score": 0.7214220338983051,
+            "GDT-TS": 0.6899457627118645,
+            "LDDT_ca": 0.789128813559322,
+            "LDDT_aa": 0.7236457627118643,
+            "RMSD_ca": 9.8044327138725,
+            "RMSD_aa": 10.160192641067832
           }
         },
         {
@@ -1719,26 +2222,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 71.14976271186441,
-            "TMus": 0.7114976271186441,
-            "GDT-TS": 0.6590776177115467,
-            "LDDT": 0.7742414569740569,
-            "RMSD": [
-              10.103806620166164,
-              10.063252950147938,
-              10.472445883630108
-            ]
-          },
-          "median_metrics": {
-            "Score": 81.569,
-            "TMus": 0.81569,
-            "GDT-TS": 0.775,
-            "LDDT": 0.8539759351294794,
-            "RMSD": [
-              3.6942534160585376,
-              3.666090283217442,
-              4.319082303792203
-            ]
+            "Score": 65.90830508474576,
+            "TM-score": 0.6976830508474576,
+            "GDT-TS": 0.6590830508474577,
+            "LDDT_ca": 0.7742406779661016,
+            "LDDT_aa": 0.7012915254237287,
+            "RMSD_ca": 10.103806620166164,
+            "RMSD_aa": 10.472445883630108
           }
         },
         {
@@ -1748,26 +2238,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 71.1251186440678,
-            "TMus": 0.711251186440678,
-            "GDT-TS": 0.6482050831797264,
-            "LDDT": 0.7478135023282334,
-            "RMSD": [
-              9.084422825730362,
-              9.052370675116677,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 80.821,
-            "TMus": 0.80821,
-            "GDT-TS": 0.7223502304147466,
-            "LDDT": 0.8061442184611008,
-            "RMSD": [
-              5.00776353865227,
-              4.945336564860819,
-              null
-            ]
+            "Score": 64.82050847457627,
+            "TM-score": 0.6971491525423729,
+            "GDT-TS": 0.6482050847457628,
+            "LDDT_ca": 0.7478169491525424,
+            "LDDT_aa": 0.2096491525423729,
+            "RMSD_ca": 9.084422825730362,
+            "RMSD_aa": null
           }
         },
         {
@@ -1777,26 +2254,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 59.989847457627114,
-            "TMus": 0.5998984745762712,
-            "GDT-TS": 0.516146763612659,
-            "LDDT": 0.667516849445182,
-            "RMSD": [
-              12.992565527187034,
-              12.957541493125902,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 64.183,
-            "TMus": 0.64183,
-            "GDT-TS": 0.5711920529801324,
-            "LDDT": 0.7152864259028643,
-            "RMSD": [
-              9.21904089534294,
-              9.146008993631938,
-              null
-            ]
+            "Score": 51.614576271186436,
+            "TM-score": 0.5803728813559321,
+            "GDT-TS": 0.5161457627118644,
+            "LDDT_ca": 0.6675186440677966,
+            "LDDT_aa": 0.2788050847457627,
+            "RMSD_ca": 12.992565527187034,
+            "RMSD_aa": null
           }
         },
         {
@@ -1806,26 +2270,13 @@
           "successful": 59,
           "failed": 0,
           "metrics": {
-            "Score": 58.24761016949152,
-            "TMus": 0.5824761016949153,
-            "GDT-TS": 0.492865527491879,
-            "LDDT": 0.6188838762746098,
-            "RMSD": [
-              14.543857777006332,
-              14.491250618729376,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 61.388,
-            "TMus": 0.61388,
-            "GDT-TS": 0.46875,
-            "LDDT": 0.6581843191196699,
-            "RMSD": [
-              11.18523814906411,
-              11.078022548579474,
-              null
-            ]
+            "Score": 49.286610169491524,
+            "TM-score": 0.5538203389830509,
+            "GDT-TS": 0.49286610169491524,
+            "LDDT_ca": 0.6188847457627119,
+            "LDDT_aa": 0.25803898305084744,
+            "RMSD_ca": 14.543857777006332,
+            "RMSD_aa": null
           }
         }
       ],
@@ -1840,9 +2291,13 @@
       "unit_count": 59,
       "evaluation_unit": "domain",
       "evaluation_status": "complete",
-      "aggregation": "Unweighted mean and median over official domains; full-target inference",
-      "score_definition": "100 * TMus",
-      "protocol": "arena_casp_official_domains_v1"
+      "aggregation": "equal-weight mean over official domains; full-target inference",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "arena_dream_casp_v1",
+      "display": "mean only",
+      "metric_status": {
+        "LDDT_aa": "available"
+      }
     },
     {
       "id": "CASP16",
@@ -1855,26 +2310,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 82.56086666666666,
-            "TMus": 0.8256086666666667,
-            "GDT-TS": 0.7757574248953695,
-            "LDDT": 0.8199661502973955,
-            "RMSD": [
-              6.420040768983001,
-              6.407666773760137,
-              6.907101964128656
-            ]
-          },
-          "median_metrics": {
-            "Score": 92.15100000000001,
-            "TMus": 0.92151,
-            "GDT-TS": 0.8522304832713755,
-            "LDDT": 0.8807236631444124,
-            "RMSD": [
-              2.181548209255699,
-              2.183669891723047,
-              2.7329142207167054
-            ]
+            "Score": 77.5756,
+            "TM-score": 0.8199346666666667,
+            "GDT-TS": 0.775756,
+            "LDDT_ca": 0.8199613333333334,
+            "LDDT_aa": 0.7545040000000001,
+            "RMSD_ca": 6.420040768983001,
+            "RMSD_aa": 6.907101964128656
           }
         },
         {
@@ -1884,26 +2326,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 79.95796,
-            "TMus": 0.7995796000000001,
-            "GDT-TS": 0.7427199467940983,
-            "LDDT": 0.7853575398481697,
-            "RMSD": [
-              6.909430176665521,
-              6.885122864976682,
-              7.391788812493986
-            ]
-          },
-          "median_metrics": {
-            "Score": 86.99,
-            "TMus": 0.8699,
-            "GDT-TS": 0.79375,
-            "LDDT": 0.8274165953806673,
-            "RMSD": [
-              2.732663379045379,
-              2.6853598960825904,
-              3.470768664061512
-            ]
+            "Score": 74.27146666666667,
+            "TM-score": 0.7929933333333333,
+            "GDT-TS": 0.7427146666666666,
+            "LDDT_ca": 0.7853573333333334,
+            "LDDT_aa": 0.7180786666666666,
+            "RMSD_ca": 6.909430176665521,
+            "RMSD_aa": 7.391788812493986
           }
         },
         {
@@ -1913,26 +2342,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 73.75369333333333,
-            "TMus": 0.7375369333333333,
-            "GDT-TS": 0.6764931328409474,
-            "LDDT": 0.7459428578704775,
-            "RMSD": [
-              8.641581899322208,
-              8.623786084181837,
-              9.08327787512671
-            ]
-          },
-          "median_metrics": {
-            "Score": 78.29899999999999,
-            "TMus": 0.78299,
-            "GDT-TS": 0.7473002159827213,
-            "LDDT": 0.7694877505567929,
-            "RMSD": [
-              4.066319256780856,
-              4.013146596846879,
-              4.524536777506475
-            ]
+            "Score": 67.64946666666667,
+            "TM-score": 0.7297453333333334,
+            "GDT-TS": 0.6764946666666667,
+            "LDDT_ca": 0.7459413333333333,
+            "LDDT_aa": 0.6754733333333334,
+            "RMSD_ca": 8.641581899322208,
+            "RMSD_aa": 9.08327787512671
           }
         },
         {
@@ -1942,26 +2358,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 68.21074666666667,
-            "TMus": 0.6821074666666667,
-            "GDT-TS": 0.6028499180459913,
-            "LDDT": 0.6605650542953418,
-            "RMSD": [
-              11.166687296905364,
-              11.149983904122145,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 74.534,
-            "TMus": 0.74534,
-            "GDT-TS": 0.6478758169934641,
-            "LDDT": 0.6965523791433185,
-            "RMSD": [
-              5.776916930946578,
-              5.82337406584777,
-              null
-            ]
+            "Score": 60.2852,
+            "TM-score": 0.6704546666666666,
+            "GDT-TS": 0.602852,
+            "LDDT_ca": 0.6605613333333333,
+            "LDDT_aa": 0.17935600000000002,
+            "RMSD_ca": 11.166687296905364,
+            "RMSD_aa": null
           }
         },
         {
@@ -1971,26 +2374,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 58.81282666666667,
-            "TMus": 0.5881282666666666,
-            "GDT-TS": 0.4870679791549179,
-            "LDDT": 0.5848355499130563,
-            "RMSD": [
-              12.669580204327247,
-              12.654249892315518,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 58.440999999999995,
-            "TMus": 0.58441,
-            "GDT-TS": 0.46747352496217853,
-            "LDDT": 0.6123982467125861,
-            "RMSD": [
-              9.301539965155465,
-              9.368790271604352,
-              null
-            ]
+            "Score": 48.70733333333334,
+            "TM-score": 0.5730653333333333,
+            "GDT-TS": 0.48707333333333336,
+            "LDDT_ca": 0.5848293333333333,
+            "LDDT_aa": 0.23598399999999997,
+            "RMSD_ca": 12.669580204327247,
+            "RMSD_aa": null
           }
         },
         {
@@ -2000,26 +2390,13 @@
           "successful": 75,
           "failed": 0,
           "metrics": {
-            "Score": 57.115759999999995,
-            "TMus": 0.5711576,
-            "GDT-TS": 0.4610234986479264,
-            "LDDT": 0.5523597312104693,
-            "RMSD": [
-              13.687131756504439,
-              13.660636881878839,
-              null
-            ]
-          },
-          "median_metrics": {
-            "Score": 62.635,
-            "TMus": 0.62635,
-            "GDT-TS": 0.45454545454545453,
-            "LDDT": 0.5756484149855908,
-            "RMSD": [
-              10.201001632929911,
-              10.156782974180468,
-              null
-            ]
+            "Score": 46.10306666666667,
+            "TM-score": 0.544188,
+            "GDT-TS": 0.4610306666666667,
+            "LDDT_ca": 0.5523626666666667,
+            "LDDT_aa": 0.22218533333333335,
+            "RMSD_ca": 13.687131756504439,
+            "RMSD_aa": null
           }
         }
       ],
@@ -2034,34 +2411,132 @@
       "unit_count": 75,
       "evaluation_unit": "domain",
       "evaluation_status": "complete",
-      "aggregation": "Unweighted mean and median over official domains; full-target inference",
-      "score_definition": "100 * TMus",
-      "protocol": "arena_casp_official_domains_v1"
+      "aggregation": "equal-weight mean over official domains; full-target inference",
+      "score_definition": "100 * GDT-TS",
+      "protocol": "arena_dream_casp_v1",
+      "display": "mean only",
+      "metric_status": {
+        "LDDT_aa": "available"
+      }
+    },
+    {
+      "id": "CAMEO2208",
+      "key": "cameo2208",
+      "label": "CAMEO2208",
+      "year": 2022,
+      "family": "cameo",
+      "position": 3,
+      "case_count": 183,
+      "evaluation_status": "complete",
+      "protocol": "legacy_monomer_folding",
+      "display": "mean only",
+      "score_definition": "100 * GDT-TS",
+      "metric_status": {
+        "LDDT_aa": "not_evaluated"
+      },
+      "results": [
+        {
+          "model": "ESMFold2-Fast",
+          "case_count": 183,
+          "successful": 183,
+          "failed": 0,
+          "metrics": {
+            "Score": 83.9883211691512,
+            "TMus": 0.8552751366120219,
+            "GDT-TS": 0.839883211691512,
+            "LDDT_ca": 0.8912328182515528,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.8175092208986543,
+            "RMSD_aa": 4.269367741429916
+          }
+        },
+        {
+          "model": "ESMFold1",
+          "case_count": 183,
+          "successful": 183,
+          "failed": 0,
+          "metrics": {
+            "Score": 82.60374489633081,
+            "TMus": 0.8513271584699453,
+            "GDT-TS": 0.8260374489633081,
+            "LDDT_ca": 0.8709913972083949,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.9929342515688773,
+            "RMSD_aa": 4.442075117528634
+          }
+        },
+        {
+          "model": "SimpleFold",
+          "case_count": 183,
+          "successful": 183,
+          "failed": 0,
+          "metrics": {
+            "Score": 79.9836126617557,
+            "TMus": 0.8315936065573771,
+            "GDT-TS": 0.799836126617557,
+            "LDDT_ca": 0.8522507622761815,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.309420026926807,
+            "RMSD_aa": 4.765628747591963
+          }
+        },
+        {
+          "model": "ESM3",
+          "case_count": 183,
+          "successful": 183,
+          "failed": 0,
+          "metrics": {
+            "Score": 73.82990723357354,
+            "TMus": 0.7912086338797814,
+            "GDT-TS": 0.7382990723357353,
+            "LDDT_ca": 0.7911766342536285,
+            "LDDT_aa": null,
+            "RMSD_ca": 5.47289568109696,
+            "RMSD_aa": null
+          }
+        },
+        {
+          "model": "DPLM2.1",
+          "case_count": 183,
+          "successful": 183,
+          "failed": 0,
+          "metrics": {
+            "Score": 65.95115390922307,
+            "TMus": 0.7473134972677596,
+            "GDT-TS": 0.6595115390922306,
+            "LDDT_ca": 0.7285427625521528,
+            "LDDT_aa": null,
+            "RMSD_ca": 6.4297050426334525,
+            "RMSD_aa": null
+          }
+        },
+        {
+          "model": "DPLM2",
+          "case_count": 183,
+          "successful": 183,
+          "failed": 0,
+          "metrics": {
+            "Score": 63.427315096023904,
+            "TMus": 0.7254951912568307,
+            "GDT-TS": 0.6342731509602391,
+            "LDDT_ca": 0.7184279290657747,
+            "LDDT_aa": null,
+            "RMSD_ca": 6.831898397776003,
+            "RMSD_aa": null
+          }
+        }
+      ]
     }
   ],
   "name": "Monomer Folding",
   "metric_definitions": {
-    "LDDT": {
-      "atom_selection": "ca",
-      "value_format": "scalar",
-      "direction": "higher",
-      "reference_distance_cutoff_angstrom": 15,
-      "thresholds_angstrom": [
-        0.5,
-        1,
-        2,
-        4
-      ],
-      "aggregation": "pair-weighted",
-      "scale": "0-1"
-    },
     "RMSD": {
       "atom_order": [
         "ca",
         "bb",
         "aa"
       ],
-      "value_format": "triplet",
+      "value_format": "separate scalar columns",
       "single_cell": false,
       "direction": "lower",
       "alignment": "Independent proper-rotation Kabsch fit for each atom selection, fixed residue and atom-name correspondence",
@@ -2075,12 +2550,10 @@
       "all_atom_selection": "Common named heavy atoms, no symmetry renaming",
       "display_columns": [
         "RMSD(ca)",
-        "RMSD(bb)",
         "RMSD(aa)"
       ],
       "sort_components": [
         "ca",
-        "bb",
         "aa"
       ]
     },
@@ -2102,19 +2575,54 @@
       ],
       "direction": "higher",
       "scale": "0-1"
+    },
+    "TM-score": {
+      "program": "Dream pinned TMscore",
+      "alignment": "fixed input residue positions",
+      "normalization": "observed reference CA length",
+      "scale": "0-1",
+      "scope": "CASP only; older PDB/CAMEO retain TMus"
+    },
+    "LDDT_ca": {
+      "atom_selection": "ca",
+      "scale": "0-1",
+      "program": "Dream scorer for CASP",
+      "reference_distance_cutoff_angstrom": 15,
+      "thresholds_angstrom": [
+        0.5,
+        1,
+        2,
+        4
+      ],
+      "missing_atoms": "count as not preserved",
+      "scope": "CASP; legacy CA scores retained elsewhere, aa not evaluated elsewhere"
+    },
+    "LDDT_aa": {
+      "atom_selection": "aa",
+      "scale": "0-1",
+      "program": "Dream scorer for CASP",
+      "reference_distance_cutoff_angstrom": 15,
+      "thresholds_angstrom": [
+        0.5,
+        1,
+        2,
+        4
+      ],
+      "missing_atoms": "count as not preserved",
+      "scope": "CASP; legacy CA scores retained elsewhere, aa not evaluated elsewhere"
     }
   },
   "published_date": "2026-12-08",
   "default_sort": {
     "metric": "Score",
+    "underlying_metric": "GDT-TS",
     "direction": "descending"
   },
-  "aggregation": "Mean / median within each family. CASP pools 172 official domains from 130 full targets; PDB and CAMEO retain their existing case aggregation. No mixed-family aggregate or equal-weight mean over years.",
+  "aggregation": "Equal-weight arithmetic mean within each dataset. CASP overall pools 172 domains, PDB pools 714 cases; CAMEO2208 has 183 cases. Families are not pooled.",
   "reference_protocol": {
-    "coverage": "Only observed reference residues and matched atoms are scored; predictions use full input sequences.",
-    "excluded_cases_without_reference": 75,
-    "partially_observed_reference_cases": 119,
-    "exception": "CASP15 T1146: input C94/reference A94; backbone included, side-chain atoms excluded."
+    "scope": "CASP domain results",
+    "coverage": "CASP: Dream reference-mask scoring; missing predicted atoms penalized. Legacy PDB/CAMEO keep their prior scoring protocol.",
+    "exception": "T1146 C94A: Dream similarity scoring follows upstream atom-name matching; additional Kabsch RMSD excludes the mismatched sidechain."
   },
   "models": [
     {
@@ -2124,7 +2632,9 @@
       "chunk_size": 128,
       "results_sha256": "853df6112eff7f48e5002299cc674732ed18f99d46f89205ed7c8163c37f9e59",
       "original_results_scope": "CASP14/15/16 and PDB2021/2023/2025",
-      "pdb_2021_2026_results_sha256": "748d3769638713be2e6ee19f545e048a9de83adf5ad2c1ade5fb415303a58b41"
+      "pdb_2021_2026_results_sha256": "748d3769638713be2e6ee19f545e048a9de83adf5ad2c1ade5fb415303a58b41",
+      "casp_domain_results_sha256": "22bb73a8f54308ade0daa416f0f88d0a659992c005b42ee7b5626b7f44de43cb",
+      "casp_evaluation_protocol": "arena_dream_casp_v1"
     },
     {
       "name": "ESMFold2-Fast",
@@ -2135,34 +2645,56 @@
       "msa": false,
       "results_sha256": "aa074f6465a498792f9865c7a5758020f39d0bf87295583e8004e4e87a6dfdf9",
       "original_results_scope": "CASP14/15/16 and PDB2021/2023/2025",
-      "pdb_2021_2026_results_sha256": "748d3769638713be2e6ee19f545e048a9de83adf5ad2c1ade5fb415303a58b41"
+      "pdb_2021_2026_results_sha256": "748d3769638713be2e6ee19f545e048a9de83adf5ad2c1ade5fb415303a58b41",
+      "casp_domain_results_sha256": "1d1f0c27c546efa64a43b760b2e0aa140b6102476415d5071932bdedf63fb923",
+      "casp_evaluation_protocol": "arena_dream_casp_v1"
+    },
+    {
+      "name": "ESM3",
+      "casp_domain_results_sha256": "baaf90a7c67b46b229be6eb9379a37c14ac6cce3faa385b4beb08f2db61950cd",
+      "casp_evaluation_protocol": "arena_dream_casp_v1"
+    },
+    {
+      "name": "SimpleFold",
+      "casp_domain_results_sha256": "c6da08601e05e778774fed77232b6db73474a2e49ba875c3d0aa72c2124d47cc",
+      "casp_evaluation_protocol": "arena_dream_casp_v1"
+    },
+    {
+      "name": "DPLM2",
+      "casp_domain_results_sha256": "1403ae2c5ba83d190f8d2884186c45b510335bc8247d8357e585b3e98b77a497",
+      "casp_evaluation_protocol": "arena_dream_casp_v1"
+    },
+    {
+      "name": "DPLM2.1",
+      "casp_domain_results_sha256": "3516392d83ecdcd074164eee0669b126e97118a655385f6891f11b9ed318f590",
+      "casp_evaluation_protocol": "arena_dream_casp_v1"
     }
   ],
   "aggregate_provenance": {
     "CASP": {
       "ESMFold1": {
-        "domain_jsonl_sha256": "b4798bdd1159c01102e11f65d910cf3772e5c57c04df2bb54b446fbe930c7468",
-        "results_sha256": "c9e8ed04a708af74dc1a9121497231678fce5ce13b7e0976afec40db8301017e"
+        "domain_jsonl_sha256": "14c61b0509d17bfb61abe385327394dab1a6aefcdff2e8c46c7f5f23d5063a46",
+        "results_sha256": "22bb73a8f54308ade0daa416f0f88d0a659992c005b42ee7b5626b7f44de43cb"
       },
       "ESMFold2-Fast": {
-        "domain_jsonl_sha256": "f4b73249dff6a3b40a6c0c2b83fe21702f97a79dd3ecad2667fad7b8ed3ee3ce",
-        "results_sha256": "66f7521d04caffe2c08953e5aff2db14902855652193bce591b2b419c53a2d40"
+        "domain_jsonl_sha256": "1cd618caab529dbd7206d00806ba84312df6fb778d1c7a7994ad6f51a063cb8b",
+        "results_sha256": "1d1f0c27c546efa64a43b760b2e0aa140b6102476415d5071932bdedf63fb923"
       },
       "ESM3": {
-        "domain_jsonl_sha256": "98143d2a7a4580492a57dad32d122fbfbf28da7bb973fba00a60608d8571c625",
-        "results_sha256": "e6402834f8e8bf8b0d226cd4eeaae0f5bfa0902335caa1976c8e4f2f852290d8"
+        "domain_jsonl_sha256": "6eb44d44bd039b8484451ff3f9eaef2200ff8fbd2458feecdb9ed70acdbcd0f0",
+        "results_sha256": "baaf90a7c67b46b229be6eb9379a37c14ac6cce3faa385b4beb08f2db61950cd"
       },
       "SimpleFold": {
-        "domain_jsonl_sha256": "73aa2416df6fcceaa1b3fbfd81f647d0742df9374804b8dac3c6515b7d67288d",
-        "results_sha256": "10fed2e9bdf029857cb4a0e63c31a6cf9e15d4e320778d3756926a662b3d8068"
+        "domain_jsonl_sha256": "b2556a094f8fc72a17db8c7a53261d4e3962ec14d101b0c56c47c97585f42cb6",
+        "results_sha256": "c6da08601e05e778774fed77232b6db73474a2e49ba875c3d0aa72c2124d47cc"
       },
       "DPLM2": {
-        "domain_jsonl_sha256": "59d64a02fdf6ec6bbba9c22769b0ec4e016f99becd333ca3eab83a64ae3d0a72",
-        "results_sha256": "be0d1ca6dab4efda807a05aed118f96b2aaec544ee0af7155e9166c9be96a503"
+        "domain_jsonl_sha256": "5482b091692dfbf0b04f91629df8350d35d65b9842f4d7138b9f6868877c7208",
+        "results_sha256": "1403ae2c5ba83d190f8d2884186c45b510335bc8247d8357e585b3e98b77a497"
       },
       "DPLM2.1": {
-        "domain_jsonl_sha256": "3ee470732f832433c7752ecec14c604f8de393c18c11922a7130fa9f817bce15",
-        "results_sha256": "e33473f416efc03673071b5332cfa79949ee7f136d32b909c429b6c7b81e1963"
+        "domain_jsonl_sha256": "4f624f133843166d24a288bb170047e024bb45a6e6fe9abe6d9a6051cd250cfc",
+        "results_sha256": "3516392d83ecdcd074164eee0669b126e97118a655385f6891f11b9ed318f590"
       }
     },
     "PDB": {
@@ -2273,7 +2805,7 @@
     "verification": "Exact IDs, full sequences, deposited reference SHA256, complete metric coverage and pooled case means verified before publication."
   },
   "casp_domain_publication": {
-    "protocol": "arena_casp_official_domains_v1",
+    "protocol": "arena_dream_casp_v1",
     "counts": {
       "CASP14": {
         "targets": 33,
@@ -2293,70 +2825,225 @@
       }
     },
     "inference": "Full target sequence, then select each official domain reference mask for scoring",
-    "metrics": "TMus, GDT-TS, CA-LDDT, independent proper-Kabsch RMSD; aa is null for ESM3/DPLM2/DPLM2.1",
-    "dataset_alignment": "CASP16 exactly matches Dream-Folding-Bench; CASP14/15 use analogous official evaluated domains within the established local scope. Metric implementation remains the leaderboard protocol.",
+    "metrics": "Fixed-correspondence TM-score, GDT-TS, Dream lDDT ca/aa, additional Kabsch RMSD ca/aa; means only",
+    "dataset_alignment": "CASP16 exactly matches Dream; CASP14/15 analogous local official-domain datasets; baseline inference settings retained.",
     "source": "https://github.com/google-research/dream-folding-bench/tree/main/datasets/casp16",
     "models": {
-      "ESMFold1": {
+      "esmfold1": {
         "targets": 130,
         "units": 172,
+        "protocol": "arena_dream_casp_v1",
         "full_sequence_identity": true,
         "reference_and_prediction_hashes": true,
         "independent_aggregate_check": true,
         "all_atom_availability_verified": true,
-        "results_sha256": "c9e8ed04a708af74dc1a9121497231678fce5ce13b7e0976afec40db8301017e",
-        "jsonl_sha256": "b4798bdd1159c01102e11f65d910cf3772e5c57c04df2bb54b446fbe930c7468"
+        "results_sha256": "22bb73a8f54308ade0daa416f0f88d0a659992c005b42ee7b5626b7f44de43cb",
+        "jsonl_sha256": "14c61b0509d17bfb61abe385327394dab1a6aefcdff2e8c46c7f5f23d5063a46",
+        "previous_results_sha256": "c9e8ed04a708af74dc1a9121497231678fce5ce13b7e0976afec40db8301017e"
       },
-      "ESMFold2-Fast": {
+      "esmfold2_fast": {
         "targets": 130,
         "units": 172,
+        "protocol": "arena_dream_casp_v1",
         "full_sequence_identity": true,
         "reference_and_prediction_hashes": true,
         "independent_aggregate_check": true,
         "all_atom_availability_verified": true,
-        "results_sha256": "66f7521d04caffe2c08953e5aff2db14902855652193bce591b2b419c53a2d40",
-        "jsonl_sha256": "f4b73249dff6a3b40a6c0c2b83fe21702f97a79dd3ecad2667fad7b8ed3ee3ce"
+        "results_sha256": "1d1f0c27c546efa64a43b760b2e0aa140b6102476415d5071932bdedf63fb923",
+        "jsonl_sha256": "1cd618caab529dbd7206d00806ba84312df6fb778d1c7a7994ad6f51a063cb8b",
+        "previous_results_sha256": "66f7521d04caffe2c08953e5aff2db14902855652193bce591b2b419c53a2d40"
       },
-      "ESM3": {
+      "esm3_open": {
         "targets": 130,
         "units": 172,
+        "protocol": "arena_dream_casp_v1",
         "full_sequence_identity": true,
         "reference_and_prediction_hashes": true,
         "independent_aggregate_check": true,
         "all_atom_availability_verified": true,
-        "results_sha256": "e6402834f8e8bf8b0d226cd4eeaae0f5bfa0902335caa1976c8e4f2f852290d8",
-        "jsonl_sha256": "98143d2a7a4580492a57dad32d122fbfbf28da7bb973fba00a60608d8571c625"
+        "results_sha256": "baaf90a7c67b46b229be6eb9379a37c14ac6cce3faa385b4beb08f2db61950cd",
+        "jsonl_sha256": "6eb44d44bd039b8484451ff3f9eaef2200ff8fbd2458feecdb9ed70acdbcd0f0",
+        "previous_results_sha256": "e6402834f8e8bf8b0d226cd4eeaae0f5bfa0902335caa1976c8e4f2f852290d8"
       },
-      "SimpleFold": {
+      "simplefold_3b": {
         "targets": 130,
         "units": 172,
+        "protocol": "arena_dream_casp_v1",
         "full_sequence_identity": true,
         "reference_and_prediction_hashes": true,
         "independent_aggregate_check": true,
         "all_atom_availability_verified": true,
-        "results_sha256": "10fed2e9bdf029857cb4a0e63c31a6cf9e15d4e320778d3756926a662b3d8068",
-        "jsonl_sha256": "73aa2416df6fcceaa1b3fbfd81f647d0742df9374804b8dac3c6515b7d67288d"
+        "results_sha256": "c6da08601e05e778774fed77232b6db73474a2e49ba875c3d0aa72c2124d47cc",
+        "jsonl_sha256": "b2556a094f8fc72a17db8c7a53261d4e3962ec14d101b0c56c47c97585f42cb6",
+        "previous_results_sha256": "10fed2e9bdf029857cb4a0e63c31a6cf9e15d4e320778d3756926a662b3d8068"
       },
-      "DPLM2": {
+      "dplm2_3b": {
         "targets": 130,
         "units": 172,
+        "protocol": "arena_dream_casp_v1",
         "full_sequence_identity": true,
         "reference_and_prediction_hashes": true,
         "independent_aggregate_check": true,
         "all_atom_availability_verified": true,
-        "results_sha256": "be0d1ca6dab4efda807a05aed118f96b2aaec544ee0af7155e9166c9be96a503",
-        "jsonl_sha256": "59d64a02fdf6ec6bbba9c22769b0ec4e016f99becd333ca3eab83a64ae3d0a72"
+        "results_sha256": "1403ae2c5ba83d190f8d2884186c45b510335bc8247d8357e585b3e98b77a497",
+        "jsonl_sha256": "5482b091692dfbf0b04f91629df8350d35d65b9842f4d7138b9f6868877c7208",
+        "previous_results_sha256": "be0d1ca6dab4efda807a05aed118f96b2aaec544ee0af7155e9166c9be96a503"
       },
-      "DPLM2.1": {
+      "dplm21_bit_650m": {
         "targets": 130,
         "units": 172,
+        "protocol": "arena_dream_casp_v1",
         "full_sequence_identity": true,
         "reference_and_prediction_hashes": true,
         "independent_aggregate_check": true,
         "all_atom_availability_verified": true,
-        "results_sha256": "e33473f416efc03673071b5332cfa79949ee7f136d32b909c429b6c7b81e1963",
-        "jsonl_sha256": "3ee470732f832433c7752ecec14c604f8de393c18c11922a7130fa9f817bce15"
+        "results_sha256": "3516392d83ecdcd074164eee0669b126e97118a655385f6891f11b9ed318f590",
+        "jsonl_sha256": "4f624f133843166d24a288bb170047e024bb45a6e6fe9abe6d9a6051cd250cfc",
+        "previous_results_sha256": "e33473f416efc03673071b5332cfa79949ee7f136d32b909c429b6c7b81e1963"
       }
-    }
+    },
+    "score_definition": "100 * GDT-TS",
+    "upstream_commit": "9155eb6b33553d38b9bc377331c68e477ec54b61"
+  },
+  "display": "mean only",
+  "dream_protocol": {
+    "id": "arena_dream_casp_v1",
+    "upstream": {
+      "repository": "https://github.com/google-research/dream-folding-bench",
+      "commit": "9155eb6b33553d38b9bc377331c68e477ec54b61",
+      "files": [
+        {
+          "path": "dfbench/scoring/__init__.py",
+          "git_blob_sha": "75edc9bba7f3e7ec22e8282aa66852a536959013",
+          "sha256": "1f6067abc177ec63fae2df22866be4618f8f40ee1ce94fd73dc9560c1fbe5083"
+        },
+        {
+          "path": "dfbench/scoring/score.py",
+          "git_blob_sha": "8b8e867c93900d2748d2cca2458157483f013138",
+          "sha256": "edf454ba6e037624ffc93c29aa0770f3fc96efb8e58db9f9f72a722743c48aea"
+        },
+        {
+          "path": "dfbench/scoring/pdbio.py",
+          "git_blob_sha": "724f87a1fa078b2163d641e83f343ab17d648c79",
+          "sha256": "e0c85c54973258cd3efb047186b63f6ed4a8934648af185f46605b80ff69f2ab"
+        },
+        {
+          "path": "dfbench/scoring/build.sh",
+          "git_blob_sha": "f436c3b1629e6111de9297fbf65b3b7ee9e808f0",
+          "sha256": "73616446823287e7e99db88cc814059566ae2faa98abeebb1394c64ea50f1eb6"
+        },
+        {
+          "path": "third_party/tmscore/TMscore.cpp",
+          "git_blob_sha": "9c06373df3063eec59b6d4925720524d429b572f",
+          "sha256": "02d24a35857b1076a432e97c4d63cad7993ac2cc6585a1b85a7c33031c84f8b1"
+        },
+        {
+          "path": "third_party/tmscore/LICENSE",
+          "git_blob_sha": "8be498b147f8bfb3ffeaaf43f7b2eb5a03c27986",
+          "sha256": "008c0fed8498a4cfd18bba0c52ed54642f1fc0b82904e9959c374d33693cacbe"
+        },
+        {
+          "path": "LICENSE",
+          "git_blob_sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "docs/rules.md",
+          "git_blob_sha": "539720eb7ecf4f34cff1029f8b0b072409de2975",
+          "sha256": "1ad3fc147340a1802ee3271791ac8891444dfe4131c17a8f981d07627f4215de"
+        },
+        {
+          "path": "docs/results.md",
+          "git_blob_sha": "d167ccb65133ac1bc90bbbb978641c214ad3e6b5",
+          "sha256": "0552a4166a22d60305f27eadffd9c2ad437e77205d83cf33371c9d29d4b53381"
+        },
+        {
+          "path": "tests/test_scoring.py",
+          "git_blob_sha": "739da03c7f2add924905dd6b68573b6479cd79fc",
+          "sha256": "bd4173513ca4f6be2f7f5d0b62be5cd8d530b50f3a47940eb804dca975488cbe"
+        },
+        {
+          "path": "tests/test_scoring_hard.py",
+          "git_blob_sha": "5d178665c3823197ecc50530f9cfa8e5ba64a1d5",
+          "sha256": "df09faf774792b8a0b7dbba5703b1f20cd88cd520de81aa7f0f4c0f2322b5e40"
+        },
+        {
+          "path": "datasets/casp16/set.json",
+          "git_blob_sha": "3769881a88afdeb71e6b0b4eff4648d5821a7c6c",
+          "sha256": "22690606d01a71020c186e6d033604023abdcdba23a3792d84b3315ffaaf7785"
+        }
+      ],
+      "binary_sha256": "7ad1ab25913a4bac8c303c5a10b582ac127806f7b430c104a85a16eefcab5a3b"
+    },
+    "inference": "Reuse native full-target predictions of six folding models; no inference rerun. Dream agent sandbox, CPU/time and no-neural-network constraints do not apply to these baseline predictors.",
+    "scope": "CASP14/15 analogous local official-domain sets; CASP16 exact Dream 53 targets / 75 units.",
+    "TM-score": "Unmodified Dream evaluate(): fixed input-position residue correspondence, CA, native TMscore program, observed reference CA denominator, native 4-decimal rounding.",
+    "GDT-TS": "Unmodified Dream GDT_TS on 0-100 scale; native TMscore fraction multiplied by 100 and rounded to 2 decimals. Stored GDT-TS is divided by 100 for historical 0-1 display.",
+    "Score": "Dream GDT_TS (0-100); descending ranking",
+    "LDDT_ca": "Unmodified Dream lDDT_CA, radius 15 A, thresholds 0.5/1/2/4 A, missing atoms penalized, native 4-decimal rounding.",
+    "LDDT_aa": "Unmodified Dream all-heavy-atom lDDT, same distance thresholds, excludes OXT, per-residue symmetric sidechain-name resolution, missing atoms penalized. Backbone-only predictions are scored without sidechain reconstruction.",
+    "RMSD": "Additional leaderboard metric, not Dream ranking: reuse previously validated independent proper-Kabsch ca/bb/aa fits on fixed residue and atom-name correspondence. aa null for backbone-only models; T1146 C94A mismatched sidechain excluded.",
+    "aggregation": "Equal-weight mean of all official domains. CASP overall pools 172 domains. Invalid/missing prediction similarity scores are zero; examiner failures stop scoring. One existing prediction per target, no best-of sampling. Display means only.",
+    "reference_policy": "Existing official reference atoms/coordinates and numbering retained. CASP14/15 use previously validated official-to-input numbering; CASP16 uses exact Dream numbering."
+  },
+  "legacy_display_sources": {
+    "esmfold1": [
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold1.jsonl",
+        "sha256": "787dd2aec64bb8e08fb46eebd57e1f1b4d825f52b127a1696b0845995ed318fe"
+      },
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold1_cameo2208.jsonl",
+        "sha256": "c9677684a99d3843713cbc769cc3a4fc349ff5d311f47617d310c34e6b08bdd5"
+      }
+    ],
+    "esmfold2_fast": [
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold2_fast.jsonl",
+        "sha256": "dbe54049508f459897eaad85a7dd68c1c5b2c140d71a5618519ebaf8338159f2"
+      },
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold2_fast_cameo2208.jsonl",
+        "sha256": "efb87b592f2a35cb335c80fbed8a6fd8de80ecd1b5b4590f33ef3ba2f47c79c5"
+      }
+    ],
+    "esm3_open": [
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esm3_open.jsonl",
+        "sha256": "c21e20a3d778956b8dce01a3a9a8d0ae6e72b8bdc5c22c80f7566566b2e13b25"
+      },
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esm3_open_cameo2208.jsonl",
+        "sha256": "2680b4d86a7d7de5b72981eb36400a9e274f86e0599881cd7d80f1e7b71d9034"
+      }
+    ],
+    "simplefold_3b": [
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/simplefold/simplefold_3b.jsonl",
+        "sha256": "68cccb65b7ef761598e2571da27d5db79c2f65e288f03ab3db0331da2cc523a6"
+      },
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/simplefold/simplefold_3b_cameo2208.jsonl",
+        "sha256": "60dad6ad5a73a3f36c044cbf436b1dcd3c639b1dd381b4238a7daebff5d4b4d6"
+      }
+    ],
+    "dplm2_3b": [
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/dplm/dplm2_3b.jsonl",
+        "sha256": "fb0d4170ec695f5ed8fd018d67931e1aa19ffdaaf8093694713f15287ca35260"
+      }
+    ],
+    "dplm21_bit_650m": [
+      {
+        "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/dplm/dplm21_bit_650m.jsonl",
+        "sha256": "1aec0f6030f4c8ce4b6b19783cb0abbe0620a8088e5f18ed9a0eee895a623d6d"
+      }
+    ]
+  },
+  "legacy_reference_protocol": {
+    "coverage": "Only observed reference residues and matched atoms are scored; predictions use full input sequences.",
+    "excluded_cases_without_reference": 75,
+    "partially_observed_reference_cases": 119,
+    "exception": "CASP15 T1146: input C94/reference A94; backbone included, side-chain atoms excluded."
   }
 }
