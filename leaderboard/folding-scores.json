@@ -1184,7 +1184,7 @@
           }
         },
         {
-          "model": "Fable5.2@ClaudeCode",
+          "model": "Fable5.2",
           "original_model": "Claude Fable 5.2",
           "model_key": "fable52",
           "harness": "Claude Code",
@@ -1216,10 +1216,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.2@ClaudeCode"
         },
         {
-          "model": "Fable5.2@ClaudeCode",
+          "model": "Fable5.2",
           "original_model": "Claude Fable 5.2",
           "model_key": "fable52",
           "harness": "Claude Code",
@@ -1251,10 +1252,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.2@ClaudeCode"
         },
         {
-          "model": "Gemini4-Neon@GeminiCLI",
+          "model": "Gemini4-Neon",
           "original_model": "Gemini 4 Neon",
           "model_key": "neon",
           "harness": "Gemini CLI",
@@ -1286,10 +1288,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Neon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Neon@GeminiCLI",
+          "model": "Gemini4-Neon",
           "original_model": "Gemini 4 Neon",
           "model_key": "neon",
           "harness": "Gemini CLI",
@@ -1321,10 +1324,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Neon@GeminiCLI"
         },
         {
-          "model": "GPT6.2-Sol@Codex",
+          "model": "GPT6.2-Sol",
           "original_model": "GPT-6.2 Sol",
           "model_key": "codex",
           "harness": "Codex CLI",
@@ -1356,10 +1360,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "GPT6.2-Sol@Codex"
         },
         {
-          "model": "GPT6.2-Sol@Codex",
+          "model": "GPT6.2-Sol",
           "original_model": "GPT-6.2 Sol",
           "model_key": "codex",
           "harness": "Codex CLI",
@@ -1391,10 +1396,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "GPT6.2-Sol@Codex"
         },
         {
-          "model": "Sonnet5.5@ClaudeCode",
+          "model": "Sonnet5.5",
           "original_model": "Claude Sonnet 5.5",
           "model_key": "sonnet55",
           "harness": "Claude Code",
@@ -1426,10 +1432,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Sonnet5.5@ClaudeCode"
         },
         {
-          "model": "Sonnet5.5@ClaudeCode",
+          "model": "Sonnet5.5",
           "original_model": "Claude Sonnet 5.5",
           "model_key": "sonnet55",
           "harness": "Claude Code",
@@ -1461,10 +1468,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Sonnet5.5@ClaudeCode"
         },
         {
-          "model": "Opus5.5@ClaudeCode",
+          "model": "Opus5.5",
           "original_model": "Claude Opus 5.5",
           "model_key": "opus55",
           "harness": "Claude Code",
@@ -1496,10 +1504,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5.5@ClaudeCode"
         },
         {
-          "model": "Opus5.5@ClaudeCode",
+          "model": "Opus5.5",
           "original_model": "Claude Opus 5.5",
           "model_key": "opus55",
           "harness": "Claude Code",
@@ -1531,10 +1540,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5.5@ClaudeCode"
         },
         {
-          "model": "Opus5@ClaudeCode",
+          "model": "Opus5",
           "original_model": "Claude Opus 5",
           "model_key": "opus5",
           "harness": "Claude Code",
@@ -1566,10 +1576,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5@ClaudeCode"
         },
         {
-          "model": "Opus5@ClaudeCode",
+          "model": "Opus5",
           "original_model": "Claude Opus 5",
           "model_key": "opus5",
           "harness": "Claude Code",
@@ -1601,10 +1612,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5@ClaudeCode"
         },
         {
-          "model": "Fable5.1@ClaudeCode",
+          "model": "Fable5.1",
           "original_model": "Claude Fable 5.1",
           "model_key": "fable51",
           "harness": "Claude Code",
@@ -1636,10 +1648,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": "The harness fallback model answered in at least 5% of sessions.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.1@ClaudeCode"
         },
         {
-          "model": "Fable5.1@ClaudeCode",
+          "model": "Fable5.1",
           "original_model": "Claude Fable 5.1",
           "model_key": "fable51",
           "harness": "Claude Code",
@@ -1671,7 +1684,8 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": "The harness fallback model answered in at least 5% of sessions.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.1@ClaudeCode"
         },
         {
           "model": "DPLM2",
@@ -1693,7 +1707,7 @@
           }
         },
         {
-          "model": "Gemini4-Argon@GeminiCLI",
+          "model": "Gemini4-Argon",
           "original_model": "Gemini 4 Argon",
           "model_key": "argon",
           "harness": "Gemini CLI",
@@ -1725,10 +1739,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Argon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Argon@GeminiCLI",
+          "model": "Gemini4-Argon",
           "original_model": "Gemini 4 Argon",
           "model_key": "argon",
           "harness": "Gemini CLI",
@@ -1760,10 +1775,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Argon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Carbon@GeminiCLI",
+          "model": "Gemini4-Carbon",
           "original_model": "Gemini 4 Carbon",
           "model_key": "carbon",
           "harness": "Gemini CLI",
@@ -1795,10 +1811,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": "Includes 12 sessions rerun by a manual decision outside the standard retry rule.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Carbon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Carbon@GeminiCLI",
+          "model": "Gemini4-Carbon",
           "original_model": "Gemini 4 Carbon",
           "model_key": "carbon",
           "harness": "Gemini CLI",
@@ -1830,7 +1847,8 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": "Includes 12 sessions rerun by a manual decision outside the standard retry rule.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Carbon@GeminiCLI"
         },
         {
           "model": "DPLM2.1",
@@ -1852,7 +1870,7 @@
           }
         },
         {
-          "model": "Gemini3.8-Flash@GeminiCLI",
+          "model": "Gemini3.8-Flash",
           "original_model": "Gemini 3.8 Flash",
           "model_key": "flash38",
           "harness": "Gemini CLI",
@@ -1884,10 +1902,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
         },
         {
-          "model": "Gemini3.8-Flash@GeminiCLI",
+          "model": "Gemini3.8-Flash",
           "original_model": "Gemini 3.8 Flash",
           "model_key": "flash38",
           "harness": "Gemini CLI",
@@ -1919,10 +1938,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
         },
         {
-          "model": "Gemini4-Hydrogen@GeminiCLI",
+          "model": "Gemini4-Hydrogen",
           "original_model": "Gemini 4 Hydrogen",
           "model_key": "hydrogen",
           "harness": "Gemini CLI",
@@ -1954,10 +1974,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
         },
         {
-          "model": "Gemini4-Hydrogen@GeminiCLI",
+          "model": "Gemini4-Hydrogen",
           "original_model": "Gemini 4 Hydrogen",
           "model_key": "hydrogen",
           "harness": "Gemini CLI",
@@ -1989,10 +2010,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
         },
         {
-          "model": "Gemini3.1-Pro@GeminiCLI",
+          "model": "Gemini3.1-Pro",
           "original_model": "Gemini 3.1 Pro",
           "model_key": "gemini31pro",
           "harness": "Gemini CLI",
@@ -2024,10 +2046,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
         },
         {
-          "model": "Gemini3.1-Pro@GeminiCLI",
+          "model": "Gemini3.1-Pro",
           "original_model": "Gemini 3.1 Pro",
           "model_key": "gemini31pro",
           "harness": "Gemini CLI",
@@ -2059,7 +2082,8 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
         }
       ],
       "url": "?folding-year=casp16#folding",
@@ -3553,7 +3577,7 @@
           }
         },
         {
-          "model": "Fable5.2@ClaudeCode",
+          "model": "Fable5.2",
           "original_model": "Claude Fable 5.2",
           "model_key": "fable52",
           "harness": "Claude Code",
@@ -3585,10 +3609,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.2@ClaudeCode"
         },
         {
-          "model": "Fable5.2@ClaudeCode",
+          "model": "Fable5.2",
           "original_model": "Claude Fable 5.2",
           "model_key": "fable52",
           "harness": "Claude Code",
@@ -3620,10 +3645,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.2@ClaudeCode"
         },
         {
-          "model": "Gemini4-Neon@GeminiCLI",
+          "model": "Gemini4-Neon",
           "original_model": "Gemini 4 Neon",
           "model_key": "neon",
           "harness": "Gemini CLI",
@@ -3655,10 +3681,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Neon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Neon@GeminiCLI",
+          "model": "Gemini4-Neon",
           "original_model": "Gemini 4 Neon",
           "model_key": "neon",
           "harness": "Gemini CLI",
@@ -3690,10 +3717,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Neon@GeminiCLI"
         },
         {
-          "model": "GPT6.2-Sol@Codex",
+          "model": "GPT6.2-Sol",
           "original_model": "GPT-6.2 Sol",
           "model_key": "codex",
           "harness": "Codex CLI",
@@ -3725,10 +3753,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "GPT6.2-Sol@Codex"
         },
         {
-          "model": "GPT6.2-Sol@Codex",
+          "model": "GPT6.2-Sol",
           "original_model": "GPT-6.2 Sol",
           "model_key": "codex",
           "harness": "Codex CLI",
@@ -3760,10 +3789,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "GPT6.2-Sol@Codex"
         },
         {
-          "model": "Sonnet5.5@ClaudeCode",
+          "model": "Sonnet5.5",
           "original_model": "Claude Sonnet 5.5",
           "model_key": "sonnet55",
           "harness": "Claude Code",
@@ -3795,10 +3825,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Sonnet5.5@ClaudeCode"
         },
         {
-          "model": "Sonnet5.5@ClaudeCode",
+          "model": "Sonnet5.5",
           "original_model": "Claude Sonnet 5.5",
           "model_key": "sonnet55",
           "harness": "Claude Code",
@@ -3830,10 +3861,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Sonnet5.5@ClaudeCode"
         },
         {
-          "model": "Opus5.5@ClaudeCode",
+          "model": "Opus5.5",
           "original_model": "Claude Opus 5.5",
           "model_key": "opus55",
           "harness": "Claude Code",
@@ -3865,10 +3897,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5.5@ClaudeCode"
         },
         {
-          "model": "Opus5.5@ClaudeCode",
+          "model": "Opus5.5",
           "original_model": "Claude Opus 5.5",
           "model_key": "opus55",
           "harness": "Claude Code",
@@ -3900,10 +3933,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5.5@ClaudeCode"
         },
         {
-          "model": "Opus5@ClaudeCode",
+          "model": "Opus5",
           "original_model": "Claude Opus 5",
           "model_key": "opus5",
           "harness": "Claude Code",
@@ -3935,10 +3969,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5@ClaudeCode"
         },
         {
-          "model": "Opus5@ClaudeCode",
+          "model": "Opus5",
           "original_model": "Claude Opus 5",
           "model_key": "opus5",
           "harness": "Claude Code",
@@ -3970,10 +4005,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5@ClaudeCode"
         },
         {
-          "model": "Fable5.1@ClaudeCode",
+          "model": "Fable5.1",
           "original_model": "Claude Fable 5.1",
           "model_key": "fable51",
           "harness": "Claude Code",
@@ -4005,10 +4041,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": "The harness fallback model answered in at least 5% of sessions.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.1@ClaudeCode"
         },
         {
-          "model": "Fable5.1@ClaudeCode",
+          "model": "Fable5.1",
           "original_model": "Claude Fable 5.1",
           "model_key": "fable51",
           "harness": "Claude Code",
@@ -4040,7 +4077,8 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": "The harness fallback model answered in at least 5% of sessions.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.1@ClaudeCode"
         },
         {
           "model": "DPLM2",
@@ -4062,7 +4100,7 @@
           }
         },
         {
-          "model": "Gemini4-Argon@GeminiCLI",
+          "model": "Gemini4-Argon",
           "original_model": "Gemini 4 Argon",
           "model_key": "argon",
           "harness": "Gemini CLI",
@@ -4094,10 +4132,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Argon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Argon@GeminiCLI",
+          "model": "Gemini4-Argon",
           "original_model": "Gemini 4 Argon",
           "model_key": "argon",
           "harness": "Gemini CLI",
@@ -4129,10 +4168,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Argon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Carbon@GeminiCLI",
+          "model": "Gemini4-Carbon",
           "original_model": "Gemini 4 Carbon",
           "model_key": "carbon",
           "harness": "Gemini CLI",
@@ -4164,10 +4204,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": "Includes 12 sessions rerun by a manual decision outside the standard retry rule.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Carbon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Carbon@GeminiCLI",
+          "model": "Gemini4-Carbon",
           "original_model": "Gemini 4 Carbon",
           "model_key": "carbon",
           "harness": "Gemini CLI",
@@ -4199,7 +4240,8 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": "Includes 12 sessions rerun by a manual decision outside the standard retry rule.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Carbon@GeminiCLI"
         },
         {
           "model": "DPLM2.1",
@@ -4221,7 +4263,7 @@
           }
         },
         {
-          "model": "Gemini3.8-Flash@GeminiCLI",
+          "model": "Gemini3.8-Flash",
           "original_model": "Gemini 3.8 Flash",
           "model_key": "flash38",
           "harness": "Gemini CLI",
@@ -4253,10 +4295,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
         },
         {
-          "model": "Gemini3.8-Flash@GeminiCLI",
+          "model": "Gemini3.8-Flash",
           "original_model": "Gemini 3.8 Flash",
           "model_key": "flash38",
           "harness": "Gemini CLI",
@@ -4288,10 +4331,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
         },
         {
-          "model": "Gemini4-Hydrogen@GeminiCLI",
+          "model": "Gemini4-Hydrogen",
           "original_model": "Gemini 4 Hydrogen",
           "model_key": "hydrogen",
           "harness": "Gemini CLI",
@@ -4323,10 +4367,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
         },
         {
-          "model": "Gemini4-Hydrogen@GeminiCLI",
+          "model": "Gemini4-Hydrogen",
           "original_model": "Gemini 4 Hydrogen",
           "model_key": "hydrogen",
           "harness": "Gemini CLI",
@@ -4358,10 +4403,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
         },
         {
-          "model": "Gemini3.1-Pro@GeminiCLI",
+          "model": "Gemini3.1-Pro",
           "original_model": "Gemini 3.1 Pro",
           "model_key": "gemini31pro",
           "harness": "Gemini CLI",
@@ -4393,10 +4439,11 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
         },
         {
-          "model": "Gemini3.1-Pro@GeminiCLI",
+          "model": "Gemini3.1-Pro",
           "original_model": "Gemini 3.1 Pro",
           "model_key": "gemini31pro",
           "harness": "Gemini CLI",
@@ -4428,7 +4475,8 @@
           "source_url": "https://zhengkid.github.io/dream-folding-bench/",
           "protocol": "dream_published_casp16_3h_geometry_physics",
           "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units"
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
         }
       ],
       "url": "?folding-year=casp16#folding",
@@ -4738,7 +4786,7 @@
       "casp_evaluation_protocol": "arena_dream_casp_v1"
     },
     {
-      "name": "Fable5.2@ClaudeCode",
+      "name": "Fable5.2",
       "original_model": "Claude Fable 5.2",
       "harness": "Claude Code",
       "provider": "Anthropic",
@@ -4751,10 +4799,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Fable5.2@ClaudeCode"
     },
     {
-      "name": "Gemini4-Neon@GeminiCLI",
+      "name": "Gemini4-Neon",
       "original_model": "Gemini 4 Neon",
       "harness": "Gemini CLI",
       "provider": "Google",
@@ -4767,10 +4816,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Gemini4-Neon@GeminiCLI"
     },
     {
-      "name": "GPT6.2-Sol@Codex",
+      "name": "GPT6.2-Sol",
       "original_model": "GPT-6.2 Sol",
       "harness": "Codex CLI",
       "provider": "OpenAI",
@@ -4783,10 +4833,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "GPT6.2-Sol@Codex"
     },
     {
-      "name": "Sonnet5.5@ClaudeCode",
+      "name": "Sonnet5.5",
       "original_model": "Claude Sonnet 5.5",
       "harness": "Claude Code",
       "provider": "Anthropic",
@@ -4799,10 +4850,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Sonnet5.5@ClaudeCode"
     },
     {
-      "name": "Opus5.5@ClaudeCode",
+      "name": "Opus5.5",
       "original_model": "Claude Opus 5.5",
       "harness": "Claude Code",
       "provider": "Anthropic",
@@ -4815,10 +4867,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Opus5.5@ClaudeCode"
     },
     {
-      "name": "Opus5@ClaudeCode",
+      "name": "Opus5",
       "original_model": "Claude Opus 5",
       "harness": "Claude Code",
       "provider": "Anthropic",
@@ -4831,10 +4884,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Opus5@ClaudeCode"
     },
     {
-      "name": "Fable5.1@ClaudeCode",
+      "name": "Fable5.1",
       "original_model": "Claude Fable 5.1",
       "harness": "Claude Code",
       "provider": "Anthropic",
@@ -4847,10 +4901,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Fable5.1@ClaudeCode"
     },
     {
-      "name": "Gemini4-Argon@GeminiCLI",
+      "name": "Gemini4-Argon",
       "original_model": "Gemini 4 Argon",
       "harness": "Gemini CLI",
       "provider": "Google",
@@ -4863,10 +4918,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Gemini4-Argon@GeminiCLI"
     },
     {
-      "name": "Gemini4-Carbon@GeminiCLI",
+      "name": "Gemini4-Carbon",
       "original_model": "Gemini 4 Carbon",
       "harness": "Gemini CLI",
       "provider": "Google",
@@ -4879,10 +4935,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Gemini4-Carbon@GeminiCLI"
     },
     {
-      "name": "Gemini3.8-Flash@GeminiCLI",
+      "name": "Gemini3.8-Flash",
       "original_model": "Gemini 3.8 Flash",
       "harness": "Gemini CLI",
       "provider": "Google",
@@ -4895,10 +4952,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
     },
     {
-      "name": "Gemini4-Hydrogen@GeminiCLI",
+      "name": "Gemini4-Hydrogen",
       "original_model": "Gemini 4 Hydrogen",
       "harness": "Gemini CLI",
       "provider": "Google",
@@ -4911,10 +4969,11 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
     },
     {
-      "name": "Gemini3.1-Pro@GeminiCLI",
+      "name": "Gemini3.1-Pro",
       "original_model": "Gemini 3.1 Pro",
       "harness": "Gemini CLI",
       "provider": "Google",
@@ -4927,7 +4986,8 @@
       "runs_per_setting": 3,
       "minutes_per_target": 180,
       "physical_cores_per_target": 1,
-      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed"
+      "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
+      "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
     }
   ],
   "aggregate_provenance": {
@@ -5420,6 +5480,14 @@
     "models": 12,
     "settings_per_model": 2,
     "scope": "CASP16 only; not included in CASP overall because CASP14/15 results are unavailable",
-    "display": "model@harness; open then close; means only"
+    "display": "Provider tag; short model name (open) then (close); normal model font size; harness retained in metadata only; means only",
+    "display_palette": {
+      "Anthropic": "#d97706",
+      "OpenAI": "#0d9488",
+      "Google": "#1a73e8",
+      "ESM": "#e11d48",
+      "DPLM": "#7c3aed",
+      "Apple": "#71717a"
+    }
   }
 }
