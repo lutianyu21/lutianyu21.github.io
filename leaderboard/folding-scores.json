@@ -24,10 +24,13 @@
             "Score": 94.13814398572895,
             "GDT-TS": 0.9413814398572895,
             "LDDT_ca": 0.9394003555170203,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.9009684210526316,
             "RMSD_ca": 1.4135595444989062,
             "RMSD_aa": 1.7812728949137147,
             "TMus": 0.9477763815789473
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -40,10 +43,13 @@
             "Score": 86.93247294892937,
             "GDT-TS": 0.8693247294892936,
             "LDDT_ca": 0.8836274930470703,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.827478947368421,
             "RMSD_ca": 2.928056651545756,
             "RMSD_aa": 3.416751389284365,
             "TMus": 0.8910176315789473
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -56,10 +62,13 @@
             "Score": 85.17838663950153,
             "GDT-TS": 0.8517838663950151,
             "LDDT_ca": 0.861446196794074,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.7998598684210526,
             "RMSD_ca": 3.3601356501712942,
             "RMSD_aa": 3.868691782792278,
             "TMus": 0.8758107236842105
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -138,7 +147,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -155,10 +167,13 @@
             "Score": 89.44359336888212,
             "GDT-TS": 0.8944359336888212,
             "LDDT_ca": 0.8927427273127884,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8471813084112149,
             "RMSD_ca": 2.1773390346760113,
             "RMSD_aa": 2.6532500438113162,
             "TMus": 0.9054411214953271
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -168,13 +183,16 @@
           "successful": 107,
           "failed": 0,
           "metrics": {
-            "Score": 87.8766165626491,
-            "GDT-TS": 0.8787661656264909,
-            "LDDT_ca": 0.8849060126750006,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.607809441057452,
-            "RMSD_aa": 3.076572201901672,
-            "TMus": 0.8897579439252337
+            "Score": 87.97248646691142,
+            "GDT-TS": 0.879724864669114,
+            "LDDT_ca": 0.8860415639946808,
+            "LDDT_aa": 0.8377485981308411,
+            "RMSD_ca": 2.5763571005360166,
+            "RMSD_aa": 3.0445691180430057,
+            "TMus": 0.8899568224299066
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -187,10 +205,13 @@
             "Score": 85.85422198361476,
             "GDT-TS": 0.8585422198361475,
             "LDDT_ca": 0.8610953829376266,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.9193381897110027,
-            "RMSD_aa": 3.391652292298529,
+            "LDDT_aa": 0.8064177570093457,
+            "RMSD_ca": 2.919338189711003,
+            "RMSD_aa": 3.3916522922985286,
             "TMus": 0.8755652336448598
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -264,7 +285,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -281,10 +305,13 @@
             "Score": 90.3790387107155,
             "GDT-TS": 0.9037903871071551,
             "LDDT_ca": 0.9067856678884663,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8534098484848485,
             "RMSD_ca": 2.2068059920827556,
             "RMSD_aa": 2.6829805954372676,
             "TMus": 0.9125558333333333
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -297,10 +324,13 @@
             "Score": 87.45417304826323,
             "GDT-TS": 0.8745417304826323,
             "LDDT_ca": 0.8830272390806309,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8307636363636364,
             "RMSD_ca": 2.567969913936844,
             "RMSD_aa": 3.0413991168787082,
             "TMus": 0.8904636363636363
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -313,10 +343,13 @@
             "Score": 86.63557056542419,
             "GDT-TS": 0.8663557056542418,
             "LDDT_ca": 0.8770252522330776,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8167848484848486,
             "RMSD_ca": 2.8065688779264253,
             "RMSD_aa": 3.29505887292293,
             "TMus": 0.8853006818181818
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -395,7 +428,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -412,10 +448,13 @@
             "Score": 86.9266145851848,
             "GDT-TS": 0.8692661458518479,
             "LDDT_ca": 0.8766355140864663,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8287,
             "RMSD_ca": 2.7648023939142568,
             "RMSD_aa": 3.1628963563002523,
             "TMus": 0.8907266363636364
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -425,13 +464,16 @@
           "successful": 110,
           "failed": 0,
           "metrics": {
-            "Score": 86.1196693681318,
-            "GDT-TS": 0.8611966936813178,
-            "LDDT_ca": 0.8732495460196976,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.8947546057662494,
-            "RMSD_aa": 3.3085518186954275,
-            "TMus": 0.8833902727272727
+            "Score": 86.10140783456617,
+            "GDT-TS": 0.8610140783456617,
+            "LDDT_ca": 0.8730114382743166,
+            "LDDT_aa": 0.8255290909090909,
+            "RMSD_ca": 2.894820724168943,
+            "RMSD_aa": 3.3119669457000365,
+            "TMus": 0.8839654545454545
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -444,10 +486,13 @@
             "Score": 84.85709839673041,
             "GDT-TS": 0.848570983967304,
             "LDDT_ca": 0.8568770016454752,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8007218181818182,
             "RMSD_ca": 2.9939833377217715,
             "RMSD_aa": 3.4279038958218147,
             "TMus": 0.876618909090909
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -521,7 +566,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -539,10 +587,13 @@
             "Score": 91.8120904322651,
             "GDT-TS": 0.918120904322651,
             "LDDT_ca": 0.9142971214569382,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8659730769230769,
             "RMSD_ca": 1.9299322477415202,
             "RMSD_aa": 2.3629246225974603,
             "TMus": 0.9301555769230769
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -555,10 +606,13 @@
             "Score": 89.40031362588296,
             "GDT-TS": 0.8940031362588295,
             "LDDT_ca": 0.8910465152187885,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8364615384615385,
             "RMSD_ca": 2.1315062192413112,
             "RMSD_aa": 2.59370826633353,
             "TMus": 0.9134717307692307
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -571,10 +625,13 @@
             "Score": 88.94366239684807,
             "GDT-TS": 0.8894366239684806,
             "LDDT_ca": 0.8878162829506153,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8370076923076923,
             "RMSD_ca": 2.121418045618525,
             "RMSD_aa": 2.556893216753056,
             "TMus": 0.9105782692307692
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -651,7 +708,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -665,13 +725,16 @@
           "successful": 109,
           "failed": 0,
           "metrics": {
-            "Score": 89.57987953471905,
-            "GDT-TS": 0.8957987953471905,
-            "LDDT_ca": 0.9026821951324508,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.248955782761742,
-            "RMSD_aa": 2.710090806949181,
-            "TMus": 0.9182954128440367
+            "Score": 89.54006324824182,
+            "GDT-TS": 0.8954006324824183,
+            "LDDT_ca": 0.9022597155322957,
+            "LDDT_aa": 0.8492366972477065,
+            "RMSD_ca": 2.2547543405830743,
+            "RMSD_aa": 2.717213812949473,
+            "TMus": 0.9172536697247706
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -684,10 +747,13 @@
             "Score": 89.45138321587929,
             "GDT-TS": 0.8945138321587929,
             "LDDT_ca": 0.8927822947217231,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8410348623853211,
             "RMSD_ca": 2.15934427728683,
             "RMSD_aa": 2.580911114288246,
             "TMus": 0.9168299082568807
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -700,10 +766,13 @@
             "Score": 88.88767817231685,
             "GDT-TS": 0.8888767817231685,
             "LDDT_ca": 0.8909536651327038,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8311577981651376,
             "RMSD_ca": 2.334705951894451,
             "RMSD_aa": 2.7905580790431004,
             "TMus": 0.916551743119266
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -779,7 +848,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -1186,10 +1258,13 @@
             "Score": 89.6158017967021,
             "GDT-TS": 0.896158017967021,
             "LDDT_ca": 0.8976862626340921,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.850329131652661,
             "RMSD_ca": 2.166572300298305,
             "RMSD_aa": 2.592816139125279,
             "TMus": 0.9119046778711484
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1199,13 +1274,16 @@
           "successful": 714,
           "failed": 0,
           "metrics": {
-            "Score": 88.70083315824876,
-            "GDT-TS": 0.8870083315824875,
-            "LDDT_ca": 0.8938777877083791,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.492536068492243,
-            "RMSD_aa": 2.95206951559736,
-            "TMus": 0.9035006442577032
+            "Score": 88.70630841852582,
+            "GDT-TS": 0.8870630841852583,
+            "LDDT_ca": 0.8939467819139773,
+            "LDDT_aa": 0.842440056022409,
+            "RMSD_ca": 2.4887180228214136,
+            "RMSD_aa": 2.948887080935822,
+            "TMus": 0.9034600280112045
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1218,10 +1296,13 @@
             "Score": 86.68078739159904,
             "GDT-TS": 0.8668078739159903,
             "LDDT_ca": 0.87238602023111,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.7998244533870986,
+            "LDDT_aa": 0.8142137254901961,
+            "RMSD_ca": 2.799824453387099,
             "RMSD_aa": 3.272943468264678,
             "TMus": 0.8893580952380952
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1303,7 +1384,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -1320,10 +1404,13 @@
             "Score": 94.13814398572895,
             "GDT-TS": 0.9413814398572895,
             "LDDT_ca": 0.9394003555170203,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.9009684210526316,
             "RMSD_ca": 1.4135595444989062,
             "RMSD_aa": 1.7812728949137147,
             "TMus": 0.9477763815789473
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1336,10 +1423,13 @@
             "Score": 86.93247294892937,
             "GDT-TS": 0.8693247294892936,
             "LDDT_ca": 0.8836274930470703,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.827478947368421,
             "RMSD_ca": 2.928056651545756,
             "RMSD_aa": 3.416751389284365,
             "TMus": 0.8910176315789473
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1352,10 +1442,13 @@
             "Score": 85.17838663950153,
             "GDT-TS": 0.8517838663950151,
             "LDDT_ca": 0.861446196794074,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.7998598684210526,
             "RMSD_ca": 3.3601356501712942,
             "RMSD_aa": 3.868691782792278,
             "TMus": 0.8758107236842105
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1434,7 +1527,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -1451,10 +1547,13 @@
             "Score": 89.44359336888212,
             "GDT-TS": 0.8944359336888212,
             "LDDT_ca": 0.8927427273127884,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8471813084112149,
             "RMSD_ca": 2.1773390346760113,
             "RMSD_aa": 2.6532500438113162,
             "TMus": 0.9054411214953271
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1464,13 +1563,16 @@
           "successful": 107,
           "failed": 0,
           "metrics": {
-            "Score": 87.8766165626491,
-            "GDT-TS": 0.8787661656264909,
-            "LDDT_ca": 0.8849060126750006,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.607809441057452,
-            "RMSD_aa": 3.076572201901672,
-            "TMus": 0.8897579439252337
+            "Score": 87.97248646691142,
+            "GDT-TS": 0.879724864669114,
+            "LDDT_ca": 0.8860415639946808,
+            "LDDT_aa": 0.8377485981308411,
+            "RMSD_ca": 2.5763571005360166,
+            "RMSD_aa": 3.0445691180430057,
+            "TMus": 0.8899568224299066
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1483,10 +1585,13 @@
             "Score": 85.85422198361476,
             "GDT-TS": 0.8585422198361475,
             "LDDT_ca": 0.8610953829376266,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.9193381897110027,
-            "RMSD_aa": 3.391652292298529,
+            "LDDT_aa": 0.8064177570093457,
+            "RMSD_ca": 2.919338189711003,
+            "RMSD_aa": 3.3916522922985286,
             "TMus": 0.8755652336448598
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1560,7 +1665,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -1577,10 +1685,13 @@
             "Score": 90.3790387107155,
             "GDT-TS": 0.9037903871071551,
             "LDDT_ca": 0.9067856678884663,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8534098484848485,
             "RMSD_ca": 2.2068059920827556,
             "RMSD_aa": 2.6829805954372676,
             "TMus": 0.9125558333333333
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1593,10 +1704,13 @@
             "Score": 87.45417304826323,
             "GDT-TS": 0.8745417304826323,
             "LDDT_ca": 0.8830272390806309,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8307636363636364,
             "RMSD_ca": 2.567969913936844,
             "RMSD_aa": 3.0413991168787082,
             "TMus": 0.8904636363636363
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1609,10 +1723,13 @@
             "Score": 86.63557056542419,
             "GDT-TS": 0.8663557056542418,
             "LDDT_ca": 0.8770252522330776,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8167848484848486,
             "RMSD_ca": 2.8065688779264253,
             "RMSD_aa": 3.29505887292293,
             "TMus": 0.8853006818181818
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1691,7 +1808,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -1708,10 +1828,13 @@
             "Score": 86.9266145851848,
             "GDT-TS": 0.8692661458518479,
             "LDDT_ca": 0.8766355140864663,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8287,
             "RMSD_ca": 2.7648023939142568,
             "RMSD_aa": 3.1628963563002523,
             "TMus": 0.8907266363636364
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1721,13 +1844,16 @@
           "successful": 110,
           "failed": 0,
           "metrics": {
-            "Score": 86.1196693681318,
-            "GDT-TS": 0.8611966936813178,
-            "LDDT_ca": 0.8732495460196976,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.8947546057662494,
-            "RMSD_aa": 3.3085518186954275,
-            "TMus": 0.8833902727272727
+            "Score": 86.10140783456617,
+            "GDT-TS": 0.8610140783456617,
+            "LDDT_ca": 0.8730114382743166,
+            "LDDT_aa": 0.8255290909090909,
+            "RMSD_ca": 2.894820724168943,
+            "RMSD_aa": 3.3119669457000365,
+            "TMus": 0.8839654545454545
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1740,10 +1866,13 @@
             "Score": 84.85709839673041,
             "GDT-TS": 0.848570983967304,
             "LDDT_ca": 0.8568770016454752,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8007218181818182,
             "RMSD_ca": 2.9939833377217715,
             "RMSD_aa": 3.4279038958218147,
             "TMus": 0.876618909090909
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1817,7 +1946,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -1835,10 +1967,13 @@
             "Score": 91.8120904322651,
             "GDT-TS": 0.918120904322651,
             "LDDT_ca": 0.9142971214569382,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8659730769230769,
             "RMSD_ca": 1.9299322477415202,
             "RMSD_aa": 2.3629246225974603,
             "TMus": 0.9301555769230769
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1851,10 +1986,13 @@
             "Score": 89.40031362588296,
             "GDT-TS": 0.8940031362588295,
             "LDDT_ca": 0.8910465152187885,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8364615384615385,
             "RMSD_ca": 2.1315062192413112,
             "RMSD_aa": 2.59370826633353,
             "TMus": 0.9134717307692307
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1867,10 +2005,13 @@
             "Score": 88.94366239684807,
             "GDT-TS": 0.8894366239684806,
             "LDDT_ca": 0.8878162829506153,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8370076923076923,
             "RMSD_ca": 2.121418045618525,
             "RMSD_aa": 2.556893216753056,
             "TMus": 0.9105782692307692
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1947,7 +2088,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -1961,13 +2105,16 @@
           "successful": 109,
           "failed": 0,
           "metrics": {
-            "Score": 89.57987953471905,
-            "GDT-TS": 0.8957987953471905,
-            "LDDT_ca": 0.9026821951324508,
-            "LDDT_aa": null,
-            "RMSD_ca": 2.248955782761742,
-            "RMSD_aa": 2.710090806949181,
-            "TMus": 0.9182954128440367
+            "Score": 89.54006324824182,
+            "GDT-TS": 0.8954006324824183,
+            "LDDT_ca": 0.9022597155322957,
+            "LDDT_aa": 0.8492366972477065,
+            "RMSD_ca": 2.2547543405830743,
+            "RMSD_aa": 2.717213812949473,
+            "TMus": 0.9172536697247706
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1980,10 +2127,13 @@
             "Score": 89.45138321587929,
             "GDT-TS": 0.8945138321587929,
             "LDDT_ca": 0.8927822947217231,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8410348623853211,
             "RMSD_ca": 2.15934427728683,
             "RMSD_aa": 2.580911114288246,
             "TMus": 0.9168299082568807
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -1996,10 +2146,13 @@
             "Score": 88.88767817231685,
             "GDT-TS": 0.8888767817231685,
             "LDDT_ca": 0.8909536651327038,
-            "LDDT_aa": null,
+            "LDDT_aa": 0.8311577981651376,
             "RMSD_ca": 2.334705951894451,
             "RMSD_aa": 2.7905580790431004,
             "TMus": 0.916551743119266
+          },
+          "metric_status": {
+            "LDDT_aa": "available"
           }
         },
         {
@@ -2075,7 +2228,10 @@
       "protocol": "legacy_monomer_folding",
       "evaluation_unit": "case",
       "metric_status": {
-        "LDDT_aa": "not_evaluated"
+        "LDDT_aa": "model_dependent"
+      },
+      "metric_protocols": {
+        "LDDT_aa": "Dream pinned scorer; other PDB metrics retain legacy definitions"
       }
     },
     {
@@ -2798,7 +2954,7 @@
         4
       ],
       "missing_atoms": "Missing predicted atoms count as not preserved; atoms absent from the reference are excluded.",
-      "scope": "CASP; legacy CA scores retained elsewhere, aa not evaluated elsewhere",
+      "scope": "CASP and PDB for complete-sidechain models; CAMEO not yet evaluated",
       "display_policy": "Display '-' for ESM3, DPLM2 and DPLM2.1 because their outputs lack complete sidechains; original Dream scores remain in local result archives."
     }
   },
@@ -3180,7 +3336,7 @@
     "esmfold1": [
       {
         "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold1.jsonl",
-        "sha256": "787dd2aec64bb8e08fb46eebd57e1f1b4d825f52b127a1696b0845995ed318fe"
+        "sha256": "820b72508b735d5912f95c67a74427d0ec335efd080b822b597244e422fb106c"
       },
       {
         "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold1_cameo2208.jsonl",
@@ -3190,7 +3346,7 @@
     "esmfold2_fast": [
       {
         "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold2_fast.jsonl",
-        "sha256": "dbe54049508f459897eaad85a7dd68c1c5b2c140d71a5618519ebaf8338159f2"
+        "sha256": "50fd4620faa8aacb8b33bfe9ca5d477b4755636a66dd61019709bfd1247ffec9"
       },
       {
         "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold2_fast_cameo2208.jsonl",
@@ -3210,7 +3366,7 @@
     "simplefold_3b": [
       {
         "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/simplefold/simplefold_3b.jsonl",
-        "sha256": "68cccb65b7ef761598e2571da27d5db79c2f65e288f03ab3db0331da2cc523a6"
+        "sha256": "35a3a2618b50a22d00855a9bde6d2b34095f177ac3b0437524abe39fc26c81ff"
       },
       {
         "path": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/simplefold/simplefold_3b_cameo2208.jsonl",
@@ -3235,5 +3391,69 @@
     "excluded_cases_without_reference": 75,
     "partially_observed_reference_cases": 119,
     "exception": "CASP15 T1146: input C94/reference A94; backbone included, side-chain atoms excluded."
+  },
+  "pdb_lddt_aa_publication": {
+    "status": "complete",
+    "results_sha256": "cbaef707a1cf6f9fc1be71d0a6d96531bcac3a3849701405f9ebfabf4acb9614",
+    "cases_per_model": 714,
+    "models": [
+      "ESMFold1",
+      "ESMFold2-Fast",
+      "SimpleFold"
+    ],
+    "source_jsonls": {
+      "esmfold1": {
+        "original_jsonl": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/backup/1208/pdb_lddt_aa/trion/experiments/arena_folding/esm/esmfold1.jsonl",
+        "old_sha256": "787dd2aec64bb8e08fb46eebd57e1f1b4d825f52b127a1696b0845995ed318fe",
+        "current_jsonl": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold1.jsonl",
+        "new_sha256": "820b72508b735d5912f95c67a74427d0ec335efd080b822b597244e422fb106c"
+      },
+      "esmfold2_fast": {
+        "original_jsonl": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/backup/1208/pdb_lddt_aa/trion/experiments/arena_folding/esm/esmfold2_fast.jsonl",
+        "old_sha256": "dbe54049508f459897eaad85a7dd68c1c5b2c140d71a5618519ebaf8338159f2",
+        "current_jsonl": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/esm/esmfold2_fast.jsonl",
+        "new_sha256": "50fd4620faa8aacb8b33bfe9ca5d477b4755636a66dd61019709bfd1247ffec9"
+      },
+      "simplefold_3b": {
+        "original_jsonl": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/backup/1208/pdb_lddt_aa/trion/experiments/arena_folding/simplefold/simplefold_3b.jsonl",
+        "old_sha256": "68cccb65b7ef761598e2571da27d5db79c2f65e288f03ab3db0331da2cc523a6",
+        "current_jsonl": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/experiments/arena_folding/simplefold/simplefold_3b.jsonl",
+        "new_sha256": "35a3a2618b50a22d00855a9bde6d2b34095f177ac3b0437524abe39fc26c81ff"
+      }
+    },
+    "rerun_execution": {
+      "job_name": "arena-pdb-lddt-aa-resume-1208-32460445",
+      "showname": "arena-pdb-lddt-aa-resume-1208",
+      "charged_group": "protfma_gpu",
+      "gpus": 8,
+      "phases": [
+        "esmfold1",
+        "esmfold2_fast"
+      ],
+      "cases_per_phase": 326,
+      "purpose": "PDB2022/2024/2026 missing all-atom lDDT; regenerate removed predictions and rescore all metrics on the same prediction",
+      "submission_log": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/tmp/1208/trion/folding_aa_display/resume-submission.log",
+      "previous_job": "arena-pdb-lddt-aa-1208-97088737",
+      "previous_job_terminal_state": "Stopped",
+      "resume": {
+        "esmfold1": {
+          "reused_completed": 326,
+          "byte_identical_to_historical_prediction": 326,
+          "remaining": 0,
+          "partial_or_hash_mismatched_ignored": []
+        },
+        "esmfold2_fast": {
+          "reused_completed": 18,
+          "byte_identical_to_historical_prediction": 0,
+          "remaining": 308,
+          "partial_or_hash_mismatched_ignored": [
+            "PDB2022_7N8T_A",
+            "PDB2026_31AO_A"
+          ]
+        }
+      },
+      "terminal_state": "Succeeded",
+      "gpu_resources_released": true
+    }
   }
 }
