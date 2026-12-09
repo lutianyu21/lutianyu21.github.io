@@ -167,6 +167,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7983869215671408,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.8088393968251518,
+            "RMSD_aa": null,
+            "RMSD_ca": 3.6518182466820024,
+            "Score": 79.83869215671407,
+            "TMus": 0.8500839473684211
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=pdb-2021#folding",
@@ -350,6 +373,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7964984388959513,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.8008853803793615,
+            "RMSD_aa": null,
+            "RMSD_ca": 3.4792013278327003,
+            "Score": 79.64984388959512,
+            "TMus": 0.8478612149532709
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "case_count": 107,
@@ -528,6 +574,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7729696423977473,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7846086190720197,
+            "RMSD_aa": null,
+            "RMSD_ca": 3.976354358390439,
+            "Score": 77.29696423977474,
+            "TMus": 0.8293212121212121
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=pdb-2023#folding",
@@ -711,6 +780,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7415069161769494,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7609634848775996,
+            "RMSD_aa": null,
+            "RMSD_ca": 4.902101410909383,
+            "Score": 74.15069161769495,
+            "TMus": 0.8079341818181818
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "case_count": 110,
@@ -890,6 +982,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7559393087149692,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7717614233849217,
+            "RMSD_aa": null,
+            "RMSD_ca": 4.285434028881179,
+            "Score": 75.59393087149692,
+            "TMus": 0.8227586538461539
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=pdb-2025#folding",
@@ -1071,6 +1186,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7433234514594518,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7620841291337528,
+            "RMSD_aa": null,
+            "RMSD_ca": 4.6368243329192085,
+            "Score": 74.33234514594518,
+            "TMus": 0.8166792660550458
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "case_count": 109,
@@ -1242,6 +1380,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 38,
+          "target_count": 33,
+          "successful": 38,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.4342184210526316,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.5362947368421053,
+            "RMSD_aa": null,
+            "RMSD_ca": 12.44531720411465,
+            "Score": 43.42184210526316,
+            "TM-score": 0.4870263157894737
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=casp14#folding",
@@ -1411,6 +1572,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 59,
+          "target_count": 44,
+          "successful": 59,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.5978661016949152,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7179,
+            "RMSD_aa": null,
+            "RMSD_ca": 9.706730986584336,
+            "Score": 59.786610169491524,
+            "TM-score": 0.655364406779661
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=casp15#folding",
@@ -2444,6 +2628,29 @@
           "provenance_note": null,
           "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
           "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
+        },
+        {
+          "model": "Trion1",
+          "case_count": 75,
+          "target_count": 53,
+          "successful": 75,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.43854533333333334,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.5239426666666667,
+            "RMSD_aa": null,
+            "RMSD_ca": 15.965069183997954,
+            "Score": 43.854533333333336,
+            "TM-score": 0.51718
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=casp16#folding",
@@ -2640,6 +2847,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 714,
+          "target_count": 714,
+          "successful": 714,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7700530013045886,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7832535058538771,
+            "RMSD_aa": null,
+            "RMSD_ca": 4.121232265228529,
+            "Score": 77.00530013045886,
+            "TMus": 0.830338949579832
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=pdb#folding",
@@ -2826,6 +3056,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7983869215671408,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.8088393968251518,
+            "RMSD_aa": null,
+            "RMSD_ca": 3.6518182466820024,
+            "Score": 79.83869215671407,
+            "TMus": 0.8500839473684211
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=pdb-2021#folding",
@@ -3009,6 +3262,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7964984388959513,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.8008853803793615,
+            "RMSD_aa": null,
+            "RMSD_ca": 3.4792013278327003,
+            "Score": 79.64984388959512,
+            "TMus": 0.8478612149532709
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "case_count": 107,
@@ -3187,6 +3463,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7729696423977473,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7846086190720197,
+            "RMSD_aa": null,
+            "RMSD_ca": 3.976354358390439,
+            "Score": 77.29696423977474,
+            "TMus": 0.8293212121212121
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=pdb-2023#folding",
@@ -3370,6 +3669,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7415069161769494,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7609634848775996,
+            "RMSD_aa": null,
+            "RMSD_ca": 4.902101410909383,
+            "Score": 74.15069161769495,
+            "TMus": 0.8079341818181818
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "case_count": 110,
@@ -3549,6 +3871,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7559393087149692,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7717614233849217,
+            "RMSD_aa": null,
+            "RMSD_ca": 4.285434028881179,
+            "Score": 75.59393087149692,
+            "TMus": 0.8227586538461539
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=pdb-2025#folding",
@@ -3730,6 +4075,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.7433234514594518,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7620841291337528,
+            "RMSD_aa": null,
+            "RMSD_ca": 4.6368243329192085,
+            "Score": 74.33234514594518,
+            "TMus": 0.8166792660550458
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "case_count": 109,
@@ -3901,6 +4269,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 172,
+          "target_count": 130,
+          "successful": 172,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.4922401162790698,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.593203488372093,
+            "RMSD_aa": null,
+            "RMSD_ca": 13.040694016073715,
+            "Score": 49.22401162790698,
+            "TM-score": 0.5579186046511628
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=casp#folding",
@@ -4075,6 +4466,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 38,
+          "target_count": 33,
+          "successful": 38,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.4342184210526316,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.5362947368421053,
+            "RMSD_aa": null,
+            "RMSD_ca": 12.44531720411465,
+            "Score": 43.42184210526316,
+            "TM-score": 0.4870263157894737
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=casp14#folding",
@@ -4244,6 +4658,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 59,
+          "target_count": 44,
+          "successful": 59,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.5978661016949152,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.7179,
+            "RMSD_aa": null,
+            "RMSD_ca": 9.706730986584336,
+            "Score": 59.786610169491524,
+            "TM-score": 0.655364406779661
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=casp15#folding",
@@ -5277,6 +5714,29 @@
           "provenance_note": null,
           "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
           "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
+        },
+        {
+          "model": "Trion1",
+          "case_count": 75,
+          "target_count": 53,
+          "successful": 75,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.43854533333333334,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.5239426666666667,
+            "RMSD_aa": null,
+            "RMSD_ca": 15.965069183997954,
+            "Score": 43.854533333333336,
+            "TM-score": 0.51718
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "url": "?folding-year=casp16#folding",
@@ -5476,6 +5936,29 @@
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
           }
+        },
+        {
+          "model": "Trion1",
+          "case_count": 183,
+          "target_count": 183,
+          "successful": 183,
+          "failed": 0,
+          "metrics": {
+            "GDT-TS": 0.6179643433702274,
+            "LDDT_aa": null,
+            "LDDT_ca": 0.6935724437196603,
+            "RMSD_aa": null,
+            "RMSD_ca": 8.016927838204353,
+            "Score": 61.79643433702274,
+            "TMus": 0.7057796721311476
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          },
+          "provider": "Trion",
+          "control": true,
+          "rank_label": "Dev"
         }
       ],
       "metric_protocols": {
@@ -5850,6 +6333,20 @@
       "source_commit": "68e42288b5b29967f73e1bb71b0d34f06ce602e8",
       "inference": "Official released Predictor pipeline; single sequence; seeds 42..46, 200 sampling steps each; official separate confidence model selects maximum ranking_score. No reference-based oracle selection. fp32 structure model, medium matmul precision, BF16 PLM autocast, native FlexAttention; offload_plm enabled.",
       "jsonl_sha256": "b1a2edcfb03c10edf8db1512b427ad4972d5b10688e62b702e29e2a65bd4d5c2"
+    },
+    {
+      "name": "Trion1",
+      "source_model": "Trion1-M",
+      "provider": "Trion",
+      "control": true,
+      "rank_label": "Dev",
+      "checkpoint": "MDLM global-final (ICLR)",
+      "inference": "Single sequence, one deterministic prediction, 128 full-span MDLM steps, temperature 0, low-confidence monotonic unmasking, global positions; original no-thinking chat template and 8192 structure tokens. Input sequence length only; no native token or coordinate conditioning and no oracle selection.",
+      "jsonl_sha256": "a5a72351f0868c8da886df4b9708d9012fe44b94d4bddbf664b3202c676ce947",
+      "unavailable_metrics": [
+        "LDDT_aa",
+        "RMSD_aa"
+      ]
     }
   ],
   "aggregate_provenance": {
@@ -6378,5 +6875,15 @@
       "CASP": "arena_dream_casp_v1; unchanged domain sets, native Dream TM-score/GDT-TS/lDDT_CA/lDDT_aa; independent proper-Kabsch CA/AA RMSD, mismatched sidechains excluded",
       "PDB_CAMEO": "existing observed-reference protocol: US-align TMus, TMscore GDT-TS, CA pair-weighted lDDT; native Dream all-heavy-atom lDDT rounded to 4 decimals; independent proper-Kabsch CA/AA RMSD"
     }
+  },
+  "trion1_publication": {
+    "date": "2026-12-09",
+    "targets": 1027,
+    "scoring_units": 1069,
+    "successful": 1069,
+    "failed": 0,
+    "jsonl_sha256": "a5a72351f0868c8da886df4b9708d9012fe44b94d4bddbf664b3202c676ce947",
+    "display": "Trion1; existing Dev control row, Trion family palette; excluded from official ranks",
+    "aggregation": "Equal-weight means; pooled PDB and CASP separately; CAMEO separate"
   }
 }
