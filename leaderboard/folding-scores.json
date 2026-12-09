@@ -72,6 +72,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 81.7184211408748,
+            "TMus": 0.8552817105263157,
+            "GDT-TS": 0.8171842114087479,
+            "LDDT_ca": 0.8238626818554972,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.5224826337839463,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 152,
           "target_count": 152,
@@ -215,6 +235,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 84.82094448226466,
+            "TMus": 0.8733468224299066,
+            "GDT-TS": 0.8482094448226466,
+            "LDDT_ca": 0.8404221352012674,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.780653235124953,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "DPLM2.1",
           "case_count": 107,
           "target_count": 107,
@@ -350,6 +390,26 @@
           },
           "metric_status": {
             "LDDT_aa": "available"
+          }
+        },
+        {
+          "model": "RumiFold-Struct",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 85.02873886863172,
+            "TMus": 0.8823733333333333,
+            "GDT-TS": 0.8502873886863171,
+            "LDDT_ca": 0.8504111596206921,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.5837464389306977,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
           }
         },
         {
@@ -496,6 +556,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 79.20549091757694,
+            "TMus": 0.8379693636363637,
+            "GDT-TS": 0.7920549091757694,
+            "LDDT_ca": 0.803341582116362,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.5453731427266484,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 110,
           "target_count": 110,
@@ -632,6 +712,26 @@
           },
           "metric_status": {
             "LDDT_aa": "available"
+          }
+        },
+        {
+          "model": "RumiFold-Struct",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 86.35671858533907,
+            "TMus": 0.899065,
+            "GDT-TS": 0.8635671858533907,
+            "LDDT_ca": 0.8572566001923174,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.301663490161684,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
           }
         },
         {
@@ -776,6 +876,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 82.65037898354169,
+            "TMus": 0.8720671559633028,
+            "GDT-TS": 0.8265037898354168,
+            "LDDT_ca": 0.8316114646061971,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.8758625831155227,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 109,
           "target_count": 109,
@@ -907,6 +1027,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 38,
+          "target_count": 33,
+          "successful": 38,
+          "failed": 0,
+          "metrics": {
+            "Score": 54.15973684210527,
+            "TM-score": 0.5950684210526316,
+            "GDT-TS": 0.5415973684210527,
+            "LDDT_ca": 0.6236052631578947,
+            "LDDT_aa": null,
+            "RMSD_ca": 8.585296142924625,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 38,
           "target_count": 33,
@@ -1017,6 +1157,26 @@
             "LDDT_aa": 0.7236457627118643,
             "RMSD_ca": 9.8044327138725,
             "RMSD_aa": 10.160192641067832
+          }
+        },
+        {
+          "model": "RumiFold-Struct",
+          "case_count": 59,
+          "target_count": 44,
+          "successful": 59,
+          "failed": 0,
+          "metrics": {
+            "Score": 66.08118644067797,
+            "TM-score": 0.7192203389830508,
+            "GDT-TS": 0.6608118644067797,
+            "LDDT_ca": 0.7465,
+            "LDDT_aa": null,
+            "RMSD_ca": 7.203745883765657,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
           }
         },
         {
@@ -1146,6 +1306,26 @@
             "LDDT_aa": 0.7180786666666666,
             "RMSD_ca": 6.909430176665521,
             "RMSD_aa": 7.391788812493986
+          }
+        },
+        {
+          "model": "RumiFold-Struct",
+          "case_count": 75,
+          "target_count": 53,
+          "successful": 75,
+          "failed": 0,
+          "metrics": {
+            "Score": 67.82786666666667,
+            "TM-score": 0.7576573333333333,
+            "GDT-TS": 0.6782786666666667,
+            "LDDT_ca": 0.7273826666666666,
+            "LDDT_aa": null,
+            "RMSD_ca": 7.087264105832231,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
           }
         },
         {
@@ -2185,6 +2365,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 714,
+          "target_count": 714,
+          "successful": 714,
+          "failed": 0,
+          "metrics": {
+            "Score": 83.22609054158185,
+            "TMus": 0.8692701960784314,
+            "GDT-TS": 0.8322609054158185,
+            "LDDT_ca": 0.8341379261531917,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.9647547012166955,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 714,
           "target_count": 714,
@@ -2331,6 +2531,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 81.7184211408748,
+            "TMus": 0.8552817105263157,
+            "GDT-TS": 0.8171842114087479,
+            "LDDT_ca": 0.8238626818554972,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.5224826337839463,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 152,
           "target_count": 152,
@@ -2474,6 +2694,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 84.82094448226466,
+            "TMus": 0.8733468224299066,
+            "GDT-TS": 0.8482094448226466,
+            "LDDT_ca": 0.8404221352012674,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.780653235124953,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "DPLM2.1",
           "case_count": 107,
           "target_count": 107,
@@ -2609,6 +2849,26 @@
           },
           "metric_status": {
             "LDDT_aa": "available"
+          }
+        },
+        {
+          "model": "RumiFold-Struct",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 85.02873886863172,
+            "TMus": 0.8823733333333333,
+            "GDT-TS": 0.8502873886863171,
+            "LDDT_ca": 0.8504111596206921,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.5837464389306977,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
           }
         },
         {
@@ -2755,6 +3015,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 79.20549091757694,
+            "TMus": 0.8379693636363637,
+            "GDT-TS": 0.7920549091757694,
+            "LDDT_ca": 0.803341582116362,
+            "LDDT_aa": null,
+            "RMSD_ca": 3.5453731427266484,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 110,
           "target_count": 110,
@@ -2891,6 +3171,26 @@
           },
           "metric_status": {
             "LDDT_aa": "available"
+          }
+        },
+        {
+          "model": "RumiFold-Struct",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 86.35671858533907,
+            "TMus": 0.899065,
+            "GDT-TS": 0.8635671858533907,
+            "LDDT_ca": 0.8572566001923174,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.301663490161684,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
           }
         },
         {
@@ -3035,6 +3335,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 82.65037898354169,
+            "TMus": 0.8720671559633028,
+            "GDT-TS": 0.8265037898354168,
+            "LDDT_ca": 0.8316114646061971,
+            "LDDT_aa": null,
+            "RMSD_ca": 2.8758625831155227,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 109,
           "target_count": 109,
@@ -3163,6 +3483,26 @@
             "LDDT_aa": 0.6820389534883721,
             "RMSD_ca": 8.861023706154647,
             "RMSD_aa": 9.290084354027602
+          }
+        },
+        {
+          "model": "RumiFold-Struct",
+          "case_count": 172,
+          "target_count": 130,
+          "successful": 172,
+          "failed": 0,
+          "metrics": {
+            "Score": 64.20901162790697,
+            "TM-score": 0.7085517441860465,
+            "GDT-TS": 0.6420901162790698,
+            "LDDT_ca": 0.7110127906976744,
+            "LDDT_aa": null,
+            "RMSD_ca": 7.458180630876319,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
           }
         },
         {
@@ -3300,6 +3640,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 38,
+          "target_count": 33,
+          "successful": 38,
+          "failed": 0,
+          "metrics": {
+            "Score": 54.15973684210527,
+            "TM-score": 0.5950684210526316,
+            "GDT-TS": 0.5415973684210527,
+            "LDDT_ca": 0.6236052631578947,
+            "LDDT_aa": null,
+            "RMSD_ca": 8.585296142924625,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 38,
           "target_count": 33,
@@ -3410,6 +3770,26 @@
             "LDDT_aa": 0.7236457627118643,
             "RMSD_ca": 9.8044327138725,
             "RMSD_aa": 10.160192641067832
+          }
+        },
+        {
+          "model": "RumiFold-Struct",
+          "case_count": 59,
+          "target_count": 44,
+          "successful": 59,
+          "failed": 0,
+          "metrics": {
+            "Score": 66.08118644067797,
+            "TM-score": 0.7192203389830508,
+            "GDT-TS": 0.6608118644067797,
+            "LDDT_ca": 0.7465,
+            "LDDT_aa": null,
+            "RMSD_ca": 7.203745883765657,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
           }
         },
         {
@@ -3539,6 +3919,26 @@
             "LDDT_aa": 0.7180786666666666,
             "RMSD_ca": 6.909430176665521,
             "RMSD_aa": 7.391788812493986
+          }
+        },
+        {
+          "model": "RumiFold-Struct",
+          "case_count": 75,
+          "target_count": 53,
+          "successful": 75,
+          "failed": 0,
+          "metrics": {
+            "Score": 67.82786666666667,
+            "TM-score": 0.7576573333333333,
+            "GDT-TS": 0.6782786666666667,
+            "LDDT_ca": 0.7273826666666666,
+            "LDDT_aa": null,
+            "RMSD_ca": 7.087264105832231,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
           }
         },
         {
@@ -4584,6 +4984,26 @@
           }
         },
         {
+          "model": "RumiFold-Struct",
+          "case_count": 183,
+          "target_count": 183,
+          "successful": 183,
+          "failed": 0,
+          "metrics": {
+            "Score": 77.01468097131038,
+            "TMus": 0.824286393442623,
+            "GDT-TS": 0.7701468097131039,
+            "LDDT_ca": 0.8160457511882057,
+            "LDDT_aa": null,
+            "RMSD_ca": 4.235744153676121,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "LDDT_aa": "not_applicable_incomplete_sidechains",
+            "RMSD_aa": "not_applicable_incomplete_sidechains"
+          }
+        },
+        {
           "model": "ESM3",
           "case_count": 183,
           "successful": 183,
@@ -4725,10 +5145,10 @@
       ],
       "missing_atoms": "Missing predicted atoms count as not preserved; atoms absent from the reference are excluded.",
       "scope": "CASP, PDB and CAMEO2208 for complete-sidechain models",
-      "display_policy": "Display '-' for ESM3, DPLM2 and DPLM2.1 because their outputs lack complete sidechains; original Dream scores remain in local result archives."
+      "display_policy": "Display '-' for ESM3, DPLM2 and DPLM2.1 because their outputs lack complete sidechains; original Dream scores remain in local result archives. RumiFold-Struct also displays - because official output contains N/CA/C only."
     }
   },
-  "published_date": "2026-12-08",
+  "published_date": "2026-12-09",
   "default_sort": {
     "metric": "Score",
     "underlying_metric": "GDT-TS",
@@ -4988,6 +5408,19 @@
       "physical_cores_per_target": 1,
       "results_sha256": "26d4b054faf997bc03d232234b5bffb226b44d03e75c1b28e95817af06c5eaed",
       "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
+    },
+    {
+      "name": "RumiFold-Struct",
+      "checkpoint": "rumifold-struct-174k",
+      "source": "https://github.com/kevinlu4588/RumiFold",
+      "source_commit": "f3ec97195973ee5e8cda27ed0dfb83faa4f69e33",
+      "inference": "Official final-layer ESM-C features, two Qwen folding passes, official geometry refiner; no O or sidechain reconstruction; one deterministic prediction per full target, seed 0; SDPA/default official kernels as in verified local setup",
+      "results_sha256": "828a8976c4c3431a8967c3f1d32e4c426e89b507c91ad147241dbcf60ae37b51",
+      "jsonl_sha256": "6c0a637da9fd9d0118d6ffd433ffa1f50ba747cef15d6ae36d8a8764c4131ff3",
+      "unavailable_metrics": [
+        "LDDT_aa",
+        "RMSD_aa"
+      ]
     }
   ],
   "aggregate_provenance": {
@@ -5490,5 +5923,18 @@
       "Apple": "#71717a"
     },
     "color_policy": "Reuse the same family tag and score-bar colors across leaderboard sections; ESM uses the established teal."
+  },
+  "rumifold_publication": {
+    "targets": 1027,
+    "scoring_units": 1069,
+    "full_sequence_identity_verified": true,
+    "structure_and_reference_hashes_verified": true,
+    "aggregation": "Equal-weight means; CASP domains and PDB cases pooled independently; CAMEO separate",
+    "palette": {
+      "tag": "#8b5e34",
+      "background": "#f4eadf",
+      "bar": "#a47148"
+    },
+    "results_sha256": "828a8976c4c3431a8967c3f1d32e4c426e89b507c91ad147241dbcf60ae37b51"
   }
 }
