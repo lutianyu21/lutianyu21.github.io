@@ -15,7 +15,7 @@
       "year": 2021,
       "results": [
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 152,
           "target_count": 152,
           "successful": 152,
@@ -31,6 +31,26 @@
           },
           "metric_status": {
             "LDDT_aa": "available"
+          }
+        },
+        {
+          "model": "SimpleFold2",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 87.19263329252642,
+            "TMus": 0.8915217105263158,
+            "GDT-TS": 0.8719263329252642,
+            "LDDT_ca": 0.8821574330737374,
+            "LDDT_aa": 0.8283736842105263,
+            "RMSD_ca": 2.797632308262572,
+            "RMSD_aa": 3.269549434005724
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
           }
         },
         {
@@ -178,7 +198,27 @@
       "year": 2022,
       "results": [
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold2",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 89.85045038320169,
+            "TMus": 0.9077622429906542,
+            "GDT-TS": 0.8985045038320169,
+            "LDDT_ca": 0.8986008559525395,
+            "LDDT_aa": 0.8516383177570094,
+            "RMSD_ca": 2.1647357407395624,
+            "RMSD_aa": 2.6147325320042922
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
+          "model": "SimpleFold1",
           "case_count": 107,
           "target_count": 107,
           "successful": 107,
@@ -355,7 +395,27 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold2",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 89.40566195187476,
+            "TMus": 0.9052931060606061,
+            "GDT-TS": 0.8940566195187476,
+            "LDDT_ca": 0.8984121363077047,
+            "LDDT_aa": 0.8459598484848485,
+            "RMSD_ca": 2.253843242494433,
+            "RMSD_aa": 2.7015311086881146
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
+          "model": "SimpleFold1",
           "case_count": 132,
           "target_count": 132,
           "successful": 132,
@@ -499,7 +559,27 @@
       "year": 2024,
       "results": [
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold2",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 87.6314536430032,
+            "TMus": 0.8951871818181818,
+            "GDT-TS": 0.8763145364300319,
+            "LDDT_ca": 0.8848773707615742,
+            "LDDT_aa": 0.8357209090909091,
+            "RMSD_ca": 2.5807453854166167,
+            "RMSD_aa": 3.0038558777869975
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
+          "model": "SimpleFold1",
           "case_count": 110,
           "target_count": 110,
           "successful": 110,
@@ -677,6 +757,26 @@
           }
         },
         {
+          "model": "SimpleFold2",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 90.8095586761527,
+            "TMus": 0.92415875,
+            "GDT-TS": 0.908095586761527,
+            "LDDT_ca": 0.9081780585077186,
+            "LDDT_aa": 0.8580644230769231,
+            "RMSD_ca": 1.925793302167028,
+            "RMSD_aa": 2.3567240309561392
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold1",
           "case_count": 104,
           "target_count": 104,
@@ -696,7 +796,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 104,
           "target_count": 104,
           "successful": 104,
@@ -819,6 +919,26 @@
       "year": 2026,
       "results": [
         {
+          "model": "SimpleFold2",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 89.63114756813535,
+            "TMus": 0.9181611926605504,
+            "GDT-TS": 0.8963114756813535,
+            "LDDT_ca": 0.8993913125221576,
+            "LDDT_aa": 0.8457587155963303,
+            "RMSD_ca": 2.156125208155092,
+            "RMSD_aa": 2.5927826246608623
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold2-Fast",
           "case_count": 109,
           "target_count": 109,
@@ -838,7 +958,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 109,
           "target_count": 109,
           "successful": 109,
@@ -979,6 +1099,26 @@
       "year": 2020,
       "results": [
         {
+          "model": "SimpleFold2",
+          "case_count": 38,
+          "target_count": 33,
+          "successful": 38,
+          "failed": 0,
+          "metrics": {
+            "Score": 69.81447368421053,
+            "GDT-TS": 0.6981447368421053,
+            "LDDT_ca": 0.7530947368421053,
+            "LDDT_aa": 0.6942657894736842,
+            "RMSD_ca": 6.27223646766737,
+            "RMSD_aa": 6.759527424455969,
+            "TM-score": 0.7215236842105264
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold2-Fast",
           "case_count": 38,
           "target_count": 33,
@@ -995,7 +1135,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 38,
           "target_count": 33,
           "successful": 38,
@@ -1144,6 +1284,26 @@
           }
         },
         {
+          "model": "SimpleFold2",
+          "case_count": 59,
+          "target_count": 44,
+          "successful": 59,
+          "failed": 0,
+          "metrics": {
+            "Score": 71.70762711864407,
+            "GDT-TS": 0.7170762711864407,
+            "LDDT_ca": 0.827406779661017,
+            "LDDT_aa": 0.7577593220338983,
+            "RMSD_ca": 8.052843729268723,
+            "RMSD_aa": 8.457919145003242,
+            "TM-score": 0.7523338983050848
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold1",
           "case_count": 59,
           "target_count": 44,
@@ -1180,7 +1340,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 59,
           "target_count": 44,
           "successful": 59,
@@ -1293,6 +1453,26 @@
           }
         },
         {
+          "model": "SimpleFold2",
+          "case_count": 75,
+          "target_count": 53,
+          "successful": 75,
+          "failed": 0,
+          "metrics": {
+            "Score": 75.58173333333333,
+            "GDT-TS": 0.7558173333333333,
+            "LDDT_ca": 0.8024546666666666,
+            "LDDT_aa": 0.7338773333333334,
+            "RMSD_ca": 6.818700596600558,
+            "RMSD_aa": 7.304528103927181,
+            "TM-score": 0.8029026666666667
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold1",
           "case_count": 75,
           "target_count": 53,
@@ -1329,7 +1509,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 75,
           "target_count": 53,
           "successful": 75,
@@ -1400,42 +1580,6 @@
           "source_model_harness": "Fable5.2@ClaudeCode"
         },
         {
-          "model": "Fable5.2",
-          "original_model": "Claude Fable 5.2",
-          "model_key": "fable52",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 24.136444444444443,
-            "TM-score": 0.3165902222222222,
-            "GDT-TS": 0.24136444444444444,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.31346222222222225,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Fable5.2@ClaudeCode"
-        },
-        {
           "model": "Gemini4-Neon",
           "original_model": "Gemini 4 Neon",
           "model_key": "neon",
@@ -1452,42 +1596,6 @@
             "GDT-TS": 0.5533817777777778,
             "LDDT_ca": null,
             "LDDT_aa": 0.5412662222222222,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini4-Neon@GeminiCLI"
-        },
-        {
-          "model": "Gemini4-Neon",
-          "original_model": "Gemini 4 Neon",
-          "model_key": "neon",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 19.504,
-            "TM-score": 0.2630875555555556,
-            "GDT-TS": 0.19504000000000002,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.27575466666666665,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -1544,42 +1652,6 @@
           "source_model_harness": "GPT6.2-Sol@Codex"
         },
         {
-          "model": "GPT6.2-Sol",
-          "original_model": "GPT-6.2 Sol",
-          "model_key": "codex",
-          "harness": "Codex CLI",
-          "provider": "OpenAI",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 17.6512,
-            "TM-score": 0.2307751111111111,
-            "GDT-TS": 0.176512,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.25756844444444443,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "GPT6.2-Sol@Codex"
-        },
-        {
           "model": "Sonnet5.5",
           "original_model": "Claude Sonnet 5.5",
           "model_key": "sonnet55",
@@ -1596,42 +1668,6 @@
             "GDT-TS": 0.5271164444444445,
             "LDDT_ca": null,
             "LDDT_aa": 0.5085493333333333,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Sonnet5.5@ClaudeCode"
-        },
-        {
-          "model": "Sonnet5.5",
-          "original_model": "Claude Sonnet 5.5",
-          "model_key": "sonnet55",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 18.364622222222224,
-            "TM-score": 0.24751244444444445,
-            "GDT-TS": 0.18364622222222224,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.2598848888888889,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -1688,42 +1724,6 @@
           "source_model_harness": "Opus5.5@ClaudeCode"
         },
         {
-          "model": "Opus5.5",
-          "original_model": "Claude Opus 5.5",
-          "model_key": "opus55",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 20.291066666666666,
-            "TM-score": 0.27177422222222225,
-            "GDT-TS": 0.20291066666666666,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.2819853333333333,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Opus5.5@ClaudeCode"
-        },
-        {
           "model": "Opus5",
           "original_model": "Claude Opus 5",
           "model_key": "opus5",
@@ -1760,42 +1760,6 @@
           "source_model_harness": "Opus5@ClaudeCode"
         },
         {
-          "model": "Opus5",
-          "original_model": "Claude Opus 5",
-          "model_key": "opus5",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 18.4276,
-            "TM-score": 0.24217644444444444,
-            "GDT-TS": 0.18427600000000002,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.26404622222222224,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Opus5@ClaudeCode"
-        },
-        {
           "model": "Fable5.1",
           "original_model": "Claude Fable 5.1",
           "model_key": "fable51",
@@ -1812,42 +1776,6 @@
             "GDT-TS": 0.49690399999999996,
             "LDDT_ca": null,
             "LDDT_aa": 0.47955155555555556,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": "The harness fallback model answered in at least 5% of sessions.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Fable5.1@ClaudeCode"
-        },
-        {
-          "model": "Fable5.1",
-          "original_model": "Claude Fable 5.1",
-          "model_key": "fable51",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 18.03502222222222,
-            "TM-score": 0.23947955555555556,
-            "GDT-TS": 0.18035022222222222,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.2540862222222222,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -1923,42 +1851,6 @@
           "source_model_harness": "Gemini4-Argon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Argon",
-          "original_model": "Gemini 4 Argon",
-          "model_key": "argon",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 14.653333333333332,
-            "TM-score": 0.19891733333333333,
-            "GDT-TS": 0.14653333333333332,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.21749777777777776,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini4-Argon@GeminiCLI"
-        },
-        {
           "model": "Gemini4-Carbon",
           "original_model": "Gemini 4 Carbon",
           "model_key": "carbon",
@@ -1975,42 +1867,6 @@
             "GDT-TS": 0.46597422222222223,
             "LDDT_ca": null,
             "LDDT_aa": 0.45296755555555557,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": "Includes 12 sessions rerun by a manual decision outside the standard retry rule.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini4-Carbon@GeminiCLI"
-        },
-        {
-          "model": "Gemini4-Carbon",
-          "original_model": "Gemini 4 Carbon",
-          "model_key": "carbon",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 15.440133333333334,
-            "TM-score": 0.20853955555555556,
-            "GDT-TS": 0.15440133333333333,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.21488488888888888,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -2086,42 +1942,6 @@
           "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
         },
         {
-          "model": "Gemini3.8-Flash",
-          "original_model": "Gemini 3.8 Flash",
-          "model_key": "flash38",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 13.574444444444444,
-            "TM-score": 0.16501955555555556,
-            "GDT-TS": 0.13574444444444445,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.18767022222222224,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
-        },
-        {
           "model": "Gemini4-Hydrogen",
           "original_model": "Gemini 4 Hydrogen",
           "model_key": "hydrogen",
@@ -2138,42 +1958,6 @@
             "GDT-TS": 0.36040577777777777,
             "LDDT_ca": null,
             "LDDT_aa": 0.34532355555555555,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
-        },
-        {
-          "model": "Gemini4-Hydrogen",
-          "original_model": "Gemini 4 Hydrogen",
-          "model_key": "hydrogen",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 5.307333333333333,
-            "TM-score": 0.06963333333333334,
-            "GDT-TS": 0.053073333333333333,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.08056266666666667,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -2230,6 +2014,366 @@
           "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
         },
         {
+          "model": "Fable5.2",
+          "original_model": "Claude Fable 5.2",
+          "model_key": "fable52",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 24.136444444444443,
+            "TM-score": 0.3165902222222222,
+            "GDT-TS": 0.24136444444444444,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.31346222222222225,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.2@ClaudeCode"
+        },
+        {
+          "model": "Opus5.5",
+          "original_model": "Claude Opus 5.5",
+          "model_key": "opus55",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 20.291066666666666,
+            "TM-score": 0.27177422222222225,
+            "GDT-TS": 0.20291066666666666,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.2819853333333333,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5.5@ClaudeCode"
+        },
+        {
+          "model": "Gemini4-Neon",
+          "original_model": "Gemini 4 Neon",
+          "model_key": "neon",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 19.504,
+            "TM-score": 0.2630875555555556,
+            "GDT-TS": 0.19504000000000002,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.27575466666666665,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Neon@GeminiCLI"
+        },
+        {
+          "model": "Opus5",
+          "original_model": "Claude Opus 5",
+          "model_key": "opus5",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 18.4276,
+            "TM-score": 0.24217644444444444,
+            "GDT-TS": 0.18427600000000002,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.26404622222222224,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5@ClaudeCode"
+        },
+        {
+          "model": "Sonnet5.5",
+          "original_model": "Claude Sonnet 5.5",
+          "model_key": "sonnet55",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 18.364622222222224,
+            "TM-score": 0.24751244444444445,
+            "GDT-TS": 0.18364622222222224,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.2598848888888889,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Sonnet5.5@ClaudeCode"
+        },
+        {
+          "model": "Fable5.1",
+          "original_model": "Claude Fable 5.1",
+          "model_key": "fable51",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 18.03502222222222,
+            "TM-score": 0.23947955555555556,
+            "GDT-TS": 0.18035022222222222,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.2540862222222222,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": "The harness fallback model answered in at least 5% of sessions.",
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.1@ClaudeCode"
+        },
+        {
+          "model": "GPT6.2-Sol",
+          "original_model": "GPT-6.2 Sol",
+          "model_key": "codex",
+          "harness": "Codex CLI",
+          "provider": "OpenAI",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 17.6512,
+            "TM-score": 0.2307751111111111,
+            "GDT-TS": 0.176512,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.25756844444444443,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "GPT6.2-Sol@Codex"
+        },
+        {
+          "model": "Gemini4-Carbon",
+          "original_model": "Gemini 4 Carbon",
+          "model_key": "carbon",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 15.440133333333334,
+            "TM-score": 0.20853955555555556,
+            "GDT-TS": 0.15440133333333333,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.21488488888888888,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": "Includes 12 sessions rerun by a manual decision outside the standard retry rule.",
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Carbon@GeminiCLI"
+        },
+        {
+          "model": "Gemini4-Argon",
+          "original_model": "Gemini 4 Argon",
+          "model_key": "argon",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 14.653333333333332,
+            "TM-score": 0.19891733333333333,
+            "GDT-TS": 0.14653333333333332,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.21749777777777776,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Argon@GeminiCLI"
+        },
+        {
+          "model": "Gemini3.8-Flash",
+          "original_model": "Gemini 3.8 Flash",
+          "model_key": "flash38",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 13.574444444444444,
+            "TM-score": 0.16501955555555556,
+            "GDT-TS": 0.13574444444444445,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.18767022222222224,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
+        },
+        {
           "model": "Gemini3.1-Pro",
           "original_model": "Gemini 3.1 Pro",
           "model_key": "gemini31pro",
@@ -2264,6 +2408,42 @@
           "provenance_note": null,
           "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
           "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
+        },
+        {
+          "model": "Gemini4-Hydrogen",
+          "original_model": "Gemini 4 Hydrogen",
+          "model_key": "hydrogen",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 5.307333333333333,
+            "TM-score": 0.06963333333333334,
+            "GDT-TS": 0.053073333333333333,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.08056266666666667,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
         }
       ],
       "url": "?folding-year=casp16#folding",
@@ -2308,7 +2488,7 @@
       "year": null,
       "results": [
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 714,
           "target_count": 714,
           "successful": 714,
@@ -2324,6 +2504,26 @@
           },
           "metric_status": {
             "LDDT_aa": "available"
+          }
+        },
+        {
+          "model": "SimpleFold2",
+          "case_count": 714,
+          "target_count": 714,
+          "successful": 714,
+          "failed": 0,
+          "metrics": {
+            "Score": 88.9667715925645,
+            "TMus": 0.905886862745098,
+            "GDT-TS": 0.889667715925645,
+            "LDDT_ca": 0.8944668142020139,
+            "LDDT_aa": 0.8432219887955182,
+            "RMSD_ca": 2.343916367835312,
+            "RMSD_aa": 2.7891971331991634
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
           }
         },
         {
@@ -2474,7 +2674,7 @@
       "year": 2021,
       "results": [
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 152,
           "target_count": 152,
           "successful": 152,
@@ -2490,6 +2690,26 @@
           },
           "metric_status": {
             "LDDT_aa": "available"
+          }
+        },
+        {
+          "model": "SimpleFold2",
+          "case_count": 152,
+          "target_count": 152,
+          "successful": 152,
+          "failed": 0,
+          "metrics": {
+            "Score": 87.19263329252642,
+            "TMus": 0.8915217105263158,
+            "GDT-TS": 0.8719263329252642,
+            "LDDT_ca": 0.8821574330737374,
+            "LDDT_aa": 0.8283736842105263,
+            "RMSD_ca": 2.797632308262572,
+            "RMSD_aa": 3.269549434005724
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
           }
         },
         {
@@ -2637,7 +2857,27 @@
       "year": 2022,
       "results": [
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold2",
+          "case_count": 107,
+          "target_count": 107,
+          "successful": 107,
+          "failed": 0,
+          "metrics": {
+            "Score": 89.85045038320169,
+            "TMus": 0.9077622429906542,
+            "GDT-TS": 0.8985045038320169,
+            "LDDT_ca": 0.8986008559525395,
+            "LDDT_aa": 0.8516383177570094,
+            "RMSD_ca": 2.1647357407395624,
+            "RMSD_aa": 2.6147325320042922
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
+          "model": "SimpleFold1",
           "case_count": 107,
           "target_count": 107,
           "successful": 107,
@@ -2814,7 +3054,27 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold2",
+          "case_count": 132,
+          "target_count": 132,
+          "successful": 132,
+          "failed": 0,
+          "metrics": {
+            "Score": 89.40566195187476,
+            "TMus": 0.9052931060606061,
+            "GDT-TS": 0.8940566195187476,
+            "LDDT_ca": 0.8984121363077047,
+            "LDDT_aa": 0.8459598484848485,
+            "RMSD_ca": 2.253843242494433,
+            "RMSD_aa": 2.7015311086881146
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
+          "model": "SimpleFold1",
           "case_count": 132,
           "target_count": 132,
           "successful": 132,
@@ -2958,7 +3218,27 @@
       "year": 2024,
       "results": [
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold2",
+          "case_count": 110,
+          "target_count": 110,
+          "successful": 110,
+          "failed": 0,
+          "metrics": {
+            "Score": 87.6314536430032,
+            "TMus": 0.8951871818181818,
+            "GDT-TS": 0.8763145364300319,
+            "LDDT_ca": 0.8848773707615742,
+            "LDDT_aa": 0.8357209090909091,
+            "RMSD_ca": 2.5807453854166167,
+            "RMSD_aa": 3.0038558777869975
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
+          "model": "SimpleFold1",
           "case_count": 110,
           "target_count": 110,
           "successful": 110,
@@ -3136,6 +3416,26 @@
           }
         },
         {
+          "model": "SimpleFold2",
+          "case_count": 104,
+          "target_count": 104,
+          "successful": 104,
+          "failed": 0,
+          "metrics": {
+            "Score": 90.8095586761527,
+            "TMus": 0.92415875,
+            "GDT-TS": 0.908095586761527,
+            "LDDT_ca": 0.9081780585077186,
+            "LDDT_aa": 0.8580644230769231,
+            "RMSD_ca": 1.925793302167028,
+            "RMSD_aa": 2.3567240309561392
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold1",
           "case_count": 104,
           "target_count": 104,
@@ -3155,7 +3455,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 104,
           "target_count": 104,
           "successful": 104,
@@ -3278,6 +3578,26 @@
       "year": 2026,
       "results": [
         {
+          "model": "SimpleFold2",
+          "case_count": 109,
+          "target_count": 109,
+          "successful": 109,
+          "failed": 0,
+          "metrics": {
+            "Score": 89.63114756813535,
+            "TMus": 0.9181611926605504,
+            "GDT-TS": 0.8963114756813535,
+            "LDDT_ca": 0.8993913125221576,
+            "LDDT_aa": 0.8457587155963303,
+            "RMSD_ca": 2.156125208155092,
+            "RMSD_aa": 2.5927826246608623
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold2-Fast",
           "case_count": 109,
           "target_count": 109,
@@ -3297,7 +3617,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 109,
           "target_count": 109,
           "successful": 109,
@@ -3454,6 +3774,26 @@
           }
         },
         {
+          "model": "SimpleFold2",
+          "case_count": 172,
+          "target_count": 130,
+          "successful": 172,
+          "failed": 0,
+          "metrics": {
+            "Score": 72.97866279069767,
+            "GDT-TS": 0.7297866279069768,
+            "LDDT_ca": 0.8001087209302326,
+            "LDDT_aa": 0.733318023255814,
+            "RMSD_ca": 7.121309945018933,
+            "RMSD_aa": 7.579760927203818,
+            "TM-score": 0.7675773255813954
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold1",
           "case_count": 172,
           "target_count": 130,
@@ -3470,7 +3810,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 172,
           "target_count": 130,
           "successful": 172,
@@ -3592,6 +3932,26 @@
       "year": 2020,
       "results": [
         {
+          "model": "SimpleFold2",
+          "case_count": 38,
+          "target_count": 33,
+          "successful": 38,
+          "failed": 0,
+          "metrics": {
+            "Score": 69.81447368421053,
+            "GDT-TS": 0.6981447368421053,
+            "LDDT_ca": 0.7530947368421053,
+            "LDDT_aa": 0.6942657894736842,
+            "RMSD_ca": 6.27223646766737,
+            "RMSD_aa": 6.759527424455969,
+            "TM-score": 0.7215236842105264
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold2-Fast",
           "case_count": 38,
           "target_count": 33,
@@ -3608,7 +3968,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 38,
           "target_count": 33,
           "successful": 38,
@@ -3757,6 +4117,26 @@
           }
         },
         {
+          "model": "SimpleFold2",
+          "case_count": 59,
+          "target_count": 44,
+          "successful": 59,
+          "failed": 0,
+          "metrics": {
+            "Score": 71.70762711864407,
+            "GDT-TS": 0.7170762711864407,
+            "LDDT_ca": 0.827406779661017,
+            "LDDT_aa": 0.7577593220338983,
+            "RMSD_ca": 8.052843729268723,
+            "RMSD_aa": 8.457919145003242,
+            "TM-score": 0.7523338983050848
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold1",
           "case_count": 59,
           "target_count": 44,
@@ -3793,7 +4173,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 59,
           "target_count": 44,
           "successful": 59,
@@ -3906,6 +4286,26 @@
           }
         },
         {
+          "model": "SimpleFold2",
+          "case_count": 75,
+          "target_count": 53,
+          "successful": 75,
+          "failed": 0,
+          "metrics": {
+            "Score": 75.58173333333333,
+            "GDT-TS": 0.7558173333333333,
+            "LDDT_ca": 0.8024546666666666,
+            "LDDT_aa": 0.7338773333333334,
+            "RMSD_ca": 6.818700596600558,
+            "RMSD_aa": 7.304528103927181,
+            "TM-score": 0.8029026666666667
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold1",
           "case_count": 75,
           "target_count": 53,
@@ -3942,7 +4342,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 75,
           "target_count": 53,
           "successful": 75,
@@ -4013,42 +4413,6 @@
           "source_model_harness": "Fable5.2@ClaudeCode"
         },
         {
-          "model": "Fable5.2",
-          "original_model": "Claude Fable 5.2",
-          "model_key": "fable52",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 24.136444444444443,
-            "TM-score": 0.3165902222222222,
-            "GDT-TS": 0.24136444444444444,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.31346222222222225,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Fable5.2@ClaudeCode"
-        },
-        {
           "model": "Gemini4-Neon",
           "original_model": "Gemini 4 Neon",
           "model_key": "neon",
@@ -4065,42 +4429,6 @@
             "GDT-TS": 0.5533817777777778,
             "LDDT_ca": null,
             "LDDT_aa": 0.5412662222222222,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini4-Neon@GeminiCLI"
-        },
-        {
-          "model": "Gemini4-Neon",
-          "original_model": "Gemini 4 Neon",
-          "model_key": "neon",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 19.504,
-            "TM-score": 0.2630875555555556,
-            "GDT-TS": 0.19504000000000002,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.27575466666666665,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -4157,42 +4485,6 @@
           "source_model_harness": "GPT6.2-Sol@Codex"
         },
         {
-          "model": "GPT6.2-Sol",
-          "original_model": "GPT-6.2 Sol",
-          "model_key": "codex",
-          "harness": "Codex CLI",
-          "provider": "OpenAI",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 17.6512,
-            "TM-score": 0.2307751111111111,
-            "GDT-TS": 0.176512,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.25756844444444443,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "GPT6.2-Sol@Codex"
-        },
-        {
           "model": "Sonnet5.5",
           "original_model": "Claude Sonnet 5.5",
           "model_key": "sonnet55",
@@ -4209,42 +4501,6 @@
             "GDT-TS": 0.5271164444444445,
             "LDDT_ca": null,
             "LDDT_aa": 0.5085493333333333,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Sonnet5.5@ClaudeCode"
-        },
-        {
-          "model": "Sonnet5.5",
-          "original_model": "Claude Sonnet 5.5",
-          "model_key": "sonnet55",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 18.364622222222224,
-            "TM-score": 0.24751244444444445,
-            "GDT-TS": 0.18364622222222224,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.2598848888888889,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -4301,42 +4557,6 @@
           "source_model_harness": "Opus5.5@ClaudeCode"
         },
         {
-          "model": "Opus5.5",
-          "original_model": "Claude Opus 5.5",
-          "model_key": "opus55",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 20.291066666666666,
-            "TM-score": 0.27177422222222225,
-            "GDT-TS": 0.20291066666666666,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.2819853333333333,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Opus5.5@ClaudeCode"
-        },
-        {
           "model": "Opus5",
           "original_model": "Claude Opus 5",
           "model_key": "opus5",
@@ -4373,42 +4593,6 @@
           "source_model_harness": "Opus5@ClaudeCode"
         },
         {
-          "model": "Opus5",
-          "original_model": "Claude Opus 5",
-          "model_key": "opus5",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 18.4276,
-            "TM-score": 0.24217644444444444,
-            "GDT-TS": 0.18427600000000002,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.26404622222222224,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Opus5@ClaudeCode"
-        },
-        {
           "model": "Fable5.1",
           "original_model": "Claude Fable 5.1",
           "model_key": "fable51",
@@ -4425,42 +4609,6 @@
             "GDT-TS": 0.49690399999999996,
             "LDDT_ca": null,
             "LDDT_aa": 0.47955155555555556,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": "The harness fallback model answered in at least 5% of sessions.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Fable5.1@ClaudeCode"
-        },
-        {
-          "model": "Fable5.1",
-          "original_model": "Claude Fable 5.1",
-          "model_key": "fable51",
-          "harness": "Claude Code",
-          "provider": "Anthropic",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 18.03502222222222,
-            "TM-score": 0.23947955555555556,
-            "GDT-TS": 0.18035022222222222,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.2540862222222222,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -4536,42 +4684,6 @@
           "source_model_harness": "Gemini4-Argon@GeminiCLI"
         },
         {
-          "model": "Gemini4-Argon",
-          "original_model": "Gemini 4 Argon",
-          "model_key": "argon",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 14.653333333333332,
-            "TM-score": 0.19891733333333333,
-            "GDT-TS": 0.14653333333333332,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.21749777777777776,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini4-Argon@GeminiCLI"
-        },
-        {
           "model": "Gemini4-Carbon",
           "original_model": "Gemini 4 Carbon",
           "model_key": "carbon",
@@ -4588,42 +4700,6 @@
             "GDT-TS": 0.46597422222222223,
             "LDDT_ca": null,
             "LDDT_aa": 0.45296755555555557,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": "Includes 12 sessions rerun by a manual decision outside the standard retry rule.",
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini4-Carbon@GeminiCLI"
-        },
-        {
-          "model": "Gemini4-Carbon",
-          "original_model": "Gemini 4 Carbon",
-          "model_key": "carbon",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 15.440133333333334,
-            "TM-score": 0.20853955555555556,
-            "GDT-TS": 0.15440133333333333,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.21488488888888888,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -4699,42 +4775,6 @@
           "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
         },
         {
-          "model": "Gemini3.8-Flash",
-          "original_model": "Gemini 3.8 Flash",
-          "model_key": "flash38",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 13.574444444444444,
-            "TM-score": 0.16501955555555556,
-            "GDT-TS": 0.13574444444444445,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.18767022222222224,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
-        },
-        {
           "model": "Gemini4-Hydrogen",
           "original_model": "Gemini 4 Hydrogen",
           "model_key": "hydrogen",
@@ -4751,42 +4791,6 @@
             "GDT-TS": 0.36040577777777777,
             "LDDT_ca": null,
             "LDDT_aa": 0.34532355555555555,
-            "RMSD_ca": null,
-            "RMSD_aa": null
-          },
-          "metric_status": {
-            "Score": "available",
-            "TM-score": "available",
-            "GDT-TS": "available",
-            "LDDT_ca": "not_published",
-            "LDDT_aa": "available",
-            "RMSD_ca": "not_published",
-            "RMSD_aa": "not_published"
-          },
-          "source": "Dream-Folding-Bench",
-          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
-          "protocol": "dream_published_casp16_3h_geometry_physics",
-          "provenance_note": null,
-          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
-          "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
-        },
-        {
-          "model": "Gemini4-Hydrogen",
-          "original_model": "Gemini 4 Hydrogen",
-          "model_key": "hydrogen",
-          "harness": "Gemini CLI",
-          "provider": "Google",
-          "setting": "closed-book",
-          "setting_label": "close",
-          "case_count": 75,
-          "target_count": 53,
-          "run_count": 3,
-          "metrics": {
-            "Score": 5.307333333333333,
-            "TM-score": 0.06963333333333334,
-            "GDT-TS": 0.053073333333333333,
-            "LDDT_ca": null,
-            "LDDT_aa": 0.08056266666666667,
             "RMSD_ca": null,
             "RMSD_aa": null
           },
@@ -4843,6 +4847,366 @@
           "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
         },
         {
+          "model": "Fable5.2",
+          "original_model": "Claude Fable 5.2",
+          "model_key": "fable52",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 24.136444444444443,
+            "TM-score": 0.3165902222222222,
+            "GDT-TS": 0.24136444444444444,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.31346222222222225,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.2@ClaudeCode"
+        },
+        {
+          "model": "Opus5.5",
+          "original_model": "Claude Opus 5.5",
+          "model_key": "opus55",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 20.291066666666666,
+            "TM-score": 0.27177422222222225,
+            "GDT-TS": 0.20291066666666666,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.2819853333333333,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5.5@ClaudeCode"
+        },
+        {
+          "model": "Gemini4-Neon",
+          "original_model": "Gemini 4 Neon",
+          "model_key": "neon",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 19.504,
+            "TM-score": 0.2630875555555556,
+            "GDT-TS": 0.19504000000000002,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.27575466666666665,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Neon@GeminiCLI"
+        },
+        {
+          "model": "Opus5",
+          "original_model": "Claude Opus 5",
+          "model_key": "opus5",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 18.4276,
+            "TM-score": 0.24217644444444444,
+            "GDT-TS": 0.18427600000000002,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.26404622222222224,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Opus5@ClaudeCode"
+        },
+        {
+          "model": "Sonnet5.5",
+          "original_model": "Claude Sonnet 5.5",
+          "model_key": "sonnet55",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 18.364622222222224,
+            "TM-score": 0.24751244444444445,
+            "GDT-TS": 0.18364622222222224,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.2598848888888889,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Sonnet5.5@ClaudeCode"
+        },
+        {
+          "model": "Fable5.1",
+          "original_model": "Claude Fable 5.1",
+          "model_key": "fable51",
+          "harness": "Claude Code",
+          "provider": "Anthropic",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 18.03502222222222,
+            "TM-score": 0.23947955555555556,
+            "GDT-TS": 0.18035022222222222,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.2540862222222222,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": "The harness fallback model answered in at least 5% of sessions.",
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Fable5.1@ClaudeCode"
+        },
+        {
+          "model": "GPT6.2-Sol",
+          "original_model": "GPT-6.2 Sol",
+          "model_key": "codex",
+          "harness": "Codex CLI",
+          "provider": "OpenAI",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 17.6512,
+            "TM-score": 0.2307751111111111,
+            "GDT-TS": 0.176512,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.25756844444444443,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "GPT6.2-Sol@Codex"
+        },
+        {
+          "model": "Gemini4-Carbon",
+          "original_model": "Gemini 4 Carbon",
+          "model_key": "carbon",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 15.440133333333334,
+            "TM-score": 0.20853955555555556,
+            "GDT-TS": 0.15440133333333333,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.21488488888888888,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": "Includes 12 sessions rerun by a manual decision outside the standard retry rule.",
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Carbon@GeminiCLI"
+        },
+        {
+          "model": "Gemini4-Argon",
+          "original_model": "Gemini 4 Argon",
+          "model_key": "argon",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 14.653333333333332,
+            "TM-score": 0.19891733333333333,
+            "GDT-TS": 0.14653333333333332,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.21749777777777776,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Argon@GeminiCLI"
+        },
+        {
+          "model": "Gemini3.8-Flash",
+          "original_model": "Gemini 3.8 Flash",
+          "model_key": "flash38",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 13.574444444444444,
+            "TM-score": 0.16501955555555556,
+            "GDT-TS": 0.13574444444444445,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.18767022222222224,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini3.8-Flash@GeminiCLI"
+        },
+        {
           "model": "Gemini3.1-Pro",
           "original_model": "Gemini 3.1 Pro",
           "model_key": "gemini31pro",
@@ -4877,6 +5241,42 @@
           "provenance_note": null,
           "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
           "source_model_harness": "Gemini3.1-Pro@GeminiCLI"
+        },
+        {
+          "model": "Gemini4-Hydrogen",
+          "original_model": "Gemini 4 Hydrogen",
+          "model_key": "hydrogen",
+          "harness": "Gemini CLI",
+          "provider": "Google",
+          "setting": "closed-book",
+          "setting_label": "close",
+          "case_count": 75,
+          "target_count": 53,
+          "run_count": 3,
+          "metrics": {
+            "Score": 5.307333333333333,
+            "TM-score": 0.06963333333333334,
+            "GDT-TS": 0.053073333333333333,
+            "LDDT_ca": null,
+            "LDDT_aa": 0.08056266666666667,
+            "RMSD_ca": null,
+            "RMSD_aa": null
+          },
+          "metric_status": {
+            "Score": "available",
+            "TM-score": "available",
+            "GDT-TS": "available",
+            "LDDT_ca": "not_published",
+            "LDDT_aa": "available",
+            "RMSD_ca": "not_published",
+            "RMSD_aa": "not_published"
+          },
+          "source": "Dream-Folding-Bench",
+          "source_url": "https://zhengkid.github.io/dream-folding-bench/",
+          "protocol": "dream_published_casp16_3h_geometry_physics",
+          "provenance_note": null,
+          "aggregation": "Mean across 3 runs, each run averaged equally over 75 evaluation units",
+          "source_model_harness": "Gemini4-Hydrogen@GeminiCLI"
         }
       ],
       "url": "?folding-year=casp16#folding",
@@ -4930,6 +5330,26 @@
       },
       "results": [
         {
+          "model": "SimpleFold2",
+          "case_count": 183,
+          "target_count": 183,
+          "successful": 183,
+          "failed": 0,
+          "metrics": {
+            "Score": 84.58961795230732,
+            "TMus": 0.8666341530054645,
+            "GDT-TS": 0.8458961795230733,
+            "LDDT_ca": 0.8970968387331238,
+            "LDDT_aa": 0.8392251366120218,
+            "RMSD_ca": 3.5545451126965215,
+            "RMSD_aa": 3.973876582432277
+          },
+          "metric_status": {
+            "LDDT_aa": "available",
+            "RMSD_aa": "available"
+          }
+        },
+        {
           "model": "ESMFold2-Fast",
           "case_count": 183,
           "successful": 183,
@@ -4966,7 +5386,7 @@
           }
         },
         {
-          "model": "SimpleFold",
+          "model": "SimpleFold1",
           "case_count": 183,
           "successful": 183,
           "failed": 0,
@@ -5191,7 +5611,7 @@
       "casp_evaluation_protocol": "arena_dream_casp_v1"
     },
     {
-      "name": "SimpleFold",
+      "name": "SimpleFold1",
       "casp_domain_results_sha256": "c6da08601e05e778774fed77232b6db73474a2e49ba875c3d0aa72c2124d47cc",
       "casp_evaluation_protocol": "arena_dream_casp_v1"
     },
@@ -5421,6 +5841,15 @@
         "LDDT_aa",
         "RMSD_aa"
       ]
+    },
+    {
+      "name": "SimpleFold2",
+      "provider": "Apple",
+      "source": "https://github.com/apple/ml-simplefold",
+      "checkpoint": "simplefold2_3b",
+      "source_commit": "68e42288b5b29967f73e1bb71b0d34f06ce602e8",
+      "inference": "Official released Predictor pipeline; single sequence; seeds 42..46, 200 sampling steps each; official separate confidence model selects maximum ranking_score. No reference-based oracle selection. fp32 structure model, medium matmul precision, BF16 PLM autocast, native FlexAttention; offload_plm enabled.",
+      "jsonl_sha256": "b1a2edcfb03c10edf8db1512b427ad4972d5b10688e62b702e29e2a65bd4d5c2"
     }
   ],
   "aggregate_provenance": {
@@ -5437,7 +5866,7 @@
         "domain_jsonl_sha256": "6eb44d44bd039b8484451ff3f9eaef2200ff8fbd2458feecdb9ed70acdbcd0f0",
         "results_sha256": "baaf90a7c67b46b229be6eb9379a37c14ac6cce3faa385b4beb08f2db61950cd"
       },
-      "SimpleFold": {
+      "SimpleFold1": {
         "domain_jsonl_sha256": "b2556a094f8fc72a17db8c7a53261d4e3962ec14d101b0c56c47c97585f42cb6",
         "results_sha256": "c6da08601e05e778774fed77232b6db73474a2e49ba875c3d0aa72c2124d47cc"
       },
@@ -5806,7 +6235,7 @@
     "models": [
       "ESMFold1",
       "ESMFold2-Fast",
-      "SimpleFold"
+      "SimpleFold1"
     ],
     "source_jsonls": {
       "esmfold1": {
@@ -5870,7 +6299,7 @@
     "models": [
       "ESMFold1",
       "ESMFold2-Fast",
-      "SimpleFold"
+      "SimpleFold1"
     ],
     "source_jsonls": {
       "esmfold1": {
@@ -5936,5 +6365,18 @@
       "bar": "#a47148"
     },
     "results_sha256": "828a8976c4c3431a8967c3f1d32e4c426e89b507c91ad147241dbcf60ae37b51"
+  },
+  "simplefold2_publication": {
+    "date": "2026-12-09",
+    "targets": 1027,
+    "scoring_units": 1069,
+    "successful": 1069,
+    "failed": 0,
+    "jsonl_sha256": "b1a2edcfb03c10edf8db1512b427ad4972d5b10688e62b702e29e2a65bd4d5c2",
+    "aggregation": "Equal-weight means; PDB and CASP pooled separately; CAMEO separate",
+    "protocol": {
+      "CASP": "arena_dream_casp_v1; unchanged domain sets, native Dream TM-score/GDT-TS/lDDT_CA/lDDT_aa; independent proper-Kabsch CA/AA RMSD, mismatched sidechains excluded",
+      "PDB_CAMEO": "existing observed-reference protocol: US-align TMus, TMscore GDT-TS, CA pair-weighted lDDT; native Dream all-heavy-atom lDDT rounded to 4 decimals; independent proper-Kabsch CA/AA RMSD"
+    }
   }
 }
