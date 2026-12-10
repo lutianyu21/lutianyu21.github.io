@@ -58,14 +58,14 @@
       "scores": {
         "plddt_overall": 88.86558318734168,
         "ptm": 0.8837575631141663,
-        "ppl": 9.220023819005263,
+        "ppl": 8.865141635441185,
         "repeat": 4.704833333333333,
         "rep2": 61.05816141135345,
         "rep5": 2.8861536741721068,
         "seq_diversity": 445
       },
       "source": "official.la_proteina_ld1.jsonl",
-      "source_sha256": "89740f3e646e461b1ec2c4547df59d8626c006022aee613e4367a7bc73a8d3fe",
+      "source_sha256": "adfc10cdbbf9fe1036c36c54ee2b13446471334d35c80241a0d362ffca9d673c",
       "sequence_origin": "native jointly generated sequence; never replaced by ProteinMPNN candidate",
       "results_by_length": {
         "100": {
@@ -75,7 +75,7 @@
           "scores": {
             "plddt_overall": 80.2171516418457,
             "ptm": 0.7809522983431816,
-            "ppl": 9.960077999202815,
+            "ppl": 9.270224717124716,
             "repeat": 4.109999999999999,
             "rep2": 38.151515151515156,
             "rep5": 0.6041666666666663,
@@ -92,7 +92,7 @@
           "scores": {
             "plddt_overall": 93.12620037794113,
             "ptm": 0.938496903181076,
-            "ppl": 9.618073132889506,
+            "ppl": 9.241632294677109,
             "repeat": 4.115,
             "rep2": 54.50753768844221,
             "rep5": 1.3520408163265292,
@@ -109,7 +109,7 @@
           "scores": {
             "plddt_overall": 92.42617544531822,
             "ptm": 0.9363096073269844,
-            "ppl": 9.433566094207226,
+            "ppl": 9.148051090790961,
             "repeat": 4.336666666666666,
             "rep2": 65.0334448160535,
             "rep5": 1.8175675675675678,
@@ -126,7 +126,7 @@
           "scores": {
             "plddt_overall": 91.11273962259293,
             "ptm": 0.9114433363080024,
-            "ppl": 8.690069607593243,
+            "ppl": 8.442358532886574,
             "repeat": 4.5425,
             "rep2": 71.22556390977444,
             "rep5": 4.1186868686868685,
@@ -143,7 +143,7 @@
           "scores": {
             "plddt_overall": 87.44564884901047,
             "ptm": 0.8515856704115867,
-            "ppl": 8.398332261133522,
+            "ppl": 8.223441541726565,
             "repeat": 6.419999999999999,
             "rep2": 76.37274549098197,
             "rep5": 6.538306451612903,
@@ -155,7 +155,22 @@
         }
       },
       "qualified_cluster_count": 445,
-      "pass_rate": 91
+      "pass_rate": 91,
+      "ppl_history": {
+        "progen2": {
+          "overall": 9.220023819005263,
+          "by_length": {
+            "100": 9.960077999202815,
+            "200": 9.618073132889506,
+            "300": 9.433566094207226,
+            "400": 8.690069607593243,
+            "500": 8.398332261133522
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.la_proteina_ld1.jsonl"
     },
     {
       "id": "official.la_proteina_ld2",
@@ -206,14 +221,14 @@
       "scores": {
         "plddt_overall": 91.55117433071136,
         "ptm": 0.908694101691246,
-        "ppl": 9.498252851798213,
+        "ppl": 9.15626410849782,
         "repeat": 3.5899666666666663,
         "rep2": 57.82455798198151,
         "rep5": 1.9664187805316837,
         "seq_diversity": 441
       },
       "source": "official.la_proteina_ld2.jsonl",
-      "source_sha256": "5e4176f7e9944dd6f3fbe0a062ee11303ef5228c18302854078287ff1398db7f",
+      "source_sha256": "d23d9e8bf258d9557db237b2b9d3e01b2e1a55a98f22fed1767d94747426fbcc",
       "sequence_origin": "native jointly generated sequence; never replaced by ProteinMPNN candidate",
       "results_by_length": {
         "100": {
@@ -223,7 +238,7 @@
           "scores": {
             "plddt_overall": 82.35617226362228,
             "ptm": 0.8130747207999229,
-            "ppl": 10.781275706755,
+            "ppl": 10.188491243351882,
             "repeat": 3.94,
             "rep2": 37.57575757575757,
             "rep5": 0.45833333333333326,
@@ -240,7 +255,7 @@
           "scores": {
             "plddt_overall": 95.51655799150467,
             "ptm": 0.9596128737926484,
-            "ppl": 9.652433166165261,
+            "ppl": 9.262897167153767,
             "repeat": 3.38,
             "rep2": 51.65829145728643,
             "rep5": 1.1785714285714275,
@@ -257,7 +272,7 @@
           "scores": {
             "plddt_overall": 94.76960104703903,
             "ptm": 0.9440325057506561,
-            "ppl": 8.934600676869216,
+            "ppl": 8.62521836159322,
             "repeat": 3.163333333333333,
             "rep2": 61.38795986622074,
             "rep5": 1.6385135135135138,
@@ -274,7 +289,7 @@
           "scores": {
             "plddt_overall": 94.8344869017601,
             "ptm": 0.9348715126514435,
-            "ppl": 8.149192802716358,
+            "ppl": 7.9592068584675975,
             "repeat": 3.2625,
             "rep2": 67.55889724310778,
             "rep5": 3.6111111111111107,
@@ -291,7 +306,7 @@
           "scores": {
             "plddt_overall": 90.27905344963074,
             "ptm": 0.8918788954615593,
-            "ppl": 9.973761906485224,
+            "ppl": 9.745506911922636,
             "repeat": 4.204,
             "rep2": 70.94188376753507,
             "rep5": 2.9455645161290334,
@@ -303,7 +318,22 @@
         }
       },
       "qualified_cluster_count": 441,
-      "pass_rate": 95.2
+      "pass_rate": 95.2,
+      "ppl_history": {
+        "progen2": {
+          "overall": 9.498252851798213,
+          "by_length": {
+            "100": 10.781275706755,
+            "200": 9.652433166165261,
+            "300": 8.934600676869216,
+            "400": 8.149192802716358,
+            "500": 9.973761906485224
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.la_proteina_ld2.jsonl"
     },
     {
       "id": "official.rfd4_proteina",
@@ -327,14 +357,14 @@
       "scores": {
         "plddt_overall": 89.47761073112488,
         "ptm": 0.8546968519687652,
-        "ppl": 10.169534748496961,
+        "ppl": 10.577130924531941,
         "repeat": 10.628033333333335,
         "rep2": 60.36924320554681,
         "rep5": 13.497483015887394,
         "seq_diversity": 352
       },
       "source": "official.rfd4_proteina.jsonl",
-      "source_sha256": "2029315dc7774e6685aa832bcd7ddac1c6ea540c843c217ef926f12acdf9df87",
+      "source_sha256": "b05fa0db0566ec74508f226a8ae51a8fe481820bc4fd70bce4b1f4fd74cc9869",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -370,7 +400,7 @@
           "scores": {
             "plddt_overall": 82.57180106639862,
             "ptm": 0.7680233851075172,
-            "ppl": 9.191688238137594,
+            "ppl": 9.832698205009505,
             "repeat": 16.55,
             "rep2": 48.91919191919192,
             "rep5": 17.822916666666664,
@@ -387,7 +417,7 @@
           "scores": {
             "plddt_overall": 90.71249535679817,
             "ptm": 0.8561562460660934,
-            "ppl": 8.536716824787048,
+            "ppl": 9.163306700384002,
             "repeat": 17.385,
             "rep2": 61.57788944723618,
             "rep5": 23.658163265306122,
@@ -404,7 +434,7 @@
           "scores": {
             "plddt_overall": 91.15443822741508,
             "ptm": 0.8779381906986237,
-            "ppl": 10.73402060523999,
+            "ppl": 11.149087383181996,
             "repeat": 8.546666666666667,
             "rep2": 60.27090301003345,
             "rep5": 11.591216216216216,
@@ -421,7 +451,7 @@
           "scores": {
             "plddt_overall": 91.06591936945915,
             "ptm": 0.8721556690335274,
-            "ppl": 10.84098373725982,
+            "ppl": 11.087638328789959,
             "repeat": 5.7825,
             "rep2": 64.15037593984962,
             "rep5": 9.398989898989898,
@@ -438,7 +468,7 @@
           "scores": {
             "plddt_overall": 91.88339963555336,
             "ptm": 0.8992107689380646,
-            "ppl": 11.544264337060355,
+            "ppl": 11.652924005294246,
             "repeat": 4.8759999999999994,
             "rep2": 66.92785571142285,
             "rep5": 5.016129032258066,
@@ -450,7 +480,22 @@
         }
       },
       "qualified_cluster_count": 352,
-      "pass_rate": 70.4
+      "pass_rate": 70.4,
+      "ppl_history": {
+        "progen2": {
+          "overall": 10.169534748496961,
+          "by_length": {
+            "100": 9.191688238137594,
+            "200": 8.536716824787048,
+            "300": 10.73402060523999,
+            "400": 10.84098373725982,
+            "500": 11.544264337060355
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.rfd4_proteina.jsonl"
     },
     {
       "id": "native.rcsb",
@@ -473,14 +518,14 @@
       "scores": {
         "plddt_overall": 85.31493773460389,
         "ptm": 0.8201845872402191,
-        "ppl": 7.071015860579844,
+        "ppl": 5.753223882061146,
         "repeat": 2.017504264017056,
         "rep2": 36.89309321496218,
         "rep5": 0.2744848750238345,
         "seq_diversity": 329
       },
       "source": "native.rcsb.jsonl",
-      "source_sha256": "97839005634989a34ef221504b6c2811ae15e24d7154f0b3667f5c996f0fb1d0",
+      "source_sha256": "adb3ca0a19ca1182b057f6a6803afb19c1b3e782f4b2c9b890813142a68b1ce9",
       "sampling_note": "500-aa target bin: 79 sequences of length 500, 11 of 499, 10 of 501; other target lengths exact.",
       "tag_style": "native",
       "diversity_by_length": {
@@ -518,7 +563,7 @@
           "scores": {
             "plddt_overall": 72.7909095287323,
             "ptm": 0.6426011644303798,
-            "ppl": 9.915727643900384,
+            "ppl": 8.067737246003592,
             "repeat": 2.38,
             "rep2": 18.242424242424242,
             "rep5": 0.1770833333333327,
@@ -535,7 +580,7 @@
           "scores": {
             "plddt_overall": 87.69356197118759,
             "ptm": 0.853897296488285,
-            "ppl": 7.849810334224124,
+            "ppl": 6.796300527200584,
             "repeat": 2.42,
             "rep2": 29.8643216080402,
             "rep5": 0.4285714285714278,
@@ -552,7 +597,7 @@
           "scores": {
             "plddt_overall": 89.28827166557312,
             "ptm": 0.8828129786252975,
-            "ppl": 6.719761452866278,
+            "ppl": 5.331465063715687,
             "repeat": 1.73,
             "rep2": 39.55518394648829,
             "rep5": 0.4797297297297305,
@@ -569,7 +614,7 @@
           "scores": {
             "plddt_overall": 88.61597922444344,
             "ptm": 0.8667771558463574,
-            "ppl": 5.461891234344549,
+            "ppl": 4.406412572081072,
             "repeat": 1.7575,
             "rep2": 45.34335839598997,
             "rep5": 0.13383838383838265,
@@ -586,7 +631,7 @@
           "scores": {
             "plddt_overall": 88.18596628308296,
             "ptm": 0.8548343408107758,
-            "ppl": 5.407888637563887,
+            "ppl": 4.164204001304797,
             "repeat": 1.8000213200852804,
             "rep2": 51.460177881868155,
             "rep5": 0.15320149964629892,
@@ -598,7 +643,22 @@
         }
       },
       "qualified_cluster_count": 329,
-      "pass_rate": 87.8
+      "pass_rate": 87.8,
+      "ppl_history": {
+        "progen2": {
+          "overall": 7.071015860579844,
+          "by_length": {
+            "100": 9.915727643900384,
+            "200": 7.849810334224124,
+            "300": 6.719761452866278,
+            "400": 5.461891234344549,
+            "500": 5.407888637563887
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Native/native.rcsb.jsonl"
     },
     {
       "id": "official.prompteina",
@@ -624,14 +684,14 @@
       "scores": {
         "plddt_overall": 84.96186404824257,
         "ptm": 0.8483897895216942,
-        "ppl": 7.712174537892609,
+        "ppl": 7.508941817423874,
         "repeat": 3.6020999999999996,
         "rep2": 53.6815361382693,
         "rep5": 7.86599196711524,
         "seq_diversity": 327
       },
       "source": "official.prompteina.jsonl",
-      "source_sha256": "8db858f81c9ce6b9a4021548e083195012e8e886aff9abc19c20776c5147d2fc",
+      "source_sha256": "2ec41b1bb3f5e2c4891963c26ae74f3a757522e542949f17a45c50a85993da95",
       "sequence_origin": "Native jointly generated sequence; empty-text unconditional monomer; no ProteinMPNN redesign",
       "generation_protocol": {
         "steps": 400,
@@ -646,7 +706,7 @@
           "scores": {
             "plddt_overall": 78.91028606891632,
             "ptm": 0.7571314838528633,
-            "ppl": 9.635662540853136,
+            "ppl": 9.37500935432817,
             "repeat": 4.21,
             "rep2": 34.81818181818182,
             "rep5": 3.635416666666666,
@@ -663,7 +723,7 @@
           "scores": {
             "plddt_overall": 88.95972421765327,
             "ptm": 0.911177327632904,
-            "ppl": 8.45642375605712,
+            "ppl": 8.11488041695438,
             "repeat": 4.26,
             "rep2": 46.63819095477387,
             "rep5": 1.7448979591836726,
@@ -680,7 +740,7 @@
           "scores": {
             "plddt_overall": 88.92315834760666,
             "ptm": 0.9123258498311043,
-            "ppl": 6.679234072418975,
+            "ppl": 6.552803896830678,
             "repeat": 2.83,
             "rep2": 55.11036789297658,
             "rep5": 9.050675675675675,
@@ -697,7 +757,7 @@
           "scores": {
             "plddt_overall": 85.42623710632324,
             "ptm": 0.8558317896723747,
-            "ppl": 6.728604550886473,
+            "ppl": 6.54124172827471,
             "repeat": 3.0925000000000002,
             "rep2": 63.51629072681705,
             "rep5": 12.63888888888889,
@@ -714,7 +774,7 @@
           "scores": {
             "plddt_overall": 82.58991450071335,
             "ptm": 0.8054824966192246,
-            "ppl": 7.06094776924734,
+            "ppl": 6.960773690731429,
             "repeat": 3.618,
             "rep2": 68.3246492985972,
             "rep5": 12.26008064516129,
@@ -751,7 +811,22 @@
           "passing_count": 84,
           "cluster_count": 61
         }
-      }
+      },
+      "ppl_history": {
+        "progen2": {
+          "overall": 7.712174537892609,
+          "by_length": {
+            "100": 9.635662540853136,
+            "200": 8.45642375605712,
+            "300": 6.679234072418975,
+            "400": 6.728604550886473,
+            "500": 7.06094776924734
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.prompteina.jsonl"
     },
     {
       "id": "official.dplm2.1",
@@ -774,14 +849,14 @@
       "scores": {
         "plddt_overall": 87.50764076709747,
         "ptm": 0.8242855485975742,
-        "ppl": 4.885156331310092,
+        "ppl": 4.006963126510966,
         "repeat": 2.8276666666666666,
         "rep2": 43.85095969056862,
         "rep5": 1.104052101805558,
         "seq_diversity": 325
       },
       "source": "official.dplm2-1.jsonl",
-      "source_sha256": "669fa0963a9f42e2eabc07cea2fe14b55eb72e7761b6c096250d655f958a73d7",
+      "source_sha256": "3b8087115dafc756a8e74361999b9588a9e67b6bc4f026fd104c47f574567415",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -817,7 +892,7 @@
           "scores": {
             "plddt_overall": 64.13525521755219,
             "ptm": 0.4966755025088787,
-            "ppl": 7.7355556142720445,
+            "ppl": 4.850886133662978,
             "repeat": 2.34,
             "rep2": 23.90909090909091,
             "rep5": 0.6041666666666667,
@@ -834,7 +909,7 @@
           "scores": {
             "plddt_overall": 93.1284014582634,
             "ptm": 0.8879796141386032,
-            "ppl": 4.87790605998748,
+            "ppl": 4.301706034617584,
             "repeat": 2.77,
             "rep2": 37.11055276381909,
             "rep5": 0.2602040816326525,
@@ -851,7 +926,7 @@
           "scores": {
             "plddt_overall": 93.76112514734268,
             "ptm": 0.923289834856987,
-            "ppl": 3.965704806072631,
+            "ppl": 3.5885007028493674,
             "repeat": 3.033333333333333,
             "rep2": 46.98327759197324,
             "rep5": 0.7871621621621625,
@@ -868,7 +943,7 @@
           "scores": {
             "plddt_overall": 93.34069794416428,
             "ptm": 0.9182365417480469,
-            "ppl": 4.017792017027651,
+            "ppl": 3.5308942129245287,
             "repeat": 2.5149999999999997,
             "rep2": 51.746867167919795,
             "rep5": 0.3888888888888884,
@@ -885,7 +960,7 @@
           "scores": {
             "plddt_overall": 93.17272406816483,
             "ptm": 0.8952462497353554,
-            "ppl": 3.8288231591906503,
+            "ppl": 3.762828548500374,
             "repeat": 3.4799999999999995,
             "rep2": 59.50501002004008,
             "rep5": 3.479838709677421,
@@ -899,7 +974,22 @@
       "qualified_cluster_count": 325,
       "pass_rate": 82.8,
       "sequence_origin": "Native jointly generated sequence and structure; sequence evaluated without ProteinMPNN redesign",
-      "generation_task": "co_generation"
+      "generation_task": "co_generation",
+      "ppl_history": {
+        "progen2": {
+          "overall": 4.885156331310092,
+          "by_length": {
+            "100": 7.7355556142720445,
+            "200": 4.87790605998748,
+            "300": 3.965704806072631,
+            "400": 4.017792017027651,
+            "500": 3.8288231591906503
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm2-1.jsonl"
     },
     {
       "id": "official.genie3",
@@ -909,7 +999,7 @@
       "tag_style": "genie",
       "control": false,
       "source": "official.genie3.jsonl",
-      "source_sha256": "a37cdd37a5ff586c761e739826e8b0fdf1cbd836a852f9b0788b8d00416a4111",
+      "source_sha256": "9e4eeac18ff8d4e9b7f8387b764834011f07e2c049bcb138cd49ebf6e71bea5e",
       "folding_engine": "unspecified-in-source",
       "passing_count": 324,
       "cluster_count": 319,
@@ -919,7 +1009,7 @@
       "scores": {
         "plddt_overall": 79.06124280691147,
         "ptm": 0.7119194997549056,
-        "ppl": 10.594018658885991,
+        "ppl": 10.2286493815266,
         "repeat": 6.331766666666666,
         "rep2": 60.79149615929681,
         "rep5": 2.118640616797298,
@@ -936,7 +1026,7 @@
           "scores": {
             "plddt_overall": 70.47088986635208,
             "ptm": 0.6012006953358651,
-            "ppl": 10.914518231444603,
+            "ppl": 10.392891484716454,
             "repeat": 6.88,
             "rep2": 42.666666666666664,
             "rep5": 1.5208333333333328,
@@ -953,7 +1043,7 @@
           "scores": {
             "plddt_overall": 81.65501815080643,
             "ptm": 0.7400076028704643,
-            "ppl": 11.4105202301348,
+            "ppl": 10.963616922021638,
             "repeat": 5.58,
             "rep2": 52.778894472361806,
             "rep5": 0.9744897959183658,
@@ -970,7 +1060,7 @@
           "scores": {
             "plddt_overall": 77.44684797525406,
             "ptm": 0.6887963756918907,
-            "ppl": 11.238187628925205,
+            "ppl": 10.919097878768602,
             "repeat": 5.983333333333333,
             "rep2": 61.22073578595318,
             "rep5": 1.4594594594594585,
@@ -987,7 +1077,7 @@
           "scores": {
             "plddt_overall": 86.71192765235901,
             "ptm": 0.8272309121489525,
-            "ppl": 9.94751151142597,
+            "ppl": 9.652231691194325,
             "repeat": 6.4775,
             "rep2": 71.203007518797,
             "rep5": 2.9065656565656566,
@@ -1004,7 +1094,7 @@
           "scores": {
             "plddt_overall": 79.02153038978577,
             "ptm": 0.7023619127273559,
-            "ppl": 9.459355692499377,
+            "ppl": 9.215408930931979,
             "repeat": 6.7379999999999995,
             "rep2": 76.0881763527054,
             "rep5": 3.731854838709678,
@@ -1046,7 +1136,22 @@
           "passing_count": 61,
           "cluster_count": 60
         }
-      }
+      },
+      "ppl_history": {
+        "progen2": {
+          "overall": 10.594018658885991,
+          "by_length": {
+            "100": 10.914518231444603,
+            "200": 11.4105202301348,
+            "300": 11.238187628925205,
+            "400": 9.94751151142597,
+            "500": 9.459355692499377
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Genie/official.genie3.jsonl"
     },
     {
       "id": "native.uniref50",
@@ -1069,14 +1174,14 @@
       "scores": {
         "plddt_overall": 77.54070827364922,
         "ptm": 0.6199293075054884,
-        "ppl": 12.449176635637425,
+        "ppl": 11.06302931211415,
         "repeat": 2.4446333333333334,
         "rep2": 39.26393063914839,
         "rep5": 0.5445224186871653,
         "seq_diversity": 300
       },
       "source": "native.uniref50.jsonl",
-      "source_sha256": "7b8755ebdc9286a5e6416381aaa5662845c60e4605ae379b087bbe121d05124e",
+      "source_sha256": "cbd239dabaf1f703bb4c7f23e703cc50fd5a3a8f611bb4490830c3b4ff8d55c4",
       "tag_style": "native",
       "diversity_by_length": {
         "100": {
@@ -1113,7 +1218,7 @@
           "scores": {
             "plddt_overall": 53.92448732256889,
             "ptm": 0.3308711291104555,
-            "ppl": 15.332312631833089,
+            "ppl": 13.938104968208568,
             "repeat": 2.4699999999999998,
             "rep2": 19.555555555555557,
             "rep5": 0.28125,
@@ -1130,7 +1235,7 @@
           "scores": {
             "plddt_overall": 81.04389575123787,
             "ptm": 0.6477553113549948,
-            "ppl": 12.996249138783435,
+            "ppl": 11.769283237742133,
             "repeat": 2.9349999999999996,
             "rep2": 33.231155778894475,
             "rep5": 0.724489795918367,
@@ -1147,7 +1252,7 @@
           "scores": {
             "plddt_overall": 83.7629819214344,
             "ptm": 0.7010558261722326,
-            "ppl": 12.249219367607367,
+            "ppl": 10.26408438746314,
             "repeat": 1.6966666666666668,
             "rep2": 40.65886287625418,
             "rep5": 0.20945945945945976,
@@ -1164,7 +1269,7 @@
           "scores": {
             "plddt_overall": 84.89710369706154,
             "ptm": 0.7201843391358852,
-            "ppl": 10.833990902738478,
+            "ppl": 9.330629659056815,
             "repeat": 2.2475,
             "rep2": 48.661654135338345,
             "rep5": 0.17676767676767646,
@@ -1181,7 +1286,7 @@
           "scores": {
             "plddt_overall": 84.07507267594337,
             "ptm": 0.6997799317538739,
-            "ppl": 10.834111137224754,
+            "ppl": 10.013044308100088,
             "repeat": 2.8739999999999997,
             "rep2": 54.2124248496994,
             "rep5": 1.3306451612903234,
@@ -1193,7 +1298,22 @@
         }
       },
       "qualified_cluster_count": 300,
-      "pass_rate": 60
+      "pass_rate": 60,
+      "ppl_history": {
+        "progen2": {
+          "overall": 12.449176635637425,
+          "by_length": {
+            "100": 15.332312631833089,
+            "200": 12.996249138783435,
+            "300": 12.249219367607367,
+            "400": 10.833990902738478,
+            "500": 10.834111137224754
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Native/native.uniref50.jsonl"
     },
     {
       "id": "native.swissprot",
@@ -1216,14 +1336,14 @@
       "scores": {
         "plddt_overall": 87.13434001207352,
         "ptm": 0.79286023914814,
-        "ppl": 6.584341749969621,
+        "ppl": 4.409582903986758,
         "repeat": 1.9055,
         "rep2": 38.711663112167344,
         "rep5": 0.3577313140389177,
         "seq_diversity": 285
       },
       "source": "native.swissprot.jsonl",
-      "source_sha256": "31de803301ae42f90064792ae5fcb82b14ce61ecbc18f043994c74ca90d4d7be",
+      "source_sha256": "45f3782df6f7f2778de5d45552bc13d86b39bdf1272fafc209dde55790386114",
       "tag_style": "native",
       "diversity_by_length": {
         "100": {
@@ -1260,7 +1380,7 @@
           "scores": {
             "plddt_overall": 65.07235130667686,
             "ptm": 0.49722287714481356,
-            "ppl": 11.852823061543665,
+            "ppl": 5.8821738603495675,
             "repeat": 2.03,
             "rep2": 20.151515151515152,
             "rep5": 0.1562499999999999,
@@ -1277,7 +1397,7 @@
           "scores": {
             "plddt_overall": 92.0440399646759,
             "ptm": 0.828711460530758,
-            "ppl": 5.257026349687344,
+            "ppl": 3.816627204600694,
             "repeat": 2.4,
             "rep2": 33.16080402010051,
             "rep5": 1.1581632653061222,
@@ -1294,7 +1414,7 @@
           "scores": {
             "plddt_overall": 90.89525267481804,
             "ptm": 0.8384611015021801,
-            "ppl": 6.323190519283607,
+            "ppl": 4.972471296889168,
             "repeat": 1.83,
             "rep2": 40.57190635451505,
             "rep5": 0.1486486486486489,
@@ -1311,7 +1431,7 @@
           "scores": {
             "plddt_overall": 93.71456557512283,
             "ptm": 0.8951241227984429,
-            "ppl": 4.7933984191324335,
+            "ppl": 3.5936999666331877,
             "repeat": 1.6774999999999998,
             "rep2": 47.48370927318295,
             "rep5": 0.2449494949494945,
@@ -1328,7 +1448,7 @@
           "scores": {
             "plddt_overall": 93.94549053907394,
             "ptm": 0.9047816337645054,
-            "ppl": 4.695270400201057,
+            "ppl": 3.7829421914611707,
             "repeat": 1.59,
             "rep2": 52.190380761523045,
             "rep5": 0.08064516129032306,
@@ -1340,7 +1460,22 @@
         }
       },
       "qualified_cluster_count": 285,
-      "pass_rate": 79.8
+      "pass_rate": 79.8,
+      "ppl_history": {
+        "progen2": {
+          "overall": 6.584341749969621,
+          "by_length": {
+            "100": 11.852823061543665,
+            "200": 5.257026349687344,
+            "300": 6.323190519283607,
+            "400": 4.7933984191324335,
+            "500": 4.695270400201057
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Native/native.swissprot.jsonl"
     },
     {
       "id": "official.dplm2_3b_codesign",
@@ -1361,8 +1496,8 @@
         "overall": 500
       },
       "source": "official.dplm2_3b_codesign.jsonl",
-      "source_path": "trion/experiments/cpt_uncond/sequence/dplm2/official.dplm2_3b_codesign.jsonl",
-      "source_sha256": "b63ebfd590e4c4993948b6c25432dd1105bcd575d27920af0f888ad739b89e11",
+      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm2_3b_codesign.jsonl",
+      "source_sha256": "023e3abc211e0d5888377b12ce2b26c6753f9d049d92dc047a9683c58a0bf89e",
       "results_source": "trion/outputs/inference/dplm2_3b_codesign_1202/codesign/results.json",
       "cluster_protocol": "laproteina_seq_success_v1",
       "generation_protocol": {
@@ -1385,7 +1520,7 @@
           "scores": {
             "plddt_overall": 67.81157478690147,
             "ptm": 0.48055599167943003,
-            "ppl": 8.54326687218183,
+            "ppl": 6.186825029771032,
             "seq_diversity": 20,
             "repeat": 8.08,
             "rep2": 29.67676767676768,
@@ -1402,7 +1537,7 @@
           "scores": {
             "plddt_overall": 92.33203965425491,
             "ptm": 0.8312082454562187,
-            "ppl": 4.2823418556023425,
+            "ppl": 3.8148515588870016,
             "seq_diversity": 63,
             "repeat": 8.985,
             "rep2": 43.84924623115578,
@@ -1419,7 +1554,7 @@
           "scores": {
             "plddt_overall": 92.2633889913559,
             "ptm": 0.8459680482745171,
-            "ppl": 3.609211811104965,
+            "ppl": 3.7282154510306764,
             "seq_diversity": 56,
             "repeat": 8.966666666666667,
             "rep2": 51.24414715719063,
@@ -1436,7 +1571,7 @@
           "scores": {
             "plddt_overall": 91.49450904130936,
             "ptm": 0.8495459841191768,
-            "ppl": 3.8143069664731466,
+            "ppl": 3.8891257039575335,
             "seq_diversity": 44,
             "repeat": 9.4725,
             "rep2": 57.02756892230577,
@@ -1453,7 +1588,7 @@
           "scores": {
             "plddt_overall": 91.6989073753357,
             "ptm": 0.847791441977024,
-            "ppl": 3.472859917983279,
+            "ppl": 3.31674068808501,
             "seq_diversity": 51,
             "repeat": 6.894,
             "rep2": 62.53907815631262,
@@ -1497,12 +1632,26 @@
       "scores": {
         "plddt_overall": 87.12008396983147,
         "ptm": 0.7710139423012733,
-        "ppl": 4.744397484669113,
+        "ppl": 4.187151686346251,
         "seq_diversity": 217,
         "repeat": 8.479633333333334,
         "rep2": 48.867361628746494,
         "rep5": 10.843883493134646
-      }
+      },
+      "ppl_history": {
+        "progen2": {
+          "overall": 4.744397484669113,
+          "by_length": {
+            "100": 8.54326687218183,
+            "200": 4.2823418556023425,
+            "300": 3.609211811104965,
+            "400": 3.8143069664731466,
+            "500": 3.472859917983279
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json"
     },
     {
       "id": "official.progen3_natural_eos",
@@ -1521,7 +1670,7 @@
       },
       "source": "official.progen3_budget500.jsonl",
       "source_path": "trion/experiments/cpt_uncond/sequence/ProGen/official.progen3_budget500.jsonl",
-      "source_sha256": "c00d8611dafe2a822f73e76961096b9545cbbb0768e3263f8b875a0837513a87",
+      "source_sha256": "843d9ddbc87095c8db54eada7d32716f9702c6937f874555fca66938f33f9a2b",
       "results_source": "trion/outputs/inference/ar_budget500_cap100_1203/results.json",
       "length_mode": "natural_eos_budget500_cap100",
       "length_bins": {
@@ -1587,7 +1736,7 @@
           "scores": {
             "plddt_overall": 62.58949803841578,
             "ptm": 0.443175710834466,
-            "ppl": 11.893982753471098,
+            "ppl": 7.845688171600574,
             "seq_diversity": 21,
             "repeat": 2.8550596142642264,
             "rep2": 25.812076228275256,
@@ -1605,7 +1754,7 @@
           "scores": {
             "plddt_overall": 77.72817049133644,
             "ptm": 0.6556048055043381,
-            "ppl": 8.647238399492641,
+            "ppl": 5.8154506079296615,
             "seq_diversity": 53,
             "repeat": 2.397177827473856,
             "rep2": 37.305674739307655,
@@ -1623,7 +1772,7 @@
           "scores": {
             "plddt_overall": 85.75708529353142,
             "ptm": 0.7948105232417584,
-            "ppl": 6.026166719875924,
+            "ppl": 3.8899760366768996,
             "seq_diversity": 76,
             "repeat": 2.786833291183165,
             "rep2": 46.94060304811174,
@@ -1641,7 +1790,7 @@
           "scores": {
             "plddt_overall": 79.92239738504092,
             "ptm": 0.6804468306402366,
-            "ppl": 6.94484741714116,
+            "ppl": 4.504966639221338,
             "seq_diversity": 39,
             "repeat": 3.410362058751103,
             "rep2": 54.11049366980254,
@@ -1659,7 +1808,7 @@
           "scores": {
             "plddt_overall": 82.704858481884,
             "ptm": 0.70710917810599,
-            "ppl": 6.535738254188471,
+            "ppl": 4.322443142641563,
             "seq_diversity": 25,
             "repeat": 4.112290755087963,
             "rep2": 60.474184138912356,
@@ -1704,7 +1853,7 @@
       "scores": {
         "plddt_overall": 77.5846016588132,
         "ptm": 0.6581136740291316,
-        "ppl": 8.121643601488858,
+        "ppl": 5.349714498549863,
         "seq_diversity": 214,
         "repeat": 2.9407070076521213,
         "rep2": 42.61186595407665,
@@ -1737,7 +1886,21 @@
           },
           "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins"
         }
-      ]
+      ],
+      "ppl_history": {
+        "progen2": {
+          "overall": 8.121643601488858,
+          "by_length": {
+            "100": 11.893982753471098,
+            "200": 8.647238399492641,
+            "300": 6.026166719875924,
+            "400": 6.94484741714116,
+            "500": 6.535738254188471
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json"
     },
     {
       "id": "official.dplm2_3b",
@@ -1760,14 +1923,14 @@
       "scores": {
         "plddt_overall": 83.4013713479042,
         "ptm": 0.7218038886636495,
-        "ppl": 4.955632244556023,
+        "ppl": 8.191713498211953,
         "repeat": 20.1039,
         "rep2": 57.0701771016898,
         "rep5": 20.956358143109295,
         "seq_diversity": 213
       },
       "source": "official.dplm2_3b.jsonl",
-      "source_sha256": "af57dc597c3a75a06542a761d8d50667164eff6d137a1254a82ffde41d22ec9f",
+      "source_sha256": "8f7a847af8cd074fd42068b750332e56a69c5b94b68f4fffa4bcdb9dc990bc5a",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -1803,7 +1966,7 @@
           "scores": {
             "plddt_overall": 64.41986548900604,
             "ptm": 0.49030259042978286,
-            "ppl": 7.290018542235373,
+            "ppl": 4.880177028657299,
             "repeat": 20.87,
             "rep2": 38.45454545454546,
             "rep5": 19.416666666666668,
@@ -1820,7 +1983,7 @@
           "scores": {
             "plddt_overall": 90.33583605289459,
             "ptm": 0.8404465079307556,
-            "ppl": 4.387643766015436,
+            "ppl": 4.262551396788395,
             "repeat": 12.22,
             "rep2": 47.1608040201005,
             "rep5": 11.51530612244898,
@@ -1837,7 +2000,7 @@
           "scores": {
             "plddt_overall": 86.23816514015198,
             "ptm": 0.7797245064377785,
-            "ppl": 4.605265745963503,
+            "ppl": 4.900822203382039,
             "repeat": 23.43,
             "rep2": 62.819397993311036,
             "rep5": 23.01689189189189,
@@ -1854,7 +2017,7 @@
           "scores": {
             "plddt_overall": 89.36347478628159,
             "ptm": 0.7911862938851119,
-            "ppl": 4.2372430480282635,
+            "ppl": 9.596195752174083,
             "repeat": 20.1675,
             "rep2": 65.61152882205515,
             "rep5": 20.38131313131313,
@@ -1871,7 +2034,7 @@
           "scores": {
             "plddt_overall": 86.64951527118683,
             "ptm": 0.707359544634819,
-            "ppl": 4.257990120537542,
+            "ppl": 17.31882111005795,
             "repeat": 23.832,
             "rep2": 71.30460921843688,
             "rep5": 30.451612903225804,
@@ -1883,7 +2046,22 @@
         }
       },
       "qualified_cluster_count": 213,
-      "pass_rate": 61.4
+      "pass_rate": 61.4,
+      "ppl_history": {
+        "progen2": {
+          "overall": 4.955632244556023,
+          "by_length": {
+            "100": 7.290018542235373,
+            "200": 4.387643766015436,
+            "300": 4.605265745963503,
+            "400": 4.2372430480282635,
+            "500": 4.257990120537542
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm2_3b.jsonl"
     },
     {
       "id": "official.dplm1_3b",
@@ -1906,14 +2084,14 @@
       "scores": {
         "plddt_overall": 86.12947934865952,
         "ptm": 0.7328143844902515,
-        "ppl": 3.4973728458395184,
+        "ppl": 3.6531635042576887,
         "repeat": 4.863266666666666,
         "rep2": 48.5883584359313,
         "rep5": 10.514617652693689,
         "seq_diversity": 213
       },
       "source": "official.dplm1_3b.jsonl",
-      "source_sha256": "54519bb8a85b303b3c30f33ba883fc8510a30ebadd96f11417840ce25adcdfb8",
+      "source_sha256": "1b5383e5a046bfadee37646e51f7af7bc886b5031df82aff71bf81e2e4ed4f3f",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -1949,7 +2127,7 @@
           "scores": {
             "plddt_overall": 69.10289365053177,
             "ptm": 0.5415060101449489,
-            "ppl": 5.924005963046263,
+            "ppl": 5.646971679192122,
             "repeat": 6.08,
             "rep2": 25.545454545454543,
             "rep5": 3.958333333333333,
@@ -1966,7 +2144,7 @@
           "scores": {
             "plddt_overall": 87.95023584365845,
             "ptm": 0.808066069483757,
-            "ppl": 3.6647855087119976,
+            "ppl": 3.347917496846658,
             "repeat": 4.665,
             "rep2": 39.76381909547739,
             "rep5": 4.0102040816326525,
@@ -1983,7 +2161,7 @@
           "scores": {
             "plddt_overall": 92.95432686805725,
             "ptm": 0.834388672709465,
-            "ppl": 3.319770664394218,
+            "ppl": 3.2369413548997,
             "repeat": 4.223333333333333,
             "rep2": 54.33110367892977,
             "rep5": 7.972972972972974,
@@ -2000,7 +2178,7 @@
           "scores": {
             "plddt_overall": 88.10994231700897,
             "ptm": 0.7316055890917778,
-            "ppl": 2.154124956000243,
+            "ppl": 3.1732061578791817,
             "repeat": 5.49,
             "rep2": 55.62406015037594,
             "rep5": 11.262626262626261,
@@ -2017,7 +2195,7 @@
           "scores": {
             "plddt_overall": 92.52999806404114,
             "ptm": 0.7485055810213089,
-            "ppl": 2.424177137044869,
+            "ppl": 2.860780832470781,
             "repeat": 3.8580000000000005,
             "rep2": 67.67735470941884,
             "rep5": 25.368951612903228,
@@ -2029,7 +2207,22 @@
         }
       },
       "qualified_cluster_count": 213,
-      "pass_rate": 77
+      "pass_rate": 77,
+      "ppl_history": {
+        "progen2": {
+          "overall": 3.4973728458395184,
+          "by_length": {
+            "100": 5.924005963046263,
+            "200": 3.6647855087119976,
+            "300": 3.319770664394218,
+            "400": 2.154124956000243,
+            "500": 2.424177137044869
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm1_3b.jsonl"
     },
     {
       "id": "official.biomatrix_budget500",
@@ -2048,7 +2241,7 @@
       },
       "source": "official.biomatrix_budget500.jsonl",
       "source_path": "trion/experiments/cpt_uncond/sequence/BioMat/official.biomatrix_budget500.jsonl",
-      "source_sha256": "d4e1cbcb43da55424489b82a8289764e931b800460a5af314d5721008a34a086",
+      "source_sha256": "b0c3fe188d87243dc692d45b0326206842a2800059b01ee78f007e9b82737a81",
       "results_source": "trion/outputs/inference/ar_budget500_cap100_1203/results.json",
       "length_mode": "natural_eos_budget500_cap100",
       "length_bins": {
@@ -2114,7 +2307,7 @@
           "scores": {
             "plddt_overall": 61.42660000920296,
             "ptm": 0.47168476730585096,
-            "ppl": 12.175909996744217,
+            "ppl": 9.066774494546147,
             "seq_diversity": 32,
             "repeat": 1.5635548579742637,
             "rep2": 20.389626796504817,
@@ -2132,7 +2325,7 @@
           "scores": {
             "plddt_overall": 71.12275487184525,
             "ptm": 0.5948305603861809,
-            "ppl": 10.417582367906597,
+            "ppl": 9.498520465327173,
             "seq_diversity": 49,
             "repeat": 1.9720141841430254,
             "rep2": 31.608217672688955,
@@ -2150,7 +2343,7 @@
           "scores": {
             "plddt_overall": 74.15918885242371,
             "ptm": 0.6704654821327755,
-            "ppl": 9.227172338314128,
+            "ppl": 8.397303793060743,
             "seq_diversity": 48,
             "repeat": 1.8532859009885354,
             "rep2": 40.519177127378605,
@@ -2168,7 +2361,7 @@
           "scores": {
             "plddt_overall": 74.27970117597438,
             "ptm": 0.6503540319738104,
-            "ppl": 8.85376092110126,
+            "ppl": 8.179210979903557,
             "seq_diversity": 38,
             "repeat": 1.7561121925618193,
             "rep2": 46.81025879411116,
@@ -2186,7 +2379,7 @@
           "scores": {
             "plddt_overall": 70.64826066295306,
             "ptm": 0.6061203798486127,
-            "ppl": 9.627672048774022,
+            "ppl": 9.161689983554194,
             "seq_diversity": 21,
             "repeat": 1.6225571808269588,
             "rep2": 51.44497626592699,
@@ -2231,7 +2424,7 @@
       "scores": {
         "plddt_overall": 69.7787718717442,
         "ptm": 0.5900896307109862,
-        "ppl": 10.26932787688144,
+        "ppl": 8.888193771746574,
         "seq_diversity": 188,
         "repeat": 1.7708126493699696,
         "rep2": 35.12067651265633,
@@ -2265,7 +2458,21 @@
           },
           "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins"
         }
-      ]
+      ],
+      "ppl_history": {
+        "progen2": {
+          "overall": 10.26932787688144,
+          "by_length": {
+            "100": 12.175909996744217,
+            "200": 10.417582367906597,
+            "300": 9.227172338314128,
+            "400": 8.85376092110126,
+            "500": 9.627672048774022
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json"
     },
     {
       "id": "official.progen3",
@@ -2288,14 +2495,14 @@
       "scores": {
         "plddt_overall": 71.36772130727768,
         "ptm": 0.46790730172395706,
-        "ppl": 8.206859328177368,
+        "ppl": 6.022550170232614,
         "repeat": 7.452466666666667,
         "rep2": 49.680034390539646,
         "rep5": 5.892708258635678,
         "seq_diversity": 142
       },
       "source": "official.progen3.jsonl",
-      "source_sha256": "4e44a09b6fed36392fefb66cb7deb8769a4c9c483558c3b64fe6b728f69bc40b",
+      "source_sha256": "325271cec0b883ed9e051960bf86993652eb78799a92e866f295bb0fd7629c46",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -2331,7 +2538,7 @@
           "scores": {
             "plddt_overall": 55.961030542850494,
             "ptm": 0.3329729789495468,
-            "ppl": 9.59661680067226,
+            "ppl": 6.700512298647584,
             "repeat": 4.22,
             "rep2": 26.121212121212125,
             "rep5": 1.3229166666666663,
@@ -2348,7 +2555,7 @@
           "scores": {
             "plddt_overall": 74.83079478144646,
             "ptm": 0.5333647036552429,
-            "ppl": 9.170729403925614,
+            "ppl": 6.555603450524516,
             "repeat": 4.445,
             "rep2": 41.321608040201006,
             "rep5": 1.4642857142857142,
@@ -2365,7 +2572,7 @@
           "scores": {
             "plddt_overall": 76.36643096804619,
             "ptm": 0.5601275879144668,
-            "ppl": 7.652767884256306,
+            "ppl": 5.666210207872826,
             "repeat": 6.613333333333333,
             "rep2": 52.64548494983278,
             "rep5": 5.8141891891891895,
@@ -2382,7 +2589,7 @@
           "scores": {
             "plddt_overall": 75.08756214380264,
             "ptm": 0.46824264973402024,
-            "ppl": 7.745151927992083,
+            "ppl": 5.8899433156081615,
             "repeat": 9.370000000000001,
             "rep2": 60.48621553884712,
             "rep5": 7.626262626262625,
@@ -2399,7 +2606,7 @@
           "scores": {
             "plddt_overall": 74.59278810024261,
             "ptm": 0.44482858836650846,
-            "ppl": 6.869030624040577,
+            "ppl": 5.300481578509982,
             "repeat": 12.614,
             "rep2": 67.82565130260521,
             "rep5": 13.235887096774194,
@@ -2411,7 +2618,22 @@
         }
       },
       "qualified_cluster_count": 142,
-      "pass_rate": 28.4
+      "pass_rate": 28.4,
+      "ppl_history": {
+        "progen2": {
+          "overall": 8.206859328177368,
+          "by_length": {
+            "100": 9.59661680067226,
+            "200": 9.170729403925614,
+            "300": 7.652767884256306,
+            "400": 7.745151927992083,
+            "500": 6.869030624040577
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/ProGen/official.progen3.jsonl"
     },
     {
       "id": "ctrl.dplm1_3b.greedy_naive",
@@ -2434,14 +2656,14 @@
       "scores": {
         "plddt_overall": 71.15992800593376,
         "ptm": 0.5409877338856459,
-        "ppl": 9.47868342873805,
+        "ppl": 9.836941989547524,
         "repeat": 3.2120333333333333,
         "rep2": 41.92939326276087,
         "rep5": 2.260494265736201,
         "seq_diversity": 141
       },
       "source": "ctrl.dplm1_3b.greedy.jsonl",
-      "source_sha256": "dc2f66d10e9b208796ccb03b6bb6d96b64ed450468be6c8023cb2bfa3710d6ce",
+      "source_sha256": "5339ee09c7a445a005c15179d3ccc9da9ec52ff566d0d00f54bdf16cb2be4c39",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -2477,7 +2699,7 @@
           "scores": {
             "plddt_overall": 58.449573159217834,
             "ptm": 0.3848667383939028,
-            "ppl": 12.543866756379636,
+            "ppl": 13.446544515940316,
             "repeat": 3.34,
             "rep2": 21.929292929292927,
             "rep5": 0.7083333333333334,
@@ -2494,7 +2716,7 @@
           "scores": {
             "plddt_overall": 70.58342117071152,
             "ptm": 0.5300905238091945,
-            "ppl": 10.799176498728766,
+            "ppl": 10.435117516319622,
             "repeat": 3.585,
             "rep2": 34.427135678391956,
             "rep5": 1.2857142857142856,
@@ -2511,7 +2733,7 @@
           "scores": {
             "plddt_overall": 71.60449451208115,
             "ptm": 0.5677110129594802,
-            "ppl": 11.045968907224244,
+            "ppl": 10.884812050476954,
             "repeat": 3.456666666666667,
             "rep2": 45.565217391304344,
             "rep5": 2.692567567567568,
@@ -2528,7 +2750,7 @@
           "scores": {
             "plddt_overall": 79.22071853280067,
             "ptm": 0.6033342778682709,
-            "ppl": 4.237825006978824,
+            "ppl": 5.577607180904536,
             "repeat": 2.6525,
             "rep2": 48.739348370927324,
             "rep5": 2.214646464646463,
@@ -2545,7 +2767,7 @@
           "scores": {
             "plddt_overall": 75.94143265485764,
             "ptm": 0.6189361163973808,
-            "ppl": 8.76657997437878,
+            "ppl": 8.840628684096194,
             "repeat": 3.026,
             "rep2": 58.98597194388777,
             "rep5": 4.401209677419356,
@@ -2557,7 +2779,22 @@
         }
       },
       "qualified_cluster_count": 141,
-      "pass_rate": 49.2
+      "pass_rate": 49.2,
+      "ppl_history": {
+        "progen2": {
+          "overall": 9.47868342873805,
+          "by_length": {
+            "100": 12.543866756379636,
+            "200": 10.799176498728766,
+            "300": 11.045968907224244,
+            "400": 4.237825006978824,
+            "500": 8.76657997437878
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Ctrl/ctrl.dplm1_3b.greedy.jsonl"
     },
     {
       "id": "dev.baseline",
@@ -2608,14 +2845,14 @@
       "scores": {
         "plddt_overall": 69.14829668402672,
         "ptm": 0.4168617165237665,
-        "ppl": 9.09371453993528,
+        "ppl": 9.349544613022735,
         "repeat": 15.167533333333333,
         "rep2": 52.564461478334735,
         "rep5": 16.104453518019188,
         "seq_diversity": 98
       },
       "source": "dev.baseline.jsonl",
-      "source_sha256": "31492b547a9ef3b8f7ed6540e9a08ac440fc3fb46862d0a68f07a695cc0dbf25",
+      "source_sha256": "0c6a706b4364e0e1b6dc0e091cb3a80ca97b08c9e1b675cf9341ee7485ed2536",
       "rank_label": "Dev",
       "checkpoint_step": 7000,
       "sampling_note": "Trion adaptation of DPLM1 RDM; full-sequence 500 steps, AA20, shifted prediction; not bitwise native DPLM1 replay.",
@@ -2627,7 +2864,7 @@
           "scores": {
             "plddt_overall": 53.34452936053276,
             "ptm": 0.29410482600331306,
-            "ppl": 12.700191228258022,
+            "ppl": 12.276551277807451,
             "repeat": 7.8100000000000005,
             "rep2": 27.19191919191919,
             "rep5": 4.65625,
@@ -2644,7 +2881,7 @@
           "scores": {
             "plddt_overall": 70.95181956887245,
             "ptm": 0.43762455731630323,
-            "ppl": 9.561577306941304,
+            "ppl": 10.00954453824076,
             "repeat": 13.334999999999999,
             "rep2": 47.15577889447236,
             "rep5": 12.051020408163266,
@@ -2661,7 +2898,7 @@
           "scores": {
             "plddt_overall": 73.9718037545681,
             "ptm": 0.4881785589456558,
-            "ppl": 8.527221542475223,
+            "ppl": 8.801765577604957,
             "repeat": 11.066666666666666,
             "rep2": 54.84280936454849,
             "rep5": 12.324324324324325,
@@ -2678,7 +2915,7 @@
           "scores": {
             "plddt_overall": 74.76402616500854,
             "ptm": 0.4614038033038378,
-            "ppl": 7.551043096308512,
+            "ppl": 7.919767825369872,
             "repeat": 18.490000000000002,
             "rep2": 63.07268170426066,
             "rep5": 21.873737373737374,
@@ -2695,7 +2932,7 @@
           "scores": {
             "plddt_overall": 72.70930457115173,
             "ptm": 0.40299683704972267,
-            "ppl": 7.128539525693342,
+            "ppl": 7.740093846090633,
             "repeat": 25.135999999999996,
             "rep2": 70.55911823647295,
             "rep5": 29.61693548387097,
@@ -2707,7 +2944,22 @@
         }
       },
       "qualified_cluster_count": 98,
-      "pass_rate": 20.6
+      "pass_rate": 20.6,
+      "ppl_history": {
+        "progen2": {
+          "overall": 9.09371453993528,
+          "by_length": {
+            "100": 12.700191228258022,
+            "200": 9.561577306941304,
+            "300": 8.527221542475223,
+            "400": 7.551043096308512,
+            "500": 7.128539525693342
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Dev/dev.baseline.jsonl"
     },
     {
       "id": "ctrl.dplm1_3b.naive",
@@ -2730,14 +2982,14 @@
       "scores": {
         "plddt_overall": 64.41804144382476,
         "ptm": 0.45730264300107953,
-        "ppl": 12.133406483591086,
+        "ppl": 12.395299387594806,
         "repeat": 2.6410333333333336,
         "rep2": 39.53656663100524,
         "rep5": 0.6443381951734487,
         "seq_diversity": 94
       },
       "source": "ctrl.dplm1_3b.naive.jsonl",
-      "source_sha256": "0e6b689d977b16d819385cc97ba3298a99bcdee5205b439250e931a2304107f6",
+      "source_sha256": "7693cff8d771b243b70cfc0fca9048159b001ea961ec87f49e9c43ef6f75987c",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -2773,7 +3025,7 @@
           "scores": {
             "plddt_overall": 54.63676196336746,
             "ptm": 0.340763303488493,
-            "ppl": 13.876815825280522,
+            "ppl": 14.762161302282648,
             "repeat": 2.67,
             "rep2": 20.404040404040405,
             "rep5": 0.19791666666666663,
@@ -2790,7 +3042,7 @@
           "scores": {
             "plddt_overall": 64.38066375255585,
             "ptm": 0.48529213905334473,
-            "ppl": 13.381575238097847,
+            "ppl": 12.96064641541026,
             "repeat": 2.75,
             "rep2": 31.984924623115578,
             "rep5": 0.2040816326530609,
@@ -2807,7 +3059,7 @@
           "scores": {
             "plddt_overall": 66.0860826075077,
             "ptm": 0.4780462029576302,
-            "ppl": 12.633508454786314,
+            "ppl": 12.374314233982714,
             "repeat": 2.726666666666667,
             "rep2": 42.47157190635452,
             "rep5": 0.8378378378378382,
@@ -2824,7 +3076,7 @@
           "scores": {
             "plddt_overall": 72.36173152923584,
             "ptm": 0.5360346554219723,
-            "ppl": 8.135878269337153,
+            "ppl": 9.122747668568158,
             "repeat": 2.2725,
             "rep2": 48.30325814536341,
             "rep5": 0.7499999999999992,
@@ -2841,7 +3093,7 @@
           "scores": {
             "plddt_overall": 64.62496736645699,
             "ptm": 0.4463769140839577,
-            "ppl": 12.639254630453593,
+            "ppl": 12.756627317730253,
             "repeat": 2.786,
             "rep2": 54.519038076152306,
             "rep5": 1.2318548387096786,
@@ -2853,7 +3105,22 @@
         }
       },
       "qualified_cluster_count": 94,
-      "pass_rate": 34.2
+      "pass_rate": 34.2,
+      "ppl_history": {
+        "progen2": {
+          "overall": 12.133406483591086,
+          "by_length": {
+            "100": 13.876815825280522,
+            "200": 13.381575238097847,
+            "300": 12.633508454786314,
+            "400": 8.135878269337153,
+            "500": 12.639254630453593
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Ctrl/ctrl.dplm1_3b.naive.jsonl"
     },
     {
       "id": "official.progen2",
@@ -2876,14 +3143,14 @@
       "scores": {
         "plddt_overall": 65.07395952343941,
         "ptm": 0.3487666628807783,
-        "ppl": 9.891301092603612,
+        "ppl": 9.957456289207862,
         "repeat": 6.373033333333334,
         "rep2": 48.61660372701288,
         "rep5": 5.023612944292668,
         "seq_diversity": 92
       },
       "source": "official.progen2.jsonl",
-      "source_sha256": "e6ee335a50359a64f0fd4673650496a2dfaf0a43da612c9c527181d378d760da",
+      "source_sha256": "6fb4686ad20a087e2ef893480e0c5f8925557c33000bef2ffd740f58a69ed9f6",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -2919,7 +3186,7 @@
           "scores": {
             "plddt_overall": 51.907182574272156,
             "ptm": 0.2613760155439377,
-            "ppl": 11.09126388844502,
+            "ppl": 10.839596193706209,
             "repeat": 5.24,
             "rep2": 27.25252525252525,
             "rep5": 1.0416666666666665,
@@ -2936,7 +3203,7 @@
           "scores": {
             "plddt_overall": 70.38836830854416,
             "ptm": 0.40112268723547456,
-            "ppl": 10.092827821566887,
+            "ppl": 9.971572447309889,
             "repeat": 4.62,
             "rep2": 40.4321608040201,
             "rep5": 2.3520408163265296,
@@ -2953,7 +3220,7 @@
           "scores": {
             "plddt_overall": 65.42155051231384,
             "ptm": 0.35974941328167914,
-            "ppl": 11.095961322181742,
+            "ppl": 11.096430876468114,
             "repeat": 3.986666666666667,
             "rep2": 49.86622073578595,
             "rep5": 1.9425675675675678,
@@ -2970,7 +3237,7 @@
           "scores": {
             "plddt_overall": 69.34157782793045,
             "ptm": 0.3697163134068251,
-            "ppl": 8.682275842723122,
+            "ppl": 9.025427145393955,
             "repeat": 9.7325,
             "rep2": 60.0952380952381,
             "rep5": 9.517676767676766,
@@ -2987,7 +3254,7 @@
           "scores": {
             "plddt_overall": 68.31111839413643,
             "ptm": 0.35186888493597507,
-            "ppl": 8.494176588101292,
+            "ppl": 8.854254783161148,
             "repeat": 8.286,
             "rep2": 65.436873747495,
             "rep5": 10.264112903225806,
@@ -2999,7 +3266,22 @@
         }
       },
       "qualified_cluster_count": 92,
-      "pass_rate": 19.6
+      "pass_rate": 19.6,
+      "ppl_history": {
+        "progen2": {
+          "overall": 9.891301092603612,
+          "by_length": {
+            "100": 11.09126388844502,
+            "200": 10.092827821566887,
+            "300": 11.095961322181742,
+            "400": 8.682275842723122,
+            "500": 8.494176588101292
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/ProGen/official.progen2.jsonl"
     },
     {
       "id": "official.biomatrix",
@@ -3018,8 +3300,8 @@
         "overall": 500
       },
       "source": "offcial.biomatrix.jsonl",
-      "source_path": "trion/experiments/cpt_uncond/sequence/biomatrix/offcial.biomatrix.jsonl",
-      "source_sha256": "44497498e4414b3f063188d2566eecd2b7cc18ab55e7c1e7945605b73d2462f7",
+      "source_path": "trion/experiments/cpt_uncond/sequence/BioMat/offcial.biomatrix.jsonl",
+      "source_sha256": "2b2e7776aff28ab6f5431c7cd0042fb9e36c6f51f335da730651cc9e0fc86fd7",
       "results_by_length": {
         "100": {
           "sample_count": 100,
@@ -3031,7 +3313,7 @@
           "scores": {
             "plddt_overall": 50.51426422595978,
             "ptm": 0.3006433805078268,
-            "ppl": 13.240888691858434,
+            "ppl": 12.116460452369608,
             "seq_diversity": 7,
             "repeat": 2.8899999999999997,
             "rep2": 18.434343434343432,
@@ -3048,7 +3330,7 @@
           "scores": {
             "plddt_overall": 68.16859683394432,
             "ptm": 0.5077785790711641,
-            "ppl": 11.941653496692075,
+            "ppl": 11.302198242285286,
             "seq_diversity": 41,
             "repeat": 2.9000000000000004,
             "rep2": 31.78391959798995,
@@ -3065,7 +3347,7 @@
           "scores": {
             "plddt_overall": 59.1848309636116,
             "ptm": 0.36583966232836246,
-            "ppl": 13.105100514341709,
+            "ppl": 12.524449858553043,
             "seq_diversity": 24,
             "repeat": 3.9933333333333336,
             "rep2": 42.54849498327759,
@@ -3082,7 +3364,7 @@
           "scores": {
             "plddt_overall": 51.90951877832413,
             "ptm": 0.2693789356201887,
-            "ppl": 14.657560898750774,
+            "ppl": 14.259738768574408,
             "seq_diversity": 11,
             "repeat": 3.09,
             "rep2": 48.50375939849624,
@@ -3099,7 +3381,7 @@
           "scores": {
             "plddt_overall": 55.40944591164589,
             "ptm": 0.28622062399983406,
-            "ppl": 13.694480468614332,
+            "ppl": 13.231939688003198,
             "seq_diversity": 12,
             "repeat": 3.734,
             "rep2": 54.69539078156313,
@@ -3153,12 +3435,26 @@
       "scores": {
         "plddt_overall": 57.037331342697144,
         "ptm": 0.34597223630547524,
-        "ppl": 13.327936814051464,
+        "ppl": 12.686957401957109,
         "seq_diversity": 92,
         "repeat": 3.321466666666667,
         "rep2": 39.19318163913407,
         "rep5": 1.494171503704914
-      }
+      },
+      "ppl_history": {
+        "progen2": {
+          "overall": 13.327936814051464,
+          "by_length": {
+            "100": 13.240888691858434,
+            "200": 11.941653496692075,
+            "300": 13.105100514341709,
+            "400": 14.657560898750774,
+            "500": 13.694480468614332
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json"
     },
     {
       "id": "dev.baseline.naive",
@@ -3209,14 +3505,14 @@
       "scores": {
         "plddt_overall": 63.46565155982971,
         "ptm": 0.3694506117105484,
-        "ppl": 9.400271051209488,
+        "ppl": 9.326512170368533,
         "seq_diversity": 79,
         "repeat": 7.539999999999999,
         "rep2": 59.0979288809556,
         "rep5": 3.8790952411056097
       },
       "source": "dev.baseline.naive.jsonl",
-      "source_sha256": "7bff3bc63002553a6738e201bd8dacf08ac23cf678584d78d255d041addd03b6",
+      "source_sha256": "025e927be1206803d0b8398600cff17c587b1715ccabd6850217cbc892c2c16d",
       "rank_label": "Dev",
       "results_by_length": {
         "100": {
@@ -3229,7 +3525,7 @@
           "scores": {
             "plddt_overall": 55.73091918230057,
             "ptm": 0.27999287866055966,
-            "ppl": 11.692391681642567,
+            "ppl": 11.248967932199065,
             "seq_diversity": 2,
             "repeat": 5.72,
             "rep2": 36.313131313131315,
@@ -3246,7 +3542,7 @@
           "scores": {
             "plddt_overall": 65.15377876162529,
             "ptm": 0.3878712544590235,
-            "ppl": 9.56807131884329,
+            "ppl": 9.504932538609895,
             "seq_diversity": 20,
             "repeat": 6.845,
             "rep2": 53.97989949748744,
@@ -3263,7 +3559,7 @@
           "scores": {
             "plddt_overall": 65.21142101287842,
             "ptm": 0.3792133362591267,
-            "ppl": 9.206887316578982,
+            "ppl": 9.16782838483348,
             "seq_diversity": 15,
             "repeat": 7.720000000000001,
             "rep2": 62.33444816053512,
@@ -3280,7 +3576,7 @@
           "scores": {
             "plddt_overall": 64.78047886490822,
             "ptm": 0.4120288008451462,
-            "ppl": 8.71805040923183,
+            "ppl": 8.701358205029216,
             "seq_diversity": 24,
             "repeat": 7.135,
             "rep2": 67.88220551378447,
@@ -3297,7 +3593,7 @@
           "scores": {
             "plddt_overall": 66.45165997743607,
             "ptm": 0.38814678832888605,
-            "ppl": 7.8159545297507735,
+            "ppl": 8.009473791171004,
             "seq_diversity": 18,
             "repeat": 10.280000000000001,
             "rep2": 74.97995991983967,
@@ -3308,7 +3604,7 @@
       "qualified_cluster_count": 79,
       "pass_rate": 16,
       "sample_count": 500,
-      "source_path": "trion/experiments/cpt_uncond/sequence/dev/dev.baseline.naive.jsonl",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Dev/dev.baseline.naive.jsonl",
       "sampling": {
         "temperature": 0.6,
         "top_p": 1,
@@ -3324,7 +3620,21 @@
         "checkpoint_step": 7000
       },
       "cluster_protocol": "laproteina_seq_success_v1",
-      "results_source": "trion/outputs/inference/trion_m_baseline7000_sampling_1202/t060/results.json"
+      "results_source": "trion/outputs/inference/trion_m_baseline7000_sampling_1202/t060/results.json",
+      "ppl_history": {
+        "progen2": {
+          "overall": 9.400271051209488,
+          "by_length": {
+            "100": 11.692391681642567,
+            "200": 9.56807131884329,
+            "300": 9.206887316578982,
+            "400": 8.71805040923183,
+            "500": 7.8159545297507735
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json"
     },
     {
       "id": "offcial.amix2_bd",
@@ -3334,7 +3644,7 @@
       "tag_style": "amix",
       "control": false,
       "source": "offcial.amix2_bd.jsonl",
-      "source_sha256": "784e5d665d553b44de9e56b2e86567684ee6ee97a633bce942aa036d48fffedb",
+      "source_sha256": "d3cf2b0ce47e3f990c5ab5f58a9a803471bb75698fb4fa53542038dc4edc3bd2",
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "passing_count": 59,
       "cluster_count": 58,
@@ -3344,7 +3654,7 @@
       "scores": {
         "plddt_overall": 67.7666764318943,
         "ptm": 0.3599720201641321,
-        "ppl": 6.178075502220248,
+        "ppl": 8.002833846910587,
         "repeat": 22.669266666666665,
         "rep2": 64.99467634526333,
         "rep5": 22.68610796033031,
@@ -3361,7 +3671,7 @@
           "scores": {
             "plddt_overall": 55.546988129615784,
             "ptm": 0.3126040345430374,
-            "ppl": 8.236992889028079,
+            "ppl": 8.67908369060955,
             "repeat": 12.86,
             "rep2": 38.05050505050505,
             "rep5": 9.114583333333334,
@@ -3378,7 +3688,7 @@
           "scores": {
             "plddt_overall": 71.05088999867439,
             "ptm": 0.4536696064472199,
-            "ppl": 6.477916000931267,
+            "ppl": 7.021298948752426,
             "repeat": 20.845,
             "rep2": 59.38693467336683,
             "rep5": 18.418367346938773,
@@ -3395,7 +3705,7 @@
           "scores": {
             "plddt_overall": 70.80067306756973,
             "ptm": 0.3735456973314285,
-            "ppl": 5.924738517430104,
+            "ppl": 6.095513501629677,
             "repeat": 23.303333333333335,
             "rep2": 69.64882943143813,
             "rep5": 23.243243243243246,
@@ -3412,7 +3722,7 @@
           "scores": {
             "plddt_overall": 73.40833619236946,
             "ptm": 0.35910684764385226,
-            "ppl": 5.043695765632477,
+            "ppl": 6.639258698085384,
             "repeat": 30.18,
             "rep2": 76.67669172932331,
             "rep5": 31.805555555555554,
@@ -3429,7 +3739,7 @@
           "scores": {
             "plddt_overall": 68.02649477124214,
             "ptm": 0.30093391485512255,
-            "ppl": 5.207034338079315,
+            "ppl": 11.579014395475902,
             "repeat": 26.157999999999998,
             "rep2": 81.21042084168336,
             "rep5": 30.848790322580644,
@@ -3471,7 +3781,22 @@
           "passing_count": 9,
           "cluster_count": 9
         }
-      }
+      },
+      "ppl_history": {
+        "progen2": {
+          "overall": 6.178075502220248,
+          "by_length": {
+            "100": 8.236992889028079,
+            "200": 6.477916000931267,
+            "300": 5.924738517430104,
+            "400": 5.043695765632477,
+            "500": 5.207034338079315
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Amix/offcial.amix2_bd.jsonl"
     },
     {
       "id": "ctrl.amix2_ar",
@@ -3494,14 +3819,14 @@
       "scores": {
         "plddt_overall": 53.43648527264595,
         "ptm": 0.30493739011883736,
-        "ppl": 14.242789564994283,
+        "ppl": 14.018415528043798,
         "repeat": 2.6169333333333333,
         "rep2": 39.46577730249245,
         "rep5": 0.5734574428698854,
         "seq_diversity": 56
       },
       "source": "official.amix2_ar.jsonl",
-      "source_sha256": "6589c26c93e31c588ed0e39cc1c4d51f4790379b50c16c3f5fc9ad9877ee87cd",
+      "source_sha256": "07353da48e11f0e2199219ea36306f59798165b834238a7760c5d8c4343faec9",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -3537,7 +3862,7 @@
           "scores": {
             "plddt_overall": 46.80162909626961,
             "ptm": 0.24287040576338767,
-            "ppl": 14.898020450180576,
+            "ppl": 14.486411401803318,
             "repeat": 2.25,
             "rep2": 19.747474747474747,
             "rep5": 0.062499999999999896,
@@ -3554,7 +3879,7 @@
           "scores": {
             "plddt_overall": 59.41412717103958,
             "ptm": 0.37587234199047087,
-            "ppl": 13.37076268026977,
+            "ppl": 13.142740754976355,
             "repeat": 3.08,
             "rep2": 32.64321608040201,
             "rep5": 0.9438775510204078,
@@ -3571,7 +3896,7 @@
           "scores": {
             "plddt_overall": 56.92493516206741,
             "ptm": 0.3280849663168192,
-            "ppl": 13.894073345295766,
+            "ppl": 13.578346090119258,
             "repeat": 2.8166666666666664,
             "rep2": 42.64548494983277,
             "rep5": 0.37162162162162204,
@@ -3588,7 +3913,7 @@
           "scores": {
             "plddt_overall": 53.46999233961105,
             "ptm": 0.30326238125562666,
-            "ppl": 14.500238228828634,
+            "ppl": 14.499278900642215,
             "repeat": 2.44,
             "rep2": 48.25062656641604,
             "rep5": 0.6868686868686866,
@@ -3605,7 +3930,7 @@
           "scores": {
             "plddt_overall": 50.571742594242096,
             "ptm": 0.27459685526788236,
-            "ppl": 14.550853120396665,
+            "ppl": 14.385300492677848,
             "repeat": 2.4979999999999998,
             "rep2": 54.04208416833668,
             "rep5": 0.8024193548387109,
@@ -3618,7 +3943,22 @@
       },
       "tag_style": "amix",
       "qualified_cluster_count": 56,
-      "pass_rate": 12.4
+      "pass_rate": 12.4,
+      "ppl_history": {
+        "progen2": {
+          "overall": 14.242789564994283,
+          "by_length": {
+            "100": 14.898020450180576,
+            "200": 13.37076268026977,
+            "300": 13.894073345295766,
+            "400": 14.500238228828634,
+            "500": 14.550853120396665
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Amix/official.amix2_ar.jsonl"
     },
     {
       "id": "ctrl.amix2_ar_budget500",
@@ -3637,7 +3977,7 @@
       },
       "source": "official.amix2_ar_budget500.jsonl",
       "source_path": "trion/experiments/cpt_uncond/sequence/Amix/official.amix2_ar_budget500.jsonl",
-      "source_sha256": "e96c717611d9a8d1b6eb39ac1ef6c33fe73b52a037319a77602b404a9bd39af2",
+      "source_sha256": "5e4a7e14463cdcd4e9e8dcea8c1d244f2e2cb7f25be41ab60548f10c9b1e82d2",
       "results_source": "trion/outputs/inference/amix2_ar_natural_budget500_1207/results.json",
       "length_mode": "natural_eos_budget500_cap100",
       "length_bins": {
@@ -3707,7 +4047,7 @@
           "scores": {
             "plddt_overall": 49.40911144018173,
             "ptm": 0.26131412081420424,
-            "ppl": 15.916009948602968,
+            "ppl": 15.82948109449837,
             "seq_diversity": 3,
             "repeat": 2.349696215671106,
             "rep2": 19.2495513987191,
@@ -3725,7 +4065,7 @@
           "scores": {
             "plddt_overall": 58.52331974349179,
             "ptm": 0.39653535121744804,
-            "ppl": 14.001384241763244,
+            "ppl": 13.822204837899905,
             "seq_diversity": 14,
             "repeat": 2.240570670465413,
             "rep2": 31.06037744862989,
@@ -3743,7 +4083,7 @@
           "scores": {
             "plddt_overall": 60.266698446384694,
             "ptm": 0.42324144479840303,
-            "ppl": 13.177490715458124,
+            "ppl": 12.914835145117978,
             "seq_diversity": 13,
             "repeat": 2.2875321264398507,
             "rep2": 41.19873919030338,
@@ -3761,7 +4101,7 @@
           "scores": {
             "plddt_overall": 56.57055461779237,
             "ptm": 0.4112035562284291,
-            "ppl": 13.172129133105317,
+            "ppl": 13.004551679649499,
             "seq_diversity": 7,
             "repeat": 2.1829203816568654,
             "rep2": 47.425507351275456,
@@ -3779,7 +4119,7 @@
           "scores": {
             "plddt_overall": 62.50065380618686,
             "ptm": 0.47243822188604445,
-            "ppl": 11.115672546966499,
+            "ppl": 10.84760604383294,
             "seq_diversity": 6,
             "repeat": 3.006216568071581,
             "rep2": 54.143132317521435,
@@ -3824,7 +4164,7 @@
       "scores": {
         "plddt_overall": 55.68213502289111,
         "ptm": 0.360610549224586,
-        "ppl": 14.241450583174627,
+        "ppl": 14.076836381909676,
         "seq_diversity": 42,
         "repeat": 2.335224509264459,
         "rep2": 31.97776058114648,
@@ -3848,7 +4188,21 @@
           },
           "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins"
         }
-      ]
+      ],
+      "ppl_history": {
+        "progen2": {
+          "overall": 14.241450583174627,
+          "by_length": {
+            "100": 15.916009948602968,
+            "200": 14.001384241763244,
+            "300": 13.177490715458124,
+            "400": 13.172129133105317,
+            "500": 11.115672546966499
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json"
     },
     {
       "id": "dev.baseline.greedy_naive",
@@ -3899,14 +4253,14 @@
       "scores": {
         "plddt_overall": 49.671021091938016,
         "ptm": 0.27951914615929124,
-        "ppl": 15.508580144983101,
+        "ppl": 15.280203736978901,
         "repeat": 2.674433333333333,
         "rep2": 40.16010893450906,
         "rep5": 0.5844835795008607,
         "seq_diversity": 27
       },
       "source": "dev.baseline.greedy_naive.jsonl",
-      "source_sha256": "0600171f390cdf18c809cb1957df56b85ef3a8dbe2043178a67705d5d506bc07",
+      "source_sha256": "5c2e5c428dfd3b7db2f6329358f04ca20e7852b9fb425f8056cd6229687b4ab5",
       "rank_label": "Dev",
       "results_by_length": {
         "100": {
@@ -3919,7 +4273,7 @@
           "scores": {
             "plddt_overall": 45.729600608348846,
             "ptm": 0.2374543058872223,
-            "ppl": 16.513545808895056,
+            "ppl": 16.04978912297858,
             "repeat": 1.92,
             "rep2": 19.363636363636363,
             "rep5": 0.7395833333333333,
@@ -3936,7 +4290,7 @@
           "scores": {
             "plddt_overall": 51.2060743868351,
             "ptm": 0.29550453029572965,
-            "ppl": 15.675502127229949,
+            "ppl": 15.41163575167522,
             "repeat": 2.625,
             "rep2": 33.64321608040201,
             "rep5": 0.40816326530612207,
@@ -3953,7 +4307,7 @@
           "scores": {
             "plddt_overall": 51.11906000971794,
             "ptm": 0.3095552717894316,
-            "ppl": 15.295474723291273,
+            "ppl": 15.011628519017448,
             "repeat": 2.6366666666666667,
             "rep2": 42.123745819397996,
             "rep5": 0.2668918918918922,
@@ -3970,7 +4324,7 @@
           "scores": {
             "plddt_overall": 50.238700568675995,
             "ptm": 0.2980826862901449,
-            "ppl": 15.007957918318397,
+            "ppl": 14.899111420455597,
             "repeat": 2.7525,
             "rep2": 50.21303258145363,
             "rep5": 0.608585858585858,
@@ -3987,7 +4341,7 @@
           "scores": {
             "plddt_overall": 50.06166988611221,
             "ptm": 0.2569989365339279,
-            "ppl": 15.050420147180828,
+            "ppl": 15.028853870767659,
             "repeat": 3.438,
             "rep2": 55.456913827655306,
             "rep5": 0.8991935483870981,
@@ -3996,7 +4350,22 @@
         }
       },
       "qualified_cluster_count": 27,
-      "pass_rate": 5.4
+      "pass_rate": 5.4,
+      "ppl_history": {
+        "progen2": {
+          "overall": 15.508580144983101,
+          "by_length": {
+            "100": 16.513545808895056,
+            "200": 15.675502127229949,
+            "300": 15.295474723291273,
+            "400": 15.007957918318397,
+            "500": 15.050420147180828
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Dev/dev.baseline.greedy_naive.jsonl"
     },
     {
       "id": "offcial.esm3_open",
@@ -4019,14 +4388,14 @@
       "scores": {
         "plddt_overall": 69.88829928636551,
         "ptm": 0.3893131612688303,
-        "ppl": 3.987468043125029,
+        "ppl": 6.026065595223059,
         "repeat": 55.1362,
         "rep2": 81.23750763134983,
         "rep5": 43.56521408932123,
         "seq_diversity": 17
       },
       "source": "offcial.esm3_open.jsonl",
-      "source_sha256": "087428e2d13760b2d164689a11f9dad75600484bd80f3aaefcca3c437fa31e29",
+      "source_sha256": "cdf1f711a7ed0de7c1db3d599ff83c76ca633222327f4f323ebd5135010f1186",
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -4062,7 +4431,7 @@
           "scores": {
             "plddt_overall": 65.85436427593231,
             "ptm": 0.3612496967613697,
-            "ppl": 4.857957327680902,
+            "ppl": 7.419913153790011,
             "repeat": 51.38,
             "rep2": 70.56565656565657,
             "rep5": 31.614583333333336,
@@ -4079,7 +4448,7 @@
           "scores": {
             "plddt_overall": 77.00265005230904,
             "ptm": 0.44938090436160566,
-            "ppl": 3.951797340976398,
+            "ppl": 5.659407305472634,
             "repeat": 54.855,
             "rep2": 80.00502512562814,
             "rep5": 41.45918367346938,
@@ -4096,7 +4465,7 @@
           "scores": {
             "plddt_overall": 71.04145869612694,
             "ptm": 0.40152660220861436,
-            "ppl": 3.918913765464122,
+            "ppl": 6.179960542011426,
             "repeat": 55.34,
             "rep2": 82.82608695652173,
             "rep5": 43.87162162162162,
@@ -4113,7 +4482,7 @@
           "scores": {
             "plddt_overall": 67.80326849222183,
             "ptm": 0.3747968152165413,
-            "ppl": 3.745645378622023,
+            "ppl": 5.4408732998281675,
             "repeat": 57.3,
             "rep2": 85.37593984962406,
             "rep5": 48.56818181818181,
@@ -4130,7 +4499,7 @@
           "scores": {
             "plddt_overall": 67.73975491523743,
             "ptm": 0.3596117877960205,
-            "ppl": 3.4630264028817006,
+            "ppl": 5.430173675013058,
             "repeat": 56.806,
             "rep2": 87.41482965931864,
             "rep5": 52.31249999999999,
@@ -4142,7 +4511,22 @@
         }
       },
       "qualified_cluster_count": 17,
-      "pass_rate": 3.4
+      "pass_rate": 3.4,
+      "ppl_history": {
+        "progen2": {
+          "overall": 3.987468043125029,
+          "by_length": {
+            "100": 4.857957327680902,
+            "200": 3.951797340976398,
+            "300": 3.918913765464122,
+            "400": 3.745645378622023,
+            "500": 3.4630264028817006
+          }
+        }
+      },
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "source_path": "trion/experiments/cpt_uncond/sequence/ESM/offcial.esm3_open.jsonl"
     }
   ],
   "status": "results_available",
@@ -4268,13 +4652,19 @@
     "scope": "LAProteina sequence clustering settings; existing leaderboard success filter retained"
   },
   "ppl_protocol": {
-    "model": "hugohrban/progen2-base",
-    "revision": "71228cbfca5960f9fab5775f378bba3673af9f00",
-    "dtype": "float32",
-    "source": "PDFBench",
-    "formula": "exp(mean next-token NLL)",
-    "max_length": 1024,
-    "aggregation": "Arithmetic mean of per-sequence PPL"
+    "model": "Profluent-Bio/progen3-3b",
+    "dtype": "bfloat16",
+    "cross_entropy_dtype": "float32",
+    "direction": "forward",
+    "input": "tokenizer.encode(<bos>1 + sequence), no automatic special tokens or padding",
+    "targets": "All original residue tokens exactly once, including native B/X tokens where present; BOS and forward-direction marker are context only; terminal 2, EOS and padding excluded",
+    "context": "Full sequence; no cropping, truncation or windows",
+    "probability": "Raw full vocabulary logits; no sampling temperature, filtering or AA mask",
+    "ppl": "exp(sum residue NLL / number of residues)",
+    "aggregation": "Arithmetic mean of per-sequence ProGen3 PPL",
+    "reuse": "Identical sequence strings scored once and mapped losslessly back to every model row",
+    "results_source": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+    "date": "2026-12-10"
   },
   "repetition_protocol": {
     "source": "qiukeyue PDFBench",
@@ -4296,5 +4686,16 @@
   },
   "score_note": "Diversity = successful sequence clusters; Score = Diversity / all samples (%).",
   "biomatrix_protocol_note": "BioMatrix-base / BioMatrix: 500 generations each, exactly 100 samples at each length (100/200/300/400/500 aa). AA20-constrained vLLM decoding, T=1, top_p=1; no post-generation length or quality selection. Base uses a protein-start prefix; SFT uses an explicit target-length instruction and protein-start prefill. ESMFold2-Fast evaluation. These are fixed-length re-evaluations, not exact paper reproduction.",
-  "dev_naive_protocol_note": "Dev Trion1-M(Naive): baseline checkpoint-7000, T=0.6, top_p=1, 500-step full-sequence decoding with random position selection, no remasking, AA20 constraint, and candidate repetition resampling (ratio=0.25, top_p=0.95). 100 sequences at each exact length 100/200/300/400/500 aa. Temperature selected from the sampling sweep; ESMFold2-Fast evaluation."
+  "dev_naive_protocol_note": "Dev Trion1-M(Naive): baseline checkpoint-7000, T=0.6, top_p=1, 500-step full-sequence decoding with random position selection, no remasking, AA20 constraint, and candidate repetition resampling (ratio=0.25, top_p=0.95). 100 sequences at each exact length 100/200/300/400/500 aa. Temperature selected from the sampling sweep; ESMFold2-Fast evaluation.",
+  "ppl_protocol_history": [
+    {
+      "model": "hugohrban/progen2-base",
+      "revision": "71228cbfca5960f9fab5775f378bba3673af9f00",
+      "dtype": "float32",
+      "source": "PDFBench",
+      "formula": "exp(mean next-token NLL)",
+      "max_length": 1024,
+      "aggregation": "Arithmetic mean of per-sequence PPL"
+    }
+  ]
 }
