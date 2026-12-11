@@ -27,7 +27,7 @@
             "LDDT_aa": 0.9009684210526316,
             "RMSD_ca": 1.4135595444989062,
             "RMSD_aa": 1.7812728949137147,
-            "TMus": 0.9477763815789473
+            "TM-score": 0.9472888157894737
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -41,12 +41,12 @@
           "failed": 0,
           "metrics": {
             "Score": 87.19263329252642,
-            "TMus": 0.8915217105263158,
             "GDT-TS": 0.8719263329252642,
             "LDDT_ca": 0.8821574330737374,
             "LDDT_aa": 0.8283736842105263,
             "RMSD_ca": 2.797632308262572,
-            "RMSD_aa": 3.269549434005724
+            "RMSD_aa": 3.269549434005724,
+            "TM-score": 0.8886526315789474
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -66,7 +66,7 @@
             "LDDT_aa": 0.827478947368421,
             "RMSD_ca": 2.928056651545756,
             "RMSD_aa": 3.416751389284365,
-            "TMus": 0.8910176315789473
+            "TM-score": 0.8868723684210525
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -85,7 +85,7 @@
             "LDDT_aa": 0.7998598684210526,
             "RMSD_ca": 3.3601356501712942,
             "RMSD_aa": 3.868691782792278,
-            "TMus": 0.8758107236842105
+            "TM-score": 0.8721723684210526
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -99,12 +99,12 @@
           "failed": 0,
           "metrics": {
             "Score": 81.7184211408748,
-            "TMus": 0.8552817105263157,
             "GDT-TS": 0.8171842114087479,
             "LDDT_ca": 0.8238626818554972,
             "LDDT_aa": null,
             "RMSD_ca": 3.5224826337839463,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8513723684210527
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -124,7 +124,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 3.6518182466820024,
             "Score": 79.83869215671407,
-            "TMus": 0.8500839473684211
+            "TM-score": 0.845128947368421
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -145,7 +145,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.7096179518728984,
             "RMSD_aa": null,
-            "TMus": 0.8095074342105263
+            "TM-score": 0.8005276315789474
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -164,7 +164,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.3010182367362715,
             "RMSD_aa": null,
-            "TMus": 0.8151590789473684
+            "TM-score": 0.8045710526315789
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -183,7 +183,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.882128605170742,
             "RMSD_aa": null,
-            "TMus": 0.7904021052631579
+            "TM-score": 0.7793328947368421
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -226,12 +226,12 @@
           "failed": 0,
           "metrics": {
             "Score": 89.85045038320169,
-            "TMus": 0.9077622429906542,
             "GDT-TS": 0.8985045038320169,
             "LDDT_ca": 0.8986008559525395,
             "LDDT_aa": 0.8516383177570094,
             "RMSD_ca": 2.1647357407395624,
-            "RMSD_aa": 2.6147325320042922
+            "RMSD_aa": 2.6147325320042922,
+            "TM-score": 0.9036504672897196
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -251,7 +251,7 @@
             "LDDT_aa": 0.8471813084112149,
             "RMSD_ca": 2.1773390346760113,
             "RMSD_aa": 2.6532500438113162,
-            "TMus": 0.9054411214953271
+            "TM-score": 0.9020906542056075
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -270,7 +270,7 @@
             "LDDT_aa": 0.8377485981308411,
             "RMSD_ca": 2.5763571005360166,
             "RMSD_aa": 3.0445691180430057,
-            "TMus": 0.8899568224299066
+            "TM-score": 0.8866102803738318
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -289,7 +289,7 @@
             "LDDT_aa": 0.8064177570093457,
             "RMSD_ca": 2.919338189711003,
             "RMSD_aa": 3.3916522922985286,
-            "TMus": 0.8755652336448598
+            "TM-score": 0.8675859813084112
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -303,12 +303,12 @@
           "failed": 0,
           "metrics": {
             "Score": 84.82094448226466,
-            "TMus": 0.8733468224299066,
             "GDT-TS": 0.8482094448226466,
             "LDDT_ca": 0.8404221352012674,
             "LDDT_aa": null,
             "RMSD_ca": 2.780653235124953,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.867848598130841
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -328,7 +328,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.114595230561794,
             "RMSD_aa": null,
-            "TMus": 0.8605771028037383
+            "TM-score": 0.851826168224299
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -347,7 +347,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 3.4792013278327003,
             "Score": 79.64984388959512,
-            "TMus": 0.8478612149532709
+            "TM-score": 0.842752336448598
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -368,7 +368,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.044867213713277,
             "RMSD_aa": null,
-            "TMus": 0.8313154205607477
+            "TM-score": 0.8195401869158878
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -387,7 +387,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.8935988598887135,
             "RMSD_aa": null,
-            "TMus": 0.8298256074766356
+            "TM-score": 0.819366355140187
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -430,7 +430,7 @@
             "LDDT_aa": 0.8534098484848485,
             "RMSD_ca": 2.2068059920827556,
             "RMSD_aa": 2.6829805954372676,
-            "TMus": 0.9125558333333333
+            "TM-score": 0.9107053030303031
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -444,12 +444,12 @@
           "failed": 0,
           "metrics": {
             "Score": 89.40566195187476,
-            "TMus": 0.9052931060606061,
             "GDT-TS": 0.8940566195187476,
             "LDDT_ca": 0.8984121363077047,
             "LDDT_aa": 0.8459598484848485,
             "RMSD_ca": 2.253843242494433,
-            "RMSD_aa": 2.7015311086881146
+            "RMSD_aa": 2.7015311086881146,
+            "TM-score": 0.9016143939393939
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -469,7 +469,7 @@
             "LDDT_aa": 0.8307636363636364,
             "RMSD_ca": 2.567969913936844,
             "RMSD_aa": 3.0413991168787082,
-            "TMus": 0.8904636363636363
+            "TM-score": 0.885525
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -488,7 +488,7 @@
             "LDDT_aa": 0.8167848484848486,
             "RMSD_ca": 2.8065688779264253,
             "RMSD_aa": 3.29505887292293,
-            "TMus": 0.8853006818181818
+            "TM-score": 0.8811128787878788
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -502,12 +502,12 @@
           "failed": 0,
           "metrics": {
             "Score": 85.02873886863172,
-            "TMus": 0.8823733333333333,
             "GDT-TS": 0.8502873886863171,
             "LDDT_ca": 0.8504111596206921,
             "LDDT_aa": null,
             "RMSD_ca": 2.5837464389306977,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8800484848484849
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -527,7 +527,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.219655438596385,
             "RMSD_aa": null,
-            "TMus": 0.8253790909090909
+            "TM-score": 0.8145462121212121
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -546,7 +546,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 3.976354358390439,
             "Score": 77.29696423977474,
-            "TMus": 0.8293212121212121
+            "TM-score": 0.8204257575757575
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -567,7 +567,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.844146639411793,
             "RMSD_aa": null,
-            "TMus": 0.8298068939393939
+            "TM-score": 0.8195166666666667
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -586,7 +586,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.167395009677364,
             "RMSD_aa": null,
-            "TMus": 0.8144777272727273
+            "TM-score": 0.8062863636363636
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -629,12 +629,12 @@
           "failed": 0,
           "metrics": {
             "Score": 87.6314536430032,
-            "TMus": 0.8951871818181818,
             "GDT-TS": 0.8763145364300319,
             "LDDT_ca": 0.8848773707615742,
             "LDDT_aa": 0.8357209090909091,
             "RMSD_ca": 2.5807453854166167,
-            "RMSD_aa": 3.0038558777869975
+            "RMSD_aa": 3.0038558777869975,
+            "TM-score": 0.8914463636363636
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -654,7 +654,7 @@
             "LDDT_aa": 0.8287,
             "RMSD_ca": 2.7648023939142568,
             "RMSD_aa": 3.1628963563002523,
-            "TMus": 0.8907266363636364
+            "TM-score": 0.8875572727272727
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -673,7 +673,7 @@
             "LDDT_aa": 0.8255290909090909,
             "RMSD_ca": 2.894820724168943,
             "RMSD_aa": 3.3119669457000365,
-            "TMus": 0.8839654545454545
+            "TM-score": 0.8780600000000001
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -692,7 +692,7 @@
             "LDDT_aa": 0.8007218181818182,
             "RMSD_ca": 2.9939833377217715,
             "RMSD_aa": 3.4279038958218147,
-            "TMus": 0.876618909090909
+            "TM-score": 0.8709636363636364
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -706,12 +706,12 @@
           "failed": 0,
           "metrics": {
             "Score": 79.20549091757694,
-            "TMus": 0.8379693636363637,
             "GDT-TS": 0.7920549091757694,
             "LDDT_ca": 0.803341582116362,
             "LDDT_aa": null,
             "RMSD_ca": 3.5453731427266484,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8290236363636364
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -731,7 +731,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 4.902101410909383,
             "Score": 74.15069161769495,
-            "TMus": 0.8079341818181818
+            "TM-score": 0.7964181818181818
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -752,7 +752,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 5.035317548619455,
             "RMSD_aa": null,
-            "TMus": 0.7913905454545455
+            "TM-score": 0.7783863636363637
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -771,7 +771,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.472811137288795,
             "RMSD_aa": null,
-            "TMus": 0.8092791818181818
+            "TM-score": 0.7950290909090909
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -790,7 +790,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 5.084098193943602,
             "RMSD_aa": null,
-            "TMus": 0.7866646363636363
+            "TM-score": 0.7754609090909091
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -834,7 +834,7 @@
             "LDDT_aa": 0.8659730769230769,
             "RMSD_ca": 1.9299322477415202,
             "RMSD_aa": 2.3629246225974603,
-            "TMus": 0.9301555769230769
+            "TM-score": 0.9276653846153846
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -848,12 +848,12 @@
           "failed": 0,
           "metrics": {
             "Score": 90.8095586761527,
-            "TMus": 0.92415875,
             "GDT-TS": 0.908095586761527,
             "LDDT_ca": 0.9081780585077186,
             "LDDT_aa": 0.8580644230769231,
             "RMSD_ca": 1.925793302167028,
-            "RMSD_aa": 2.3567240309561392
+            "RMSD_aa": 2.3567240309561392,
+            "TM-score": 0.9204826923076923
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -873,7 +873,7 @@
             "LDDT_aa": 0.8364615384615385,
             "RMSD_ca": 2.1315062192413112,
             "RMSD_aa": 2.59370826633353,
-            "TMus": 0.9134717307692307
+            "TM-score": 0.9106865384615385
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -892,7 +892,7 @@
             "LDDT_aa": 0.8370076923076923,
             "RMSD_ca": 2.121418045618525,
             "RMSD_aa": 2.556893216753056,
-            "TMus": 0.9105782692307692
+            "TM-score": 0.9079403846153846
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -906,12 +906,12 @@
           "failed": 0,
           "metrics": {
             "Score": 86.35671858533907,
-            "TMus": 0.899065,
             "GDT-TS": 0.8635671858533907,
             "LDDT_ca": 0.8572566001923174,
             "LDDT_aa": null,
             "RMSD_ca": 2.301663490161684,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8966567307692308
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -931,7 +931,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.65237449446833,
             "RMSD_aa": null,
-            "TMus": 0.8478390384615384
+            "TM-score": 0.8391000000000001
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -950,7 +950,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.058267636581708,
             "RMSD_aa": null,
-            "TMus": 0.8265876923076922
+            "TM-score": 0.8151538461538461
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -969,7 +969,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 4.285434028881179,
             "Score": 75.59393087149692,
-            "TMus": 0.8227586538461539
+            "TM-score": 0.8114201923076922
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -990,7 +990,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.858874098841142,
             "RMSD_aa": null,
-            "TMus": 0.8234807692307692
+            "TM-score": 0.8133730769230769
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -1031,12 +1031,12 @@
           "failed": 0,
           "metrics": {
             "Score": 89.63114756813535,
-            "TMus": 0.9181611926605504,
             "GDT-TS": 0.8963114756813535,
             "LDDT_ca": 0.8993913125221576,
             "LDDT_aa": 0.8457587155963303,
             "RMSD_ca": 2.156125208155092,
-            "RMSD_aa": 2.5927826246608623
+            "RMSD_aa": 2.5927826246608623,
+            "TM-score": 0.9150889908256881
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -1056,7 +1056,7 @@
             "LDDT_aa": 0.8492366972477065,
             "RMSD_ca": 2.2547543405830743,
             "RMSD_aa": 2.717213812949473,
-            "TMus": 0.9172536697247706
+            "TM-score": 0.9145733944954129
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -1075,7 +1075,7 @@
             "LDDT_aa": 0.8410348623853211,
             "RMSD_ca": 2.15934427728683,
             "RMSD_aa": 2.580911114288246,
-            "TMus": 0.9168299082568807
+            "TM-score": 0.9149981651376146
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -1094,7 +1094,7 @@
             "LDDT_aa": 0.8311577981651376,
             "RMSD_ca": 2.334705951894451,
             "RMSD_aa": 2.7905580790431004,
-            "TMus": 0.916551743119266
+            "TM-score": 0.913159633027523
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -1108,12 +1108,12 @@
           "failed": 0,
           "metrics": {
             "Score": 82.65037898354169,
-            "TMus": 0.8720671559633028,
             "GDT-TS": 0.8265037898354168,
             "LDDT_ca": 0.8316114646061971,
             "LDDT_aa": null,
             "RMSD_ca": 2.8758625831155227,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8682926605504587
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -1133,7 +1133,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.184424646575919,
             "RMSD_aa": null,
-            "TMus": 0.8363506422018349
+            "TM-score": 0.8262440366972477
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -1152,7 +1152,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.049649923027623,
             "RMSD_aa": null,
-            "TMus": 0.8362973394495412
+            "TM-score": 0.827362385321101
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -1171,7 +1171,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 4.6368243329192085,
             "Score": 74.33234514594518,
-            "TMus": 0.8166792660550458
+            "TM-score": 0.8054348623853211
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -1192,7 +1192,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.293794100886525,
             "RMSD_aa": null,
-            "TMus": 0.8161314678899083
+            "TM-score": 0.8053082568807339
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -2689,7 +2689,7 @@
             "LDDT_aa": 0.850329131652661,
             "RMSD_ca": 2.166572300298305,
             "RMSD_aa": 2.592816139125279,
-            "TMus": 0.9119046778711484
+            "TM-score": 0.9092336134453782
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -2703,12 +2703,12 @@
           "failed": 0,
           "metrics": {
             "Score": 88.9667715925645,
-            "TMus": 0.905886862745098,
             "GDT-TS": 0.889667715925645,
             "LDDT_ca": 0.8944668142020139,
             "LDDT_aa": 0.8432219887955182,
             "RMSD_ca": 2.343916367835312,
-            "RMSD_aa": 2.7891971331991634
+            "RMSD_aa": 2.7891971331991634,
+            "TM-score": 0.9023990196078432
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -2728,7 +2728,7 @@
             "LDDT_aa": 0.842440056022409,
             "RMSD_ca": 2.4887180228214136,
             "RMSD_aa": 2.948887080935822,
-            "TMus": 0.9034600280112045
+            "TM-score": 0.9000522408963585
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -2747,7 +2747,7 @@
             "LDDT_aa": 0.8142137254901961,
             "RMSD_ca": 2.799824453387099,
             "RMSD_aa": 3.272943468264678,
-            "TMus": 0.8893580952380952
+            "TM-score": 0.8848187675070027
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -2761,12 +2761,12 @@
           "failed": 0,
           "metrics": {
             "Score": 83.22609054158185,
-            "TMus": 0.8692701960784314,
             "GDT-TS": 0.8322609054158185,
             "LDDT_ca": 0.8341379261531917,
             "LDDT_aa": null,
             "RMSD_ca": 2.9647547012166955,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8648789915966386
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -2786,7 +2786,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.335422132627935,
             "RMSD_aa": null,
-            "TMus": 0.8225999439775911
+            "TM-score": 0.812101680672269
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -2805,7 +2805,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 4.121232265228529,
             "Score": 77.00530013045886,
-            "TMus": 0.830338949579832
+            "TM-score": 0.8217316526610644
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -2826,7 +2826,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.9914912030429384,
             "RMSD_aa": null,
-            "TMus": 0.8286592156862745
+            "TM-score": 0.8179665266106443
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -2845,7 +2845,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.3941064872288,
             "RMSD_aa": null,
-            "TMus": 0.8089313165266107
+            "TM-score": 0.7986424369747899
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -2896,7 +2896,7 @@
             "LDDT_aa": 0.9009684210526316,
             "RMSD_ca": 1.4135595444989062,
             "RMSD_aa": 1.7812728949137147,
-            "TMus": 0.9477763815789473
+            "TM-score": 0.9472888157894737
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -2910,12 +2910,12 @@
           "failed": 0,
           "metrics": {
             "Score": 87.19263329252642,
-            "TMus": 0.8915217105263158,
             "GDT-TS": 0.8719263329252642,
             "LDDT_ca": 0.8821574330737374,
             "LDDT_aa": 0.8283736842105263,
             "RMSD_ca": 2.797632308262572,
-            "RMSD_aa": 3.269549434005724
+            "RMSD_aa": 3.269549434005724,
+            "TM-score": 0.8886526315789474
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -2935,7 +2935,7 @@
             "LDDT_aa": 0.827478947368421,
             "RMSD_ca": 2.928056651545756,
             "RMSD_aa": 3.416751389284365,
-            "TMus": 0.8910176315789473
+            "TM-score": 0.8868723684210525
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -2954,7 +2954,7 @@
             "LDDT_aa": 0.7998598684210526,
             "RMSD_ca": 3.3601356501712942,
             "RMSD_aa": 3.868691782792278,
-            "TMus": 0.8758107236842105
+            "TM-score": 0.8721723684210526
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -2968,12 +2968,12 @@
           "failed": 0,
           "metrics": {
             "Score": 81.7184211408748,
-            "TMus": 0.8552817105263157,
             "GDT-TS": 0.8171842114087479,
             "LDDT_ca": 0.8238626818554972,
             "LDDT_aa": null,
             "RMSD_ca": 3.5224826337839463,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8513723684210527
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -2993,7 +2993,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 3.6518182466820024,
             "Score": 79.83869215671407,
-            "TMus": 0.8500839473684211
+            "TM-score": 0.845128947368421
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -3014,7 +3014,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.7096179518728984,
             "RMSD_aa": null,
-            "TMus": 0.8095074342105263
+            "TM-score": 0.8005276315789474
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3033,7 +3033,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.3010182367362715,
             "RMSD_aa": null,
-            "TMus": 0.8151590789473684
+            "TM-score": 0.8045710526315789
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3052,7 +3052,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.882128605170742,
             "RMSD_aa": null,
-            "TMus": 0.7904021052631579
+            "TM-score": 0.7793328947368421
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3095,12 +3095,12 @@
           "failed": 0,
           "metrics": {
             "Score": 89.85045038320169,
-            "TMus": 0.9077622429906542,
             "GDT-TS": 0.8985045038320169,
             "LDDT_ca": 0.8986008559525395,
             "LDDT_aa": 0.8516383177570094,
             "RMSD_ca": 2.1647357407395624,
-            "RMSD_aa": 2.6147325320042922
+            "RMSD_aa": 2.6147325320042922,
+            "TM-score": 0.9036504672897196
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -3120,7 +3120,7 @@
             "LDDT_aa": 0.8471813084112149,
             "RMSD_ca": 2.1773390346760113,
             "RMSD_aa": 2.6532500438113162,
-            "TMus": 0.9054411214953271
+            "TM-score": 0.9020906542056075
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3139,7 +3139,7 @@
             "LDDT_aa": 0.8377485981308411,
             "RMSD_ca": 2.5763571005360166,
             "RMSD_aa": 3.0445691180430057,
-            "TMus": 0.8899568224299066
+            "TM-score": 0.8866102803738318
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3158,7 +3158,7 @@
             "LDDT_aa": 0.8064177570093457,
             "RMSD_ca": 2.919338189711003,
             "RMSD_aa": 3.3916522922985286,
-            "TMus": 0.8755652336448598
+            "TM-score": 0.8675859813084112
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3172,12 +3172,12 @@
           "failed": 0,
           "metrics": {
             "Score": 84.82094448226466,
-            "TMus": 0.8733468224299066,
             "GDT-TS": 0.8482094448226466,
             "LDDT_ca": 0.8404221352012674,
             "LDDT_aa": null,
             "RMSD_ca": 2.780653235124953,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.867848598130841
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -3197,7 +3197,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.114595230561794,
             "RMSD_aa": null,
-            "TMus": 0.8605771028037383
+            "TM-score": 0.851826168224299
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3216,7 +3216,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 3.4792013278327003,
             "Score": 79.64984388959512,
-            "TMus": 0.8478612149532709
+            "TM-score": 0.842752336448598
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -3237,7 +3237,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.044867213713277,
             "RMSD_aa": null,
-            "TMus": 0.8313154205607477
+            "TM-score": 0.8195401869158878
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3256,7 +3256,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.8935988598887135,
             "RMSD_aa": null,
-            "TMus": 0.8298256074766356
+            "TM-score": 0.819366355140187
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3299,7 +3299,7 @@
             "LDDT_aa": 0.8534098484848485,
             "RMSD_ca": 2.2068059920827556,
             "RMSD_aa": 2.6829805954372676,
-            "TMus": 0.9125558333333333
+            "TM-score": 0.9107053030303031
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3313,12 +3313,12 @@
           "failed": 0,
           "metrics": {
             "Score": 89.40566195187476,
-            "TMus": 0.9052931060606061,
             "GDT-TS": 0.8940566195187476,
             "LDDT_ca": 0.8984121363077047,
             "LDDT_aa": 0.8459598484848485,
             "RMSD_ca": 2.253843242494433,
-            "RMSD_aa": 2.7015311086881146
+            "RMSD_aa": 2.7015311086881146,
+            "TM-score": 0.9016143939393939
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -3338,7 +3338,7 @@
             "LDDT_aa": 0.8307636363636364,
             "RMSD_ca": 2.567969913936844,
             "RMSD_aa": 3.0413991168787082,
-            "TMus": 0.8904636363636363
+            "TM-score": 0.885525
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3357,7 +3357,7 @@
             "LDDT_aa": 0.8167848484848486,
             "RMSD_ca": 2.8065688779264253,
             "RMSD_aa": 3.29505887292293,
-            "TMus": 0.8853006818181818
+            "TM-score": 0.8811128787878788
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3371,12 +3371,12 @@
           "failed": 0,
           "metrics": {
             "Score": 85.02873886863172,
-            "TMus": 0.8823733333333333,
             "GDT-TS": 0.8502873886863171,
             "LDDT_ca": 0.8504111596206921,
             "LDDT_aa": null,
             "RMSD_ca": 2.5837464389306977,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8800484848484849
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -3396,7 +3396,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.219655438596385,
             "RMSD_aa": null,
-            "TMus": 0.8253790909090909
+            "TM-score": 0.8145462121212121
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3415,7 +3415,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 3.976354358390439,
             "Score": 77.29696423977474,
-            "TMus": 0.8293212121212121
+            "TM-score": 0.8204257575757575
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -3436,7 +3436,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.844146639411793,
             "RMSD_aa": null,
-            "TMus": 0.8298068939393939
+            "TM-score": 0.8195166666666667
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3455,7 +3455,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.167395009677364,
             "RMSD_aa": null,
-            "TMus": 0.8144777272727273
+            "TM-score": 0.8062863636363636
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3498,12 +3498,12 @@
           "failed": 0,
           "metrics": {
             "Score": 87.6314536430032,
-            "TMus": 0.8951871818181818,
             "GDT-TS": 0.8763145364300319,
             "LDDT_ca": 0.8848773707615742,
             "LDDT_aa": 0.8357209090909091,
             "RMSD_ca": 2.5807453854166167,
-            "RMSD_aa": 3.0038558777869975
+            "RMSD_aa": 3.0038558777869975,
+            "TM-score": 0.8914463636363636
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -3523,7 +3523,7 @@
             "LDDT_aa": 0.8287,
             "RMSD_ca": 2.7648023939142568,
             "RMSD_aa": 3.1628963563002523,
-            "TMus": 0.8907266363636364
+            "TM-score": 0.8875572727272727
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3542,7 +3542,7 @@
             "LDDT_aa": 0.8255290909090909,
             "RMSD_ca": 2.894820724168943,
             "RMSD_aa": 3.3119669457000365,
-            "TMus": 0.8839654545454545
+            "TM-score": 0.8780600000000001
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3561,7 +3561,7 @@
             "LDDT_aa": 0.8007218181818182,
             "RMSD_ca": 2.9939833377217715,
             "RMSD_aa": 3.4279038958218147,
-            "TMus": 0.876618909090909
+            "TM-score": 0.8709636363636364
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3575,12 +3575,12 @@
           "failed": 0,
           "metrics": {
             "Score": 79.20549091757694,
-            "TMus": 0.8379693636363637,
             "GDT-TS": 0.7920549091757694,
             "LDDT_ca": 0.803341582116362,
             "LDDT_aa": null,
             "RMSD_ca": 3.5453731427266484,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8290236363636364
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -3600,7 +3600,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 4.902101410909383,
             "Score": 74.15069161769495,
-            "TMus": 0.8079341818181818
+            "TM-score": 0.7964181818181818
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -3621,7 +3621,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 5.035317548619455,
             "RMSD_aa": null,
-            "TMus": 0.7913905454545455
+            "TM-score": 0.7783863636363637
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3640,7 +3640,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.472811137288795,
             "RMSD_aa": null,
-            "TMus": 0.8092791818181818
+            "TM-score": 0.7950290909090909
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3659,7 +3659,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 5.084098193943602,
             "RMSD_aa": null,
-            "TMus": 0.7866646363636363
+            "TM-score": 0.7754609090909091
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3703,7 +3703,7 @@
             "LDDT_aa": 0.8659730769230769,
             "RMSD_ca": 1.9299322477415202,
             "RMSD_aa": 2.3629246225974603,
-            "TMus": 0.9301555769230769
+            "TM-score": 0.9276653846153846
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3717,12 +3717,12 @@
           "failed": 0,
           "metrics": {
             "Score": 90.8095586761527,
-            "TMus": 0.92415875,
             "GDT-TS": 0.908095586761527,
             "LDDT_ca": 0.9081780585077186,
             "LDDT_aa": 0.8580644230769231,
             "RMSD_ca": 1.925793302167028,
-            "RMSD_aa": 2.3567240309561392
+            "RMSD_aa": 2.3567240309561392,
+            "TM-score": 0.9204826923076923
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -3742,7 +3742,7 @@
             "LDDT_aa": 0.8364615384615385,
             "RMSD_ca": 2.1315062192413112,
             "RMSD_aa": 2.59370826633353,
-            "TMus": 0.9134717307692307
+            "TM-score": 0.9106865384615385
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3761,7 +3761,7 @@
             "LDDT_aa": 0.8370076923076923,
             "RMSD_ca": 2.121418045618525,
             "RMSD_aa": 2.556893216753056,
-            "TMus": 0.9105782692307692
+            "TM-score": 0.9079403846153846
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3775,12 +3775,12 @@
           "failed": 0,
           "metrics": {
             "Score": 86.35671858533907,
-            "TMus": 0.899065,
             "GDT-TS": 0.8635671858533907,
             "LDDT_ca": 0.8572566001923174,
             "LDDT_aa": null,
             "RMSD_ca": 2.301663490161684,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8966567307692308
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -3800,7 +3800,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.65237449446833,
             "RMSD_aa": null,
-            "TMus": 0.8478390384615384
+            "TM-score": 0.8391000000000001
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3819,7 +3819,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.058267636581708,
             "RMSD_aa": null,
-            "TMus": 0.8265876923076922
+            "TM-score": 0.8151538461538461
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3838,7 +3838,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 4.285434028881179,
             "Score": 75.59393087149692,
-            "TMus": 0.8227586538461539
+            "TM-score": 0.8114201923076922
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -3859,7 +3859,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 3.858874098841142,
             "RMSD_aa": null,
-            "TMus": 0.8234807692307692
+            "TM-score": 0.8133730769230769
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -3900,12 +3900,12 @@
           "failed": 0,
           "metrics": {
             "Score": 89.63114756813535,
-            "TMus": 0.9181611926605504,
             "GDT-TS": 0.8963114756813535,
             "LDDT_ca": 0.8993913125221576,
             "LDDT_aa": 0.8457587155963303,
             "RMSD_ca": 2.156125208155092,
-            "RMSD_aa": 2.5927826246608623
+            "RMSD_aa": 2.5927826246608623,
+            "TM-score": 0.9150889908256881
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -3925,7 +3925,7 @@
             "LDDT_aa": 0.8492366972477065,
             "RMSD_ca": 2.2547543405830743,
             "RMSD_aa": 2.717213812949473,
-            "TMus": 0.9172536697247706
+            "TM-score": 0.9145733944954129
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3944,7 +3944,7 @@
             "LDDT_aa": 0.8410348623853211,
             "RMSD_ca": 2.15934427728683,
             "RMSD_aa": 2.580911114288246,
-            "TMus": 0.9168299082568807
+            "TM-score": 0.9149981651376146
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3963,7 +3963,7 @@
             "LDDT_aa": 0.8311577981651376,
             "RMSD_ca": 2.334705951894451,
             "RMSD_aa": 2.7905580790431004,
-            "TMus": 0.916551743119266
+            "TM-score": 0.913159633027523
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -3977,12 +3977,12 @@
           "failed": 0,
           "metrics": {
             "Score": 82.65037898354169,
-            "TMus": 0.8720671559633028,
             "GDT-TS": 0.8265037898354168,
             "LDDT_ca": 0.8316114646061971,
             "LDDT_aa": null,
             "RMSD_ca": 2.8758625831155227,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8682926605504587
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -4002,7 +4002,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.184424646575919,
             "RMSD_aa": null,
-            "TMus": 0.8363506422018349
+            "TM-score": 0.8262440366972477
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -4021,7 +4021,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.049649923027623,
             "RMSD_aa": null,
-            "TMus": 0.8362973394495412
+            "TM-score": 0.827362385321101
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -4040,7 +4040,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 4.6368243329192085,
             "Score": 74.33234514594518,
-            "TMus": 0.8166792660550458
+            "TM-score": 0.8054348623853211
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -4061,7 +4061,7 @@
             "LDDT_aa": null,
             "RMSD_ca": 4.293794100886525,
             "RMSD_aa": null,
-            "TMus": 0.8161314678899083
+            "TM-score": 0.8053082568807339
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -5757,12 +5757,12 @@
           "failed": 0,
           "metrics": {
             "Score": 84.58961795230732,
-            "TMus": 0.8666341530054645,
             "GDT-TS": 0.8458961795230733,
             "LDDT_ca": 0.8970968387331238,
             "LDDT_aa": 0.8392251366120218,
             "RMSD_ca": 3.5545451126965215,
-            "RMSD_aa": 3.973876582432277
+            "RMSD_aa": 3.973876582432277,
+            "TM-score": 0.8633437158469944
           },
           "metric_status": {
             "LDDT_aa": "available",
@@ -5776,12 +5776,12 @@
           "failed": 0,
           "metrics": {
             "Score": 83.9883211691512,
-            "TMus": 0.8552751366120219,
             "GDT-TS": 0.839883211691512,
             "LDDT_ca": 0.8912328182515528,
             "LDDT_aa": 0.8325978142076502,
             "RMSD_ca": 3.8175092208986543,
-            "RMSD_aa": 4.269367741429916
+            "RMSD_aa": 4.269367741429916,
+            "TM-score": 0.8511939890710382
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -5794,12 +5794,12 @@
           "failed": 0,
           "metrics": {
             "Score": 82.60374489633081,
-            "TMus": 0.8513271584699453,
             "GDT-TS": 0.8260374489633081,
             "LDDT_ca": 0.8709913972083949,
             "LDDT_aa": 0.8069371584699454,
             "RMSD_ca": 3.9929342515688773,
-            "RMSD_aa": 4.442075117528634
+            "RMSD_aa": 4.442075117528634,
+            "TM-score": 0.8475704918032787
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -5812,12 +5812,12 @@
           "failed": 0,
           "metrics": {
             "Score": 79.9836126617557,
-            "TMus": 0.8315936065573771,
             "GDT-TS": 0.799836126617557,
             "LDDT_ca": 0.8522507622761815,
             "LDDT_aa": 0.7859519125683061,
             "RMSD_ca": 4.309420026926807,
-            "RMSD_aa": 4.765628747591963
+            "RMSD_aa": 4.765628747591963,
+            "TM-score": 0.8267267759562842
           },
           "metric_status": {
             "LDDT_aa": "available"
@@ -5831,12 +5831,12 @@
           "failed": 0,
           "metrics": {
             "Score": 77.01468097131038,
-            "TMus": 0.824286393442623,
             "GDT-TS": 0.7701468097131039,
             "LDDT_ca": 0.8160457511882057,
             "LDDT_aa": null,
             "RMSD_ca": 4.235744153676121,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.8213142076502732
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -5850,12 +5850,12 @@
           "failed": 0,
           "metrics": {
             "Score": 73.82990723357354,
-            "TMus": 0.7912086338797814,
             "GDT-TS": 0.7382990723357353,
             "LDDT_ca": 0.7911766342536285,
             "LDDT_aa": null,
             "RMSD_ca": 5.47289568109696,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.7809005464480874
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -5868,12 +5868,12 @@
           "failed": 0,
           "metrics": {
             "Score": 65.95115390922307,
-            "TMus": 0.7473134972677596,
             "GDT-TS": 0.6595115390922306,
             "LDDT_ca": 0.7285427625521528,
             "LDDT_aa": null,
             "RMSD_ca": 6.4297050426334525,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.7318114754098362
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -5886,12 +5886,12 @@
           "failed": 0,
           "metrics": {
             "Score": 63.427315096023904,
-            "TMus": 0.7254951912568307,
             "GDT-TS": 0.6342731509602391,
             "LDDT_ca": 0.7184279290657747,
             "LDDT_aa": null,
             "RMSD_ca": 6.831898397776003,
-            "RMSD_aa": null
+            "RMSD_aa": null,
+            "TM-score": 0.7151961748633879
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains"
@@ -5910,7 +5910,7 @@
             "RMSD_aa": null,
             "RMSD_ca": 8.016927838204353,
             "Score": 61.79643433702274,
-            "TMus": 0.7057796721311476
+            "TM-score": 0.6928978142076503
           },
           "metric_status": {
             "LDDT_aa": "not_applicable_incomplete_sidechains",
@@ -5953,13 +5953,6 @@
         "aa"
       ]
     },
-    "TMus": {
-      "program": "US-align",
-      "alignment": "sequence-independent structural alignment",
-      "normalization": "observed reference CA length",
-      "direction": "higher",
-      "scale": "0-1"
-    },
     "GDT-TS": {
       "program": "TMscore",
       "alignment": "fixed target residue correspondence",
@@ -5974,10 +5967,10 @@
     },
     "TM-score": {
       "program": "Dream pinned TMscore",
-      "alignment": "fixed input residue positions",
+      "alignment": "Fixed input-position residue correspondence; CA atoms; reference residue names",
       "normalization": "observed reference CA length",
       "scale": "0-1",
-      "scope": "CASP only; older PDB/CAMEO retain TMus"
+      "scope": "All folding sets: PDB2021-2026, CAMEO2208 and CASP14-16"
     },
     "LDDT_ca": {
       "atom_selection": "ca",
@@ -6018,7 +6011,7 @@
   "aggregation": "Equal-weight arithmetic mean within each dataset. CASP overall pools 172 domains, PDB pools 714 cases; CAMEO2208 has 183 cases. Families are not pooled. Dream LLM entries on CASP16 report the official mean across 3 domain-averaged runs per setting; open and closed settings remain separate.",
   "reference_protocol": {
     "scope": "CASP domain results",
-    "coverage": "CASP: Dream reference-mask scoring; missing predicted atoms penalized. Legacy PDB/CAMEO keep their prior scoring protocol.",
+    "coverage": "CASP: Dream reference-mask scoring. PDB/CAMEO: Dream TM-score on validated input-position reference mapping; other existing metric protocols retained.",
     "exception": "T1146 C94A: Dream similarity scoring follows upstream atom-name matching; additional Kabsch RMSD excludes the mismatched sidechain."
   },
   "models": [
@@ -6612,7 +6605,7 @@
     },
     "inference": "Reuse native full-target predictions of six folding models; no inference rerun. Dream agent sandbox, CPU/time and no-neural-network constraints do not apply to these baseline predictors.",
     "scope": "CASP14/15 analogous local official-domain sets; CASP16 exact Dream 53 targets / 75 units.",
-    "TM-score": "Unmodified Dream evaluate(): fixed input-position residue correspondence, CA, native TMscore program, observed reference CA denominator, native 4-decimal rounding.",
+    "TM-score": "All folding sets: Dream pinned TMscore, fixed input-position residue correspondence, CA, observed reference CA denominator, native 4-decimal rounding.",
     "GDT-TS": "Unmodified Dream GDT_TS on 0-100 scale; native TMscore fraction multiplied by 100 and rounded to 2 decimals. Stored GDT-TS is divided by 100 for historical 0-1 display.",
     "Score": "Dream GDT_TS (0-100); descending ranking",
     "LDDT_ca": "Unmodified Dream lDDT_CA, radius 15 A, thresholds 0.5/1/2/4 A, missing atoms penalized, native 4-decimal rounding.",
@@ -6841,5 +6834,15 @@
     "jsonl_sha256": "a5a72351f0868c8da886df4b9708d9012fe44b94d4bddbf664b3202c676ce947",
     "display": "Trion1-M; Trion family palette; participates in normal metric ranking",
     "aggregation": "Equal-weight means; pooled PDB and CASP separately; CAMEO separate"
+  },
+  "tm_score_publication": {
+    "date": "2026-12-11",
+    "scope": "TM-score unified across all folding sets; no other metrics changed",
+    "rescored": 8073,
+    "models": 9,
+    "datasets": "PDB2021-2026 and CAMEO2208",
+    "binary_sha256": "7ad1ab25913a4bac8c303c5a10b582ac127806f7b430c104a85a16eefcab5a3b",
+    "full_dream_checks": 18,
+    "archive": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/folding_dream_tm_20261211/results.json"
   }
 }
