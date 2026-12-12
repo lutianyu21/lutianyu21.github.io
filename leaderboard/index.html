@@ -57,6 +57,8 @@
 .leaderboard-table .model-column { width:300px; }
 .leaderboard-table .score-column { width:160px; }
 .leaderboard-table th[data-sort="0"], .leaderboard-table td:nth-child(3) { padding-left:8px; padding-right:104px; }
+/* Shift Score headings, values and bars together without changing column widths. */
+.leaderboard-table th[data-sort="0"] > *, .leaderboard-table td:nth-child(3) > * { position:relative; left:-8px; }
 .leaderboard-table.structure-table th[data-sort]:not([data-sort="0"]) { padding-left:8px; padding-right:8px; }
 .leaderboard-table .model-cell { max-width:100%; }
 @media (max-width:700px) {
@@ -251,8 +253,8 @@ body { font-size:18px; }
 <section id="text-to-sequence" class="benchmark-section" aria-labelledby="t2s-title">
   <div class="generation-heading"><h2 id="t2s-title">De Novo Sequence Design</h2>
     <div class="length-selector" role="group" aria-label="T2S functional subset">
-      <input id="t2s-subset" type="range" min="0" max="3" step="1" value="0" aria-label="T2S functional subset" aria-valuetext="Overall" aria-controls="t2s-table">
       <div class="length-labels"><button type="button" data-t2s-view="overall" aria-pressed="true">Overall</button><button type="button" data-t2s-view="ipr" aria-pressed="false">IPR</button><button type="button" data-t2s-view="go" aria-pressed="false">GO</button><button type="button" data-t2s-view="ipr_go" aria-pressed="false">IPR × GO</button></div>
+      <input id="t2s-subset" type="range" min="0" max="3" step="1" value="0" aria-label="T2S functional subset" aria-valuetext="Overall" aria-controls="t2s-table">
     </div>
   </div>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Text-to-sequence scores, scroll horizontally on small screens"><table id="t2s-table" class="leaderboard-table" data-pending="metrics">
