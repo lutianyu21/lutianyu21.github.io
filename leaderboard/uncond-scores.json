@@ -4527,6 +4527,334 @@
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
       "source_path": "trion/experiments/cpt_uncond/sequence/ESM/offcial.esm3_open.jsonl"
+    },
+    {
+      "id": "ctrl.dplm2_3b.conf_naive",
+      "name": "DPLM2(ConfNaive)",
+      "family": "Ctrl",
+      "style": "ctrl",
+      "tag_style": "ctrl",
+      "control": true,
+      "group": "DPLM2",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "source": "ctrl.dplm2_3b.conf_naive.jsonl",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Ctrl/ctrl.dplm2_3b.conf_naive.jsonl",
+      "source_sha256": "91738eaae2b5c84a215f0482a3b23c7a1c57f500319b99ddeaf848af063eb6b9",
+      "results_source": "trion/outputs/inference/dplm2_3b_remask_ablation_1213/results.json",
+      "results_sha256": "3cd0a0d1cfda95e542f0b097465b888aae625081ea18426d0ebdf1c9bef66424",
+      "decoder": "confidence_no_remask",
+      "cluster_protocol": "laproteina_seq_success_v1",
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "generation_protocol": {
+        "steps": 500,
+        "sampling_strategy": "annealing@2.0:0.1",
+        "top_p": 0.95,
+        "precision": "float32",
+        "batch_size": 1,
+        "remasking": false,
+        "position_selection": "native stochastic1.0"
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 4,
+          "cluster_count": 4,
+          "qualified_cluster_count": 4,
+          "score": 4.0,
+          "pass_rate": 4.0,
+          "scores": {
+            "plddt_overall": 55.196454644203186,
+            "ptm": 0.3629229226708412,
+            "ppl": 10.790061759396107,
+            "repeat": 5.59,
+            "rep2": 35.535353535353536,
+            "rep5": 0.8854166666666666,
+            "seq_diversity": 4
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 20,
+          "cluster_count": 20,
+          "qualified_cluster_count": 20,
+          "score": 20.0,
+          "pass_rate": 20.0,
+          "scores": {
+            "plddt_overall": 65.51316341757774,
+            "ptm": 0.4878850862383842,
+            "ppl": 10.427499298702845,
+            "repeat": 6.665,
+            "rep2": 51.768844221105525,
+            "rep5": 1.6530612244897953,
+            "seq_diversity": 20
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 20,
+          "cluster_count": 20,
+          "qualified_cluster_count": 20,
+          "score": 20.0,
+          "pass_rate": 20.0,
+          "scores": {
+            "plddt_overall": 63.55715608596802,
+            "ptm": 0.48475386932492254,
+            "ppl": 10.041339745571326,
+            "repeat": 5.343333333333334,
+            "rep2": 58.09698996655519,
+            "rep5": 1.638513513513514,
+            "seq_diversity": 20
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 16,
+          "cluster_count": 16,
+          "qualified_cluster_count": 16,
+          "score": 16.0,
+          "pass_rate": 16.0,
+          "scores": {
+            "plddt_overall": 62.96964552998543,
+            "ptm": 0.46632140547037126,
+            "ppl": 9.822942461332968,
+            "repeat": 5.6375,
+            "rep2": 64.35087719298245,
+            "rep5": 2.287878787878787,
+            "seq_diversity": 16
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 18,
+          "cluster_count": 18,
+          "qualified_cluster_count": 18,
+          "score": 18.0,
+          "pass_rate": 18.0,
+          "scores": {
+            "plddt_overall": 61.799914836883545,
+            "ptm": 0.41270960330963136,
+            "ppl": 9.602016534252803,
+            "repeat": 6.2700000000000005,
+            "rep2": 68.61122244488979,
+            "rep5": 2.9012096774193563,
+            "seq_diversity": 18
+          }
+        }
+      },
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 4,
+          "cluster_count": 4
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 20,
+          "cluster_count": 20
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 20,
+          "cluster_count": 20
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 16,
+          "cluster_count": 16
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 18,
+          "cluster_count": 18
+        }
+      },
+      "sample_count": 500,
+      "passing_count": 78,
+      "cluster_count": 78,
+      "qualified_cluster_count": 78,
+      "score": 15.6,
+      "pass_rate": 15.6,
+      "scores": {
+        "plddt_overall": 61.80726690292359,
+        "ptm": 0.44291857740283014,
+        "ppl": 10.13677195985121,
+        "repeat": 5.901166666666667,
+        "rep2": 55.6726574721773,
+        "rep5": 1.8732159739936238,
+        "seq_diversity": 78
+      }
+    },
+    {
+      "id": "ctrl.dplm2_3b.naive",
+      "name": "DPLM2(Naive)",
+      "family": "Ctrl",
+      "style": "ctrl",
+      "tag_style": "ctrl",
+      "control": true,
+      "group": "DPLM2",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "overall": 500,
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100
+      },
+      "source": "ctrl.dplm2_3b.naive.jsonl",
+      "source_path": "trion/experiments/cpt_uncond/sequence/Ctrl/ctrl.dplm2_3b.naive.jsonl",
+      "source_sha256": "ab3715dd36075b16834cf5f6de79c046fafd0aac02d074d4a1b2d6a065671ca9",
+      "results_source": "trion/outputs/inference/dplm2_3b_remask_ablation_1213/results.json",
+      "results_sha256": "3cd0a0d1cfda95e542f0b097465b888aae625081ea18426d0ebdf1c9bef66424",
+      "decoder": "random_no_remask",
+      "cluster_protocol": "laproteina_seq_success_v1",
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "generation_protocol": {
+        "steps": 500,
+        "sampling_strategy": "annealing@2.0:0.1",
+        "top_p": 0.95,
+        "precision": "float32",
+        "batch_size": 1,
+        "remasking": false,
+        "position_selection": "uniform random pending positions"
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 1,
+          "cluster_count": 1,
+          "qualified_cluster_count": 1,
+          "score": 1.0,
+          "pass_rate": 1.0,
+          "scores": {
+            "plddt_overall": 45.74100884795189,
+            "ptm": 0.28671217411756517,
+            "ppl": 15.968548993328442,
+            "repeat": 1.38,
+            "rep2": 21.90909090909091,
+            "rep5": 0.031249999999999886,
+            "seq_diversity": 1
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 3,
+          "cluster_count": 3,
+          "qualified_cluster_count": 3,
+          "score": 3.0,
+          "pass_rate": 3.0,
+          "scores": {
+            "plddt_overall": 46.76710030436516,
+            "ptm": 0.3057866948843002,
+            "ppl": 15.625088671636897,
+            "repeat": 1.54,
+            "rep2": 35.030150753768844,
+            "rep5": 0.0612244897959181,
+            "seq_diversity": 3
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 0,
+          "cluster_count": 0,
+          "qualified_cluster_count": 0,
+          "score": 0.0,
+          "pass_rate": 0.0,
+          "scores": {
+            "plddt_overall": 43.48042696714401,
+            "ptm": 0.27128962516784666,
+            "ppl": 15.450081848259453,
+            "repeat": 1.6900000000000002,
+            "rep2": 44.46488294314381,
+            "rep5": 0.06081081081081108,
+            "seq_diversity": 0
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 0,
+          "cluster_count": 0,
+          "qualified_cluster_count": 0,
+          "score": 0.0,
+          "pass_rate": 0.0,
+          "scores": {
+            "plddt_overall": 40.92231026291847,
+            "ptm": 0.24439531818032265,
+            "ppl": 15.159038215653553,
+            "repeat": 1.5225,
+            "rep2": 51.90977443609023,
+            "rep5": 0.047979797979797345,
+            "seq_diversity": 0
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 1,
+          "cluster_count": 1,
+          "qualified_cluster_count": 1,
+          "score": 1.0,
+          "pass_rate": 1.0,
+          "scores": {
+            "plddt_overall": 40.55607724189758,
+            "ptm": 0.2196194963157177,
+            "ppl": 15.14509669621602,
+            "repeat": 1.392,
+            "rep2": 57.31062124248497,
+            "rep5": 0.06250000000000089,
+            "seq_diversity": 1
+          }
+        }
+      },
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 1,
+          "cluster_count": 1
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 3,
+          "cluster_count": 3
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 0,
+          "cluster_count": 0
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 0,
+          "cluster_count": 0
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 1,
+          "cluster_count": 1
+        }
+      },
+      "sample_count": 500,
+      "passing_count": 5,
+      "cluster_count": 5,
+      "qualified_cluster_count": 5,
+      "score": 1.0,
+      "pass_rate": 1.0,
+      "scores": {
+        "plddt_overall": 43.493384724855424,
+        "ptm": 0.26556066173315046,
+        "ppl": 15.469570885018873,
+        "repeat": 1.5049,
+        "rep2": 42.12490405691575,
+        "rep5": 0.052753019717305456,
+        "seq_diversity": 5
+      }
     }
   ],
   "status": "results_available",
@@ -4697,5 +5025,7 @@
       "max_length": 1024,
       "aggregation": "Arithmetic mean of per-sequence PPL"
     }
-  ]
+  ],
+  "dplm2_controls_note": "DPLM2(ConfNaive): disable remasking, retain native stochastic confidence position ranking. DPLM2(Naive): additionally use uniformly random pending positions. Both retain native stochastic token sampling, 500 steps, temperature annealing 2.0 to 0.1, top-p 0.95; 100 samples per length 100/200/300/400/500. Grouped with DPLM2; co-generation rows are not these controls.",
+  "dplm2_native_clustering_note": "Existing native leaderboard clustering is retained (K=213, Score=42.6). The diagnostic rerun clusters the same 307 successful sequences into K=211 (Score=42.2); original sequences and folding/PPL/repetition metrics are unchanged. No native re-publication is included in this control-only update."
 }
