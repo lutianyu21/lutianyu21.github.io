@@ -52,20 +52,22 @@
 </style>
 <style id="aligned-score-columns-style">
 /* Shared geometry keeps Score aligned across every benchmark. */
-main,.nav-bar { max-width:1536px; }
-.leaderboard-table { table-layout:fixed; min-width:1000px; }
+main,.nav-bar { max-width:1360px; }
+.table-wrap { width:fit-content; max-width:100%; }
+.leaderboard-table { table-layout:fixed; width:1288px; min-width:1288px; }
 .leaderboard-table .rank-column { width:44px; }
 .leaderboard-table .model-column { width:260px; }
 .leaderboard-table .score-column { width:200px; }
-#uncond-table,#t2s-table { min-width:1400px; }
-#folding-table { min-width:1320px; }
-#structure-uncond-table { min-width:1160px; }
-#lb-table { min-width:1200px; }
+#uncond-table,#t2s-table { width:1288px; min-width:1288px; }
+#folding-table { width:1256px; min-width:1256px; }
+#structure-uncond-table { width:1104px; min-width:1104px; }
+#lb-table { width:1184px; min-width:1184px; }
+#inverse-folding-table { width:760px; min-width:760px; }
 .leaderboard-table th[data-sort="0"],.leaderboard-table td:nth-child(3) { padding-left:8px; padding-right:104px; }
 .leaderboard-table th[data-sort="0"] > *,.leaderboard-table td:nth-child(3) > * { position:relative; left:-8px; }
-.leaderboard-table.structure-table th[data-sort]:not([data-sort="0"]) { padding-left:10px; padding-right:10px; }
-.leaderboard-table thead th { padding-left:10px; padding-right:10px; }
-.leaderboard-table th[data-sort] button { position:relative; display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:4px 2px; margin:0; max-width:100%; white-space:nowrap; }
+.leaderboard-table.structure-table th[data-sort]:not([data-sort="0"]) { padding-left:6px; padding-right:6px; }
+.leaderboard-table thead th { padding-left:6px; padding-right:6px; }
+.leaderboard-table th[data-sort] button { position:relative; display:inline-flex; align-items:center; justify-content:center; gap:4px; padding:4px 1px; margin:0; max-width:100%; white-space:nowrap; }
 .leaderboard-table th[data-sort] button::after { position:static; transform:none; flex:0 0 10px; width:10px; font-size:.72em; line-height:1; }
 .leaderboard-table .model-cell { max-width:100%; white-space:normal; flex-wrap:nowrap; }
 .leaderboard-table .model-cell strong { min-width:0; overflow-wrap:anywhere; }
