@@ -102,12 +102,9 @@ body { font-size:18px; }
 <style id="t2s-style">#t2s-table tbody[hidden]{display:none}.fam-pinal{background:#ede9fe;color:#6d28d9}.fill-pinal{background:#6d28d9}</style>
 <style id="prodva-family-style">.fam-prodva{background:#e2e8f0;color:#334155}.fill-prodva{background:#64748b}</style>
 <style id="t2s-formula-style">
-#t2s-metric-formulas{margin-top:1.25rem}
-#t2s-metric-formulas .metric-equations{max-width:100%;overflow-x:auto;padding:.4rem 0 .8rem}
-#t2s-metric-formulas math{width:max-content;margin:0;font-size:1.08rem;font-family:"STIX Two Math","Cambria Math",math}
-#t2s-metric-formulas .sub{margin:.55rem 0;line-height:1.65}
-#t2s-metric-formulas i{font-family:"STIX Two Math","Cambria Math",math}
-@media(max-width:600px){#t2s-metric-formulas math{font-size:.95rem}}
+#t2s-metric-formulas{margin-top:1rem;font-family:var(--sans)}
+#t2s-metric-formulas p{margin:.45rem 0;line-height:1.65;overflow-wrap:anywhere}
+#t2s-metric-formulas strong{display:inline-block;min-width:6.5em}
 </style>
 </head>
 <body>
@@ -255,11 +252,15 @@ body { font-size:18px; }
 </table></div>
 <p aria-live="polite" class="sub" id="t2s-status" role="status">Overall · 642 cases · 6,420 samples.</p>
 <p aria-live="polite" class="sub" id="t2s-sort-status" role="status">Click a metric heading to sort.</p>
-<div id="t2s-metric-formulas" aria-label="Metric calculation formulas">
-<div class="metric-equations" tabindex="0" aria-label="Metric equations; scroll horizontally on small screens"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable columnalign="right center left" columnspacing="0.65em" rowspacing="0.65em"><mtr><mtd><mi mathvariant="normal">pLDDT</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mi mathvariant="normal">mean</mi><mo>(</mo><mi mathvariant="normal">ESMFold2</mi><mo>(</mo><mi>D</mi><mo>)</mo><mo>.</mo><mi mathvariant="normal">pLDDT</mi><mo>)</mo></mrow></mtd></mtr><mtr><mtd><mi mathvariant="normal">pTM</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mi mathvariant="normal">mean</mi><mo>(</mo><mi mathvariant="normal">ESMFold2</mi><mo>(</mo><mi>D</mi><mo>)</mo><mo>.</mo><mi mathvariant="normal">pTM</mi><mo>)</mo></mrow></mtd></mtr><mtr><mtd><mi mathvariant="normal">PPL</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mi mathvariant="normal">mean</mi><mo>(</mo><mi mathvariant="normal">ProGen3</mi><mo>(</mo><mi>D</mi><mo>)</mo><mo>.</mo><mi mathvariant="normal">PPL</mi><mo>)</mo></mrow></mtd></mtr><mtr><mtd><mi mathvariant="normal">Repeat</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mi mathvariant="normal">mean</mi><mo>(</mo><mi mathvariant="normal">repetition</mi><mo>(</mo><mi>D</mi><mo>)</mo><mo>)</mo></mrow></mtd></mtr><mtr><mtd><mi mathvariant="normal">Func</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><msub><mi mathvariant="normal">mean</mi><mi>C</mi></msub><mo>(</mo><mi mathvariant="normal">recall</mi><mo>(</mo><mi>SD</mi><mo>)</mo><mo>)</mo></mrow></mtd></mtr><mtr><mtd><mi mathvariant="normal">Novelty</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><msub><mi mathvariant="normal">mean</mi><mi>C</mi></msub><mo>(</mo><mn>1</mn><mo>−</mo><mi mathvariant="normal">max</mi><mi mathvariant="normal">mmseq</mi><mo>(</mo><mi>SSD</mi><mo>,</mo><mi>R</mi><mo>)</mo><mo>)</mo></mrow></mtd></mtr><mtr><mtd><mi mathvariant="normal">Diversity</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mfrac><mrow><mrow><munder><mo>∑</mo><mi>C</mi></munder><mrow><mo>|</mo><mi mathvariant="normal">cluster</mi><mo>(</mo><mi>SSD</mi><mo>)</mo><mo>|</mo></mrow></mrow></mrow><mrow><mrow><munder><mo>∑</mo><mi>C</mi></munder><mrow><mo>|</mo><mi>SSD</mi><mo>|</mo></mrow></mrow></mrow></mfrac></mrow></mtd></mtr><mtr><mtd><mi mathvariant="normal">Score</mi></mtd><mtd><mo>=</mo></mtd><mtd><mrow><mfrac><mrow><mrow><mo>|</mo><mo>{</mo><mi>c</mi><mo>∈</mo><mi>C</mi><mo>:</mo><mi mathvariant="normal">solved</mi><mo>(</mo><mi>c</mi><mo>)</mo><mo>}</mo><mo>|</mo></mrow></mrow><mrow><mrow><mo>|</mo><mi>C</mi><mo>|</mo></mrow></mrow></mfrac></mrow></mtd></mtr></mtable></math></div>
-<p class="sub"><i>C</i>: cases; <i>D</i>: all samples; <i>SD</i>: quality-passing samples; <i>SSD</i>: samples in <i>SD</i> matching all target functions; <i>R</i>: all references of the same case. Sets inside mean<sub><i>C</i></sub> and ∑<sub><i>C</i></sub> belong to the current case.</p>
-<p class="sub"><i>SD</i> requires valid outputs, pLDDT &gt; 70, pTM &gt; 0.5 and Repeat &lt; 0.1. recall(<i>SD</i>) is mean target GO/IPR recall over <i>SD</i>. solved(<i>c</i>) means ∃ <i>d</i> ∈ <i>SSD</i>: max mmseq({<i>d</i>}, <i>R</i>) &lt; 0.8.</p>
-<p class="sub">mmseq: local identity at design coverage ≥80%; cluster: independent MMseqs2 clustering per case (identity 0.1, coverage 0.7, cov-mode 1). Means use eligible available values. No mmseq hit → identity 0; empty <i>SD</i> → Func 0; empty <i>SSD</i> → case Novelty omitted; empty <i>SSD</i> across all cases → Diversity —. Failed samples remain in <i>D</i> and all case denominators.</p>
+<div id="t2s-metric-formulas" aria-label="Metric calculations">
+<p class="sub" title="Case means are weighted by the number of available eligible values for this metric, preserving equal weight per evaluated sample."><strong>pLDDT</strong> = mean<sub>C, weighted</sub> mean<sub>D</sub> ESMFold2(D).pLDDT</p>
+<p class="sub" title="Case means are weighted by the number of available eligible values for this metric, preserving equal weight per evaluated sample."><strong>pTM</strong> = mean<sub>C, weighted</sub> mean<sub>D</sub> ESMFold2(D).pTM</p>
+<p class="sub" title="Case means are weighted by the number of available eligible values for this metric, preserving equal weight per evaluated sample."><strong>PPL</strong> = mean<sub>C, weighted</sub> mean<sub>D</sub> ProGen3(D).PPL</p>
+<p class="sub" title="Case means are weighted by the number of available eligible values for this metric, preserving equal weight per evaluated sample."><strong>Repeat</strong> = mean<sub>C, weighted</sub> mean<sub>D</sub> repetition(D)</p>
+<p class="sub"><strong>Func</strong> = mean<sub>C</sub> mean<sub>SD</sub> recall(SD)</p>
+<p class="sub"><strong>Novelty</strong> = mean<sub>C</sub> (1 − max mmseq(SSD, R))</p>
+<p class="sub"><strong>Diversity</strong> = Σ<sub>C</sub> |cluster(SSD)| / Σ<sub>C</sub> |SSD|</p>
+<p class="sub"><strong>Score</strong> = mean<sub>C</sub> [∃ d ∈ SSD: max<sub>R</sub> mmseq({d}, R) &lt; 0.8]</p>
 </div></section>
 
     <section aria-labelledby="structure-uncond-title" class="benchmark-section" id="structure-uncond">
