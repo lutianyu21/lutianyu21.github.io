@@ -4855,6 +4855,160 @@
         "rep5": 0.052753019717305456,
         "seq_diversity": 100.0
       }
+    },
+    {
+      "id": "official.chroma",
+      "name": "Chroma",
+      "family": "Chroma",
+      "style": "chroma",
+      "tag_style": "chroma",
+      "control": false,
+      "co_design": false,
+      "generation_task": "backbone_then_sequence_design",
+      "sequence_origin": "Native Chroma Potts sequence design on its own unconditionally generated backbone; no ProteinMPNN replacement or quality selection",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_counts": {
+        "100": 100,
+        "200": 100,
+        "300": 100,
+        "400": 100,
+        "500": 100,
+        "overall": 500
+      },
+      "passing_count": 305,
+      "cluster_count": 302,
+      "qualified_cluster_count": 302,
+      "pass_rate": 61.0,
+      "score": 60.4,
+      "scores": {
+        "plddt_overall": 71.98705253601074,
+        "ptm": 0.6381277374327182,
+        "ppl": 11.96050474404074,
+        "repeat": 2.9668,
+        "rep2": 50.25292414848165,
+        "rep5": 0.6268917119435555,
+        "seq_diversity": 99.01639344262296
+      },
+      "source": "results.jsonl",
+      "source_path": "trion/experiments/arena_sequence_uncond/Chroma/chroma/results.jsonl",
+      "source_sha256": "b305b9dbb8c25b7bfda398f97534ba6acbe4530ef009013c71a0a6d65c98b94a",
+      "results_source": "trion/outputs/inference/chroma_s_uncond_1218/results.json",
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "ppl_results_source": "trion/outputs/inference/chroma_s_uncond_1218/results.json",
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 36,
+          "cluster_count": 36
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 71,
+          "cluster_count": 71
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 77,
+          "cluster_count": 77
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 67,
+          "cluster_count": 67
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 54,
+          "cluster_count": 54
+        }
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 36,
+          "cluster_count": 36,
+          "qualified_cluster_count": 36,
+          "pass_rate": 36.0,
+          "score": 36.0,
+          "scores": {
+            "plddt_overall": 67.36321863532066,
+            "ptm": 0.5606119385361672,
+            "ppl": 12.116520185844179,
+            "repeat": 4.91,
+            "rep2": 30.545454545454547,
+            "rep5": 0.28124999999999956,
+            "seq_diversity": 100.0
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 71,
+          "cluster_count": 71,
+          "qualified_cluster_count": 71,
+          "pass_rate": 71.0,
+          "score": 71.0,
+          "scores": {
+            "plddt_overall": 74.67891344428062,
+            "ptm": 0.6999439167976379,
+            "ppl": 12.175571711468455,
+            "repeat": 2.87,
+            "rep2": 43.97989949748744,
+            "rep5": 0.7602040816326521,
+            "seq_diversity": 100.0
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 77,
+          "cluster_count": 77,
+          "qualified_cluster_count": 77,
+          "pass_rate": 77.0,
+          "score": 77.0,
+          "scores": {
+            "plddt_overall": 75.36703050136566,
+            "ptm": 0.6980803629755974,
+            "ppl": 11.861885185361514,
+            "repeat": 2.39,
+            "rep2": 52.82608695652174,
+            "rep5": 0.628378378378379,
+            "seq_diversity": 100.0
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 67,
+          "cluster_count": 67,
+          "qualified_cluster_count": 67,
+          "pass_rate": 67.0,
+          "score": 67.0,
+          "scores": {
+            "plddt_overall": 73.01711249351501,
+            "ptm": 0.6414917945861817,
+            "ppl": 11.792333410553766,
+            "repeat": 2.58,
+            "rep2": 59.70676691729323,
+            "rep5": 0.704545454545454,
+            "seq_diversity": 100.0
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 54,
+          "cluster_count": 54,
+          "qualified_cluster_count": 54,
+          "pass_rate": 54.0,
+          "score": 54.0,
+          "scores": {
+            "plddt_overall": 69.50898760557175,
+            "ptm": 0.5905106742680073,
+            "ppl": 11.856213226975788,
+            "repeat": 2.084,
+            "rep2": 64.2064128256513,
+            "rep5": 0.7600806451612927,
+            "seq_diversity": 100.0
+          }
+        }
+      }
     }
   ],
   "status": "results_available",
