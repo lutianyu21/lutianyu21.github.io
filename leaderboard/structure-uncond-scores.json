@@ -1946,7 +1946,7 @@
       "style": "chroma",
       "tag_style": "chroma",
       "control": false,
-      "co_design": false,
+      "co_design": true,
       "generation_task": "backbone_then_sequence_design",
       "structure_evaluation": "ProteinMPNN best-of-8 redesign; native Chroma sequences retained but not used for sc metrics",
       "folding_engine": "esmfold2-fast-reference-3x50-v1",

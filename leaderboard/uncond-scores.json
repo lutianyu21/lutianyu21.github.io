@@ -79,7 +79,7 @@
             "repeat": 4.109999999999999,
             "rep2": 38.151515151515156,
             "rep5": 0.6041666666666663,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 89,
           "pass_rate": 89,
@@ -113,7 +113,7 @@
             "repeat": 4.336666666666666,
             "rep2": 65.0334448160535,
             "rep5": 1.8175675675675678,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 95,
           "pass_rate": 95,
@@ -242,7 +242,7 @@
             "repeat": 3.94,
             "rep2": 37.57575757575757,
             "rep5": 0.45833333333333326,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 92,
           "pass_rate": 92,
@@ -310,7 +310,7 @@
             "repeat": 4.204,
             "rep2": 70.94188376753507,
             "rep5": 2.9455645161290334,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 88,
           "pass_rate": 88,
@@ -361,7 +361,7 @@
         "repeat": 10.628033333333335,
         "rep2": 60.36924320554681,
         "rep5": 13.497483015887394,
-        "seq_diversity": 100.0
+        "seq_diversity": 100
       },
       "source": "official.rfd4_proteina.jsonl",
       "source_sha256": "b05fa0db0566ec74508f226a8ae51a8fe481820bc4fd70bce4b1f4fd74cc9869",
@@ -404,7 +404,7 @@
             "repeat": 16.55,
             "rep2": 48.91919191919192,
             "rep5": 17.822916666666664,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 62,
           "pass_rate": 62,
@@ -421,7 +421,7 @@
             "repeat": 17.385,
             "rep2": 61.57788944723618,
             "rep5": 23.658163265306122,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 51,
           "pass_rate": 51,
@@ -438,7 +438,7 @@
             "repeat": 8.546666666666667,
             "rep2": 60.27090301003345,
             "rep5": 11.591216216216216,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 75,
           "pass_rate": 75,
@@ -455,7 +455,7 @@
             "repeat": 5.7825,
             "rep2": 64.15037593984962,
             "rep5": 9.398989898989898,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 81,
           "pass_rate": 81,
@@ -472,7 +472,7 @@
             "repeat": 4.8759999999999994,
             "rep2": 66.92785571142285,
             "rep5": 5.016129032258066,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 83,
           "pass_rate": 83,
@@ -947,7 +947,7 @@
             "repeat": 2.5149999999999997,
             "rep2": 51.746867167919795,
             "rep5": 0.3888888888888884,
-            "seq_diversity": 83.0
+            "seq_diversity": 83
           },
           "qualified_cluster_count": 83,
           "pass_rate": 100,
@@ -1030,7 +1030,7 @@
             "repeat": 6.88,
             "rep2": 42.666666666666664,
             "rep5": 1.5208333333333328,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "200": {
@@ -1047,7 +1047,7 @@
             "repeat": 5.58,
             "rep2": 52.778894472361806,
             "rep5": 0.9744897959183658,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "300": {
@@ -1064,7 +1064,7 @@
             "repeat": 5.983333333333333,
             "rep2": 61.22073578595318,
             "rep5": 1.4594594594594585,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "400": {
@@ -1178,7 +1178,7 @@
         "repeat": 2.4446333333333334,
         "rep2": 39.26393063914839,
         "rep5": 0.5445224186871653,
-        "seq_diversity": 100.0
+        "seq_diversity": 100
       },
       "source": "native.uniref50.jsonl",
       "source_sha256": "cbd239dabaf1f703bb4c7f23e703cc50fd5a3a8f611bb4490830c3b4ff8d55c4",
@@ -1222,7 +1222,7 @@
             "repeat": 2.4699999999999998,
             "rep2": 19.555555555555557,
             "rep5": 0.28125,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 8,
           "pass_rate": 8,
@@ -1239,7 +1239,7 @@
             "repeat": 2.9349999999999996,
             "rep2": 33.231155778894475,
             "rep5": 0.724489795918367,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 69,
           "pass_rate": 69,
@@ -1256,7 +1256,7 @@
             "repeat": 1.6966666666666668,
             "rep2": 40.65886287625418,
             "rep5": 0.20945945945945976,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 73,
           "pass_rate": 73,
@@ -1273,7 +1273,7 @@
             "repeat": 2.2475,
             "rep2": 48.661654135338345,
             "rep5": 0.17676767676767646,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 77,
           "pass_rate": 77,
@@ -1290,7 +1290,7 @@
             "repeat": 2.8739999999999997,
             "rep2": 54.2124248496994,
             "rep5": 1.3306451612903234,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 73,
           "pass_rate": 73,
@@ -1521,7 +1521,7 @@
             "plddt_overall": 67.81157478690147,
             "ptm": 0.48055599167943003,
             "ppl": 6.186825029771032,
-            "seq_diversity": 80.0,
+            "seq_diversity": 80,
             "repeat": 8.08,
             "rep2": 29.67676767676768,
             "rep5": 4.916666666666666
@@ -1737,7 +1737,7 @@
             "plddt_overall": 62.58949803841578,
             "ptm": 0.443175710834466,
             "ppl": 7.845688171600574,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 2.8550596142642264,
             "rep2": 25.812076228275256,
             "rep5": 0.17045492547622795
@@ -1755,7 +1755,7 @@
             "plddt_overall": 77.72817049133644,
             "ptm": 0.6556048055043381,
             "ppl": 5.8154506079296615,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 2.397177827473856,
             "rep2": 37.305674739307655,
             "rep5": 0.2179010783670255
@@ -1809,7 +1809,7 @@
             "plddt_overall": 82.704858481884,
             "ptm": 0.70710917810599,
             "ppl": 4.322443142641563,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 4.112290755087963,
             "rep2": 60.474184138912356,
             "rep5": 1.3728630778386526
@@ -2362,7 +2362,7 @@
             "plddt_overall": 74.27970117597438,
             "ptm": 0.6503540319738104,
             "ppl": 8.179210979903557,
-            "seq_diversity": 95.0,
+            "seq_diversity": 95,
             "repeat": 1.7561121925618193,
             "rep2": 46.81025879411116,
             "rep5": 0.09652263088252604
@@ -2380,7 +2380,7 @@
             "plddt_overall": 70.64826066295306,
             "ptm": 0.6061203798486127,
             "ppl": 9.161689983554194,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 1.6225571808269588,
             "rep2": 51.44497626592699,
             "rep5": 0.21546519459170588
@@ -2499,7 +2499,7 @@
         "repeat": 7.452466666666667,
         "rep2": 49.680034390539646,
         "rep5": 5.892708258635678,
-        "seq_diversity": 100.0
+        "seq_diversity": 100
       },
       "source": "official.progen3.jsonl",
       "source_sha256": "325271cec0b883ed9e051960bf86993652eb78799a92e866f295bb0fd7629c46",
@@ -2542,7 +2542,7 @@
             "repeat": 4.22,
             "rep2": 26.121212121212125,
             "rep5": 1.3229166666666663,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 4,
           "pass_rate": 4,
@@ -2559,7 +2559,7 @@
             "repeat": 4.445,
             "rep2": 41.321608040201006,
             "rep5": 1.4642857142857142,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 43,
           "pass_rate": 43,
@@ -2576,7 +2576,7 @@
             "repeat": 6.613333333333333,
             "rep2": 52.64548494983278,
             "rep5": 5.8141891891891895,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 44,
           "pass_rate": 44,
@@ -2593,7 +2593,7 @@
             "repeat": 9.370000000000001,
             "rep2": 60.48621553884712,
             "rep5": 7.626262626262625,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 28,
           "pass_rate": 28,
@@ -2610,7 +2610,7 @@
             "repeat": 12.614,
             "rep2": 67.82565130260521,
             "rep5": 13.235887096774194,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 23,
           "pass_rate": 23,
@@ -2868,7 +2868,7 @@
             "repeat": 7.8100000000000005,
             "rep2": 27.19191919191919,
             "rep5": 4.65625,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 2,
           "pass_rate": 2,
@@ -2885,7 +2885,7 @@
             "repeat": 13.334999999999999,
             "rep2": 47.15577889447236,
             "rep5": 12.051020408163266,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 24,
           "pass_rate": 24,
@@ -2919,7 +2919,7 @@
             "repeat": 18.490000000000002,
             "rep2": 63.07268170426066,
             "rep5": 21.873737373737374,
-            "seq_diversity": 96.0
+            "seq_diversity": 96
           },
           "qualified_cluster_count": 24,
           "pass_rate": 25,
@@ -2936,7 +2936,7 @@
             "repeat": 25.135999999999996,
             "rep2": 70.55911823647295,
             "rep5": 29.61693548387097,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 17,
           "pass_rate": 17,
@@ -3097,7 +3097,7 @@
             "repeat": 2.786,
             "rep2": 54.519038076152306,
             "rep5": 1.2318548387096786,
-            "seq_diversity": 75.0
+            "seq_diversity": 75
           },
           "qualified_cluster_count": 18,
           "pass_rate": 24,
@@ -3190,7 +3190,7 @@
             "repeat": 5.24,
             "rep2": 27.25252525252525,
             "rep5": 1.0416666666666665,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 5,
           "pass_rate": 5,
@@ -3207,7 +3207,7 @@
             "repeat": 4.62,
             "rep2": 40.4321608040201,
             "rep5": 2.3520408163265296,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 28,
           "pass_rate": 28,
@@ -3224,7 +3224,7 @@
             "repeat": 3.986666666666667,
             "rep2": 49.86622073578595,
             "rep5": 1.9425675675675678,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 20,
           "pass_rate": 20,
@@ -3241,7 +3241,7 @@
             "repeat": 9.7325,
             "rep2": 60.0952380952381,
             "rep5": 9.517676767676766,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 26,
           "pass_rate": 26,
@@ -3314,7 +3314,7 @@
             "plddt_overall": 50.51426422595978,
             "ptm": 0.3006433805078268,
             "ppl": 12.116460452369608,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 2.8899999999999997,
             "rep2": 18.434343434343432,
             "rep5": 1.0104166666666665
@@ -3331,7 +3331,7 @@
             "plddt_overall": 68.16859683394432,
             "ptm": 0.5077785790711641,
             "ppl": 11.302198242285286,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 2.9000000000000004,
             "rep2": 31.78391959798995,
             "rep5": 0.9438775510204078
@@ -3348,7 +3348,7 @@
             "plddt_overall": 59.1848309636116,
             "ptm": 0.36583966232836246,
             "ppl": 12.524449858553043,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 3.9933333333333336,
             "rep2": 42.54849498327759,
             "rep5": 1.3648648648648651
@@ -3365,7 +3365,7 @@
             "plddt_overall": 51.90951877832413,
             "ptm": 0.2693789356201887,
             "ppl": 14.259738768574408,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 3.09,
             "rep2": 48.50375939849624,
             "rep5": 1.2424242424242422
@@ -3382,7 +3382,7 @@
             "plddt_overall": 55.40944591164589,
             "ptm": 0.28622062399983406,
             "ppl": 13.231939688003198,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 3.734,
             "rep2": 54.69539078156313,
             "rep5": 2.909274193548388
@@ -3526,7 +3526,7 @@
             "plddt_overall": 55.73091918230057,
             "ptm": 0.27999287866055966,
             "ppl": 11.248967932199065,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 5.72,
             "rep2": 36.313131313131315,
             "rep5": 0.9062499999999998
@@ -3543,7 +3543,7 @@
             "plddt_overall": 65.15377876162529,
             "ptm": 0.3878712544590235,
             "ppl": 9.504932538609895,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 6.845,
             "rep2": 53.97989949748744,
             "rep5": 2.85204081632653
@@ -3577,7 +3577,7 @@
             "plddt_overall": 64.78047886490822,
             "ptm": 0.4120288008451462,
             "ppl": 8.701358205029216,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 7.135,
             "rep2": 67.88220551378447,
             "rep5": 4.2398989898989905
@@ -3594,7 +3594,7 @@
             "plddt_overall": 66.45165997743607,
             "ptm": 0.38814678832888605,
             "ppl": 8.009473791171004,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 10.280000000000001,
             "rep2": 74.97995991983967,
             "rep5": 7.627016129032259
@@ -3675,7 +3675,7 @@
             "repeat": 12.86,
             "rep2": 38.05050505050505,
             "rep5": 9.114583333333334,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "200": {
@@ -3692,7 +3692,7 @@
             "repeat": 20.845,
             "rep2": 59.38693467336683,
             "rep5": 18.418367346938773,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "300": {
@@ -3709,7 +3709,7 @@
             "repeat": 23.303333333333335,
             "rep2": 69.64882943143813,
             "rep5": 23.243243243243246,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "400": {
@@ -3726,7 +3726,7 @@
             "repeat": 30.18,
             "rep2": 76.67669172932331,
             "rep5": 31.805555555555554,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "500": {
@@ -3743,7 +3743,7 @@
             "repeat": 26.157999999999998,
             "rep2": 81.21042084168336,
             "rep5": 30.848790322580644,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         }
       },
@@ -3883,7 +3883,7 @@
             "repeat": 3.08,
             "rep2": 32.64321608040201,
             "rep5": 0.9438775510204078,
-            "seq_diversity": 90.0
+            "seq_diversity": 90
           },
           "qualified_cluster_count": 18,
           "pass_rate": 20,
@@ -3900,7 +3900,7 @@
             "repeat": 2.8166666666666664,
             "rep2": 42.64548494983277,
             "rep5": 0.37162162162162204,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 17,
           "pass_rate": 17,
@@ -3934,7 +3934,7 @@
             "repeat": 2.4979999999999998,
             "rep2": 54.04208416833668,
             "rep5": 0.8024193548387109,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 11,
           "pass_rate": 11,
@@ -4048,7 +4048,7 @@
             "plddt_overall": 49.40911144018173,
             "ptm": 0.26131412081420424,
             "ppl": 15.82948109449837,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 2.349696215671106,
             "rep2": 19.2495513987191,
             "rep5": 0.1539262609411559
@@ -4084,7 +4084,7 @@
             "plddt_overall": 60.266698446384694,
             "ptm": 0.42324144479840303,
             "ppl": 12.914835145117978,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 2.2875321264398507,
             "rep2": 41.19873919030338,
             "rep5": 0.21544195893957496
@@ -4102,7 +4102,7 @@
             "plddt_overall": 56.57055461779237,
             "ptm": 0.4112035562284291,
             "ppl": 13.004551679649499,
-            "seq_diversity": 100.0,
+            "seq_diversity": 100,
             "repeat": 2.1829203816568654,
             "rep2": 47.425507351275456,
             "rep5": 0.11013329160231879
@@ -4257,7 +4257,7 @@
         "repeat": 2.674433333333333,
         "rep2": 40.16010893450906,
         "rep5": 0.5844835795008607,
-        "seq_diversity": 100.0
+        "seq_diversity": 100
       },
       "source": "dev.baseline.greedy_naive.jsonl",
       "source_sha256": "5c2e5c428dfd3b7db2f6329358f04ca20e7852b9fb425f8056cd6229687b4ab5",
@@ -4277,7 +4277,7 @@
             "repeat": 1.92,
             "rep2": 19.363636363636363,
             "rep5": 0.7395833333333333,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "200": {
@@ -4294,7 +4294,7 @@
             "repeat": 2.625,
             "rep2": 33.64321608040201,
             "rep5": 0.40816326530612207,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "300": {
@@ -4311,7 +4311,7 @@
             "repeat": 2.6366666666666667,
             "rep2": 42.123745819397996,
             "rep5": 0.2668918918918922,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "400": {
@@ -4328,7 +4328,7 @@
             "repeat": 2.7525,
             "rep2": 50.21303258145363,
             "rep5": 0.608585858585858,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "500": {
@@ -4345,7 +4345,7 @@
             "repeat": 3.438,
             "rep2": 55.456913827655306,
             "rep5": 0.8991935483870981,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         }
       },
@@ -4392,7 +4392,7 @@
         "repeat": 55.1362,
         "rep2": 81.23750763134983,
         "rep5": 43.56521408932123,
-        "seq_diversity": 100.0
+        "seq_diversity": 100
       },
       "source": "offcial.esm3_open.jsonl",
       "source_sha256": "cdf1f711a7ed0de7c1db3d599ff83c76ca633222327f4f323ebd5135010f1186",
@@ -4435,7 +4435,7 @@
             "repeat": 51.38,
             "rep2": 70.56565656565657,
             "rep5": 31.614583333333336,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 3,
           "pass_rate": 3,
@@ -4452,7 +4452,7 @@
             "repeat": 54.855,
             "rep2": 80.00502512562814,
             "rep5": 41.45918367346938,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 5,
           "pass_rate": 5,
@@ -4469,7 +4469,7 @@
             "repeat": 55.34,
             "rep2": 82.82608695652173,
             "rep5": 43.87162162162162,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 2,
           "pass_rate": 2,
@@ -4486,7 +4486,7 @@
             "repeat": 57.3,
             "rep2": 85.37593984962406,
             "rep5": 48.56818181818181,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 3,
           "pass_rate": 3,
@@ -4503,7 +4503,7 @@
             "repeat": 56.806,
             "rep2": 87.41482965931864,
             "rep5": 52.31249999999999,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           },
           "qualified_cluster_count": 4,
           "pass_rate": 4,
@@ -4577,7 +4577,7 @@
             "repeat": 5.59,
             "rep2": 35.535353535353536,
             "rep5": 0.8854166666666666,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "200": {
@@ -4594,7 +4594,7 @@
             "repeat": 6.665,
             "rep2": 51.768844221105525,
             "rep5": 1.6530612244897953,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "300": {
@@ -4611,7 +4611,7 @@
             "repeat": 5.343333333333334,
             "rep2": 58.09698996655519,
             "rep5": 1.638513513513514,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "400": {
@@ -4628,7 +4628,7 @@
             "repeat": 5.6375,
             "rep2": 64.35087719298245,
             "rep5": 2.287878787878787,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "500": {
@@ -4645,7 +4645,7 @@
             "repeat": 6.2700000000000005,
             "rep2": 68.61122244488979,
             "rep5": 2.9012096774193563,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         }
       },
@@ -4689,7 +4689,7 @@
         "repeat": 5.901166666666667,
         "rep2": 55.6726574721773,
         "rep5": 1.8732159739936238,
-        "seq_diversity": 100.0
+        "seq_diversity": 100
       }
     },
     {
@@ -4741,7 +4741,7 @@
             "repeat": 1.38,
             "rep2": 21.90909090909091,
             "rep5": 0.031249999999999886,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "200": {
@@ -4758,7 +4758,7 @@
             "repeat": 1.54,
             "rep2": 35.030150753768844,
             "rep5": 0.0612244897959181,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "300": {
@@ -4809,7 +4809,7 @@
             "repeat": 1.392,
             "rep2": 57.31062124248497,
             "rep5": 0.06250000000000089,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         }
       },
@@ -4853,7 +4853,7 @@
         "repeat": 1.5049,
         "rep2": 42.12490405691575,
         "rep5": 0.052753019717305456,
-        "seq_diversity": 100.0
+        "seq_diversity": 100
       }
     },
     {
@@ -4863,7 +4863,7 @@
       "style": "chroma",
       "tag_style": "chroma",
       "control": false,
-      "co_design": false,
+      "co_design": true,
       "generation_task": "backbone_then_sequence_design",
       "sequence_origin": "Native Chroma Potts sequence design on its own unconditionally generated backbone; no ProteinMPNN replacement or quality selection",
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
@@ -4878,7 +4878,7 @@
       "passing_count": 305,
       "cluster_count": 302,
       "qualified_cluster_count": 302,
-      "pass_rate": 61.0,
+      "pass_rate": 61,
       "score": 60.4,
       "scores": {
         "plddt_overall": 71.98705253601074,
@@ -4928,8 +4928,8 @@
           "passing_count": 36,
           "cluster_count": 36,
           "qualified_cluster_count": 36,
-          "pass_rate": 36.0,
-          "score": 36.0,
+          "pass_rate": 36,
+          "score": 36,
           "scores": {
             "plddt_overall": 67.36321863532066,
             "ptm": 0.5606119385361672,
@@ -4937,7 +4937,7 @@
             "repeat": 4.91,
             "rep2": 30.545454545454547,
             "rep5": 0.28124999999999956,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "200": {
@@ -4945,8 +4945,8 @@
           "passing_count": 71,
           "cluster_count": 71,
           "qualified_cluster_count": 71,
-          "pass_rate": 71.0,
-          "score": 71.0,
+          "pass_rate": 71,
+          "score": 71,
           "scores": {
             "plddt_overall": 74.67891344428062,
             "ptm": 0.6999439167976379,
@@ -4954,7 +4954,7 @@
             "repeat": 2.87,
             "rep2": 43.97989949748744,
             "rep5": 0.7602040816326521,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "300": {
@@ -4962,8 +4962,8 @@
           "passing_count": 77,
           "cluster_count": 77,
           "qualified_cluster_count": 77,
-          "pass_rate": 77.0,
-          "score": 77.0,
+          "pass_rate": 77,
+          "score": 77,
           "scores": {
             "plddt_overall": 75.36703050136566,
             "ptm": 0.6980803629755974,
@@ -4971,7 +4971,7 @@
             "repeat": 2.39,
             "rep2": 52.82608695652174,
             "rep5": 0.628378378378379,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "400": {
@@ -4979,8 +4979,8 @@
           "passing_count": 67,
           "cluster_count": 67,
           "qualified_cluster_count": 67,
-          "pass_rate": 67.0,
-          "score": 67.0,
+          "pass_rate": 67,
+          "score": 67,
           "scores": {
             "plddt_overall": 73.01711249351501,
             "ptm": 0.6414917945861817,
@@ -4988,7 +4988,7 @@
             "repeat": 2.58,
             "rep2": 59.70676691729323,
             "rep5": 0.704545454545454,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         },
         "500": {
@@ -4996,8 +4996,8 @@
           "passing_count": 54,
           "cluster_count": 54,
           "qualified_cluster_count": 54,
-          "pass_rate": 54.0,
-          "score": 54.0,
+          "pass_rate": 54,
+          "score": 54,
           "scores": {
             "plddt_overall": 69.50898760557175,
             "ptm": 0.5905106742680073,
@@ -5005,7 +5005,7 @@
             "repeat": 2.084,
             "rep2": 64.2064128256513,
             "rep5": 0.7600806451612927,
-            "seq_diversity": 100.0
+            "seq_diversity": 100
           }
         }
       }
