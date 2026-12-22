@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "aliases": {
+    "Gemini": "Google",
+    "BakerLab": "Baker",
+    "BioMatrix": "BioMat",
+    "WestLake": "Westlake",
+    "Pinal": "Westlake",
+    "Rumi": "RumiFold",
+    "Rumifold": "RumiFold",
+    "Pallatom": "Pall"
+  },
+  "families": [
+    {
+      "label": "Baker",
+      "id": "baker",
+      "fill": "#1a73e8",
+      "background": "#e4eefc",
+      "text": "#1768d1"
+    },
+    {
+      "label": "Native",
+      "id": "native",
+      "fill": "#16a34a",
+      "background": "#e3f4e9",
+      "text": "#107736"
+    },
+    {
+      "label": "DPLM",
+      "id": "dplm",
+      "fill": "#7c3aed",
+      "background": "#efe7fd",
+      "text": "#7c3aed"
+    },
+    {
+      "label": "Genie",
+      "id": "genie",
+      "fill": "#dc2626",
+      "background": "#fbe5e5",
+      "text": "#c62222"
+    },
+    {
+      "label": "Chroma",
+      "id": "chroma",
+      "fill": "#db2777",
+      "background": "#fbe5ef",
+      "text": "#c5236b"
+    },
+    {
+      "label": "ProGen",
+      "id": "progen",
+      "fill": "#d97706",
+      "background": "#faefe1",
+      "text": "#9e5605"
+    },
+    {
+      "label": "BioMat",
+      "id": "biomatrix",
+      "fill": "#0891b2",
+      "background": "#e1f2f6",
+      "text": "#067690"
+    },
+    {
+      "label": "Ctrl",
+      "id": "ctrl",
+      "fill": "#64748b",
+      "background": "#eceef1",
+      "text": "#5a687d"
+    },
+    {
+      "label": "Trion",
+      "id": "trion",
+      "fill": "#4f46e5",
+      "background": "#eae9fc",
+      "text": "#4f46e5"
+    },
+    {
+      "label": "Amix",
+      "id": "amix",
+      "fill": "#ea580c",
+      "background": "#fcebe2",
+      "text": "#ab4009"
+    },
+    {
+      "label": "ESM",
+      "id": "esm",
+      "fill": "#0d9488",
+      "background": "#ccfbf1",
+      "text": "#0f766e"
+    },
+    {
+      "label": "DSM",
+      "id": "dsm",
+      "fill": "#991b50",
+      "background": "#f3e4ea",
+      "text": "#991b50"
+    },
+    {
+      "label": "Westlake",
+      "id": "westlake",
+      "fill": "#6d28d9",
+      "background": "#ede5fa",
+      "text": "#6d28d9"
+    },
+    {
+      "label": "CFP",
+      "id": "cfpgen",
+      "fill": "#b45309",
+      "background": "#f6eae1",
+      "text": "#a24b08"
+    },
+    {
+      "label": "ProDVa",
+      "id": "prodva",
+      "fill": "#a16207",
+      "background": "#f4ece1",
+      "text": "#915806"
+    },
+    {
+      "label": "ProteinDT",
+      "id": "proteindt",
+      "fill": "#8b5cf6",
+      "background": "#f1ebfe",
+      "text": "#714bc7"
+    },
+    {
+      "label": "Pall",
+      "id": "pall",
+      "fill": "#7a8b22",
+      "background": "#eff1e4",
+      "text": "#63711c"
+    },
+    {
+      "label": "Apple",
+      "id": "apple",
+      "fill": "#71717a",
+      "background": "#eeeeef",
+      "text": "#66666e"
+    },
+    {
+      "label": "Calpha",
+      "id": "calpha",
+      "fill": "#65a30d",
+      "background": "#edf4e2",
+      "text": "#4a770a"
+    },
+    {
+      "label": "RumiFold",
+      "id": "rumifold",
+      "fill": "#a47148",
+      "background": "#f4eee9",
+      "text": "#855c3b"
+    },
+    {
+      "label": "Anthropic",
+      "id": "anthropic",
+      "fill": "#b86b4b",
+      "background": "#f6ede9",
+      "text": "#95563d"
+    },
+    {
+      "label": "Google",
+      "id": "google",
+      "fill": "#0284c7",
+      "background": "#e1f0f8",
+      "text": "#026ba1"
+    },
+    {
+      "label": "OpenAI",
+      "id": "openai",
+      "fill": "#006b4f",
+      "background": "#e0edea",
+      "text": "#006b4f"
+    },
+    {
+      "label": "DeepSeek",
+      "id": "deepseek",
+      "fill": "#2563a6",
+      "background": "#e5ecf4",
+      "text": "#2563a6"
+    },
+    {
+      "label": "Qwen",
+      "id": "qwen",
+      "fill": "#c026d3",
+      "background": "#f7e5fa",
+      "text": "#ad22be"
+    },
+    {
+      "label": "GLM",
+      "id": "glm",
+      "fill": "#9a3412",
+      "background": "#f3e7e3",
+      "text": "#9a3412"
+    }
+  ]
+}
