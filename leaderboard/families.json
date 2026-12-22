@@ -4,8 +4,8 @@
     "Gemini": "Google",
     "BakerLab": "Baker",
     "BioMatrix": "BioMat",
-    "WestLake": "Westlake",
-    "Pinal": "Westlake",
+    "Westlake": "WestLake",
+    "Pinal": "WestLake",
     "Rumi": "RumiFold",
     "Rumifold": "RumiFold",
     "Pallatom": "Pall"
@@ -96,7 +96,7 @@
       "text": "#991b50"
     },
     {
-      "label": "Westlake",
+      "label": "WestLake",
       "id": "westlake",
       "fill": "#6d28d9",
       "background": "#ede5fa",
