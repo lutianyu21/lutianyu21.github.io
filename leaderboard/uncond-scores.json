@@ -13,8 +13,8 @@
       "id": "official.la_proteina_ld1",
       "name": "LAProteina-LD1",
       "family": "Baker",
-      "style": "gemini",
-      "tag_style": "gemini",
+      "style": "baker",
+      "tag_style": "baker",
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -176,8 +176,8 @@
       "id": "official.la_proteina_ld2",
       "name": "LAProteina-LD2",
       "family": "Baker",
-      "style": "gemini",
-      "tag_style": "gemini",
+      "style": "baker",
+      "tag_style": "baker",
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -339,8 +339,8 @@
       "id": "official.rfd4_proteina",
       "name": "RFD4",
       "family": "Baker",
-      "style": "gemini",
-      "tag_style": "gemini",
+      "style": "baker",
+      "tag_style": "baker",
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -501,7 +501,7 @@
       "id": "native.rcsb",
       "name": "RCSB",
       "family": "Native",
-      "style": "ctrl",
+      "style": "native",
       "control": true,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -664,8 +664,8 @@
       "id": "official.prompteina",
       "name": "Prompteina",
       "family": "Baker",
-      "style": "gemini",
-      "tag_style": "gemini",
+      "style": "baker",
+      "tag_style": "baker",
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -832,7 +832,7 @@
       "id": "official.dplm2.1",
       "name": "DPLM2.1",
       "family": "DPLM",
-      "style": "open",
+      "style": "dplm",
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -1157,7 +1157,7 @@
       "id": "native.uniref50",
       "name": "UniRef50",
       "family": "Native",
-      "style": "ctrl",
+      "style": "native",
       "control": true,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -1319,7 +1319,7 @@
       "id": "native.swissprot",
       "name": "SwissProt",
       "family": "Native",
-      "style": "ctrl",
+      "style": "native",
       "control": true,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -1481,7 +1481,7 @@
       "id": "official.dplm2_3b_codesign",
       "name": "DPLM2",
       "family": "DPLM",
-      "style": "open",
+      "style": "dplm",
       "control": false,
       "co_design": true,
       "generation_task": "co_generation",
@@ -1657,7 +1657,7 @@
       "id": "official.progen3_natural_eos",
       "name": "ProGen3†",
       "family": "ProGen",
-      "style": "anthropic",
+      "style": "progen",
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -1906,7 +1906,7 @@
       "id": "official.dplm2_3b",
       "name": "DPLM2",
       "family": "DPLM",
-      "style": "open",
+      "style": "dplm",
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -2067,7 +2067,7 @@
       "id": "official.dplm1_3b",
       "name": "DPLM1",
       "family": "DPLM",
-      "style": "open",
+      "style": "dplm",
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
@@ -2478,7 +2478,7 @@
       "id": "official.progen3",
       "name": "ProGen3",
       "family": "ProGen",
-      "style": "anthropic",
+      "style": "progen",
       "control": false,
       "folding_engine": "ESMFold2-Fast",
       "sample_counts": {
@@ -3126,7 +3126,7 @@
       "id": "official.progen2",
       "name": "ProGen2",
       "family": "ProGen",
-      "style": "anthropic",
+      "style": "progen",
       "control": false,
       "folding_engine": "ESMFold2-Fast",
       "sample_counts": {
@@ -4371,7 +4371,7 @@
       "id": "offcial.esm3_open",
       "name": "ESM3",
       "family": "ESM",
-      "style": "openai",
+      "style": "esm",
       "control": false,
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_counts": {
