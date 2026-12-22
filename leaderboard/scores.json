@@ -103,7 +103,7 @@
         "Targeting signals": 90,
         "Transmembrane Type": 89.1891891891892
       },
-      "name": "Amix2 AR",
+      "name": "Amix2-AR",
       "family": "Amix",
       "style": "amix",
       "score": 62.57796257796258,
@@ -144,7 +144,7 @@
         "Targeting signals": 90,
         "Transmembrane Type": 89.1891891891892
       },
-      "name": "Amix2 DLLM",
+      "name": "Amix2-DLLM",
       "family": "Amix",
       "style": "amix",
       "score": 66.11226611226611,
@@ -185,7 +185,7 @@
         "Targeting signals": 25,
         "Transmembrane Type": 16.216216216216218
       },
-      "name": "BioMatrix",
+      "name": "BioMatrix-4B",
       "family": "BioMat",
       "style": "biomatrix",
       "score": 24.324324324324323,
@@ -226,7 +226,7 @@
         "Targeting signals": 75,
         "Transmembrane Type": 83.78378378378379
       },
-      "name": "Claude Opus 4.6",
+      "name": "Opus4.6",
       "family": "Anthropic",
       "style": "anthropic",
       "score": 48.024948024948024,
@@ -267,7 +267,7 @@
         "Targeting signals": 90,
         "Transmembrane Type": 83.78378378378379
       },
-      "name": "Claude Opus 4.7",
+      "name": "Opus4.7",
       "family": "Anthropic",
       "style": "anthropic",
       "score": 62.37006237006237,
@@ -308,7 +308,7 @@
         "Targeting signals": 85,
         "Transmembrane Type": 70.27027027027027
       },
-      "name": "DeepSeek V4 Pro",
+      "name": "DeepSeekV4-Pro",
       "family": "DeepSeek",
       "style": "open",
       "score": 46.56964656964657,
@@ -349,7 +349,7 @@
         "Targeting signals": 80,
         "Transmembrane Type": 83.78378378378379
       },
-      "name": "Gemini 3 Flash Preview (Thinking)",
+      "name": "Gemini3-Flash-preview",
       "family": "Gemini",
       "style": "gemini",
       "score": 49.48024948024948,
@@ -390,7 +390,7 @@
         "Targeting signals": 60,
         "Transmembrane Type": 81.08108108108108
       },
-      "name": "GLM-5.1",
+      "name": "GLM5.1",
       "family": "GLM",
       "style": "open",
       "score": 38.04573804573805,
@@ -431,7 +431,7 @@
         "Targeting signals": 85,
         "Transmembrane Type": 86.48648648648648
       },
-      "name": "GPT-5.5",
+      "name": "GPT5.5",
       "family": "OpenAI",
       "style": "openai",
       "score": 48.44074844074844,
@@ -526,88 +526,6 @@
       }
     },
     {
-      "model": "trion-bdlm",
-      "scores": [
-        62.16216216216216,
-        56.911483253588514,
-        63.82265406162465,
-        72.40606387118015,
-        57.89473684210526,
-        71.42857142857143
-      ],
-      "status": "Re-evaluated",
-      "fine_scores": {
-        "Cleavage sites": 64.28571428571429,
-        "Enzyme Classification": 68.42105263157895,
-        "Functional Domains": 60,
-        "Hydrophobicity Property": 57.89473684210526,
-        "MF Categories": 63.63636363636363,
-        "Metal Ion Binding": 76.47058823529412,
-        "Nucleic Acid Binding": 74.28571428571429,
-        "Oligomerization": 43.75,
-        "Post-translational Modifications (PTMs)": 44.18604651162791,
-        "Primary Loc": 66.66666666666667,
-        "Protein Family": 12.5,
-        "Small molecules binding": 60.78431372549019,
-        "Structural Composition": 71.42857142857143,
-        "Superfamily": 80,
-        "Targeting signals": 95,
-        "Transmembrane Type": 91.89189189189189
-      },
-      "name": "ours-BDLM",
-      "family": "Trion",
-      "style": "trion",
-      "score": 62.16216216216216,
-      "source": {
-        "path": "trion-bdlm/S2T_general.json",
-        "sha256": "519f3a8a842c2bbdb4202a541f267ae9a4064f13b62d267a95ae52e52c6f60c0",
-        "correct": 299,
-        "case_count": 481,
-        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
-      }
-    },
-    {
-      "model": "trion-mdlm",
-      "scores": [
-        56.13305613305613,
-        53.81578947368421,
-        58.0265231092437,
-        59.356962124403985,
-        63.1578947368421,
-        71.42857142857143
-      ],
-      "status": "Re-evaluated",
-      "fine_scores": {
-        "Cleavage sites": 35.714285714285715,
-        "Enzyme Classification": 64.91228070175438,
-        "Functional Domains": 60,
-        "Hydrophobicity Property": 63.1578947368421,
-        "MF Categories": 66.66666666666667,
-        "Metal Ion Binding": 67.6470588235294,
-        "Nucleic Acid Binding": 77.14285714285714,
-        "Oligomerization": 34.375,
-        "Post-translational Modifications (PTMs)": 27.906976744186046,
-        "Primary Loc": 58.97435897435897,
-        "Protein Family": 7.5,
-        "Small molecules binding": 52.94117647058823,
-        "Structural Composition": 71.42857142857143,
-        "Superfamily": 70,
-        "Targeting signals": 85,
-        "Transmembrane Type": 89.1891891891892
-      },
-      "name": "ours-MDLM",
-      "family": "Trion",
-      "style": "trion",
-      "score": 56.13305613305613,
-      "source": {
-        "path": "trion-mdlm/S2T_general.json",
-        "sha256": "01b2debe7651f5c8f459e357ae4ad2dae994752256844c500f59f49e895d8639",
-        "correct": 270,
-        "case_count": 481,
-        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
-      }
-    },
-    {
       "model": "amix2-dllm",
       "scores": [
         65.7,
@@ -636,7 +554,7 @@
         "Targeting signals": 90,
         "Transmembrane Type": 89.19
       },
-      "name": "Amix2 DLLM",
+      "name": "Amix2-DLLM",
       "family": "Amix",
       "style": "amix",
       "score": 65.7,
@@ -676,7 +594,7 @@
         "Targeting signals": 95,
         "Transmembrane Type": 86.49
       },
-      "name": "Amix2 AR",
+      "name": "Amix2-AR",
       "family": "Amix",
       "style": "amix",
       "score": 62.16,
@@ -716,7 +634,7 @@
         "Targeting signals": 90,
         "Transmembrane Type": 83.78
       },
-      "name": "Claude Opus 4.7",
+      "name": "Opus4.7",
       "family": "Anthropic",
       "style": "anthropic",
       "score": 61.95,
@@ -756,7 +674,7 @@
         "Targeting signals": 75,
         "Transmembrane Type": 83.78
       },
-      "name": "Claude Opus 4.6",
+      "name": "Opus4.6",
       "family": "Anthropic",
       "style": "anthropic",
       "score": 48.02,
@@ -796,7 +714,7 @@
         "Targeting signals": 90,
         "Transmembrane Type": 83.78
       },
-      "name": "Gemini 3.1 Pro",
+      "name": "Gemini3.1-Pro",
       "family": "Gemini",
       "style": "gemini",
       "score": 48.86,
@@ -836,7 +754,7 @@
         "Targeting signals": 85,
         "Transmembrane Type": 86.49
       },
-      "name": "GPT-5.5",
+      "name": "GPT5.5",
       "family": "OpenAI",
       "style": "openai",
       "score": 49.27,
@@ -876,7 +794,7 @@
         "Targeting signals": 85,
         "Transmembrane Type": 70.27
       },
-      "name": "DeepSeek V4 Pro",
+      "name": "DeepSeekV4-Pro",
       "family": "DeepSeek",
       "style": "open",
       "score": 46.99,
@@ -916,7 +834,7 @@
         "Targeting signals": 60,
         "Transmembrane Type": 81.08
       },
-      "name": "GLM-5.1",
+      "name": "GLM5.1",
       "family": "GLM",
       "style": "open",
       "score": 38.88,
@@ -983,7 +901,7 @@
     "canonical_identity_coverage": true,
     "duplicates": 0,
     "missing": 0,
-    "re_evaluated_models": 13,
+    "re_evaluated_models": 11,
     "reported_models": 9
   },
   "previous_benchmark": {
