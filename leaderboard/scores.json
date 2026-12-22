@@ -1,11 +1,13 @@
 {
   "task": "S2T",
-  "dataset": "AMIX2",
+  "dataset": "AMIX2 GeneralQA 481",
   "metrics": [
     "Overall",
     "Function & Family",
     "Interaction & Binding",
-    "Location & Modification"
+    "Location & Modification",
+    "Hydrophobicity Property",
+    "Structural Composition"
   ],
   "score_metric": {
     "key": "score",
@@ -18,218 +20,1207 @@
     "source_metric": "Overall"
   },
   "sample_counts": [
-    455,
+    481,
     150,
     152,
-    153
+    153,
+    19,
+    7
   ],
+  "groups": {
+    "Function & Family": [
+      "Enzyme Classification",
+      "MF Categories",
+      "Protein Family",
+      "Superfamily",
+      "Functional Domains"
+    ],
+    "Interaction & Binding": [
+      "Small molecules binding",
+      "Metal Ion Binding",
+      "Nucleic Acid Binding",
+      "Oligomerization"
+    ],
+    "Location & Modification": [
+      "Cleavage sites",
+      "Targeting signals",
+      "Post-translational Modifications (PTMs)",
+      "Primary Loc",
+      "Transmembrane Type"
+    ],
+    "Hydrophobicity Property": [
+      "Hydrophobicity Property"
+    ],
+    "Structural Composition": [
+      "Structural Composition"
+    ]
+  },
+  "fine_category_counts": {
+    "Post-translational Modifications (PTMs)": 43,
+    "Small molecules binding": 51,
+    "Targeting signals": 20,
+    "Enzyme Classification": 57,
+    "MF Categories": 33,
+    "Cleavage sites": 14,
+    "Oligomerization": 32,
+    "Transmembrane Type": 37,
+    "Primary Loc": 39,
+    "Metal Ion Binding": 34,
+    "Nucleic Acid Binding": 35,
+    "Protein Family": 40,
+    "Superfamily": 10,
+    "Functional Domains": 10,
+    "Hydrophobicity Property": 19,
+    "Structural Composition": 7
+  },
   "models": [
     {
+      "model": "amix2-ar",
+      "scores": [
+        62.57796257796258,
+        59.45454545454545,
+        61.52485994397759,
+        66.17687864199492,
+        73.6842105263158,
+        85.71428571428571
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 35.714285714285715,
+        "Enzyme Classification": 66.66666666666667,
+        "Functional Domains": 50,
+        "Hydrophobicity Property": 73.6842105263158,
+        "MF Categories": 60.60606060606061,
+        "Metal Ion Binding": 73.52941176470588,
+        "Nucleic Acid Binding": 74.28571428571429,
+        "Oligomerization": 37.5,
+        "Post-translational Modifications (PTMs)": 44.18604651162791,
+        "Primary Loc": 71.7948717948718,
+        "Protein Family": 30,
+        "Small molecules binding": 60.78431372549019,
+        "Structural Composition": 85.71428571428571,
+        "Superfamily": 90,
+        "Targeting signals": 90,
+        "Transmembrane Type": 89.1891891891892
+      },
+      "name": "Amix2 AR",
+      "family": "Amix",
+      "style": "amix",
+      "score": 62.57796257796258,
+      "source": {
+        "path": "amix2-ar/S2T_general.json",
+        "sha256": "0bfcf9a3486c67b1fd9c70992b66cc4ea4eefaa55fba1d10c95e559bae0ab643",
+        "correct": 301,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
+    },
+    {
+      "model": "amix2-dllm",
+      "scores": [
+        66.11226611226611,
+        61.66666666666667,
+        66.76776960784314,
+        69.20609748516725,
+        68.42105263157895,
+        85.71428571428571
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 35.714285714285715,
+        "Enzyme Classification": 66.66666666666667,
+        "Functional Domains": 60,
+        "Hydrophobicity Property": 68.42105263157895,
+        "MF Categories": 66.66666666666667,
+        "Metal Ion Binding": 73.52941176470588,
+        "Nucleic Acid Binding": 80,
+        "Oligomerization": 46.875,
+        "Post-translational Modifications (PTMs)": 46.51162790697674,
+        "Primary Loc": 84.61538461538461,
+        "Protein Family": 35,
+        "Small molecules binding": 66.66666666666667,
+        "Structural Composition": 85.71428571428571,
+        "Superfamily": 80,
+        "Targeting signals": 90,
+        "Transmembrane Type": 89.1891891891892
+      },
+      "name": "Amix2 DLLM",
+      "family": "Amix",
+      "style": "amix",
+      "score": 66.11226611226611,
+      "source": {
+        "path": "amix2-dllm/S2T_general.json",
+        "sha256": "008d4041a0e0cc10a37d1283792ea2308c3b3bb740f5dc26ab8eff8943a842d5",
+        "correct": 318,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
+    },
+    {
+      "model": "biomatrix",
+      "scores": [
+        24.324324324324323,
+        28.575757575757578,
+        19.92997198879552,
+        23.312669940576917,
+        5.2631578947368425,
+        28.571428571428573
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 14.285714285714286,
+        "Enzyme Classification": 33.333333333333336,
+        "Functional Domains": 20,
+        "Hydrophobicity Property": 5.2631578947368425,
+        "MF Categories": 54.54545454545455,
+        "Metal Ion Binding": 23.529411764705884,
+        "Nucleic Acid Binding": 22.857142857142858,
+        "Oligomerization": 0,
+        "Post-translational Modifications (PTMs)": 4.651162790697675,
+        "Primary Loc": 56.41025641025641,
+        "Protein Family": 5,
+        "Small molecules binding": 33.333333333333336,
+        "Structural Composition": 28.571428571428573,
+        "Superfamily": 30,
+        "Targeting signals": 25,
+        "Transmembrane Type": 16.216216216216218
+      },
+      "name": "BioMatrix",
+      "family": "BioMat",
+      "style": "biomatrix",
+      "score": 24.324324324324323,
+      "source": {
+        "path": "biomatrix/S2T_general.json",
+        "sha256": "d3febffff71b3f86b4781193ee949d9be11fe7a404df3795c3d37d87a0b01b69",
+        "correct": 117,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
+    },
+    {
+      "model": "claude-opus-4.6",
+      "scores": [
+        48.024948024948024,
+        27.137958532695375,
+        48.6186974789916,
+        56.612366263529054,
+        68.42105263157895,
+        85.71428571428571
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 28.571428571428573,
+        "Enzyme Classification": 45.6140350877193,
+        "Functional Domains": 20,
+        "Hydrophobicity Property": 68.42105263157895,
+        "MF Categories": 57.57575757575758,
+        "Metal Ion Binding": 47.05882352941177,
+        "Nucleic Acid Binding": 62.857142857142854,
+        "Oligomerization": 37.5,
+        "Post-translational Modifications (PTMs)": 41.86046511627907,
+        "Primary Loc": 53.84615384615385,
+        "Protein Family": 2.5,
+        "Small molecules binding": 47.05882352941177,
+        "Structural Composition": 85.71428571428571,
+        "Superfamily": 10,
+        "Targeting signals": 75,
+        "Transmembrane Type": 83.78378378378379
+      },
+      "name": "Claude Opus 4.6",
+      "family": "Anthropic",
+      "style": "anthropic",
+      "score": 48.024948024948024,
+      "source": {
+        "path": "claude-opus-4.6/S2T_general.json",
+        "sha256": "cbc89f5533bb4fa5c0ee462ad843f9bc47655e47f4cf41db0ac14aeba64456d0",
+        "correct": 231,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
+    },
+    {
+      "model": "claude-opus-4.7",
+      "scores": [
+        62.37006237006237,
+        66.53748006379585,
+        62.86327030812325,
+        69.31932597048876,
+        31.57894736842105,
+        71.42857142857143
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 64.28571428571429,
+        "Enzyme Classification": 71.9298245614035,
+        "Functional Domains": 80,
+        "Hydrophobicity Property": 31.57894736842105,
+        "MF Categories": 75.75757575757575,
+        "Metal Ion Binding": 79.41176470588235,
+        "Nucleic Acid Binding": 71.42857142857143,
+        "Oligomerization": 43.75,
+        "Post-translational Modifications (PTMs)": 41.86046511627907,
+        "Primary Loc": 66.66666666666667,
+        "Protein Family": 25,
+        "Small molecules binding": 56.86274509803921,
+        "Structural Composition": 71.42857142857143,
+        "Superfamily": 80,
+        "Targeting signals": 90,
+        "Transmembrane Type": 83.78378378378379
+      },
       "name": "Claude Opus 4.7",
       "family": "Anthropic",
       "style": "anthropic",
-      "score": 64.39,
-      "scores": [
-        64.39,
-        64.0,
-        61.84,
-        67.32
-      ]
+      "score": 62.37006237006237,
+      "source": {
+        "path": "claude-opus-4.7/S2T_general.json",
+        "sha256": "7825408730ced59cb3f2f5fc623ff1404244b3be044995c52d089b189b407410",
+        "correct": 300,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
     },
     {
-      "name": "Amix2-SFT2-4B",
-      "family": "Amix",
-      "style": "gemini",
-      "score": 64.39,
+      "model": "deepseek-v4-pro",
       "scores": [
-        64.39,
-        59.33,
-        62.5,
-        71.24
-      ]
-    },
-    {
-      "name": "Amix2-SFT1-4B",
-      "family": "Amix",
-      "style": "gemini",
-      "score": 61.76,
-      "scores": [
-        61.76,
-        58.67,
-        61.18,
-        65.36
-      ]
-    },
-    {
-      "name": "Amix2-Uni-4B",
-      "family": "Amix",
-      "style": "gemini",
-      "score": 57.14,
-      "scores": [
-        57.14,
-        56.0,
-        53.95,
-        61.44
-      ]
-    },
-    {
-      "name": "Gemini 3.1 Pro",
-      "family": "Gemini",
-      "style": "gemini",
-      "score": 52.66,
-      "scores": [
-        52.66,
-        42.0,
-        54.61,
-        61.18
-      ]
-    },
-    {
-      "name": "GPT-5.5 xHigh",
-      "family": "OpenAI",
-      "style": "openai",
-      "score": 50.51,
-      "scores": [
-        50.51,
-        33.11,
-        51.66,
-        66.44
-      ]
-    },
-    {
-      "name": "Gemini 3 Flash Thinking",
-      "family": "Gemini",
-      "style": "gemini",
-      "score": 49.67,
-      "scores": [
-        49.67,
-        42.0,
-        46.05,
-        60.78
-      ]
-    },
-    {
-      "name": "Gemini 3.1 Pro Thinking",
-      "family": "Gemini",
-      "style": "gemini",
-      "score": 49.45,
-      "scores": [
-        49.45,
-        41.33,
-        47.37,
-        59.48
-      ]
-    },
-    {
-      "name": "GPT-5.5",
-      "family": "OpenAI",
-      "style": "openai",
-      "score": 48.57,
-      "scores": [
-        48.57,
-        32.0,
-        46.05,
-        67.32
-      ]
-    },
-    {
-      "name": "GPT-5.4",
-      "family": "OpenAI",
-      "style": "openai",
-      "score": 47.25,
-      "scores": [
-        47.25,
-        29.33,
-        42.76,
-        69.28
-      ]
-    },
-    {
-      "name": "Claude Opus 4.6 Thinking",
-      "family": "Anthropic",
-      "style": "anthropic",
-      "score": 46.82,
-      "scores": [
-        46.82,
-        32.67,
-        48.03,
-        59.48
-      ]
-    },
-    {
+        46.56964656964657,
+        33.86044657097289,
+        44.754464285714285,
+        56.9685271778295,
+        42.10526315789474,
+        85.71428571428571
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 35.714285714285715,
+        "Enzyme Classification": 42.10526315789474,
+        "Functional Domains": 20,
+        "Hydrophobicity Property": 42.10526315789474,
+        "MF Categories": 69.6969696969697,
+        "Metal Ion Binding": 52.94117647058823,
+        "Nucleic Acid Binding": 57.142857142857146,
+        "Oligomerization": 21.875,
+        "Post-translational Modifications (PTMs)": 34.883720930232556,
+        "Primary Loc": 58.97435897435897,
+        "Protein Family": 7.5,
+        "Small molecules binding": 47.05882352941177,
+        "Structural Composition": 85.71428571428571,
+        "Superfamily": 30,
+        "Targeting signals": 85,
+        "Transmembrane Type": 70.27027027027027
+      },
       "name": "DeepSeek V4 Pro",
       "family": "DeepSeek",
       "style": "open",
-      "score": 46.38,
-      "scores": [
-        46.38,
-        36.67,
-        44.74,
-        57.52
-      ]
+      "score": 46.56964656964657,
+      "source": {
+        "path": "deepseek-v4-pro/S2T_general.json",
+        "sha256": "ff8ac06da6fad090627a2f90c891746c86f33ff291d4d50d944a77016ffd9528",
+        "correct": 224,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
     },
     {
-      "name": "GPT-OSS-120B",
-      "family": "OpenAI",
-      "style": "openai",
-      "score": 41.54,
+      "model": "gemini-3-flash-preview-thinking",
       "scores": [
-        41.54,
-        32.0,
-        37.5,
-        54.9
-      ]
+        49.48024948024948,
+        36.26315789473684,
+        44.70850840336134,
+        61.063256458605295,
+        47.36842105263158,
+        71.42857142857143
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 50,
+        "Enzyme Classification": 59.64912280701754,
+        "Functional Domains": 20,
+        "Hydrophobicity Property": 47.36842105263158,
+        "MF Categories": 66.66666666666667,
+        "Metal Ion Binding": 50,
+        "Nucleic Acid Binding": 57.142857142857146,
+        "Oligomerization": 18.75,
+        "Post-translational Modifications (PTMs)": 32.55813953488372,
+        "Primary Loc": 58.97435897435897,
+        "Protein Family": 5,
+        "Small molecules binding": 52.94117647058823,
+        "Structural Composition": 71.42857142857143,
+        "Superfamily": 30,
+        "Targeting signals": 80,
+        "Transmembrane Type": 83.78378378378379
+      },
+      "name": "Gemini 3 Flash Preview (Thinking)",
+      "family": "Gemini",
+      "style": "gemini",
+      "score": 49.48024948024948,
+      "source": {
+        "path": "gemini-3-flash-preview-thinking/S2T_general.json",
+        "sha256": "662e62a8d24f43dd64c7b2ce9ecdd70605b49b4dd35a52fe690c604e56a9d22a",
+        "correct": 238,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
     },
     {
+      "model": "glm-5.1",
+      "scores": [
+        38.04573804573805,
+        20.78787878787879,
+        37.37438725490196,
+        47.457207782789176,
+        42.10526315789474,
+        42.857142857142854
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 21.428571428571427,
+        "Enzyme Classification": 33.333333333333336,
+        "Functional Domains": 0,
+        "Hydrophobicity Property": 42.10526315789474,
+        "MF Categories": 60.60606060606061,
+        "Metal Ion Binding": 44.11764705882353,
+        "Nucleic Acid Binding": 40,
+        "Oligomerization": 28.125,
+        "Post-translational Modifications (PTMs)": 20.930232558139537,
+        "Primary Loc": 53.84615384615385,
+        "Protein Family": 0,
+        "Small molecules binding": 37.254901960784316,
+        "Structural Composition": 42.857142857142854,
+        "Superfamily": 10,
+        "Targeting signals": 60,
+        "Transmembrane Type": 81.08108108108108
+      },
       "name": "GLM-5.1",
       "family": "GLM",
       "style": "open",
-      "score": 38.46,
-      "scores": [
-        38.46,
-        26.67,
-        37.5,
-        50.98
-      ]
+      "score": 38.04573804573805,
+      "source": {
+        "path": "glm-5.1/S2T_general.json",
+        "sha256": "ae5eb6af57211fd4f390bcf3e99d0c011d040dee97b437f8f61e35074a3ca96e",
+        "correct": 183,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
     },
     {
-      "name": "Amix2-CPT2-4B",
-      "family": "Amix",
-      "style": "gemini",
-      "score": 27.91,
+      "model": "gpt-5.5",
       "scores": [
-        27.91,
-        32.0,
-        19.08,
-        32.68
-      ]
-    },
-    {
-      "name": "Amix2-CPT1-4B",
-      "family": "Amix",
-      "style": "gemini",
-      "score": 27.03,
-      "scores": [
-        27.03,
-        25.33,
-        16.45,
-        39.22
-      ]
-    },
-    {
-      "name": "BioMatrix-4B",
-      "family": "BioMat",
-      "style": "open",
-      "score": 26.81,
-      "scores": [
-        26.81,
-        31.33,
-        25.0,
-        24.18
+        48.44074844074844,
+        31.043062200956935,
+        45.64863445378151,
+        69.3582053814612,
+        52.63157894736842,
+        57.142857142857146
       ],
-      "tag_style": "biomatrix"
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 71.42857142857143,
+        "Enzyme Classification": 31.57894736842105,
+        "Functional Domains": 40,
+        "Hydrophobicity Property": 52.63157894736842,
+        "MF Categories": 63.63636363636363,
+        "Metal Ion Binding": 50,
+        "Nucleic Acid Binding": 54.285714285714285,
+        "Oligomerization": 31.25,
+        "Post-translational Modifications (PTMs)": 37.2093023255814,
+        "Primary Loc": 66.66666666666667,
+        "Protein Family": 10,
+        "Small molecules binding": 47.05882352941177,
+        "Structural Composition": 57.142857142857146,
+        "Superfamily": 10,
+        "Targeting signals": 85,
+        "Transmembrane Type": 86.48648648648648
+      },
+      "name": "GPT-5.5",
+      "family": "OpenAI",
+      "style": "openai",
+      "score": 48.44074844074844,
+      "source": {
+        "path": "gpt-5.5/S2T_general.json",
+        "sha256": "29019f15f4b909ca3e3c48677b8665722c4638e694c569e6c1ab3a15d8fa7f95",
+        "correct": 233,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
+    },
+    {
+      "model": "gpt-oss-120b",
+      "scores": [
+        43.24324324324324,
+        27.148325358851675,
+        39.252888655462186,
+        57.99333476077662,
+        57.89473684210526,
+        57.142857142857146
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 57.142857142857146,
+        "Enzyme Classification": 42.10526315789474,
+        "Functional Domains": 30,
+        "Hydrophobicity Property": 57.89473684210526,
+        "MF Categories": 63.63636363636363,
+        "Metal Ion Binding": 38.23529411764706,
+        "Nucleic Acid Binding": 42.857142857142854,
+        "Oligomerization": 40.625,
+        "Post-translational Modifications (PTMs)": 27.906976744186046,
+        "Primary Loc": 61.53846153846154,
+        "Protein Family": 0,
+        "Small molecules binding": 35.294117647058826,
+        "Structural Composition": 57.142857142857146,
+        "Superfamily": 0,
+        "Targeting signals": 65,
+        "Transmembrane Type": 78.37837837837837
+      },
+      "name": "GPT-OSS-120B",
+      "family": "OpenAI",
+      "style": "openai",
+      "score": 43.24324324324324,
+      "source": {
+        "path": "gpt-oss-120b/S2T_general.json",
+        "sha256": "3d928d39b188caeaeee306ca0d603630e2e1018f72eecd89632b40cb5c33febf",
+        "correct": 208,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
+    },
+    {
+      "model": "qwen3.7-max",
+      "scores": [
+        43.45114345114345,
+        28.595693779904305,
+        43.551733193277315,
+        58.01498815452304,
+        47.36842105263158,
+        57.142857142857146
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 50,
+        "Enzyme Classification": 36.8421052631579,
+        "Functional Domains": 20,
+        "Hydrophobicity Property": 47.36842105263158,
+        "MF Categories": 63.63636363636363,
+        "Metal Ion Binding": 52.94117647058823,
+        "Nucleic Acid Binding": 45.714285714285715,
+        "Oligomerization": 34.375,
+        "Post-translational Modifications (PTMs)": 23.25581395348837,
+        "Primary Loc": 53.84615384615385,
+        "Protein Family": 2.5,
+        "Small molecules binding": 41.1764705882353,
+        "Structural Composition": 57.142857142857146,
+        "Superfamily": 20,
+        "Targeting signals": 90,
+        "Transmembrane Type": 72.97297297297297
+      },
+      "name": "Qwen3.7-Max",
+      "family": "Qwen",
+      "style": "open",
+      "score": 43.45114345114345,
+      "source": {
+        "path": "qwen3.7-max/S2T_general.json",
+        "sha256": "a77dbcb47245da1abb5a056a0d489f00da56ecb226c7628c3080c0f066f5619d",
+        "correct": 209,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
+    },
+    {
+      "model": "trion-bdlm",
+      "scores": [
+        62.16216216216216,
+        56.911483253588514,
+        63.82265406162465,
+        72.40606387118015,
+        57.89473684210526,
+        71.42857142857143
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 64.28571428571429,
+        "Enzyme Classification": 68.42105263157895,
+        "Functional Domains": 60,
+        "Hydrophobicity Property": 57.89473684210526,
+        "MF Categories": 63.63636363636363,
+        "Metal Ion Binding": 76.47058823529412,
+        "Nucleic Acid Binding": 74.28571428571429,
+        "Oligomerization": 43.75,
+        "Post-translational Modifications (PTMs)": 44.18604651162791,
+        "Primary Loc": 66.66666666666667,
+        "Protein Family": 12.5,
+        "Small molecules binding": 60.78431372549019,
+        "Structural Composition": 71.42857142857143,
+        "Superfamily": 80,
+        "Targeting signals": 95,
+        "Transmembrane Type": 91.89189189189189
+      },
+      "name": "ours-BDLM",
+      "family": "Trion",
+      "style": "trion",
+      "score": 62.16216216216216,
+      "source": {
+        "path": "trion-bdlm/S2T_general.json",
+        "sha256": "519f3a8a842c2bbdb4202a541f267ae9a4064f13b62d267a95ae52e52c6f60c0",
+        "correct": 299,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
+    },
+    {
+      "model": "trion-mdlm",
+      "scores": [
+        56.13305613305613,
+        53.81578947368421,
+        58.0265231092437,
+        59.356962124403985,
+        63.1578947368421,
+        71.42857142857143
+      ],
+      "status": "Re-evaluated",
+      "fine_scores": {
+        "Cleavage sites": 35.714285714285715,
+        "Enzyme Classification": 64.91228070175438,
+        "Functional Domains": 60,
+        "Hydrophobicity Property": 63.1578947368421,
+        "MF Categories": 66.66666666666667,
+        "Metal Ion Binding": 67.6470588235294,
+        "Nucleic Acid Binding": 77.14285714285714,
+        "Oligomerization": 34.375,
+        "Post-translational Modifications (PTMs)": 27.906976744186046,
+        "Primary Loc": 58.97435897435897,
+        "Protein Family": 7.5,
+        "Small molecules binding": 52.94117647058823,
+        "Structural Composition": 71.42857142857143,
+        "Superfamily": 70,
+        "Targeting signals": 85,
+        "Transmembrane Type": 89.1891891891892
+      },
+      "name": "ours-MDLM",
+      "family": "Trion",
+      "style": "trion",
+      "score": 56.13305613305613,
+      "source": {
+        "path": "trion-mdlm/S2T_general.json",
+        "sha256": "01b2debe7651f5c8f459e357ae4ad2dae994752256844c500f59f49e895d8639",
+        "correct": 270,
+        "case_count": 481,
+        "judge_protocol": "Archived re-evaluation; judge version not recorded in these source files. Not relabeled as the current judge."
+      }
+    },
+    {
+      "model": "amix2-dllm",
+      "scores": [
+        65.7,
+        62.274,
+        66.77,
+        68.132,
+        63.16,
+        85.71
+      ],
+      "status": "Reported",
+      "fine_scores": {
+        "Cleavage sites": 35.71,
+        "Enzyme Classification": 66.67,
+        "Functional Domains": 60,
+        "Hydrophobicity Property": 63.16,
+        "MF Categories": 69.7,
+        "Metal Ion Binding": 73.53,
+        "Nucleic Acid Binding": 80,
+        "Oligomerization": 46.88,
+        "Post-translational Modifications (PTMs)": 48.84,
+        "Primary Loc": 76.92,
+        "Protein Family": 35,
+        "Small molecules binding": 66.67,
+        "Structural Composition": 85.71,
+        "Superfamily": 80,
+        "Targeting signals": 90,
+        "Transmembrane Type": 89.19
+      },
+      "name": "Amix2 DLLM",
+      "family": "Amix",
+      "style": "amix",
+      "score": 65.7,
+      "source": {
+        "path": "reported/amix2_paper.json",
+        "sha256": "f161057da4d8c006ee67babf8dfd4c753930101425fa97a0f120768b67ba3c64",
+        "url": "https://arxiv.org/html/2605.30963v1#S5.F3",
+        "precision": "Published Figure 3 fine-category scores rounded to two decimals"
+      }
+    },
+    {
+      "model": "amix2-ar",
+      "scores": [
+        62.16,
+        60.254,
+        61.1475,
+        69.014,
+        68.42,
+        71.43
+      ],
+      "status": "Reported",
+      "fine_scores": {
+        "Cleavage sites": 57.14,
+        "Enzyme Classification": 63.16,
+        "Functional Domains": 60,
+        "Hydrophobicity Property": 68.42,
+        "MF Categories": 60.61,
+        "Metal Ion Binding": 70.59,
+        "Nucleic Acid Binding": 80,
+        "Oligomerization": 31.25,
+        "Post-translational Modifications (PTMs)": 37.21,
+        "Primary Loc": 69.23,
+        "Protein Family": 37.5,
+        "Small molecules binding": 62.75,
+        "Structural Composition": 71.43,
+        "Superfamily": 80,
+        "Targeting signals": 95,
+        "Transmembrane Type": 86.49
+      },
+      "name": "Amix2 AR",
+      "family": "Amix",
+      "style": "amix",
+      "score": 62.16,
+      "source": {
+        "path": "reported/amix2_paper.json",
+        "sha256": "f161057da4d8c006ee67babf8dfd4c753930101425fa97a0f120768b67ba3c64",
+        "url": "https://arxiv.org/html/2605.30963v1#S5.F3",
+        "precision": "Published Figure 3 fine-category scores rounded to two decimals"
+      }
+    },
+    {
+      "model": "claude-opus-4.7",
+      "scores": [
+        61.95,
+        67.144,
+        61.4325,
+        67.89,
+        31.58,
+        71.43
+      ],
+      "status": "Reported",
+      "fine_scores": {
+        "Cleavage sites": 57.14,
+        "Enzyme Classification": 71.93,
+        "Functional Domains": 80,
+        "Hydrophobicity Property": 31.58,
+        "MF Categories": 78.79,
+        "Metal Ion Binding": 79.41,
+        "Nucleic Acid Binding": 65.71,
+        "Oligomerization": 43.75,
+        "Post-translational Modifications (PTMs)": 41.86,
+        "Primary Loc": 66.67,
+        "Protein Family": 25,
+        "Small molecules binding": 56.86,
+        "Structural Composition": 71.43,
+        "Superfamily": 80,
+        "Targeting signals": 90,
+        "Transmembrane Type": 83.78
+      },
+      "name": "Claude Opus 4.7",
+      "family": "Anthropic",
+      "style": "anthropic",
+      "score": 61.95,
+      "source": {
+        "path": "reported/amix2_paper.json",
+        "sha256": "f161057da4d8c006ee67babf8dfd4c753930101425fa97a0f120768b67ba3c64",
+        "url": "https://arxiv.org/html/2605.30963v1#S5.F3",
+        "precision": "Published Figure 3 fine-category scores rounded to two decimals"
+      }
+    },
+    {
+      "model": "claude-opus-4.6",
+      "scores": [
+        48.02,
+        27.137999999999998,
+        47.905,
+        57.542,
+        63.16,
+        85.71
+      ],
+      "status": "Reported",
+      "fine_scores": {
+        "Cleavage sites": 28.57,
+        "Enzyme Classification": 45.61,
+        "Functional Domains": 20,
+        "Hydrophobicity Property": 63.16,
+        "MF Categories": 57.58,
+        "Metal Ion Binding": 47.06,
+        "Nucleic Acid Binding": 60,
+        "Oligomerization": 37.5,
+        "Post-translational Modifications (PTMs)": 46.51,
+        "Primary Loc": 53.85,
+        "Protein Family": 2.5,
+        "Small molecules binding": 47.06,
+        "Structural Composition": 85.71,
+        "Superfamily": 10,
+        "Targeting signals": 75,
+        "Transmembrane Type": 83.78
+      },
+      "name": "Claude Opus 4.6",
+      "family": "Anthropic",
+      "style": "anthropic",
+      "score": 48.02,
+      "source": {
+        "path": "reported/amix2_paper.json",
+        "sha256": "f161057da4d8c006ee67babf8dfd4c753930101425fa97a0f120768b67ba3c64",
+        "url": "https://arxiv.org/html/2605.30963v1#S5.F3",
+        "precision": "Published Figure 3 fine-category scores rounded to two decimals"
+      }
+    },
+    {
+      "model": "gemini-3.1-pro",
+      "scores": [
+        48.86,
+        40.318,
+        46.895,
+        62.084,
+        21.05,
+        85.71
+      ],
+      "status": "Reported",
+      "fine_scores": {
+        "Cleavage sites": 50,
+        "Enzyme Classification": 43.86,
+        "Functional Domains": 20,
+        "Hydrophobicity Property": 21.05,
+        "MF Categories": 72.73,
+        "Metal Ion Binding": 55.88,
+        "Nucleic Acid Binding": 51.43,
+        "Oligomerization": 31.25,
+        "Post-translational Modifications (PTMs)": 30.23,
+        "Primary Loc": 56.41,
+        "Protein Family": 15,
+        "Small molecules binding": 49.02,
+        "Structural Composition": 85.71,
+        "Superfamily": 50,
+        "Targeting signals": 90,
+        "Transmembrane Type": 83.78
+      },
+      "name": "Gemini 3.1 Pro",
+      "family": "Gemini",
+      "style": "gemini",
+      "score": 48.86,
+      "source": {
+        "path": "reported/amix2_paper.json",
+        "sha256": "f161057da4d8c006ee67babf8dfd4c753930101425fa97a0f120768b67ba3c64",
+        "url": "https://arxiv.org/html/2605.30963v1#S5.F3",
+        "precision": "Published Figure 3 fine-category scores rounded to two decimals"
+      }
+    },
+    {
+      "model": "gpt-5.5",
+      "scores": [
+        49.27,
+        31.044,
+        45.65,
+        70.336,
+        63.16,
+        57.14
+      ],
+      "status": "Reported",
+      "fine_scores": {
+        "Cleavage sites": 71.43,
+        "Enzyme Classification": 31.58,
+        "Functional Domains": 40,
+        "Hydrophobicity Property": 63.16,
+        "MF Categories": 63.64,
+        "Metal Ion Binding": 50,
+        "Nucleic Acid Binding": 54.29,
+        "Oligomerization": 31.25,
+        "Post-translational Modifications (PTMs)": 39.53,
+        "Primary Loc": 69.23,
+        "Protein Family": 10,
+        "Small molecules binding": 47.06,
+        "Structural Composition": 57.14,
+        "Superfamily": 10,
+        "Targeting signals": 85,
+        "Transmembrane Type": 86.49
+      },
+      "name": "GPT-5.5",
+      "family": "OpenAI",
+      "style": "openai",
+      "score": 49.27,
+      "source": {
+        "path": "reported/amix2_paper.json",
+        "sha256": "f161057da4d8c006ee67babf8dfd4c753930101425fa97a0f120768b67ba3c64",
+        "url": "https://arxiv.org/html/2605.30963v1#S5.F3",
+        "precision": "Published Figure 3 fine-category scores rounded to two decimals"
+      }
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "scores": [
+        46.99,
+        33.756,
+        44.0425,
+        57.946,
+        47.37,
+        85.71
+      ],
+      "status": "Reported",
+      "fine_scores": {
+        "Cleavage sites": 35.71,
+        "Enzyme Classification": 42.11,
+        "Functional Domains": 20,
+        "Hydrophobicity Property": 47.37,
+        "MF Categories": 66.67,
+        "Metal Ion Binding": 52.94,
+        "Nucleic Acid Binding": 54.29,
+        "Oligomerization": 21.88,
+        "Post-translational Modifications (PTMs)": 37.21,
+        "Primary Loc": 61.54,
+        "Protein Family": 10,
+        "Small molecules binding": 47.06,
+        "Structural Composition": 85.71,
+        "Superfamily": 30,
+        "Targeting signals": 85,
+        "Transmembrane Type": 70.27
+      },
+      "name": "DeepSeek V4 Pro",
+      "family": "DeepSeek",
+      "style": "open",
+      "score": 46.99,
+      "source": {
+        "path": "reported/amix2_paper.json",
+        "sha256": "f161057da4d8c006ee67babf8dfd4c753930101425fa97a0f120768b67ba3c64",
+        "url": "https://arxiv.org/html/2605.30963v1#S5.F3",
+        "precision": "Published Figure 3 fine-category scores rounded to two decimals"
+      }
+    },
+    {
+      "model": "glm-5.1",
+      "scores": [
+        38.88,
+        20.788,
+        37.3725,
+        48.9,
+        47.37,
+        42.86
+      ],
+      "status": "Reported",
+      "fine_scores": {
+        "Cleavage sites": 21.43,
+        "Enzyme Classification": 33.33,
+        "Functional Domains": 0,
+        "Hydrophobicity Property": 47.37,
+        "MF Categories": 60.61,
+        "Metal Ion Binding": 44.12,
+        "Nucleic Acid Binding": 40,
+        "Oligomerization": 28.12,
+        "Post-translational Modifications (PTMs)": 25.58,
+        "Primary Loc": 56.41,
+        "Protein Family": 0,
+        "Small molecules binding": 37.25,
+        "Structural Composition": 42.86,
+        "Superfamily": 10,
+        "Targeting signals": 60,
+        "Transmembrane Type": 81.08
+      },
+      "name": "GLM-5.1",
+      "family": "GLM",
+      "style": "open",
+      "score": 38.88,
+      "source": {
+        "path": "reported/amix2_paper.json",
+        "sha256": "f161057da4d8c006ee67babf8dfd4c753930101425fa97a0f120768b67ba3c64",
+        "url": "https://arxiv.org/html/2605.30963v1#S5.F3",
+        "precision": "Published Figure 3 fine-category scores rounded to two decimals"
+      }
+    },
+    {
+      "model": "qwen3.5-27b",
+      "scores": [
+        12.68,
+        3.9139999999999997,
+        4.6575,
+        17.792,
+        63.16,
+        28.57
+      ],
+      "status": "Reported",
+      "fine_scores": {
+        "Cleavage sites": 0,
+        "Enzyme Classification": 14.04,
+        "Functional Domains": 0,
+        "Hydrophobicity Property": 63.16,
+        "MF Categories": 3.03,
+        "Metal Ion Binding": 5.88,
+        "Nucleic Acid Binding": 5.71,
+        "Oligomerization": 3.12,
+        "Post-translational Modifications (PTMs)": 16.28,
+        "Primary Loc": 17.95,
+        "Protein Family": 2.5,
+        "Small molecules binding": 3.92,
+        "Structural Composition": 28.57,
+        "Superfamily": 0,
+        "Targeting signals": 25,
+        "Transmembrane Type": 29.73
+      },
+      "name": "Qwen3.5-27B",
+      "family": "Qwen",
+      "style": "open",
+      "score": 12.68,
+      "source": {
+        "path": "reported/amix2_paper.json",
+        "sha256": "f161057da4d8c006ee67babf8dfd4c753930101425fa97a0f120768b67ba3c64",
+        "url": "https://arxiv.org/html/2605.30963v1#S5.F3",
+        "precision": "Published Figure 3 fine-category scores rounded to two decimals"
+      }
     }
   ],
-  "source": "benchmark/summary.html",
-  "source_sha256": "6156a27e12933d1856f96fb410b700c013060423dd2c088a2d4da14826a04c5a"
+  "reference": {
+    "path": "testcase/generalQA.json",
+    "sha256": "65affee00f67630a89ed91364490e6d888f98488610e8cebf4be11949acc16d5",
+    "case_count": 481
+  },
+  "aggregation": {
+    "Overall": "100 * correct / all 481 cases",
+    "groups": "Unweighted mean of fine-category accuracies within each group",
+    "ranking": "Separate rankings for archived re-evaluated and paper-reported results"
+  },
+  "source": "trion/baseline/protein_general_QA",
+  "validation": {
+    "canonical_identity_coverage": true,
+    "duplicates": 0,
+    "missing": 0,
+    "re_evaluated_models": 13,
+    "reported_models": 9
+  },
+  "previous_benchmark": {
+    "task": "S2T",
+    "dataset": "AMIX2",
+    "metrics": [
+      "Overall",
+      "Function & Family",
+      "Interaction & Binding",
+      "Location & Modification"
+    ],
+    "score_metric": {
+      "key": "score",
+      "label": "Score",
+      "direction": "higher",
+      "scale": [
+        0,
+        100
+      ],
+      "source_metric": "Overall"
+    },
+    "sample_counts": [
+      455,
+      150,
+      152,
+      153
+    ],
+    "models": [
+      {
+        "name": "Claude Opus 4.7",
+        "family": "Anthropic",
+        "style": "anthropic",
+        "score": 64.39,
+        "scores": [
+          64.39,
+          64,
+          61.84,
+          67.32
+        ]
+      },
+      {
+        "name": "Amix2-SFT2-4B",
+        "family": "Amix",
+        "style": "gemini",
+        "score": 64.39,
+        "scores": [
+          64.39,
+          59.33,
+          62.5,
+          71.24
+        ]
+      },
+      {
+        "name": "Amix2-SFT1-4B",
+        "family": "Amix",
+        "style": "gemini",
+        "score": 61.76,
+        "scores": [
+          61.76,
+          58.67,
+          61.18,
+          65.36
+        ]
+      },
+      {
+        "name": "Amix2-Uni-4B",
+        "family": "Amix",
+        "style": "gemini",
+        "score": 57.14,
+        "scores": [
+          57.14,
+          56,
+          53.95,
+          61.44
+        ]
+      },
+      {
+        "name": "Gemini 3.1 Pro",
+        "family": "Gemini",
+        "style": "gemini",
+        "score": 52.66,
+        "scores": [
+          52.66,
+          42,
+          54.61,
+          61.18
+        ]
+      },
+      {
+        "name": "GPT-5.5 xHigh",
+        "family": "OpenAI",
+        "style": "openai",
+        "score": 50.51,
+        "scores": [
+          50.51,
+          33.11,
+          51.66,
+          66.44
+        ]
+      },
+      {
+        "name": "Gemini 3 Flash Thinking",
+        "family": "Gemini",
+        "style": "gemini",
+        "score": 49.67,
+        "scores": [
+          49.67,
+          42,
+          46.05,
+          60.78
+        ]
+      },
+      {
+        "name": "Gemini 3.1 Pro Thinking",
+        "family": "Gemini",
+        "style": "gemini",
+        "score": 49.45,
+        "scores": [
+          49.45,
+          41.33,
+          47.37,
+          59.48
+        ]
+      },
+      {
+        "name": "GPT-5.5",
+        "family": "OpenAI",
+        "style": "openai",
+        "score": 48.57,
+        "scores": [
+          48.57,
+          32,
+          46.05,
+          67.32
+        ]
+      },
+      {
+        "name": "GPT-5.4",
+        "family": "OpenAI",
+        "style": "openai",
+        "score": 47.25,
+        "scores": [
+          47.25,
+          29.33,
+          42.76,
+          69.28
+        ]
+      },
+      {
+        "name": "Claude Opus 4.6 Thinking",
+        "family": "Anthropic",
+        "style": "anthropic",
+        "score": 46.82,
+        "scores": [
+          46.82,
+          32.67,
+          48.03,
+          59.48
+        ]
+      },
+      {
+        "name": "DeepSeek V4 Pro",
+        "family": "DeepSeek",
+        "style": "open",
+        "score": 46.38,
+        "scores": [
+          46.38,
+          36.67,
+          44.74,
+          57.52
+        ]
+      },
+      {
+        "name": "GPT-OSS-120B",
+        "family": "OpenAI",
+        "style": "openai",
+        "score": 41.54,
+        "scores": [
+          41.54,
+          32,
+          37.5,
+          54.9
+        ]
+      },
+      {
+        "name": "GLM-5.1",
+        "family": "GLM",
+        "style": "open",
+        "score": 38.46,
+        "scores": [
+          38.46,
+          26.67,
+          37.5,
+          50.98
+        ]
+      },
+      {
+        "name": "Amix2-CPT2-4B",
+        "family": "Amix",
+        "style": "gemini",
+        "score": 27.91,
+        "scores": [
+          27.91,
+          32,
+          19.08,
+          32.68
+        ]
+      },
+      {
+        "name": "Amix2-CPT1-4B",
+        "family": "Amix",
+        "style": "gemini",
+        "score": 27.03,
+        "scores": [
+          27.03,
+          25.33,
+          16.45,
+          39.22
+        ]
+      },
+      {
+        "name": "BioMatrix-4B",
+        "family": "BioMat",
+        "style": "open",
+        "score": 26.81,
+        "scores": [
+          26.81,
+          31.33,
+          25,
+          24.18
+        ],
+        "tag_style": "biomatrix"
+      }
+    ],
+    "source": "benchmark/summary.html",
+    "source_sha256": "6156a27e12933d1856f96fb410b700c013060423dd2c088a2d4da14826a04c5a",
+    "github_blob_sha": "34b8b0222da98db66606ea287d7c051910693b19",
+    "retention": "Historical 455-case scores; excluded from the current 481-case tables and ranks."
+  }
 }
