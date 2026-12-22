@@ -6788,7 +6788,7 @@
     "models": 12,
     "settings_per_model": 2,
     "scope": "CASP16 only; not included in CASP overall because CASP14/15 results are unavailable",
-    "display": "Provider tag; short model name (open) then (close); normal model font size; harness retained in metadata only; means only",
+    "display": "Provider tag; short model name (open) then; normal model font size; harness retained in metadata only; means only",
     "display_palette": {
       "Anthropic": "#d97706",
       "OpenAI": "#0d9488",
