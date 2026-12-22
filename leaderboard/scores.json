@@ -310,7 +310,7 @@
       },
       "name": "DeepSeekV4-Pro",
       "family": "DeepSeek",
-      "style": "open",
+      "style": "deepseek",
       "score": 46.56964656964657,
       "source": {
         "path": "deepseek-v4-pro/S2T_general.json",
@@ -350,8 +350,8 @@
         "Transmembrane Type": 83.78378378378379
       },
       "name": "Gemini3-Flash-preview",
-      "family": "Gemini",
-      "style": "gemini",
+      "family": "Google",
+      "style": "google",
       "score": 49.48024948024948,
       "source": {
         "path": "gemini-3-flash-preview-thinking/S2T_general.json",
@@ -392,7 +392,7 @@
       },
       "name": "GLM5.1",
       "family": "GLM",
-      "style": "open",
+      "style": "glm",
       "score": 38.04573804573805,
       "source": {
         "path": "glm-5.1/S2T_general.json",
@@ -515,7 +515,7 @@
       },
       "name": "Qwen3.7-Max",
       "family": "Qwen",
-      "style": "open",
+      "style": "qwen",
       "score": 43.45114345114345,
       "source": {
         "path": "qwen3.7-max/S2T_general.json",
@@ -715,8 +715,8 @@
         "Transmembrane Type": 83.78
       },
       "name": "Gemini3.1-Pro",
-      "family": "Gemini",
-      "style": "gemini",
+      "family": "Google",
+      "style": "google",
       "score": 48.86,
       "source": {
         "path": "reported/amix2_paper.json",
@@ -796,7 +796,7 @@
       },
       "name": "DeepSeekV4-Pro",
       "family": "DeepSeek",
-      "style": "open",
+      "style": "deepseek",
       "score": 46.99,
       "source": {
         "path": "reported/amix2_paper.json",
@@ -836,7 +836,7 @@
       },
       "name": "GLM5.1",
       "family": "GLM",
-      "style": "open",
+      "style": "glm",
       "score": 38.88,
       "source": {
         "path": "reported/amix2_paper.json",
@@ -876,7 +876,7 @@
       },
       "name": "Qwen3.5-27B",
       "family": "Qwen",
-      "style": "open",
+      "style": "qwen",
       "score": 12.68,
       "source": {
         "path": "reported/amix2_paper.json",
