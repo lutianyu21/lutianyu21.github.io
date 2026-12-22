@@ -226,7 +226,7 @@
         "Targeting signals": 75,
         "Transmembrane Type": 83.78378378378379
       },
-      "name": "Opus4.6",
+      "name": "Opus4.6(close)",
       "family": "Anthropic",
       "style": "anthropic",
       "score": 48.024948024948024,
@@ -267,7 +267,7 @@
         "Targeting signals": 90,
         "Transmembrane Type": 83.78378378378379
       },
-      "name": "Opus4.7",
+      "name": "Opus4.7(close)",
       "family": "Anthropic",
       "style": "anthropic",
       "score": 62.37006237006237,
@@ -308,7 +308,7 @@
         "Targeting signals": 85,
         "Transmembrane Type": 70.27027027027027
       },
-      "name": "DeepSeekV4-Pro",
+      "name": "DeepSeekV4-Pro(close)",
       "family": "DeepSeek",
       "style": "deepseek",
       "score": 46.56964656964657,
@@ -349,7 +349,7 @@
         "Targeting signals": 80,
         "Transmembrane Type": 83.78378378378379
       },
-      "name": "Gemini3-Flash-preview",
+      "name": "Gemini3-Flash-preview(close)",
       "family": "Google",
       "style": "google",
       "score": 49.48024948024948,
@@ -390,7 +390,7 @@
         "Targeting signals": 60,
         "Transmembrane Type": 81.08108108108108
       },
-      "name": "GLM5.1",
+      "name": "GLM5.1(close)",
       "family": "GLM",
       "style": "glm",
       "score": 38.04573804573805,
@@ -431,7 +431,7 @@
         "Targeting signals": 85,
         "Transmembrane Type": 86.48648648648648
       },
-      "name": "GPT5.5",
+      "name": "GPT5.5(close)",
       "family": "OpenAI",
       "style": "openai",
       "score": 48.44074844074844,
@@ -472,7 +472,7 @@
         "Targeting signals": 65,
         "Transmembrane Type": 78.37837837837837
       },
-      "name": "GPT-OSS-120B",
+      "name": "GPT-OSS-120B(close)",
       "family": "OpenAI",
       "style": "openai",
       "score": 43.24324324324324,
@@ -513,7 +513,7 @@
         "Targeting signals": 90,
         "Transmembrane Type": 72.97297297297297
       },
-      "name": "Qwen3.7-Max",
+      "name": "Qwen3.7-Max(close)",
       "family": "Qwen",
       "style": "qwen",
       "score": 43.45114345114345,
