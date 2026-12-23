@@ -2,6 +2,7 @@
   "task": "S2T",
   "dataset": "AMIX2 GeneralQA 481",
   "metrics": [
+    "SR",
     "Overall",
     "Function & Family",
     "Interaction & Binding",
@@ -17,15 +18,16 @@
       0,
       100
     ],
-    "source_metric": "Overall"
+    "formula": "SR * Overall / 100"
   },
   "sample_counts": [
     481,
-    150,
-    152,
-    153,
-    19,
-    7
+    461,
+    141,
+    146,
+    151,
+    17,
+    6
   ],
   "groups": {
     "Function & Family": [
@@ -73,6 +75,24 @@
     "Hydrophobicity Property": 19,
     "Structural Composition": 7
   },
+  "answered_fine_category_counts": {
+    "Post-translational Modifications (PTMs)": 43,
+    "Small molecules binding": 50,
+    "Targeting signals": 20,
+    "Enzyme Classification": 54,
+    "MF Categories": 33,
+    "Cleavage sites": 14,
+    "Oligomerization": 32,
+    "Transmembrane Type": 36,
+    "Primary Loc": 38,
+    "Metal Ion Binding": 30,
+    "Nucleic Acid Binding": 34,
+    "Protein Family": 36,
+    "Superfamily": 9,
+    "Functional Domains": 9,
+    "Hydrophobicity Property": 17,
+    "Structural Composition": 6
+  },
   "models": [
     {
       "model": "gpt-6-astra",
@@ -82,14 +102,15 @@
       "style": "openai",
       "score": 49.48024948024948,
       "scores": [
-        49.48024948024948,
-        47.70015948963318,
-        43.97715336134454,
-        56.788701556143415,
-        31.57894736842105,
-        71.42857142857143
+        95.84199584199584,
+        51.62689804772234,
+        51.01010101010102,
+        46.47855392156863,
+        57.578053661285004,
+        35.294117647058826,
+        83.33333333333333
       ],
-      "metrics_provisional": true,
+      "metrics_provisional": false,
       "coverage": {
         "expected": 481,
         "judged": 461,
@@ -98,7 +119,7 @@
       },
       "source": {
         "path": "experiments/arena_sequence_qa/GPT6-Astra/results.json",
-        "sha256": "ce5343f108fc02a022fceedf0b09d88d7344b884ce3e0577c14e6832f01426dc",
+        "sha256": "9c31105d75ed8442b4e6ed2b688e9efafdf60ffc5722e2c6b4ea44e22a49380d",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
@@ -112,10 +133,12 @@
     "case_count": 481
   },
   "aggregation": {
-    "Overall": "100 * correct / all 481 cases",
-    "groups": "Unweighted mean of fine-category accuracies within each group",
+    "Score": "100 * correct / |D| = SR * Overall / 100",
+    "SR": "100 * |S_D| / |D|; S_D contains nonempty model answers",
+    "Overall": "100 * correct / |S_D|",
+    "groups": "Unweighted mean of fine-category accuracies within each group; each fine-category denominator contains answered cases only",
     "ranking": "Current Gemini-4-Neon protocol only; previous judge results withdrawn and retained in local archives",
-    "missing": "Unjudged cases stay in the 481 denominator; displayed scores are provisional confirmed-correct fractions, not fabricated incorrect judge verdicts"
+    "missing": "Unanswered cases reduce SR and Score but are excluded from accuracy denominators; no fabricated judge verdicts. All answered cases must have judge verdicts."
   },
   "source": "trion/experiments/arena_sequence_qa/GPT6-Astra/results.json",
   "judge": {
@@ -129,7 +152,7 @@
     "missing": 0,
     "judged": 461,
     "unjudged": 20,
-    "metrics_provisional": true,
+    "metrics_provisional": false,
     "re_evaluated_models": 1,
     "reported_models": 0
   }
