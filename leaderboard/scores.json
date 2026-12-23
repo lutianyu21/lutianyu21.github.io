@@ -255,6 +255,66 @@
         "judge_model": "gemini-4-neon",
         "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
       }
+    },
+    {
+      "model": "claude-opus-4.7",
+      "name": "Opus4.7",
+      "status": "Re-evaluated",
+      "family": "Anthropic",
+      "style": "anthropic",
+      "score": 57.58835758835759,
+      "scores": [
+        97.29729729729729,
+        59.18803418803419,
+        61.961722488038276,
+        63.801645658263304,
+        60.88288288288288,
+        20,
+        71.42857142857143
+      ],
+      "metrics_provisional": false,
+      "coverage": {
+        "expected": 481,
+        "answered": 468,
+        "judged": 468,
+        "unjudged": 13,
+        "correct": 277
+      },
+      "sample_counts": [
+        481,
+        468,
+        143,
+        152,
+        151,
+        15,
+        7
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 42,
+        "Small molecules binding": 51,
+        "Targeting signals": 20,
+        "Enzyme Classification": 57,
+        "MF Categories": 33,
+        "Cleavage sites": 14,
+        "Oligomerization": 32,
+        "Transmembrane Type": 37,
+        "Primary Loc": 38,
+        "Metal Ion Binding": 34,
+        "Nucleic Acid Binding": 35,
+        "Protein Family": 33,
+        "Superfamily": 10,
+        "Functional Domains": 10,
+        "Hydrophobicity Property": 15,
+        "Structural Composition": 7
+      },
+      "source": {
+        "path": "experiments/arena_sequence_qa/Opus4.7/results.json",
+        "sha256": "3da220d9b2c18e647b859bad815fa39808ffda81f4cd0f0b05d35955224eb74b",
+        "case_count": 481,
+        "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
+        "judge_model": "gemini-4-neon",
+        "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
+      }
     }
   ],
   "reference": {
@@ -280,7 +340,7 @@
     "duplicates": 0,
     "missing": 0,
     "metrics_provisional": false,
-    "re_evaluated_models": 3,
+    "re_evaluated_models": 4,
     "reported_models": 0
   }
 }
