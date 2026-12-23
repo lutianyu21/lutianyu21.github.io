@@ -2,8 +2,14 @@
   "task": "B",
   "title": "Unconditional Structure Generation",
   "context": "Overall structures",
-  "score_note": "Score = % with scTM &gt; 0.7 and scRMSD &lt; 2 Å. † Cα-only scRMSD (Genie2/Genie3); their Score uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA.",
+  "score_note": "Score = K, the number of clusters among designable structures (scTM > 0.7 and scRMSD < 2 Å). Diversity = 100 × K / designable count. Overall averages the five lengths; no cross-length clustering. † Genie2/Genie3 use Cα-only scRMSD.",
   "metrics": [
+    {
+      "key": "SR",
+      "label": "SR",
+      "direction": "higher",
+      "unit": "percent"
+    },
     {
       "key": "scTM",
       "label": "scTM",
@@ -18,6 +24,12 @@
       "label": "scRMSD(bb)",
       "direction": "lower",
       "unit": "angstrom"
+    },
+    {
+      "key": "diversity",
+      "label": "Diversity",
+      "direction": "higher",
+      "unit": "percent"
     },
     {
       "key": "helix",
@@ -54,9 +66,10 @@
     "key": "score",
     "source_metrics": [
       "scTM",
-      "scRMSD"
+      "scRMSD",
+      "successful_structure_cluster_count"
     ],
-    "formula": "100 * count(scTM > 0.7 and scRMSD < 2) / count(all structures)",
+    "formula": "mean_length(K) for Overall; K = successful_structure_cluster_count within each length",
     "thresholds": {
       "scTM": {
         "operator": ">",
@@ -75,7 +88,7 @@
       100
     ]
   },
-  "aggregation": "Arithmetic mean over all records, without length grouping. DSSP fractions are multiplied by 100 for display.",
+  "aggregation": "equal-weight arithmetic average of the five length metrics, including score; not sum or pooled clustering. If a per-length diversity is undefined, Overall diversity is null (no dropping bins).",
   "secondary_structure_protocol": {
     "method": "MDTraj DSSP",
     "structure": "Original generated backbone",
@@ -91,105 +104,360 @@
   },
   "models": [
     {
-      "id": "official.la_proteina_ld2",
-      "name": "LAProteina-LD2",
-      "family_name": "Baker",
+      "id": "official.genie3",
+      "name": "Genie3",
+      "family_name": "Genie",
       "control": false,
-      "score": 97.6,
-      "passing_count": 488,
+      "score": 86.0,
+      "passing_count": 474,
       "scores": {
-        "scTM": 0.98477974,
-        "scRMSD": 0.7864980874640609,
-        "helix": 71.2142,
-        "sheet": 6.432200000000001,
-        "coil": 22.3536
+        "scTM": 0.9679978,
+        "scRMSD": 1.1234717011212392,
+        "helix": 75.20649982690811,
+        "sheet": 2.7452333331108094,
+        "coil": 22.04826683998108,
+        "SR": 94.8,
+        "diversity": 90.7115751334859
       },
       "sample_count": 500,
-      "source": "official.la_proteina_ld2.jsonl",
-      "source_sha256": "cae2776c0ca16dc991ce43f6fb478c92140fe91020a5e6d6fb4fd949709f05e9",
-      "family": "Baker",
-      "style": "baker",
-      "tag_style": "baker",
-      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "source": "official.genie3.jsonl",
+      "source_sha256": "d8bf74e9481162842b0b6b0c390a9ff87f88a2123e194053aa2c2e7916973700",
+      "scRMSD_atoms": "CA",
+      "scRMSD_marker": "†",
+      "secondary_method": "P-SEA",
+      "metric_note": "Cα-only scRMSD; Score uses the same Cα RMSD threshold. Secondary structure from P-SEA.",
+      "selection": "minimum Cα RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
+      "family": "Genie",
+      "style": "genie",
       "results_by_length": {
         "100": {
           "sample_count": 100,
-          "passing_count": 100,
-          "score": 100,
+          "passing_count": 95,
+          "score": 56.0,
           "scores": {
-            "scTM": 0.9900164,
-            "scRMSD": 0.3690530557184793,
-            "helix": 62.74999999999999,
-            "sheet": 13.22,
-            "coil": 24.03
-          }
+            "scTM": 0.9644502,
+            "scRMSD": 0.7828101673863561,
+            "helix": 68.69999986886978,
+            "sheet": 4.7700000032782555,
+            "coil": 26.53000012785196,
+            "diversity": 58.94736842105263,
+            "SR": 95
+          },
+          "designability": 95,
+          "cluster_count": 56
         },
         "200": {
           "sample_count": 100,
-          "passing_count": 100,
-          "score": 100,
+          "passing_count": 92,
+          "score": 88.0,
           "scores": {
-            "scTM": 0.9917144,
-            "scRMSD": 0.459576688294237,
-            "helix": 68,
-            "sheet": 8.075000000000001,
-            "coil": 23.925
-          }
+            "scTM": 0.9770902,
+            "scRMSD": 0.8962245582761138,
+            "helix": 69.67499959468842,
+            "sheet": 4.6900000013411045,
+            "coil": 25.63500040397048,
+            "diversity": 95.65217391304348,
+            "SR": 92
+          },
+          "designability": 92,
+          "cluster_count": 88
         },
         "300": {
           "sample_count": 100,
-          "passing_count": 99,
-          "score": 99,
+          "passing_count": 96,
+          "score": 95.0,
           "scores": {
-            "scTM": 0.9914652,
-            "scRMSD": 0.5297527514766822,
-            "helix": 74.05000000000001,
-            "sheet": 4.17,
-            "coil": 21.78
-          }
+            "scTM": 0.970408,
+            "scRMSD": 1.1693640754014518,
+            "helix": 72.16999989748001,
+            "sheet": 4.056666662916541,
+            "coil": 23.773333439603448,
+            "diversity": 98.95833333333333,
+            "SR": 96
+          },
+          "designability": 96,
+          "cluster_count": 95
         },
         "400": {
           "sample_count": 100,
-          "passing_count": 96,
-          "score": 96,
+          "passing_count": 95,
+          "score": 95.0,
           "scores": {
-            "scTM": 0.9814919,
-            "scRMSD": 0.9087032862972572,
-            "helix": 74.405,
-            "sheet": 2.7100000000000004,
-            "coil": 22.884999999999998
-          }
+            "scTM": 0.9607178,
+            "scRMSD": 1.4345617234157555,
+            "helix": 82.61749970912933,
+            "sheet": 0.11749999690800907,
+            "coil": 17.265000293962657,
+            "diversity": 100.0,
+            "SR": 95
+          },
+          "designability": 95,
+          "cluster_count": 95
         },
         "500": {
           "sample_count": 100,
-          "passing_count": 93,
-          "score": 93,
+          "passing_count": 96,
+          "score": 96.0,
           "scores": {
-            "scTM": 0.9692108,
-            "scRMSD": 1.6654046555336488,
-            "helix": 76.866,
-            "sheet": 3.9859999999999998,
-            "coil": 19.148
-          }
+            "scTM": 0.9673228,
+            "scRMSD": 1.334397981126518,
+            "helix": 82.87000006437302,
+            "sheet": 0.09200000111013651,
+            "coil": 17.037999934516847,
+            "diversity": 100.0,
+            "SR": 96
+          },
+          "designability": 96,
+          "cluster_count": 96
         }
       },
       "co_design": true,
       "generation_task": "co_generation",
-      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "clustering_source_results_sha256": "e4a463e71610f2271c7a51ef2b385ecb942ed273ca4916512c2a86361885a6ca",
+      "designability": 94.8,
+      "mean_cluster_count": 86
+    },
+    {
+      "id": "official.rfd4_proteina",
+      "name": "RFD4",
+      "family_name": "Baker",
+      "control": false,
+      "score": 74.0,
+      "passing_count": 465,
+      "scores": {
+        "scTM": 0.97277422,
+        "scRMSD": 0.937184314850519,
+        "helix": 70.43883333333333,
+        "sheet": 10.895033333333334,
+        "coil": 18.66613333333333,
+        "SR": 93,
+        "diversity": 79.91356851334733
+      },
+      "sample_count": 500,
+      "source": "official.rfd4_proteina.jsonl",
+      "source_sha256": "f79e5731fd65f61d5da70d09aa20ec632a5f7dd9b55f098a2aab0c15b939609f",
+      "family": "Baker",
+      "style": "baker",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 97,
+          "score": 24.0,
+          "scores": {
+            "scTM": 0.9786834,
+            "scRMSD": 0.5089534317629073,
+            "helix": 77.5,
+            "sheet": 6.0600000000000005,
+            "coil": 16.439999999999998,
+            "diversity": 24.742268041237114,
+            "SR": 97
+          },
+          "designability": 97,
+          "cluster_count": 24
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 86,
+          "score": 70.0,
+          "scores": {
+            "scTM": 0.9482855,
+            "scRMSD": 1.3823662147578006,
+            "helix": 71.745,
+            "sheet": 10.225000000000001,
+            "coil": 18.029999999999998,
+            "diversity": 81.3953488372093,
+            "SR": 86
+          },
+          "designability": 86,
+          "cluster_count": 70
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 91,
+          "score": 86.0,
+          "scores": {
+            "scTM": 0.9679652,
+            "scRMSD": 1.0799063073765611,
+            "helix": 68.77666666666667,
+            "sheet": 12.426666666666666,
+            "coil": 18.796666666666667,
+            "diversity": 94.50549450549451,
+            "SR": 91
+          },
+          "designability": 91,
+          "cluster_count": 86
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 93,
+          "score": 92.0,
+          "scores": {
+            "scTM": 0.9777001,
+            "scRMSD": 1.022956063230992,
+            "helix": 65.7025,
+            "sheet": 14.067499999999999,
+            "coil": 20.23,
+            "diversity": 98.9247311827957,
+            "SR": 93
+          },
+          "designability": 93,
+          "cluster_count": 92
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 98,
+          "score": 98.0,
+          "scores": {
+            "scTM": 0.9912369,
+            "scRMSD": 0.6917395571243339,
+            "helix": 68.47,
+            "sheet": 11.696,
+            "coil": 19.834,
+            "diversity": 100.0,
+            "SR": 98
+          },
+          "designability": 98,
+          "cluster_count": 98
+        }
+      },
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "clustering_source_results_sha256": "7b54d7297177c6c4e2b69b04c26617fd2cc1a40b1705b7fbfbf6ff22674d176c",
+      "designability": 93,
+      "mean_cluster_count": 74
+    },
+    {
+      "id": "official.genie2",
+      "name": "Genie2",
+      "family_name": "Genie",
+      "control": false,
+      "score": 70.4,
+      "passing_count": 415,
+      "scores": {
+        "scTM": 0.94802078,
+        "scRMSD": 1.8014135702206346,
+        "helix": 65.85513321757317,
+        "sheet": 3.6730666676536203,
+        "coil": 30.471800114773213,
+        "SR": 83,
+        "diversity": 86.84246524696835
+      },
+      "sample_count": 500,
+      "source": "official.genie2.jsonl",
+      "source_sha256": "18a6d3f04d5090e150ce11df4868d55ed9fa7babe43c3ece1be9b5010205d216",
+      "scRMSD_atoms": "CA",
+      "scRMSD_marker": "†",
+      "secondary_method": "P-SEA",
+      "metric_note": "Cα-only scRMSD; Score uses the same Cα RMSD threshold. Secondary structure from P-SEA.",
+      "selection": "minimum Cα RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
+      "family": "Genie",
+      "style": "genie",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 57.0,
+          "scores": {
+            "scTM": 0.9577711,
+            "scRMSD": 0.8482171133955635,
+            "helix": 64.51000006496906,
+            "sheet": 5.500000048428774,
+            "coil": 29.989999886602163,
+            "diversity": 59.375,
+            "SR": 96
+          },
+          "designability": 96,
+          "cluster_count": 57
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 98,
+          "score": 81.0,
+          "scores": {
+            "scTM": 0.9734328,
+            "scRMSD": 0.8945358177073934,
+            "helix": 66.72499975562096,
+            "sheet": 3.6899999696761365,
+            "coil": 29.585000274702907,
+            "diversity": 82.65306122448979,
+            "SR": 98
+          },
+          "designability": 98,
+          "cluster_count": 81
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 92,
+          "score": 87.0,
+          "scores": {
+            "scTM": 0.9697578,
+            "scRMSD": 1.1551489920145734,
+            "helix": 64.35666652023792,
+            "sheet": 4.193333342671394,
+            "coil": 31.450000137090683,
+            "diversity": 94.56521739130434,
+            "SR": 92
+          },
+          "designability": 92,
+          "cluster_count": 87
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "score": 82.0,
+          "scores": {
+            "scTM": 0.9592637,
+            "scRMSD": 1.6526325346265125,
+            "helix": 67.87000012397766,
+            "sheet": 2.5099999886006117,
+            "coil": 29.619999887421727,
+            "diversity": 97.61904761904762,
+            "SR": 84
+          },
+          "designability": 84,
+          "cluster_count": 82
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 45,
+          "score": 45.0,
+          "scores": {
+            "scTM": 0.8798785,
+            "scRMSD": 4.4565333933591305,
+            "helix": 65.81399962306023,
+            "sheet": 2.4719999888911843,
+            "coil": 31.71400038804859,
+            "diversity": 100.0,
+            "SR": 45
+          },
+          "designability": 45,
+          "cluster_count": 45
+        }
+      },
+      "co_design": false,
+      "generation_task": "structure_only",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "clustering_source_results_sha256": "4dd3aa6f40257a9274d1c8ced0c3b68a0d6fe064ccb7f5ccb7476c49ab2d442c",
+      "designability": 83,
+      "mean_cluster_count": 70.4
     },
     {
       "id": "official.la_proteina_ld1",
       "name": "LAProteina-LD1",
       "family_name": "Baker",
       "control": false,
-      "score": 95.8,
+      "score": 61.6,
       "passing_count": 479,
       "scores": {
         "scTM": 0.97996624,
-        "scRMSD": 0.9609378511291164,
+        "scRMSD": 0.9609378511291163,
         "helix": 70.34946666666667,
-        "sheet": 7.009266666666666,
-        "coil": 22.641266666666667
+        "sheet": 7.009266666666667,
+        "coil": 22.641266666666667,
+        "SR": 95.8,
+        "diversity": 64.97647748130917
       },
       "sample_count": 500,
       "source": "official.la_proteina_ld1.jsonl",
@@ -202,81 +470,330 @@
         "100": {
           "sample_count": 100,
           "passing_count": 100,
-          "score": 100,
+          "score": 44.0,
           "scores": {
             "scTM": 0.9835254,
             "scRMSD": 0.47837460895462486,
             "helix": 60.95,
             "sheet": 12.07,
-            "coil": 26.979999999999997
-          }
+            "coil": 26.979999999999997,
+            "diversity": 44.0,
+            "SR": 100
+          },
+          "designability": 100,
+          "cluster_count": 44
         },
         "200": {
           "sample_count": 100,
           "passing_count": 99,
-          "score": 99,
+          "score": 56.0,
           "scores": {
             "scTM": 0.9875676,
             "scRMSD": 0.5774481931898883,
             "helix": 70.11,
             "sheet": 6.715,
-            "coil": 23.175
-          }
+            "coil": 23.175,
+            "diversity": 56.56565656565657,
+            "SR": 99
+          },
+          "designability": 99,
+          "cluster_count": 56
         },
         "300": {
           "sample_count": 100,
           "passing_count": 100,
-          "score": 100,
+          "score": 74.0,
           "scores": {
             "scTM": 0.9923446,
             "scRMSD": 0.5557222709541845,
             "helix": 76.45333333333333,
             "sheet": 3.733333333333334,
-            "coil": 19.813333333333333
-          }
+            "coil": 19.813333333333333,
+            "diversity": 74.0,
+            "SR": 100
+          },
+          "designability": 100,
+          "cluster_count": 74
         },
         "400": {
           "sample_count": 100,
           "passing_count": 97,
-          "score": 97,
+          "score": 64.0,
           "scores": {
             "scTM": 0.9896968,
             "scRMSD": 0.7046547134087,
             "helix": 74.38,
             "sheet": 4.63,
-            "coil": 20.990000000000002
-          }
+            "coil": 20.990000000000002,
+            "diversity": 65.97938144329896,
+            "SR": 97
+          },
+          "designability": 97,
+          "cluster_count": 64
         },
         "500": {
           "sample_count": 100,
           "passing_count": 83,
-          "score": 83,
+          "score": 70.0,
           "scores": {
             "scTM": 0.9466968,
             "scRMSD": 2.4884894691381843,
             "helix": 69.854,
             "sheet": 7.898,
-            "coil": 22.248
-          }
+            "coil": 22.248,
+            "diversity": 84.33734939759036,
+            "SR": 83
+          },
+          "designability": 83,
+          "cluster_count": 70
         }
       },
       "co_design": true,
       "generation_task": "co_generation",
-      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "clustering_source_results_sha256": "ec34e07ba2861a60df34e5869f413ab0b39550522bb498026e945a30f58a5afe",
+      "designability": 95.8,
+      "mean_cluster_count": 61.6
+    },
+    {
+      "id": "official.pallatom",
+      "name": "Pallatom",
+      "family_name": "Pall",
+      "family": "Pall",
+      "style": "pall",
+      "tag_style": "pall",
+      "control": false,
+      "source": "official.pallatom.jsonl",
+      "source_sha256": "4eea7b83b4db03431794274c02185694743e6f20e7fec94b1c5f03f585c76225",
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_count": 500,
+      "passing_count": 318,
+      "score": 52.2,
+      "scores": {
+        "scTM": 0.80141758,
+        "scRMSD": 6.4836194008540815,
+        "helix": 59.0199,
+        "sheet": 16.403666666666666,
+        "coil": 24.576433333333334,
+        "SR": 63.6,
+        "diversity": 88.48484848484848
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 43.0,
+          "scores": {
+            "scTM": 0.9768001,
+            "scRMSD": 0.5766671739946497,
+            "helix": 51.519999999999996,
+            "sheet": 24.97,
+            "coil": 23.51,
+            "diversity": 43.43434343434343,
+            "SR": 99
+          },
+          "designability": 99,
+          "cluster_count": 43
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 98.0,
+          "scores": {
+            "scTM": 0.9863693,
+            "scRMSD": 0.6285561992593554,
+            "helix": 60.405,
+            "sheet": 16.650000000000002,
+            "coil": 22.945,
+            "diversity": 98.98989898989899,
+            "SR": 99
+          },
+          "designability": 99,
+          "cluster_count": 98
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 93,
+          "score": 93.0,
+          "scores": {
+            "scTM": 0.9659103,
+            "scRMSD": 1.2506218188363234,
+            "helix": 62.949999999999996,
+            "sheet": 14.233333333333334,
+            "coil": 22.816666666666666,
+            "diversity": 100.0,
+            "SR": 93
+          },
+          "designability": 93,
+          "cluster_count": 93
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 25,
+          "score": 25.0,
+          "scores": {
+            "scTM": 0.6880918,
+            "scRMSD": 9.779848275287394,
+            "helix": 60.5425,
+            "sheet": 14.045,
+            "coil": 25.412499999999998,
+            "diversity": 100.0,
+            "SR": 25
+          },
+          "designability": 25,
+          "cluster_count": 25
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 2,
+          "score": 2.0,
+          "scores": {
+            "scTM": 0.3899164,
+            "scRMSD": 20.182403536892686,
+            "helix": 59.682,
+            "sheet": 12.120000000000001,
+            "coil": 28.198,
+            "diversity": 100.0,
+            "SR": 2
+          },
+          "designability": 2,
+          "cluster_count": 2
+        }
+      },
+      "clustering_source_results_sha256": "34099a08266368ee2a6eb9af50064f19195b61530d5ab858ec6ed00618d85095",
+      "designability": 63.6,
+      "mean_cluster_count": 52.2
+    },
+    {
+      "id": "official.la_proteina_ld2",
+      "name": "LAProteina-LD2",
+      "family_name": "Baker",
+      "control": false,
+      "score": 42.2,
+      "passing_count": 488,
+      "scores": {
+        "scTM": 0.98477974,
+        "scRMSD": 0.7864980874640609,
+        "helix": 71.2142,
+        "sheet": 6.4322,
+        "coil": 22.3536,
+        "SR": 97.6,
+        "diversity": 43.78658357771261
+      },
+      "sample_count": 500,
+      "source": "official.la_proteina_ld2.jsonl",
+      "source_sha256": "cae2776c0ca16dc991ce43f6fb478c92140fe91020a5e6d6fb4fd949709f05e9",
+      "family": "Baker",
+      "style": "baker",
+      "tag_style": "baker",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 100,
+          "score": 24.0,
+          "scores": {
+            "scTM": 0.9900164,
+            "scRMSD": 0.3690530557184793,
+            "helix": 62.74999999999999,
+            "sheet": 13.22,
+            "coil": 24.03,
+            "diversity": 24.0,
+            "SR": 100
+          },
+          "designability": 100,
+          "cluster_count": 24
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 100,
+          "score": 34.0,
+          "scores": {
+            "scTM": 0.9917144,
+            "scRMSD": 0.459576688294237,
+            "helix": 68,
+            "sheet": 8.075000000000001,
+            "coil": 23.925,
+            "diversity": 34.0,
+            "SR": 100
+          },
+          "designability": 100,
+          "cluster_count": 34
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "score": 39.0,
+          "scores": {
+            "scTM": 0.9914652,
+            "scRMSD": 0.5297527514766822,
+            "helix": 74.05000000000001,
+            "sheet": 4.17,
+            "coil": 21.78,
+            "diversity": 39.39393939393939,
+            "SR": 99
+          },
+          "designability": 99,
+          "cluster_count": 39
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 31.0,
+          "scores": {
+            "scTM": 0.9814919,
+            "scRMSD": 0.9087032862972572,
+            "helix": 74.405,
+            "sheet": 2.7100000000000004,
+            "coil": 22.884999999999998,
+            "diversity": 32.291666666666664,
+            "SR": 96
+          },
+          "designability": 96,
+          "cluster_count": 31
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 93,
+          "score": 83.0,
+          "scores": {
+            "scTM": 0.9692108,
+            "scRMSD": 1.6654046555336488,
+            "helix": 76.866,
+            "sheet": 3.9859999999999998,
+            "coil": 19.148,
+            "diversity": 89.24731182795699,
+            "SR": 93
+          },
+          "designability": 93,
+          "cluster_count": 83
+        }
+      },
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "clustering_source_results_sha256": "62d4f5ca318f2983598e8b08d348642d04834c122031630340f5e54222bf0c81",
+      "designability": 97.6,
+      "mean_cluster_count": 42.2
     },
     {
       "id": "native.rcsb",
       "name": "RCSB(Mono)",
       "family_name": "Native",
       "control": true,
-      "score": 95.4,
+      "score": 32.8,
       "passing_count": 477,
       "scores": {
         "scTM": 0.97993458,
         "scRMSD": 0.9191324758773449,
-        "helix": 37.014996654659335,
+        "helix": 37.01499665465934,
         "sheet": 22.648216985891633,
-        "coil": 40.33678635944903
+        "coil": 40.33678635944903,
+        "SR": 95.4,
+        "diversity": 34.412066479619675
       },
       "sample_count": 500,
       "source": "native.rcsb.mon.jsonl",
@@ -721,62 +1238,82 @@
         "100": {
           "sample_count": 100,
           "passing_count": 100,
-          "score": 100,
+          "score": 38.0,
           "scores": {
             "scTM": 0.9748387000000001,
             "scRMSD": 0.652923432131608,
             "helix": 35.37050302626442,
             "sheet": 25.809629141154268,
-            "coil": 38.81986783258131
-          }
+            "coil": 38.81986783258131,
+            "diversity": 38.0,
+            "SR": 100
+          },
+          "designability": 100,
+          "cluster_count": 38
         },
         "200": {
           "sample_count": 100,
           "passing_count": 94,
-          "score": 94,
+          "score": 39.0,
           "scores": {
             "scTM": 0.9788966,
             "scRMSD": 0.8979904166694151,
             "helix": 30.848784069898414,
             "sheet": 30.00374867972102,
-            "coil": 39.147467250380565
-          }
+            "coil": 39.147467250380565,
+            "diversity": 41.48936170212766,
+            "SR": 94
+          },
+          "designability": 94,
+          "cluster_count": 39
         },
         "300": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 96,
+          "score": 25.0,
           "scores": {
             "scTM": 0.9814416,
             "scRMSD": 0.958963947665654,
             "helix": 42.35058135901768,
             "sheet": 16.860863900583045,
-            "coil": 40.78855474039928
-          }
+            "coil": 40.78855474039928,
+            "diversity": 26.041666666666668,
+            "SR": 96
+          },
+          "designability": 96,
+          "cluster_count": 25
         },
         "400": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 96,
+          "score": 28.0,
           "scores": {
             "scTM": 0.9813511,
             "scRMSD": 1.0137874215087048,
             "helix": 37.2512828503674,
             "sheet": 20.68236244579574,
-            "coil": 42.066354703836865
-          }
+            "coil": 42.066354703836865,
+            "diversity": 29.166666666666668,
+            "SR": 96
+          },
+          "designability": 96,
+          "cluster_count": 28
         },
         "500": {
           "sample_count": 100,
           "passing_count": 91,
-          "score": 91,
+          "score": 34.0,
           "scores": {
             "scTM": 0.9831449,
             "scRMSD": 1.0719971614113428,
             "helix": 39.25383196774878,
             "sheet": 19.88448076220409,
-            "coil": 40.86168727004713
-          }
+            "coil": 40.86168727004713,
+            "diversity": 37.362637362637365,
+            "SR": 91
+          },
+          "designability": 91,
+          "cluster_count": 34
         }
       },
       "source_validation": {
@@ -794,373 +1331,450 @@
         "missing_coordinate_filling": false,
         "exact_sequence_deduplication": true,
         "receipt": "trion/outputs/inference/cpt_uncond/native_rcsb_filtered_1201/METRICS_VALIDATED.json"
-      }
+      },
+      "clustering_source_results_sha256": "c4c10731ba406a8e78c7f721e5fa9dcb8856fd37116cb34ca9885752aa603cdf",
+      "designability": 95.4,
+      "mean_cluster_count": 32.8
     },
     {
-      "id": "official.genie3",
-      "name": "Genie3",
-      "family_name": "Genie",
-      "control": false,
-      "score": 94.8,
-      "passing_count": 474,
+      "id": "native.afsp",
+      "name": "AF-SP",
+      "family_name": "Native",
+      "control": true,
+      "score": 31.2,
+      "passing_count": 383,
       "scores": {
-        "scTM": 0.9679978,
-        "scRMSD": 1.1234717011212392,
-        "helix": 75.20649982690811,
-        "sheet": 2.7452333331108094,
-        "coil": 22.04826683998108
+        "scTM": 0.93073626,
+        "scRMSD": 2.063638952466205,
+        "helix": 46.41866666666667,
+        "sheet": 18.174433333333333,
+        "coil": 35.4069,
+        "SR": 76.6,
+        "diversity": 39.99128133846355
       },
       "sample_count": 500,
-      "source": "official.genie3.jsonl",
-      "source_sha256": "d8bf74e9481162842b0b6b0c390a9ff87f88a2123e194053aa2c2e7916973700",
-      "scRMSD_atoms": "CA",
-      "scRMSD_marker": "†",
-      "secondary_method": "P-SEA",
-      "metric_note": "Cα-only scRMSD; Score uses the same Cα RMSD threshold. Secondary structure from P-SEA.",
-      "selection": "minimum Cα RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
-      "family": "Genie",
-      "style": "genie",
+      "source": "native.afsp.jsonl",
+      "source_sha256": "35ec0c3d49e7f7be739268073b6d8a05a530b9da81f9d8f11c3bb35e887ae3d7",
+      "scRMSD_atoms": "N/CA/C/O",
+      "secondary_method": "DSSP",
+      "protocol": {
+        "mpnn": {
+          "model": "model_zoo/proteinmpnn/v_48_020.pt",
+          "candidates": 8,
+          "temperature": 0.1,
+          "seed": 38,
+          "batch": 1,
+          "ca_only": false
+        },
+        "fold": {
+          "model": "model_zoo/esm/esmfold2-fast",
+          "engine": "esmfold2-fast-reference-3x50-v1",
+          "loops": 3,
+          "steps": 50,
+          "seed": 0,
+          "esmc_precision": "bf16"
+        },
+        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+        "secondary": "MDTraj DSSP on original sampled full chain",
+        "sequence_origin": "Native source sequence retained as provenance; all eight candidates are ProteinMPNN redesigns",
+        "sampling": {
+          "seed": 20261130,
+          "source": "AFSP_v4 intersect current local SwissProt exact-length catalogs (2026_04)",
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "per_length": 100,
+          "crop": false,
+          "ordering": "seeded shuffle of source IDs; first 100 eligible unique sequences per length",
+          "filters": "single complete chain, AA20, finite unambiguous N/CA/C/O; no pLDDT or scoring threshold"
+        },
+        "source_role": "Native reference control; structures are existing predictions, not experimental coordinates"
+      },
+      "family": "Native",
+      "style": "native",
+      "rank_label": "Ctrl",
+      "source_role": "Native source backbone control (existing predicted structures)",
       "results_by_length": {
         "100": {
           "sample_count": 100,
-          "passing_count": 95,
-          "score": 95,
+          "passing_count": 57,
+          "score": 16.0,
           "scores": {
-            "scTM": 0.9644502,
-            "scRMSD": 0.7828101673863561,
-            "helix": 68.69999986886978,
-            "sheet": 4.7700000032782555,
-            "coil": 26.53000012785196
-          }
+            "scTM": 0.8276747,
+            "scRMSD": 3.104892292286359,
+            "helix": 49.8,
+            "sheet": 16.939999999999998,
+            "coil": 33.26,
+            "diversity": 28.07017543859649,
+            "SR": 57
+          },
+          "designability": 57,
+          "cluster_count": 16
         },
         "200": {
           "sample_count": 100,
-          "passing_count": 92,
-          "score": 92,
+          "passing_count": 73,
+          "score": 34.0,
           "scores": {
-            "scTM": 0.9770902,
-            "scRMSD": 0.8962245582761138,
-            "helix": 69.67499959468842,
-            "sheet": 4.6900000013411045,
-            "coil": 25.63500040397048
-          }
+            "scTM": 0.9262753,
+            "scRMSD": 2.1558658192260283,
+            "helix": 44.24,
+            "sheet": 18.945,
+            "coil": 36.815,
+            "diversity": 46.57534246575342,
+            "SR": 73
+          },
+          "designability": 73,
+          "cluster_count": 34
         },
         "300": {
           "sample_count": 100,
-          "passing_count": 96,
-          "score": 96,
+          "passing_count": 82,
+          "score": 37.0,
           "scores": {
-            "scTM": 0.970408,
-            "scRMSD": 1.1693640754014518,
-            "helix": 72.16999989748001,
-            "sheet": 4.056666662916541,
-            "coil": 23.773333439603448
-          }
+            "scTM": 0.9579262,
+            "scRMSD": 1.5362311717532435,
+            "helix": 43.983333333333334,
+            "sheet": 20.326666666666668,
+            "coil": 35.69,
+            "diversity": 45.1219512195122,
+            "SR": 82
+          },
+          "designability": 82,
+          "cluster_count": 37
         },
         "400": {
           "sample_count": 100,
-          "passing_count": 95,
-          "score": 95,
+          "passing_count": 88,
+          "score": 43.0,
           "scores": {
-            "scTM": 0.9607178,
-            "scRMSD": 1.4345617234157555,
-            "helix": 82.61749970912933,
-            "sheet": 0.11749999690800907,
-            "coil": 17.265000293962657
-          }
+            "scTM": 0.9753007,
+            "scRMSD": 1.4631223484597178,
+            "helix": 45.94,
+            "sheet": 18.1525,
+            "coil": 35.9075,
+            "diversity": 48.86363636363637,
+            "SR": 88
+          },
+          "designability": 88,
+          "cluster_count": 43
         },
         "500": {
           "sample_count": 100,
-          "passing_count": 96,
-          "score": 96,
+          "passing_count": 83,
+          "score": 26.0,
           "scores": {
-            "scTM": 0.9673228,
-            "scRMSD": 1.334397981126518,
-            "helix": 82.87000006437302,
-            "sheet": 0.09200000111013651,
-            "coil": 17.037999934516847
-          }
+            "scTM": 0.9665044,
+            "scRMSD": 2.0580831306056773,
+            "helix": 48.13,
+            "sheet": 16.508,
+            "coil": 35.362,
+            "diversity": 31.325301204819276,
+            "SR": 83
+          },
+          "designability": 83,
+          "cluster_count": 26
         }
       },
-      "co_design": true,
-      "generation_task": "co_generation",
-      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
+      "tag_style": "native",
+      "source_validation": {
+        "status": "complete",
+        "count": 500,
+        "uncropped_original_model_coordinates": true,
+        "receipt": "trion/outputs/inference/cpt_uncond/native_rcsb_original_1201/AF_NATIVE_SOURCE_AUDIT_FINAL.json",
+        "sequence_table_count": 500,
+        "whole_esm_atlas_member_count": 0
+      },
+      "clustering_source_results_sha256": "b2457145d29f46783aad11cabe46ce5e74a37d658e9988c29fd4e0c36caa9cb5",
+      "designability": 76.6,
+      "mean_cluster_count": 31.2
     },
     {
-      "id": "official.rfd4_proteina",
-      "name": "RFD4",
-      "family_name": "Baker",
+      "id": "official.dplm2.1",
+      "name": "DPLM2.1",
+      "family_name": "DPLM",
       "control": false,
-      "score": 93,
-      "passing_count": 465,
+      "score": 27.8,
+      "passing_count": 243,
       "scores": {
-        "scTM": 0.97277422,
-        "scRMSD": 0.937184314850519,
-        "helix": 70.43883333333333,
-        "sheet": 10.895033333333332,
-        "coil": 18.666133333333335
+        "scTM": 0.87138718,
+        "scRMSD": 3.709799480138254,
+        "helix": 48.1116,
+        "sheet": 16.199199999999998,
+        "coil": 35.6892,
+        "SR": 48.6,
+        "diversity": 57.521359144000655
       },
       "sample_count": 500,
-      "source": "official.rfd4_proteina.jsonl",
-      "source_sha256": "f79e5731fd65f61d5da70d09aa20ec632a5f7dd9b55f098a2aab0c15b939609f",
-      "family": "Baker",
-      "style": "baker",
+      "source": "official.dplm2.1.jsonl",
+      "source_sha256": "c3debe8f318e9d124b0655c3a50db113c0f615cfe94832738c8890e1a020d412",
+      "family": "DPLM",
+      "style": "dplm",
       "results_by_length": {
         "100": {
           "sample_count": 100,
-          "passing_count": 97,
-          "score": 97,
+          "passing_count": 55,
+          "score": 32.0,
           "scores": {
-            "scTM": 0.9786834,
-            "scRMSD": 0.5089534317629073,
-            "helix": 77.5,
-            "sheet": 6.0600000000000005,
-            "coil": 16.439999999999998
-          }
+            "scTM": 0.8261804,
+            "scRMSD": 2.6121926913492617,
+            "helix": 46.97,
+            "sheet": 18.099999999999998,
+            "coil": 34.93,
+            "diversity": 58.18181818181818,
+            "SR": 55
+          },
+          "designability": 55,
+          "cluster_count": 32
         },
         "200": {
           "sample_count": 100,
-          "passing_count": 86,
-          "score": 86,
+          "passing_count": 53,
+          "score": 32.0,
           "scores": {
-            "scTM": 0.9482855,
-            "scRMSD": 1.3823662147578006,
-            "helix": 71.745,
-            "sheet": 10.225000000000001,
-            "coil": 18.029999999999998
-          }
+            "scTM": 0.8603632,
+            "scRMSD": 3.647767643970941,
+            "helix": 49.515,
+            "sheet": 16.34,
+            "coil": 34.144999999999996,
+            "diversity": 60.37735849056604,
+            "SR": 53
+          },
+          "designability": 53,
+          "cluster_count": 32
         },
         "300": {
           "sample_count": 100,
-          "passing_count": 91,
-          "score": 91,
+          "passing_count": 63,
+          "score": 33.0,
           "scores": {
-            "scTM": 0.9679652,
-            "scRMSD": 1.0799063073765611,
-            "helix": 68.77666666666667,
-            "sheet": 12.426666666666666,
-            "coil": 18.796666666666667
-          }
+            "scTM": 0.9048639,
+            "scRMSD": 2.895906971726575,
+            "helix": 53.38,
+            "sheet": 13.29,
+            "coil": 33.33,
+            "diversity": 52.38095238095238,
+            "SR": 63
+          },
+          "designability": 63,
+          "cluster_count": 33
         },
         "400": {
           "sample_count": 100,
-          "passing_count": 93,
-          "score": 93,
+          "passing_count": 48,
+          "score": 28.0,
           "scores": {
-            "scTM": 0.9777001,
-            "scRMSD": 1.022956063230992,
-            "helix": 65.7025,
-            "sheet": 14.067499999999999,
-            "coil": 20.23
-          }
+            "scTM": 0.8999603,
+            "scRMSD": 3.71790395667427,
+            "helix": 41.985,
+            "sheet": 19.86,
+            "coil": 38.155,
+            "diversity": 58.333333333333336,
+            "SR": 48
+          },
+          "designability": 48,
+          "cluster_count": 28
         },
         "500": {
           "sample_count": 100,
-          "passing_count": 98,
-          "score": 98,
+          "passing_count": 24,
+          "score": 14.0,
           "scores": {
-            "scTM": 0.9912369,
-            "scRMSD": 0.6917395571243339,
-            "helix": 68.47,
-            "sheet": 11.696,
-            "coil": 19.834
-          }
+            "scTM": 0.8655681,
+            "scRMSD": 5.675226136970221,
+            "helix": 48.708,
+            "sheet": 13.406,
+            "coil": 37.885999999999996,
+            "diversity": 58.333333333333336,
+            "SR": 24
+          },
+          "designability": 24,
+          "cluster_count": 14
         }
       },
-      "co_design": true,
-      "generation_task": "co_generation",
-      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
-    },
-    {
-      "id": "official.pallatom_ligand",
-      "name": "Pallatom-Ligand",
-      "family_name": "Pall",
-      "family": "Pall",
-      "style": "pall",
-      "tag_style": "pall",
-      "control": false,
-      "source": "official.pallatom_ligand.jsonl",
-      "source_sha256": "6c72cd403343b0a2113f452dea15874b36858e6fad9a6eb0b7d8515c844b96aa",
       "co_design": true,
       "generation_task": "co_generation",
       "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
-      "folding_engine": "esmfold2-fast-reference-3x50-v1",
-      "sample_count": 500,
-      "passing_count": 454,
-      "score": 90.8,
-      "scores": {
-        "scTM": 0.9515252,
-        "scRMSD": 1.7965529264209106,
-        "helix": 35.59963333333334,
-        "sheet": 36.47356666666667,
-        "coil": 27.9268
-      },
-      "results_by_length": {
-        "100": {
-          "sample_count": 100,
-          "passing_count": 98,
-          "score": 98,
-          "scores": {
-            "scTM": 0.978316,
-            "scRMSD": 0.5749232808604376,
-            "helix": 53.53,
-            "sheet": 23.32,
-            "coil": 23.150000000000002
-          }
-        },
-        "200": {
-          "sample_count": 100,
-          "passing_count": 96,
-          "score": 96,
-          "scores": {
-            "scTM": 0.9565357,
-            "scRMSD": 1.2097502122640824,
-            "helix": 65.16499999999999,
-            "sheet": 12.735,
-            "coil": 22.1
-          }
-        },
-        "300": {
-          "sample_count": 100,
-          "passing_count": 90,
-          "score": 90,
-          "scores": {
-            "scTM": 0.9465713,
-            "scRMSD": 1.7646781068383415,
-            "helix": 30.47666666666667,
-            "sheet": 39.403333333333336,
-            "coil": 30.12
-          }
-        },
-        "400": {
-          "sample_count": 100,
-          "passing_count": 86,
-          "score": 86,
-          "scores": {
-            "scTM": 0.9478424,
-            "scRMSD": 2.3636219074408444,
-            "helix": 15.262500000000001,
-            "sheet": 51.8175,
-            "coil": 32.92
-          }
-        },
-        "500": {
-          "sample_count": 100,
-          "passing_count": 84,
-          "score": 84,
-          "scores": {
-            "scTM": 0.9283606,
-            "scRMSD": 3.0697911247008465,
-            "helix": 13.564000000000002,
-            "sheet": 55.092,
-            "coil": 31.344
-          }
-        }
-      }
+      "clustering_source_results_sha256": "25e7dcc546b574aa38a5190f1b3f9ea6659a96e81bb63e7a3bfcf8b2a591227c",
+      "designability": 48.6,
+      "mean_cluster_count": 27.8
     },
     {
-      "id": "official.genie2",
-      "name": "Genie2",
-      "family_name": "Genie",
-      "control": false,
-      "score": 83,
-      "passing_count": 415,
+      "id": "native.afesm",
+      "name": "AF-ESM",
+      "family_name": "Native",
+      "control": true,
+      "score": 26.8,
+      "passing_count": 150,
       "scores": {
-        "scTM": 0.94802078,
-        "scRMSD": 1.8014135702206346,
-        "helix": 65.85513321757317,
-        "sheet": 3.6730666676536203,
-        "coil": 30.471800114773213
+        "scTM": 0.81819488,
+        "scRMSD": 6.384598303076005,
+        "helix": 41.58083333333334,
+        "sheet": 19.548666666666666,
+        "coil": 38.8705,
+        "SR": 30,
+        "diversity": 90.80058651026393
       },
       "sample_count": 500,
-      "source": "official.genie2.jsonl",
-      "source_sha256": "18a6d3f04d5090e150ce11df4868d55ed9fa7babe43c3ece1be9b5010205d216",
-      "scRMSD_atoms": "CA",
-      "scRMSD_marker": "†",
-      "secondary_method": "P-SEA",
-      "metric_note": "Cα-only scRMSD; Score uses the same Cα RMSD threshold. Secondary structure from P-SEA.",
-      "selection": "minimum Cα RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
-      "family": "Genie",
-      "style": "genie",
+      "source": "native.afesm.jsonl",
+      "source_sha256": "d78322ac2548c5f44f548711b744e9554055e3df55b144abe7ff49d427713ad7",
+      "scRMSD_atoms": "N/CA/C/O",
+      "secondary_method": "DSSP",
+      "protocol": {
+        "mpnn": {
+          "model": "model_zoo/proteinmpnn/v_48_020.pt",
+          "candidates": 8,
+          "temperature": 0.1,
+          "seed": 38,
+          "batch": 1,
+          "ca_only": false
+        },
+        "fold": {
+          "model": "model_zoo/esm/esmfold2-fast",
+          "engine": "esmfold2-fast-reference-3x50-v1",
+          "loops": 3,
+          "steps": 50,
+          "seed": 0,
+          "esmc_precision": "bf16"
+        },
+        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+        "secondary": "MDTraj DSSP on original sampled full chain",
+        "sequence_origin": "Native source sequence retained as provenance; all eight candidates are ProteinMPNN redesigns",
+        "sampling": {
+          "seed": 20261130,
+          "source": "locally collected SimpleFold AFESM members: status=1 AND (mask&1)!=0; AFESM-E-only excluded",
+          "lengths": [
+            100,
+            200,
+            300,
+            400,
+            500
+          ],
+          "per_length": 100,
+          "crop": false,
+          "ordering": "seeded shuffle of source IDs; first 100 eligible unique sequences per length",
+          "filters": "single complete chain, AA20, finite unambiguous N/CA/C/O; no pLDDT or scoring threshold"
+        },
+        "source_role": "Native reference control; structures are existing predictions, not experimental coordinates"
+      },
+      "family": "Native",
+      "style": "native",
+      "rank_label": "Ctrl",
+      "source_role": "Native source backbone control (existing predicted structures)",
       "results_by_length": {
         "100": {
           "sample_count": 100,
-          "passing_count": 96,
-          "score": 96,
+          "passing_count": 50,
+          "score": 40.0,
           "scores": {
-            "scTM": 0.9577711,
-            "scRMSD": 0.8482171133955635,
-            "helix": 64.51000006496906,
-            "sheet": 5.500000048428774,
-            "coil": 29.989999886602163
-          }
+            "scTM": 0.8232394,
+            "scRMSD": 3.453457515528039,
+            "helix": 46.410000000000004,
+            "sheet": 17.47,
+            "coil": 36.120000000000005,
+            "diversity": 80.0,
+            "SR": 50
+          },
+          "designability": 50,
+          "cluster_count": 40
         },
         "200": {
           "sample_count": 100,
-          "passing_count": 98,
-          "score": 98,
+          "passing_count": 31,
+          "score": 29.0,
           "scores": {
-            "scTM": 0.9734328,
-            "scRMSD": 0.8945358177073934,
-            "helix": 66.72499975562096,
-            "sheet": 3.6899999696761365,
-            "coil": 29.585000274702907
-          }
+            "scTM": 0.796357,
+            "scRMSD": 6.258500075590165,
+            "helix": 40.605000000000004,
+            "sheet": 19.03,
+            "coil": 40.365,
+            "diversity": 93.54838709677419,
+            "SR": 31
+          },
+          "designability": 31,
+          "cluster_count": 29
         },
         "300": {
           "sample_count": 100,
-          "passing_count": 92,
-          "score": 92,
+          "passing_count": 27,
+          "score": 27.0,
           "scores": {
-            "scTM": 0.9697578,
-            "scRMSD": 1.1551489920145734,
-            "helix": 64.35666652023792,
-            "sheet": 4.193333342671394,
-            "coil": 31.450000137090683
-          }
+            "scTM": 0.83179,
+            "scRMSD": 6.536307775042768,
+            "helix": 44.016666666666666,
+            "sheet": 17.923333333333332,
+            "coil": 38.06,
+            "diversity": 100.0,
+            "SR": 27
+          },
+          "designability": 27,
+          "cluster_count": 27
         },
         "400": {
           "sample_count": 100,
-          "passing_count": 84,
-          "score": 84,
+          "passing_count": 22,
+          "score": 21.0,
           "scores": {
-            "scTM": 0.9592637,
-            "scRMSD": 1.6526325346265125,
-            "helix": 67.87000012397766,
-            "sheet": 2.5099999886006117,
-            "coil": 29.619999887421727
-          }
+            "scTM": 0.8246033,
+            "scRMSD": 7.775647869897342,
+            "helix": 39.9125,
+            "sheet": 20.57,
+            "coil": 39.5175,
+            "diversity": 95.45454545454545,
+            "SR": 22
+          },
+          "designability": 22,
+          "cluster_count": 21
         },
         "500": {
           "sample_count": 100,
-          "passing_count": 45,
-          "score": 45,
+          "passing_count": 20,
+          "score": 17.0,
           "scores": {
-            "scTM": 0.8798785,
-            "scRMSD": 4.4565333933591305,
-            "helix": 65.81399962306023,
-            "sheet": 2.4719999888911843,
-            "coil": 31.71400038804859
-          }
+            "scTM": 0.8149847,
+            "scRMSD": 7.899078279321708,
+            "helix": 36.96,
+            "sheet": 22.75,
+            "coil": 40.29,
+            "diversity": 85.0,
+            "SR": 20
+          },
+          "designability": 20,
+          "cluster_count": 17
         }
       },
-      "co_design": false,
-      "generation_task": "structure_only",
-      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
+      "tag_style": "native",
+      "source_validation": {
+        "status": "complete",
+        "count": 500,
+        "uncropped_original_model_coordinates": true,
+        "receipt": "trion/outputs/inference/cpt_uncond/native_rcsb_original_1201/AF_NATIVE_SOURCE_AUDIT_FINAL.json",
+        "sequence_table_count": 318,
+        "whole_esm_atlas_member_count": 182
+      },
+      "clustering_source_results_sha256": "0c3d603dfc6d913b5b44b744a7675e428b7e95068d285949147ebcd7b15b0c7f",
+      "designability": 30,
+      "mean_cluster_count": 26.8
     },
     {
       "id": "official.prompteina",
       "name": "Prompteina",
       "family_name": "Baker",
       "control": false,
-      "score": 79.8,
+      "score": 22.4,
       "passing_count": 399,
       "scores": {
         "scTM": 0.94204084,
         "scRMSD": 1.9221222324720384,
         "helix": 41.11663333333333,
         "sheet": 23.0982,
-        "coil": 35.78516666666667
+        "coil": 35.78516666666667,
+        "SR": 79.8,
+        "diversity": 30.878877188497565
       },
       "sample_count": 500,
       "source": "official.prompteina.jsonl",
@@ -1269,385 +1883,106 @@
         "100": {
           "sample_count": 100,
           "passing_count": 99,
-          "score": 99,
+          "score": 37.0,
           "scores": {
             "scTM": 0.9798811,
             "scRMSD": 0.5295092432350854,
             "helix": 50.86000000000001,
             "sheet": 19.17,
-            "coil": 29.970000000000002
-          }
+            "coil": 29.970000000000002,
+            "diversity": 37.37373737373738,
+            "SR": 99
+          },
+          "designability": 99,
+          "cluster_count": 37
         },
         "200": {
           "sample_count": 100,
           "passing_count": 92,
-          "score": 92,
+          "score": 18.0,
           "scores": {
             "scTM": 0.968314,
             "scRMSD": 1.0624783253216719,
             "helix": 49.955,
             "sheet": 17.560000000000002,
-            "coil": 32.485
-          }
+            "coil": 32.485,
+            "diversity": 19.565217391304348,
+            "SR": 92
+          },
+          "designability": 92,
+          "cluster_count": 18
         },
         "300": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 96,
+          "score": 13.0,
           "scores": {
             "scTM": 0.9667555,
             "scRMSD": 1.3055501536629703,
             "helix": 26.796666666666667,
             "sheet": 34.12,
-            "coil": 39.08333333333333
-          }
+            "coil": 39.08333333333333,
+            "diversity": 13.541666666666666,
+            "SR": 96
+          },
+          "designability": 96,
+          "cluster_count": 13
         },
         "400": {
           "sample_count": 100,
           "passing_count": 67,
-          "score": 67,
+          "score": 19.0,
           "scores": {
             "scTM": 0.9055853,
             "scRMSD": 2.981592986740758,
             "helix": 38.1975,
             "sheet": 23.625,
-            "coil": 38.177499999999995
-          }
+            "coil": 38.177499999999995,
+            "diversity": 28.35820895522388,
+            "SR": 67
+          },
+          "designability": 67,
+          "cluster_count": 19
         },
         "500": {
           "sample_count": 100,
           "passing_count": 45,
-          "score": 45,
+          "score": 25.0,
           "scores": {
             "scTM": 0.8896683,
             "scRMSD": 3.7314804533997066,
             "helix": 39.774,
             "sheet": 21.016,
-            "coil": 39.21
-          }
+            "coil": 39.21,
+            "diversity": 55.55555555555556,
+            "SR": 45
+          },
+          "designability": 45,
+          "cluster_count": 25
         }
       },
-      "co_design": true,
-      "generation_task": "co_generation",
-      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
-    },
-    {
-      "id": "native.afsp",
-      "name": "AF-SP",
-      "family_name": "Native",
-      "control": true,
-      "score": 76.6,
-      "passing_count": 383,
-      "scores": {
-        "scTM": 0.93073626,
-        "scRMSD": 2.063638952466205,
-        "helix": 46.41866666666667,
-        "sheet": 18.174433333333333,
-        "coil": 35.4069
-      },
-      "sample_count": 500,
-      "source": "native.afsp.jsonl",
-      "source_sha256": "35ec0c3d49e7f7be739268073b6d8a05a530b9da81f9d8f11c3bb35e887ae3d7",
-      "scRMSD_atoms": "N/CA/C/O",
-      "secondary_method": "DSSP",
-      "protocol": {
-        "mpnn": {
-          "model": "model_zoo/proteinmpnn/v_48_020.pt",
-          "candidates": 8,
-          "temperature": 0.1,
-          "seed": 38,
-          "batch": 1,
-          "ca_only": false
-        },
-        "fold": {
-          "model": "model_zoo/esm/esmfold2-fast",
-          "engine": "esmfold2-fast-reference-3x50-v1",
-          "loops": 3,
-          "steps": 50,
-          "seed": 0,
-          "esmc_precision": "bf16"
-        },
-        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
-        "secondary": "MDTraj DSSP on original sampled full chain",
-        "sequence_origin": "Native source sequence retained as provenance; all eight candidates are ProteinMPNN redesigns",
-        "sampling": {
-          "seed": 20261130,
-          "source": "AFSP_v4 intersect current local SwissProt exact-length catalogs (2026_04)",
-          "lengths": [
-            100,
-            200,
-            300,
-            400,
-            500
-          ],
-          "per_length": 100,
-          "crop": false,
-          "ordering": "seeded shuffle of source IDs; first 100 eligible unique sequences per length",
-          "filters": "single complete chain, AA20, finite unambiguous N/CA/C/O; no pLDDT or scoring threshold"
-        },
-        "source_role": "Native reference control; structures are existing predictions, not experimental coordinates"
-      },
-      "family": "Native",
-      "style": "native",
-      "rank_label": "Ctrl",
-      "source_role": "Native source backbone control (existing predicted structures)",
-      "results_by_length": {
-        "100": {
-          "sample_count": 100,
-          "passing_count": 57,
-          "score": 57,
-          "scores": {
-            "scTM": 0.8276747,
-            "scRMSD": 3.104892292286359,
-            "helix": 49.8,
-            "sheet": 16.939999999999998,
-            "coil": 33.26
-          }
-        },
-        "200": {
-          "sample_count": 100,
-          "passing_count": 73,
-          "score": 73,
-          "scores": {
-            "scTM": 0.9262753,
-            "scRMSD": 2.1558658192260283,
-            "helix": 44.24,
-            "sheet": 18.945,
-            "coil": 36.815
-          }
-        },
-        "300": {
-          "sample_count": 100,
-          "passing_count": 82,
-          "score": 82,
-          "scores": {
-            "scTM": 0.9579262,
-            "scRMSD": 1.5362311717532435,
-            "helix": 43.983333333333334,
-            "sheet": 20.326666666666668,
-            "coil": 35.69
-          }
-        },
-        "400": {
-          "sample_count": 100,
-          "passing_count": 88,
-          "score": 88,
-          "scores": {
-            "scTM": 0.9753007,
-            "scRMSD": 1.4631223484597178,
-            "helix": 45.94,
-            "sheet": 18.1525,
-            "coil": 35.9075
-          }
-        },
-        "500": {
-          "sample_count": 100,
-          "passing_count": 83,
-          "score": 83,
-          "scores": {
-            "scTM": 0.9665044,
-            "scRMSD": 2.0580831306056773,
-            "helix": 48.13,
-            "sheet": 16.508,
-            "coil": 35.362
-          }
-        }
-      },
-      "tag_style": "native",
-      "source_validation": {
-        "status": "complete",
-        "count": 500,
-        "uncropped_original_model_coordinates": true,
-        "receipt": "trion/outputs/inference/cpt_uncond/native_rcsb_original_1201/AF_NATIVE_SOURCE_AUDIT_FINAL.json",
-        "sequence_table_count": 500,
-        "whole_esm_atlas_member_count": 0
-      }
-    },
-    {
-      "id": "official.pallatom",
-      "name": "Pallatom",
-      "family_name": "Pall",
-      "family": "Pall",
-      "style": "pall",
-      "tag_style": "pall",
-      "control": false,
-      "source": "official.pallatom.jsonl",
-      "source_sha256": "4eea7b83b4db03431794274c02185694743e6f20e7fec94b1c5f03f585c76225",
       "co_design": true,
       "generation_task": "co_generation",
       "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
-      "folding_engine": "esmfold2-fast-reference-3x50-v1",
-      "sample_count": 500,
-      "passing_count": 318,
-      "score": 63.6,
-      "scores": {
-        "scTM": 0.80141758,
-        "scRMSD": 6.4836194008540815,
-        "helix": 59.0199,
-        "sheet": 16.403666666666666,
-        "coil": 24.576433333333334
-      },
-      "results_by_length": {
-        "100": {
-          "sample_count": 100,
-          "passing_count": 99,
-          "score": 99,
-          "scores": {
-            "scTM": 0.9768001,
-            "scRMSD": 0.5766671739946497,
-            "helix": 51.519999999999996,
-            "sheet": 24.97,
-            "coil": 23.51
-          }
-        },
-        "200": {
-          "sample_count": 100,
-          "passing_count": 99,
-          "score": 99,
-          "scores": {
-            "scTM": 0.9863693,
-            "scRMSD": 0.6285561992593554,
-            "helix": 60.405,
-            "sheet": 16.650000000000002,
-            "coil": 22.945
-          }
-        },
-        "300": {
-          "sample_count": 100,
-          "passing_count": 93,
-          "score": 93,
-          "scores": {
-            "scTM": 0.9659103,
-            "scRMSD": 1.2506218188363234,
-            "helix": 62.949999999999996,
-            "sheet": 14.233333333333334,
-            "coil": 22.816666666666666
-          }
-        },
-        "400": {
-          "sample_count": 100,
-          "passing_count": 25,
-          "score": 25,
-          "scores": {
-            "scTM": 0.6880918,
-            "scRMSD": 9.779848275287394,
-            "helix": 60.5425,
-            "sheet": 14.045,
-            "coil": 25.412499999999998
-          }
-        },
-        "500": {
-          "sample_count": 100,
-          "passing_count": 2,
-          "score": 2,
-          "scores": {
-            "scTM": 0.3899164,
-            "scRMSD": 20.182403536892686,
-            "helix": 59.682,
-            "sheet": 12.120000000000001,
-            "coil": 28.198
-          }
-        }
-      }
-    },
-    {
-      "id": "official.dplm2.1",
-      "name": "DPLM2.1",
-      "family_name": "DPLM",
-      "control": false,
-      "score": 48.6,
-      "passing_count": 243,
-      "scores": {
-        "scTM": 0.87138718,
-        "scRMSD": 3.709799480138254,
-        "helix": 48.111599999999996,
-        "sheet": 16.1992,
-        "coil": 35.6892
-      },
-      "sample_count": 500,
-      "source": "official.dplm2.1.jsonl",
-      "source_sha256": "c3debe8f318e9d124b0655c3a50db113c0f615cfe94832738c8890e1a020d412",
-      "family": "DPLM",
-      "style": "dplm",
-      "results_by_length": {
-        "100": {
-          "sample_count": 100,
-          "passing_count": 55,
-          "score": 55,
-          "scores": {
-            "scTM": 0.8261804,
-            "scRMSD": 2.6121926913492617,
-            "helix": 46.97,
-            "sheet": 18.099999999999998,
-            "coil": 34.93
-          }
-        },
-        "200": {
-          "sample_count": 100,
-          "passing_count": 53,
-          "score": 53,
-          "scores": {
-            "scTM": 0.8603632,
-            "scRMSD": 3.647767643970941,
-            "helix": 49.515,
-            "sheet": 16.34,
-            "coil": 34.144999999999996
-          }
-        },
-        "300": {
-          "sample_count": 100,
-          "passing_count": 63,
-          "score": 63,
-          "scores": {
-            "scTM": 0.9048639,
-            "scRMSD": 2.895906971726575,
-            "helix": 53.38,
-            "sheet": 13.29,
-            "coil": 33.33
-          }
-        },
-        "400": {
-          "sample_count": 100,
-          "passing_count": 48,
-          "score": 48,
-          "scores": {
-            "scTM": 0.8999603,
-            "scRMSD": 3.71790395667427,
-            "helix": 41.985,
-            "sheet": 19.86,
-            "coil": 38.155
-          }
-        },
-        "500": {
-          "sample_count": 100,
-          "passing_count": 24,
-          "score": 24,
-          "scores": {
-            "scTM": 0.8655681,
-            "scRMSD": 5.675226136970221,
-            "helix": 48.708,
-            "sheet": 13.406,
-            "coil": 37.885999999999996
-          }
-        }
-      },
-      "co_design": true,
-      "generation_task": "co_generation",
-      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
+      "clustering_source_results_sha256": "be3df8642fda65d25c541cab75fe628cfc2a212cea7e1ba96483374c2217c6e0",
+      "designability": 79.8,
+      "mean_cluster_count": 22.4
     },
     {
       "id": "official.dplm2_3b",
       "name": "DPLM2",
       "family_name": "DPLM",
       "control": false,
-      "score": 44,
+      "score": 21.8,
       "passing_count": 220,
       "scores": {
         "scTM": 0.84491112,
         "scRMSD": 5.492348328753368,
         "helix": 51.44676666666667,
         "sheet": 14.628366666666667,
-        "coil": 33.92486666666667
+        "coil": 33.92486666666667,
+        "SR": 44,
+        "diversity": 50.77100424642611
       },
       "sample_count": 500,
       "source": "official.dplm2_3b.jsonl",
@@ -1658,81 +1993,106 @@
         "100": {
           "sample_count": 100,
           "passing_count": 47,
-          "score": 47,
+          "score": 25.0,
           "scores": {
             "scTM": 0.7979257,
             "scRMSD": 3.6036965133978875,
             "helix": 62.2,
             "sheet": 11.450000000000001,
-            "coil": 26.35
-          }
+            "coil": 26.35,
+            "diversity": 53.191489361702125,
+            "SR": 47
+          },
+          "designability": 47,
+          "cluster_count": 25
         },
         "200": {
           "sample_count": 100,
           "passing_count": 60,
-          "score": 60,
+          "score": 23.0,
           "scores": {
             "scTM": 0.8727672,
             "scRMSD": 3.2535645417408188,
             "helix": 51.59,
             "sheet": 14.97,
-            "coil": 33.44
-          }
+            "coil": 33.44,
+            "diversity": 38.333333333333336,
+            "SR": 60
+          },
+          "designability": 60,
+          "cluster_count": 23
         },
         "300": {
           "sample_count": 100,
           "passing_count": 58,
-          "score": 58,
+          "score": 30.0,
           "scores": {
             "scTM": 0.8992922,
             "scRMSD": 3.7847271311107713,
             "helix": 47.02333333333333,
             "sheet": 16.603333333333335,
-            "coil": 36.373333333333335
-          }
+            "coil": 36.373333333333335,
+            "diversity": 51.724137931034484,
+            "SR": 58
+          },
+          "designability": 58,
+          "cluster_count": 30
         },
         "400": {
           "sample_count": 100,
           "passing_count": 33,
-          "score": 33,
+          "score": 20.0,
           "scores": {
             "scTM": 0.8416892,
             "scRMSD": 6.9606556897828336,
             "helix": 50.6325,
             "sheet": 14.982499999999998,
-            "coil": 34.385
-          }
+            "coil": 34.385,
+            "diversity": 60.60606060606061,
+            "SR": 33
+          },
+          "designability": 33,
+          "cluster_count": 20
         },
         "500": {
           "sample_count": 100,
           "passing_count": 22,
-          "score": 22,
+          "score": 11.0,
           "scores": {
             "scTM": 0.8128813,
             "scRMSD": 9.859097767734532,
             "helix": 45.788000000000004,
             "sheet": 15.136,
-            "coil": 39.076
-          }
+            "coil": 39.076,
+            "diversity": 50.0,
+            "SR": 22
+          },
+          "designability": 22,
+          "cluster_count": 11
         }
       },
       "co_design": false,
       "generation_task": "structure_only",
-      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics"
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "clustering_source_results_sha256": "62c28fa4e3f1aa73994c9ab456027534930c13eb397b86bf314f64cec637ca89",
+      "designability": 44,
+      "mean_cluster_count": 21.8
     },
     {
       "id": "official.dplm2_3b_codesign",
       "name": "DPLM2",
       "family_name": "DPLM",
       "control": false,
-      "score": 30.8,
+      "score": 19.6,
       "passing_count": 154,
       "scores": {
         "scTM": 0.81327544,
         "scRMSD": 6.050400939225863,
-        "helix": 50.7925,
+        "helix": 50.792500000000004,
         "sheet": 14.508266666666666,
-        "coil": 34.69923333333333
+        "coil": 34.69923333333333,
+        "SR": 30.8,
+        "diversity": 63.896114538279726
       },
       "sample_count": 500,
       "source": "official.dplm2_3b_codesign.jsonl",
@@ -1743,200 +2103,91 @@
         "100": {
           "sample_count": 100,
           "passing_count": 31,
-          "score": 31,
+          "score": 22.0,
           "scores": {
             "scTM": 0.7332339,
             "scRMSD": 5.026622475054087,
             "helix": 57.35,
             "sheet": 11.14,
-            "coil": 31.509999999999998
-          }
+            "coil": 31.509999999999998,
+            "diversity": 70.96774193548387,
+            "SR": 31
+          },
+          "designability": 31,
+          "cluster_count": 22
         },
         "200": {
           "sample_count": 100,
           "passing_count": 39,
-          "score": 39,
+          "score": 25.0,
           "scores": {
             "scTM": 0.8194603,
             "scRMSD": 4.736184964242133,
             "helix": 47.870000000000005,
             "sheet": 16.59,
-            "coil": 35.54
-          }
+            "coil": 35.54,
+            "diversity": 64.1025641025641,
+            "SR": 39
+          },
+          "designability": 39,
+          "cluster_count": 25
         },
         "300": {
           "sample_count": 100,
           "passing_count": 31,
-          "score": 31,
+          "score": 23.0,
           "scores": {
             "scTM": 0.8380229,
             "scRMSD": 5.775749442554259,
             "helix": 49.33,
             "sheet": 15.303333333333333,
-            "coil": 35.36666666666667
-          }
+            "coil": 35.36666666666667,
+            "diversity": 74.19354838709677,
+            "SR": 31
+          },
+          "designability": 31,
+          "cluster_count": 23
         },
         "400": {
           "sample_count": 100,
           "passing_count": 34,
-          "score": 34,
+          "score": 16.0,
           "scores": {
             "scTM": 0.837478,
             "scRMSD": 7.484360821462504,
             "helix": 51.112500000000004,
             "sheet": 13.5,
-            "coil": 35.3875
-          }
+            "coil": 35.3875,
+            "diversity": 47.05882352941177,
+            "SR": 34
+          },
+          "designability": 34,
+          "cluster_count": 16
         },
         "500": {
           "sample_count": 100,
           "passing_count": 19,
-          "score": 19,
+          "score": 12.0,
           "scores": {
             "scTM": 0.8381821,
             "scRMSD": 7.229086992816333,
             "helix": 48.3,
             "sheet": 16.008,
-            "coil": 35.692
-          }
+            "coil": 35.692,
+            "diversity": 63.1578947368421,
+            "SR": 19
+          },
+          "designability": 19,
+          "cluster_count": 12
         }
       },
       "co_design": true,
       "generation_task": "co_generation",
       "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
-      "folding_engine": "esmfold2-fast-reference-3x50-v1"
-    },
-    {
-      "id": "native.afesm",
-      "name": "AF-ESM",
-      "family_name": "Native",
-      "control": true,
-      "score": 30,
-      "passing_count": 150,
-      "scores": {
-        "scTM": 0.81819488,
-        "scRMSD": 6.384598303076005,
-        "helix": 41.58083333333333,
-        "sheet": 19.548666666666666,
-        "coil": 38.8705
-      },
-      "sample_count": 500,
-      "source": "native.afesm.jsonl",
-      "source_sha256": "d78322ac2548c5f44f548711b744e9554055e3df55b144abe7ff49d427713ad7",
-      "scRMSD_atoms": "N/CA/C/O",
-      "secondary_method": "DSSP",
-      "protocol": {
-        "mpnn": {
-          "model": "model_zoo/proteinmpnn/v_48_020.pt",
-          "candidates": 8,
-          "temperature": 0.1,
-          "seed": 38,
-          "batch": 1,
-          "ca_only": false
-        },
-        "fold": {
-          "model": "model_zoo/esm/esmfold2-fast",
-          "engine": "esmfold2-fast-reference-3x50-v1",
-          "loops": 3,
-          "steps": 50,
-          "seed": 0,
-          "esmc_precision": "bf16"
-        },
-        "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
-        "secondary": "MDTraj DSSP on original sampled full chain",
-        "sequence_origin": "Native source sequence retained as provenance; all eight candidates are ProteinMPNN redesigns",
-        "sampling": {
-          "seed": 20261130,
-          "source": "locally collected SimpleFold AFESM members: status=1 AND (mask&1)!=0; AFESM-E-only excluded",
-          "lengths": [
-            100,
-            200,
-            300,
-            400,
-            500
-          ],
-          "per_length": 100,
-          "crop": false,
-          "ordering": "seeded shuffle of source IDs; first 100 eligible unique sequences per length",
-          "filters": "single complete chain, AA20, finite unambiguous N/CA/C/O; no pLDDT or scoring threshold"
-        },
-        "source_role": "Native reference control; structures are existing predictions, not experimental coordinates"
-      },
-      "family": "Native",
-      "style": "native",
-      "rank_label": "Ctrl",
-      "source_role": "Native source backbone control (existing predicted structures)",
-      "results_by_length": {
-        "100": {
-          "sample_count": 100,
-          "passing_count": 50,
-          "score": 50,
-          "scores": {
-            "scTM": 0.8232394,
-            "scRMSD": 3.453457515528039,
-            "helix": 46.410000000000004,
-            "sheet": 17.47,
-            "coil": 36.120000000000005
-          }
-        },
-        "200": {
-          "sample_count": 100,
-          "passing_count": 31,
-          "score": 31,
-          "scores": {
-            "scTM": 0.796357,
-            "scRMSD": 6.258500075590165,
-            "helix": 40.605000000000004,
-            "sheet": 19.03,
-            "coil": 40.365
-          }
-        },
-        "300": {
-          "sample_count": 100,
-          "passing_count": 27,
-          "score": 27,
-          "scores": {
-            "scTM": 0.83179,
-            "scRMSD": 6.536307775042768,
-            "helix": 44.016666666666666,
-            "sheet": 17.923333333333332,
-            "coil": 38.06
-          }
-        },
-        "400": {
-          "sample_count": 100,
-          "passing_count": 22,
-          "score": 22,
-          "scores": {
-            "scTM": 0.8246033,
-            "scRMSD": 7.775647869897342,
-            "helix": 39.9125,
-            "sheet": 20.57,
-            "coil": 39.5175
-          }
-        },
-        "500": {
-          "sample_count": 100,
-          "passing_count": 20,
-          "score": 20,
-          "scores": {
-            "scTM": 0.8149847,
-            "scRMSD": 7.899078279321708,
-            "helix": 36.96,
-            "sheet": 22.75,
-            "coil": 40.29
-          }
-        }
-      },
-      "tag_style": "native",
-      "source_validation": {
-        "status": "complete",
-        "count": 500,
-        "uncropped_original_model_coordinates": true,
-        "receipt": "trion/outputs/inference/cpt_uncond/native_rcsb_original_1201/AF_NATIVE_SOURCE_AUDIT_FINAL.json",
-        "sequence_table_count": 318,
-        "whole_esm_atlas_member_count": 182
-      }
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "clustering_source_results_sha256": "0522ed0a5ada58b33151b76bc02c0225d72bc7e89b8e7336d7613b863d3d2478",
+      "designability": 30.8,
+      "mean_cluster_count": 19.6
     },
     {
       "id": "official.chroma",
@@ -2016,74 +2267,211 @@
         "100": {
           "sample_count": 100,
           "passing_count": 59,
-          "score": 59,
+          "score": 37.0,
           "scores": {
             "scTM": 0.8315764999999999,
             "scRMSD": 2.580873496251161,
             "helix": 57.620000000000005,
             "sheet": 17.18,
-            "coil": 25.2
-          }
+            "coil": 25.2,
+            "diversity": 62.71186440677966,
+            "SR": 59
+          },
+          "designability": 59,
+          "cluster_count": 37
         },
         "200": {
           "sample_count": 100,
           "passing_count": 44,
-          "score": 44,
+          "score": 23.0,
           "scores": {
             "scTM": 0.7979372,
             "scRMSD": 4.526783884822475,
             "helix": 60.01499999999999,
             "sheet": 16.400000000000002,
-            "coil": 23.585
-          }
+            "coil": 23.585,
+            "diversity": 52.27272727272727,
+            "SR": 44
+          },
+          "designability": 44,
+          "cluster_count": 23
         },
         "300": {
           "sample_count": 100,
           "passing_count": 19,
-          "score": 19,
+          "score": 11.0,
           "scores": {
             "scTM": 0.7439707,
             "scRMSD": 6.599341075599508,
             "helix": 65.40666666666667,
             "sheet": 11.626666666666667,
-            "coil": 22.966666666666665
-          }
+            "coil": 22.966666666666665,
+            "diversity": 57.89473684210526,
+            "SR": 19
+          },
+          "designability": 19,
+          "cluster_count": 11
         },
         "400": {
           "sample_count": 100,
           "passing_count": 1,
-          "score": 1,
+          "score": 1.0,
           "scores": {
             "scTM": 0.6212607,
             "scRMSD": 11.559124025074148,
             "helix": 71.2525,
             "sheet": 8.815000000000001,
-            "coil": 19.9325
-          }
+            "coil": 19.9325,
+            "diversity": 100.0,
+            "SR": 1
+          },
+          "designability": 1,
+          "cluster_count": 1
         },
         "500": {
           "sample_count": 100,
           "passing_count": 0,
-          "score": 0,
+          "score": 0.0,
           "scores": {
             "scTM": 0.5266542,
             "scRMSD": 15.415225037469181,
             "helix": 70.364,
             "sheet": 8.959999999999999,
-            "coil": 20.676
-          }
+            "coil": 20.676,
+            "diversity": null,
+            "SR": 0
+          },
+          "designability": 0,
+          "cluster_count": 0
         }
       },
       "sample_count": 500,
       "passing_count": 123,
-      "score": 24.6,
+      "score": 14.4,
       "scores": {
         "scTM": 0.70427986,
         "scRMSD": 8.136269503843295,
         "helix": 64.93163333333334,
         "sheet": 12.596333333333334,
-        "coil": 22.472033333333332
-      }
+        "coil": 22.472033333333332,
+        "SR": 24.6,
+        "diversity": null
+      },
+      "clustering_source_results_sha256": "51646759a073743049cbba02fbc0ae75978de17649add6cf94a745c3a13bf3ab",
+      "designability": 24.6,
+      "mean_cluster_count": 14.4
+    },
+    {
+      "id": "official.pallatom_ligand",
+      "name": "Pallatom-Ligand",
+      "family_name": "Pall",
+      "family": "Pall",
+      "style": "pall",
+      "tag_style": "pall",
+      "control": false,
+      "source": "official.pallatom_ligand.jsonl",
+      "source_sha256": "6c72cd403343b0a2113f452dea15874b36858e6fad9a6eb0b7d8515c844b96aa",
+      "co_design": true,
+      "generation_task": "co_generation",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; original jointly generated sequence is not used for sc metrics",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_count": 500,
+      "passing_count": 454,
+      "score": 14.2,
+      "scores": {
+        "scTM": 0.9515252,
+        "scRMSD": 1.7965529264209106,
+        "helix": 35.59963333333333,
+        "sheet": 36.47356666666667,
+        "coil": 27.9268,
+        "SR": 90.8,
+        "diversity": 15.837598217581606
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 98,
+          "score": 18.0,
+          "scores": {
+            "scTM": 0.978316,
+            "scRMSD": 0.5749232808604376,
+            "helix": 53.53,
+            "sheet": 23.32,
+            "coil": 23.150000000000002,
+            "diversity": 18.367346938775512,
+            "SR": 98
+          },
+          "designability": 98,
+          "cluster_count": 18
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 7.0,
+          "scores": {
+            "scTM": 0.9565357,
+            "scRMSD": 1.2097502122640824,
+            "helix": 65.16499999999999,
+            "sheet": 12.735,
+            "coil": 22.1,
+            "diversity": 7.291666666666667,
+            "SR": 96
+          },
+          "designability": 96,
+          "cluster_count": 7
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 90,
+          "score": 11.0,
+          "scores": {
+            "scTM": 0.9465713,
+            "scRMSD": 1.7646781068383415,
+            "helix": 30.47666666666667,
+            "sheet": 39.403333333333336,
+            "coil": 30.12,
+            "diversity": 12.222222222222221,
+            "SR": 90
+          },
+          "designability": 90,
+          "cluster_count": 11
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 86,
+          "score": 13.0,
+          "scores": {
+            "scTM": 0.9478424,
+            "scRMSD": 2.3636219074408444,
+            "helix": 15.262500000000001,
+            "sheet": 51.8175,
+            "coil": 32.92,
+            "diversity": 15.116279069767442,
+            "SR": 86
+          },
+          "designability": 86,
+          "cluster_count": 13
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 84,
+          "score": 22.0,
+          "scores": {
+            "scTM": 0.9283606,
+            "scRMSD": 3.0697911247008465,
+            "helix": 13.564000000000002,
+            "sheet": 55.092,
+            "coil": 31.344,
+            "diversity": 26.19047619047619,
+            "SR": 84
+          },
+          "designability": 84,
+          "cluster_count": 22
+        }
+      },
+      "clustering_source_results_sha256": "f8054b8d1602e2be9bb3e6274b8f7de27b4249335168cb3779d514bea7173fb8",
+      "designability": 90.8,
+      "mean_cluster_count": 14.2
     }
   ],
   "length_views": {
@@ -2095,13 +2483,30 @@
       "400",
       "500"
     ],
-    "aggregation": "Metrics computed within each target-length bin. Overall retains all-record means; Diversity is the equal-weight mean of per-length cluster ratios.",
+    "aggregation": "equal-weight arithmetic average of the five length metrics, including score; not sum or pooled clustering. If a per-length diversity is undefined, Overall diversity is null (no dropping bins).",
     "rcsb_500": "100 complete chains per target; actual ranges 90–110/188–211/289–311/361–416/416–510 aa. Maximum allowed deviation ±100 aa; no cropping."
   },
   "metric_notes": {
-    "†": "† Cα-only scRMSD (Genie2/Genie3); their Score uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA."
+    "†": "† Cα-only scRMSD (Genie2/Genie3); their designability filter uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA."
   },
   "native_control_note": "Native AF-SP / AF-ESM: 100 complete, uncropped chains per length from existing AFDB/ESM predictions; ProteinMPNN best-of-8 with ESMFold2, N/CA/C/O scRMSD. Native controls do not receive numeric ranks.",
   "rcsb_control_note": "RCSB(Mono): 500 complete original deposited monomeric chains, 100 per target length (100/200/300/400/500 aa). Exact monomeric assembly metadata; DSSP coil <50%, helix <100%; frozen length-conditioned radius-of-gyration filter. No cropping or missing-coordinate filling; exact sequence deduplication, no score-based selection. One-to-one nearest-length assignment within ±100 aa. Actual length ranges: 90–110, 188–211, 289–311, 361–416, 416–510 aa; the 500 group includes shorter chains. ProteinMPNN best-of-8 / ESMFold2-Fast, minimum N/CA/C/O scRMSD with same-candidate scTM; DSSP. Operationalized DPLM2 code filters, not an exact reproduction of the paper Native set. Native control, Ctrl.",
-  "generation_note": "Underlined model names identify backbones from sequence–structure co-generation; all generated backbones use ProteinMPNN best-of-8 for structure evaluation."
+  "generation_note": "Underlined model names identify backbones from sequence–structure co-generation; all generated backbones use ProteinMPNN best-of-8 for structure evaluation.",
+  "diversity_protocol": {
+    "name": "backbone_success_foldseek_per_length_v1",
+    "eligibility": "scTM > 0.7 AND scRMSD < 2 angstrom; unchanged published designability filter",
+    "structures": "original archived backbone coordinates; no refold structures, no cropping",
+    "foldseek_version": "9.427df8a",
+    "binary_source": "https://conda.anaconda.org/bioconda/linux-64/foldseek-9.427df8a-pl5321h5021889_2.tar.bz2",
+    "structural_clustering_reference": "https://arxiv.org/html/2507.09466v1#A4.SS1",
+    "foldseek_sha256": "b545673756a5e799a6f8a53855baa28712748a681bee4dbbf1e6c7fa3ea79fb6",
+    "command": "foldseek easy-cluster --cov-mode 0 --alignment-type 1 --min-seq-id 0 --tmscore-threshold 0.5 --threads 2",
+    "default_coverage": 0.8,
+    "compatibility": "protein-refold/scripts/mmseqs_safe.py readonly mmap compatibility wrapper",
+    "scope": "independent clustering for each model and target length 100,200,300,400,500; no cross-length clustering",
+    "diversity": "100 * K / successful_count; null if successful_count=0",
+    "score": "K (number of clusters among designable structures); Overall = arithmetic mean of the five K values",
+    "overall": "equal-weight arithmetic average of the five length metrics, including score; not sum or pooled clustering. If a per-length diversity is undefined, Overall diversity is null (no dropping bins).",
+    "limitations": "Historical N/CA/C/O RMSD except Genie2/Genie3 CA-only; preserves existing filter and is not an exact reproduction of LAProteina CA-only designability. Existing DSSP/P-SEA reused; no new DSSP or novelty."
+  }
 }
