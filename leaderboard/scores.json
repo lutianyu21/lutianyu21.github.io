@@ -22,12 +22,12 @@
   },
   "sample_counts": [
     481,
-    461,
-    141,
-    146,
-    151,
-    17,
-    6
+    481,
+    150,
+    152,
+    153,
+    19,
+    7
   ],
   "groups": {
     "Function & Family": [
@@ -75,24 +75,6 @@
     "Hydrophobicity Property": 19,
     "Structural Composition": 7
   },
-  "answered_fine_category_counts": {
-    "Post-translational Modifications (PTMs)": 43,
-    "Small molecules binding": 50,
-    "Targeting signals": 20,
-    "Enzyme Classification": 54,
-    "MF Categories": 33,
-    "Cleavage sites": 14,
-    "Oligomerization": 32,
-    "Transmembrane Type": 36,
-    "Primary Loc": 38,
-    "Metal Ion Binding": 30,
-    "Nucleic Acid Binding": 34,
-    "Protein Family": 36,
-    "Superfamily": 9,
-    "Functional Domains": 9,
-    "Hydrophobicity Property": 17,
-    "Structural Composition": 6
-  },
   "models": [
     {
       "model": "gpt-6-astra",
@@ -113,13 +95,161 @@
       "metrics_provisional": false,
       "coverage": {
         "expected": 481,
+        "answered": 461,
         "judged": 461,
         "unjudged": 20,
         "correct": 238
       },
+      "sample_counts": [
+        481,
+        461,
+        141,
+        146,
+        151,
+        17,
+        6
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 43,
+        "Small molecules binding": 50,
+        "Targeting signals": 20,
+        "Enzyme Classification": 54,
+        "MF Categories": 33,
+        "Cleavage sites": 14,
+        "Oligomerization": 32,
+        "Transmembrane Type": 36,
+        "Primary Loc": 38,
+        "Metal Ion Binding": 30,
+        "Nucleic Acid Binding": 34,
+        "Protein Family": 36,
+        "Superfamily": 9,
+        "Functional Domains": 9,
+        "Hydrophobicity Property": 17,
+        "Structural Composition": 6
+      },
       "source": {
         "path": "experiments/arena_sequence_qa/GPT6-Astra/results.json",
         "sha256": "9c31105d75ed8442b4e6ed2b688e9efafdf60ffc5722e2c6b4ea44e22a49380d",
+        "case_count": 481,
+        "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
+        "judge_model": "gemini-4-neon",
+        "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
+      }
+    },
+    {
+      "model": "amix2-ar",
+      "name": "Amix2-AR",
+      "status": "Re-evaluated",
+      "family": "Amix",
+      "style": "amix",
+      "score": 59.25155925155925,
+      "scores": [
+        100,
+        59.25155925155925,
+        58.24242424242425,
+        61.52485994397759,
+        61.72459093389326,
+        47.36842105263158,
+        85.71428571428571
+      ],
+      "metrics_provisional": false,
+      "coverage": {
+        "expected": 481,
+        "answered": 481,
+        "judged": 481,
+        "unjudged": 0,
+        "correct": 285
+      },
+      "sample_counts": [
+        481,
+        481,
+        150,
+        152,
+        153,
+        19,
+        7
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 43,
+        "Small molecules binding": 51,
+        "Targeting signals": 20,
+        "Enzyme Classification": 57,
+        "MF Categories": 33,
+        "Cleavage sites": 14,
+        "Oligomerization": 32,
+        "Transmembrane Type": 37,
+        "Primary Loc": 39,
+        "Metal Ion Binding": 34,
+        "Nucleic Acid Binding": 35,
+        "Protein Family": 40,
+        "Superfamily": 10,
+        "Functional Domains": 10,
+        "Hydrophobicity Property": 19,
+        "Structural Composition": 7
+      },
+      "source": {
+        "path": "experiments/arena_sequence_qa/Amix2-AR/results.json",
+        "sha256": "dfa52e0af2c2fd358d7ad4f4cab9c770549de1f0f1cb8adf7d8e42ed5959e5a2",
+        "case_count": 481,
+        "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
+        "judge_model": "gemini-4-neon",
+        "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
+      }
+    },
+    {
+      "model": "amix2-dllm",
+      "name": "Amix2-BD",
+      "status": "Re-evaluated",
+      "family": "Amix",
+      "style": "amix",
+      "score": 60.4989604989605,
+      "scores": [
+        100,
+        60.4989604989605,
+        57.103668261562994,
+        65.91955532212884,
+        60.228331065540374,
+        47.36842105263158,
+        85.71428571428571
+      ],
+      "metrics_provisional": false,
+      "coverage": {
+        "expected": 481,
+        "answered": 481,
+        "judged": 481,
+        "unjudged": 0,
+        "correct": 291
+      },
+      "sample_counts": [
+        481,
+        481,
+        150,
+        152,
+        153,
+        19,
+        7
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 43,
+        "Small molecules binding": 51,
+        "Targeting signals": 20,
+        "Enzyme Classification": 57,
+        "MF Categories": 33,
+        "Cleavage sites": 14,
+        "Oligomerization": 32,
+        "Transmembrane Type": 37,
+        "Primary Loc": 39,
+        "Metal Ion Binding": 34,
+        "Nucleic Acid Binding": 35,
+        "Protein Family": 40,
+        "Superfamily": 10,
+        "Functional Domains": 10,
+        "Hydrophobicity Property": 19,
+        "Structural Composition": 7
+      },
+      "source": {
+        "path": "experiments/arena_sequence_qa/Amix2-BD/results.json",
+        "sha256": "5a79f8847b7c0f79a25fa5a155093008bbaf5a4fb7d7a4e3189aff45f9b16982",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
@@ -133,14 +263,13 @@
     "case_count": 481
   },
   "aggregation": {
-    "Score": "100 * correct / |D| = SR * Overall / 100",
-    "SR": "100 * |S_D| / |D|; S_D contains nonempty model answers",
-    "Overall": "100 * correct / |S_D|",
-    "groups": "Unweighted mean of fine-category accuracies within each group; each fine-category denominator contains answered cases only",
-    "ranking": "Current Gemini-4-Neon protocol only; previous judge results withdrawn and retained in local archives",
-    "missing": "Unanswered cases reduce SR and Score but are excluded from accuracy denominators; no fabricated judge verdicts. All answered cases must have judge verdicts."
+    "Score": "100 * correct / |{D}| = SR * Overall / 100",
+    "SR": "100 * |{SD}| / |{D}|; {SD} contains nonempty model answers, independent of judge coverage",
+    "Overall": "100 * correct / |{SD}|",
+    "groups": "Unweighted mean of fine-category accuracies within each group; denominator contains answered cases only",
+    "missing": "Unanswered cases reduce SR and Score but are excluded from accuracy denominators; no fabricated verdicts. All answered cases must have verdicts for exact accuracy."
   },
-  "source": "trion/experiments/arena_sequence_qa/GPT6-Astra/results.json",
+  "source": "trion/experiments/arena_sequence_qa/",
   "judge": {
     "model": "gemini-4-neon",
     "protocol": "tokenplan-generalqa-gemini4neon-v1",
@@ -150,10 +279,8 @@
     "canonical_identity_coverage": true,
     "duplicates": 0,
     "missing": 0,
-    "judged": 461,
-    "unjudged": 20,
     "metrics_provisional": false,
-    "re_evaluated_models": 1,
+    "re_evaluated_models": 3,
     "reported_models": 0
   }
 }
