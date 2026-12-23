@@ -98,8 +98,11 @@
         "answered": 461,
         "judged": 461,
         "unjudged": 20,
-        "correct": 238
+        "correct": 238,
+        "gemini_judged": 461,
+        "manual_adjudicated": 0
       },
+      "manual_adjudications": [],
       "sample_counts": [
         481,
         461,
@@ -158,8 +161,11 @@
         "answered": 481,
         "judged": 481,
         "unjudged": 0,
-        "correct": 285
+        "correct": 285,
+        "gemini_judged": 481,
+        "manual_adjudicated": 0
       },
+      "manual_adjudications": [],
       "sample_counts": [
         481,
         481,
@@ -218,8 +224,11 @@
         "answered": 481,
         "judged": 481,
         "unjudged": 0,
-        "correct": 291
+        "correct": 291,
+        "gemini_judged": 481,
+        "manual_adjudicated": 0
       },
+      "manual_adjudications": [],
       "sample_counts": [
         481,
         481,
@@ -278,8 +287,11 @@
         "answered": 468,
         "judged": 468,
         "unjudged": 13,
-        "correct": 277
+        "correct": 277,
+        "gemini_judged": 468,
+        "manual_adjudicated": 0
       },
+      "manual_adjudications": [],
       "sample_counts": [
         481,
         468,
@@ -315,6 +327,139 @@
         "judge_model": "gemini-4-neon",
         "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
       }
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "name": "GPT6.2-Astra",
+      "status": "Re-evaluated",
+      "family": "OpenAI",
+      "style": "openai",
+      "score": 45.32224532224532,
+      "scores": [
+        96.88149688149689,
+        46.78111587982833,
+        34.494005994005995,
+        45.485398338220925,
+        59.466548205838286,
+        5.555555555555555,
+        85.71428571428571
+      ],
+      "metrics_provisional": false,
+      "coverage": {
+        "expected": 481,
+        "answered": 466,
+        "judged": 466,
+        "unjudged": 15,
+        "correct": 218,
+        "gemini_judged": 465,
+        "manual_adjudicated": 1
+      },
+      "manual_adjudications": [
+        {
+          "canonical_index": 114,
+          "source": "user",
+          "verdict": "yes",
+          "reason": "User manually adjudicated this answer as correct: it explicitly identifies DNA-binding, matching the reference. Gemini requests failed with HTTP 400."
+        }
+      ],
+      "sample_counts": [
+        481,
+        466,
+        148,
+        142,
+        151,
+        18,
+        7
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 43,
+        "Small molecules binding": 48,
+        "Targeting signals": 19,
+        "Enzyme Classification": 56,
+        "MF Categories": 33,
+        "Cleavage sites": 14,
+        "Oligomerization": 30,
+        "Transmembrane Type": 37,
+        "Primary Loc": 38,
+        "Metal Ion Binding": 31,
+        "Nucleic Acid Binding": 33,
+        "Protein Family": 39,
+        "Superfamily": 10,
+        "Functional Domains": 10,
+        "Hydrophobicity Property": 18,
+        "Structural Composition": 7
+      },
+      "source": {
+        "path": "experiments/arena_sequence_qa/GPT6.2-Astra/results.json",
+        "sha256": "e65826f750202829434a58c90f115ba61fde6461944fbe1156df72dc331cb9b1",
+        "case_count": 481,
+        "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
+        "judge_model": "gemini-4-neon",
+        "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
+      }
+    },
+    {
+      "model": "gpt-6.3-astra-azure",
+      "name": "GPT6.3-Astra",
+      "status": "Re-evaluated",
+      "family": "OpenAI",
+      "style": "openai",
+      "score": 53.014553014553016,
+      "scores": [
+        100,
+        53.014553014553016,
+        53.57177033492824,
+        51.2937675070028,
+        58.10530387274573,
+        36.8421052631579,
+        71.42857142857143
+      ],
+      "metrics_provisional": false,
+      "coverage": {
+        "expected": 481,
+        "answered": 481,
+        "judged": 481,
+        "unjudged": 0,
+        "correct": 255,
+        "gemini_judged": 481,
+        "manual_adjudicated": 0
+      },
+      "manual_adjudications": [],
+      "sample_counts": [
+        481,
+        481,
+        150,
+        152,
+        153,
+        19,
+        7
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 43,
+        "Small molecules binding": 51,
+        "Targeting signals": 20,
+        "Enzyme Classification": 57,
+        "MF Categories": 33,
+        "Cleavage sites": 14,
+        "Oligomerization": 32,
+        "Transmembrane Type": 37,
+        "Primary Loc": 39,
+        "Metal Ion Binding": 34,
+        "Nucleic Acid Binding": 35,
+        "Protein Family": 40,
+        "Superfamily": 10,
+        "Functional Domains": 10,
+        "Hydrophobicity Property": 19,
+        "Structural Composition": 7
+      },
+      "source": {
+        "path": "experiments/arena_sequence_qa/GPT6.3-Astra/results.json",
+        "sha256": "76f5373e4ff1e083c4a0d206f428cbf493be2113df8d978a4c6e50ecd2a1d51d",
+        "case_count": 481,
+        "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
+        "judge_model": "gemini-4-neon",
+        "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
+      }
     }
   ],
   "reference": {
@@ -340,7 +485,7 @@
     "duplicates": 0,
     "missing": 0,
     "metrics_provisional": false,
-    "re_evaluated_models": 4,
+    "re_evaluated_models": 6,
     "reported_models": 0
   }
 }
