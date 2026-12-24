@@ -586,6 +586,130 @@
         "judge_model": "gemini-4-neon",
         "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
       }
+    },
+    {
+      "model": "gemini-4-neon",
+      "name": "Gemini4-Neon",
+      "status": "Re-evaluated",
+      "family": "Google",
+      "style": "google",
+      "score": 67.50524109014675,
+      "scores": [
+        99.16839916839916,
+        66.94386694386695,
+        74,
+        70.58755760368663,
+        67.58532772486261,
+        63.1578947368421,
+        100
+      ],
+      "metrics_provisional": false,
+      "coverage": {
+        "expected": 481,
+        "answered": 477,
+        "judged": 477,
+        "unjudged": 4,
+        "correct": 322,
+        "gemini_judged": 466,
+        "manual_adjudicated": 0,
+        "assistant_reviewed": 11
+      },
+      "supplemental_review": {
+        "source": "Codex assistant",
+        "verdicts": [
+          {
+            "canonical_index": 402,
+            "answer": "no",
+            "reasoning": "The response denies all nucleic acid binding, contradicting the RNA-binding reference."
+          },
+          {
+            "canonical_index": 414,
+            "answer": "yes",
+            "reasoning": "The selected ligand category is ion, matching the reference."
+          },
+          {
+            "canonical_index": 415,
+            "answer": "no",
+            "reasoning": "The response denies DNA binding, contradicting the DNA-binding reference."
+          },
+          {
+            "canonical_index": 419,
+            "answer": "yes",
+            "reasoning": "The response specifies DNA binding."
+          },
+          {
+            "canonical_index": 421,
+            "answer": "yes",
+            "reasoning": "The selected cofactor category is ion."
+          },
+          {
+            "canonical_index": 429,
+            "answer": "yes",
+            "reasoning": "The response classifies the protein as non-enzymatic."
+          },
+          {
+            "canonical_index": 430,
+            "answer": "yes",
+            "reasoning": "The molecular function matches nucleic acid binding. Only hyphenation differs."
+          },
+          {
+            "canonical_index": 435,
+            "answer": "yes",
+            "reasoning": "Neither DNA nor RNA binding matches the None category."
+          },
+          {
+            "canonical_index": 451,
+            "answer": "yes",
+            "reasoning": "The response denies nucleic acid binding, matching the None category."
+          },
+          {
+            "canonical_index": 475,
+            "answer": "yes",
+            "reasoning": "The response identifies RNA binding."
+          },
+          {
+            "canonical_index": 478,
+            "answer": "yes",
+            "reasoning": "The response classifies the protein as non-enzymatic."
+          }
+        ]
+      },
+      "manual_adjudications": [],
+      "sample_counts": [
+        481,
+        481,
+        148,
+        151,
+        152,
+        19,
+        7
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 43,
+        "Small molecules binding": 51,
+        "Targeting signals": 20,
+        "Enzyme Classification": 56,
+        "MF Categories": 32,
+        "Cleavage sites": 13,
+        "Oligomerization": 31,
+        "Transmembrane Type": 37,
+        "Primary Loc": 39,
+        "Metal Ion Binding": 34,
+        "Nucleic Acid Binding": 35,
+        "Protein Family": 40,
+        "Superfamily": 10,
+        "Functional Domains": 10,
+        "Hydrophobicity Property": 19,
+        "Structural Composition": 7
+      },
+      "source": {
+        "path": "experiments/arena_sequence_qa/Gemini4-Neon/results.json",
+        "sha256": "50e2309aacab45db89ef5c56840b5997d1f4fd21d3c80e960df64f24ac112c6d",
+        "case_count": 481,
+        "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
+        "judge_model": "gemini-4-neon",
+        "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
+      }
     }
   ],
   "reference": {
@@ -611,7 +735,7 @@
     "duplicates": 0,
     "missing": 0,
     "metrics_provisional": false,
-    "re_evaluated_models": 8,
+    "re_evaluated_models": 9,
     "reported_models": 0
   }
 }
