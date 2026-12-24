@@ -85,7 +85,7 @@
       "score": 51.62689804772234,
       "scores": [
         95.84199584199584,
-        51.62689804772234,
+        49.48024948024948,
         51.01010101010102,
         46.47855392156863,
         57.578053661285004,
@@ -105,7 +105,7 @@
       "manual_adjudications": [],
       "sample_counts": [
         481,
-        461,
+        481,
         141,
         146,
         151,
@@ -132,7 +132,7 @@
       },
       "source": {
         "path": "experiments/arena_sequence_qa/GPT6-Astra/results.json",
-        "sha256": "465019ee6b9ea839af86b4c3266ab5149e20be7c7d8153ad707ddb72fa89718e",
+        "sha256": "25a411a315cf76075834676f15b4ef7b4aedd32e718223b19722697946e733ec",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
@@ -195,7 +195,7 @@
       },
       "source": {
         "path": "experiments/arena_sequence_qa/Amix2-AR/results.json",
-        "sha256": "d2f325da2092b0e1cd90670cca43b1a36defa4426743177913aae357c80a940c",
+        "sha256": "08784ac5daeaf020cf05466734ec9e99d19c8622f265590429337b066285ba1b",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
@@ -258,7 +258,7 @@
       },
       "source": {
         "path": "experiments/arena_sequence_qa/Amix2-BD/results.json",
-        "sha256": "512aa8edac6d2332c890b01468355a292c1b5b5381ae67ea8ac8d0b0bcf0642d",
+        "sha256": "cd71a16cff1358ec1ca509c0aca7a4bd67a7e20f56beeb5160d0abd07fa6a6c1",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
@@ -274,7 +274,7 @@
       "score": 59.18803418803419,
       "scores": [
         97.29729729729729,
-        59.18803418803419,
+        57.58835758835759,
         61.961722488038276,
         63.801645658263304,
         60.88288288288288,
@@ -294,7 +294,7 @@
       "manual_adjudications": [],
       "sample_counts": [
         481,
-        468,
+        481,
         143,
         152,
         151,
@@ -321,7 +321,7 @@
       },
       "source": {
         "path": "experiments/arena_sequence_qa/Opus4.7/results.json",
-        "sha256": "8d4ac966df0fed3568f54d9c0f73a0c2f0139e090d515a21c98075388899c988",
+        "sha256": "387f97aad4b3af2188219a3ae2292e15884f9a0a1aa6df44eab94ed6e2af21a8",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
@@ -337,7 +337,7 @@
       "score": 46.78111587982833,
       "scores": [
         96.88149688149689,
-        46.78111587982833,
+        45.32224532224532,
         34.494005994005995,
         45.485398338220925,
         59.466548205838286,
@@ -364,7 +364,7 @@
       ],
       "sample_counts": [
         481,
-        466,
+        481,
         148,
         142,
         151,
@@ -391,7 +391,7 @@
       },
       "source": {
         "path": "experiments/arena_sequence_qa/GPT6.2-Astra/results.json",
-        "sha256": "7cba0d34f69707dda9d59ae6d46a6695e895fb4701875e829d7a7f6c3db05086",
+        "sha256": "57539a6fc737a8c6f50ce87e4a9d1e7b543363e0b997c8bcfc502b31c54be53c",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
@@ -454,7 +454,7 @@
       },
       "source": {
         "path": "experiments/arena_sequence_qa/GPT6.3-Astra/results.json",
-        "sha256": "8bbf80f98fcae4bbc00ceaf19291041597d39e257984e5fcee6dd964709d4dbb",
+        "sha256": "fd8f22fe5b4e50fec12856011250f3ab035d2ced4bf35ca23a97d7050e6dd4c0",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
@@ -470,7 +470,7 @@
       "score": 55.367231638418076,
       "scores": [
         73.5966735966736,
-        55.367231638418076,
+        40.74844074844075,
         43.824849480021896,
         59.003308519437546,
         61.087474571345545,
@@ -490,7 +490,7 @@
       "manual_adjudications": [],
       "sample_counts": [
         481,
-        354,
+        481,
         95,
         93,
         140,
@@ -517,7 +517,7 @@
       },
       "source": {
         "path": "experiments/arena_sequence_qa/Opus5/results.json",
-        "sha256": "bee21c57850fc3290f6763def456d8c4c47b106fb71df2c0fea0a78288dd6536",
+        "sha256": "28183aa48f96f8e60ce71ba0e09007e4dd36590f73cc9f8db2e03c274796afb3",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
@@ -531,11 +531,11 @@
     "case_count": 481
   },
   "aggregation": {
-    "Score": "100 * |correct({SD})| / |{SD}| = Overall",
+    "Score": "100 * |correct({SD})| / |{SD}|",
     "SR": "100 * |{SD}| / |{D}|; {SD} contains nonempty model answers, independent of judge coverage",
-    "Overall": "100 * correct / |{SD}|",
+    "Overall": "100 * |correct({SD})| / |{D}| = Score * SR / 100",
     "groups": "Unweighted mean of fine-category accuracies within each group; denominator contains answered cases only",
-    "missing": "Unanswered cases reduce SR but are excluded from Score and accuracy denominators; no fabricated verdicts. All answered cases must have verdicts for exact accuracy."
+    "missing": "Unanswered cases reduce SR and Overall but are excluded from Score and category accuracy denominators; no fabricated verdicts. All answered cases must have verdicts for exact accuracy."
   },
   "source": "trion/experiments/arena_sequence_qa/",
   "judge": {
