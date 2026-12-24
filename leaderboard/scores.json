@@ -523,6 +523,69 @@
         "judge_model": "gemini-4-neon",
         "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
       }
+    },
+    {
+      "model": "gemini-4-carbon-3rd",
+      "name": "Gemini4-Carbon",
+      "status": "Re-evaluated",
+      "family": "Google",
+      "style": "google",
+      "score": 67.01461377870564,
+      "scores": [
+        99.58419958419958,
+        66.73596673596674,
+        73.46754999386579,
+        68.8113309840065,
+        66.3689549503503,
+        63.1578947368421,
+        85.71428571428571
+      ],
+      "metrics_provisional": false,
+      "coverage": {
+        "expected": 481,
+        "answered": 479,
+        "judged": 479,
+        "unjudged": 2,
+        "correct": 321,
+        "gemini_judged": 479,
+        "manual_adjudicated": 0
+      },
+      "manual_adjudications": [],
+      "sample_counts": [
+        481,
+        481,
+        149,
+        151,
+        153,
+        19,
+        7
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 43,
+        "Small molecules binding": 51,
+        "Targeting signals": 20,
+        "Enzyme Classification": 57,
+        "MF Categories": 33,
+        "Cleavage sites": 14,
+        "Oligomerization": 31,
+        "Transmembrane Type": 37,
+        "Primary Loc": 39,
+        "Metal Ion Binding": 34,
+        "Nucleic Acid Binding": 35,
+        "Protein Family": 39,
+        "Superfamily": 10,
+        "Functional Domains": 10,
+        "Hydrophobicity Property": 19,
+        "Structural Composition": 7
+      },
+      "source": {
+        "path": "experiments/arena_sequence_qa/Gemini4-Carbon/results.json",
+        "sha256": "2850e5f9cc501f02db317c38a650ed9f01ffad231ca64fd6e6eecab3467fa8ef",
+        "case_count": 481,
+        "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
+        "judge_model": "gemini-4-neon",
+        "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
+      }
     }
   ],
   "reference": {
@@ -548,7 +611,7 @@
     "duplicates": 0,
     "missing": 0,
     "metrics_provisional": false,
-    "re_evaluated_models": 7,
+    "re_evaluated_models": 8,
     "reported_models": 0
   }
 }
