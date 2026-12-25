@@ -2,8 +2,7 @@
   "task": "S2T",
   "dataset": "AMIX2 GeneralQA 481",
   "metrics": [
-    "SR",
-    "Overall",
+    "Coverage",
     "Function & Family",
     "Interaction & Binding",
     "Location & Modification",
@@ -21,7 +20,6 @@
     "formula": "100 * |correct({SD})| / |{SD}|"
   },
   "sample_counts": [
-    481,
     481,
     150,
     152,
@@ -85,7 +83,6 @@
       "score": 51.62689804772234,
       "scores": [
         95.84199584199584,
-        49.48024948024948,
         51.01010101010102,
         46.47855392156863,
         57.578053661285004,
@@ -104,7 +101,6 @@
       },
       "manual_adjudications": [],
       "sample_counts": [
-        481,
         481,
         141,
         146,
@@ -148,7 +144,6 @@
       "score": 59.25155925155925,
       "scores": [
         100,
-        59.25155925155925,
         58.24242424242425,
         61.52485994397759,
         61.72459093389326,
@@ -167,7 +162,6 @@
       },
       "manual_adjudications": [],
       "sample_counts": [
-        481,
         481,
         150,
         152,
@@ -211,7 +205,6 @@
       "score": 60.4989604989605,
       "scores": [
         100,
-        60.4989604989605,
         57.103668261562994,
         65.91955532212884,
         60.228331065540374,
@@ -230,7 +223,6 @@
       },
       "manual_adjudications": [],
       "sample_counts": [
-        481,
         481,
         150,
         152,
@@ -274,7 +266,6 @@
       "score": 59.18803418803419,
       "scores": [
         97.29729729729729,
-        57.58835758835759,
         61.961722488038276,
         63.801645658263304,
         60.88288288288288,
@@ -293,7 +284,6 @@
       },
       "manual_adjudications": [],
       "sample_counts": [
-        481,
         481,
         143,
         152,
@@ -337,7 +327,6 @@
       "score": 46.78111587982833,
       "scores": [
         96.88149688149689,
-        45.32224532224532,
         34.494005994005995,
         45.485398338220925,
         59.466548205838286,
@@ -363,7 +352,6 @@
         }
       ],
       "sample_counts": [
-        481,
         481,
         148,
         142,
@@ -407,7 +395,6 @@
       "score": 53.014553014553016,
       "scores": [
         100,
-        53.014553014553016,
         53.57177033492824,
         51.2937675070028,
         58.10530387274573,
@@ -426,7 +413,6 @@
       },
       "manual_adjudications": [],
       "sample_counts": [
-        481,
         481,
         150,
         152,
@@ -470,7 +456,6 @@
       "score": 55.367231638418076,
       "scores": [
         73.5966735966736,
-        40.74844074844075,
         43.824849480021896,
         59.003308519437546,
         61.087474571345545,
@@ -489,7 +474,6 @@
       },
       "manual_adjudications": [],
       "sample_counts": [
-        481,
         481,
         95,
         93,
@@ -533,7 +517,6 @@
       "score": 67.01461377870564,
       "scores": [
         99.58419958419958,
-        66.73596673596674,
         73.46754999386579,
         68.8113309840065,
         66.3689549503503,
@@ -552,7 +535,6 @@
       },
       "manual_adjudications": [],
       "sample_counts": [
-        481,
         481,
         149,
         151,
@@ -596,7 +578,6 @@
       "score": 67.50524109014675,
       "scores": [
         99.16839916839916,
-        66.94386694386695,
         74,
         70.58755760368663,
         67.58532772486261,
@@ -677,7 +658,6 @@
       "manual_adjudications": [],
       "sample_counts": [
         481,
-        481,
         148,
         151,
         152,
@@ -719,10 +699,9 @@
   },
   "aggregation": {
     "Score": "100 * |correct({SD})| / |{SD}|",
-    "SR": "100 * |{SD}| / |{D}|; {SD} contains nonempty model answers, independent of judge coverage",
-    "Overall": "100 * |correct({SD})| / |{D}| = Score * SR / 100",
+    "Coverage": "100 * |{SD}| / |{D}|; {SD} contains nonempty model answers, independent of judge coverage",
     "groups": "Unweighted mean of fine-category accuracies within each group; denominator contains answered cases only",
-    "missing": "Unanswered cases reduce SR and Overall but are excluded from Score and category accuracy denominators; no fabricated verdicts. All answered cases must have verdicts for exact accuracy."
+    "missing": "Unanswered cases reduce Coverage but are excluded from Score and category accuracy denominators; no fabricated verdicts. All answered cases must have verdicts for exact accuracy."
   },
   "source": "trion/experiments/arena_sequence_qa/",
   "judge": {
