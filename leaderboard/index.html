@@ -111,13 +111,6 @@ main,.nav-bar { max-width:1360px; }
 #inverse-folding-table th button:disabled::after { display:none; }
 #inverse-folding-table [data-status="pending"],#inverse-folding-table .rank { color:var(--subtle); }
 #inverse-folding-table tbody[hidden] { display:none; }
-.inverse-history { margin-top:10px; font-size:.88rem; }
-.inverse-history summary { color:var(--subtle); cursor:pointer; width:fit-content; }
-.inverse-history table { width:480px; }
-.inverse-history th,.inverse-history td { padding:6px 12px; text-align:center; }
-.inverse-history th:first-child { text-align:left; }
-.inverse-history .fam-pill { padding:1px 6px; }
-.inverse-history .model-cell { display:flex; gap:7px; align-items:center; }
 .leaderboard-table th[data-sort="0"],.leaderboard-table td:nth-child(3) { padding-left:8px; padding-right:104px; }
 .leaderboard-table th[data-sort="0"] > *,.leaderboard-table td:nth-child(3) > * { position:relative; left:-8px; }
 .leaderboard-table.structure-table th[data-sort]:not([data-sort="0"]) { padding-left:6px; padding-right:6px; }
@@ -695,19 +688,6 @@ body { font-size:18px; }
 </div>
 <p class="sr-only" id="inverse-folding-sort-status" role="status" aria-live="polite"></p>
 <p class="sub" id="inverse-folding-protocol-note"><span id="inverse-folding-dataset">PDBdate</span> · Score formula pending. A dash indicates an unavailable result.</p>
-<details class="inverse-history">
-<summary>Historical results (AAR and scTMbb)</summary>
-<div class="table-wrap" tabindex="0" role="region" aria-label="Historical inverse folding results">
-<table><caption class="sr-only">Historical results, independent of the selected dataset</caption>
-<thead><tr><th scope="col">Model</th><th scope="col">AAR(%)</th><th scope="col">scTMbb(%)</th></tr></thead>
-<tbody>
-<tr><th scope="row"><div class="model-cell"><span class="fam-pill fam-esm">ESM</span><strong><a class="model-source-link" href="https://proceedings.mlr.press/v162/hsu22a.html" target="_blank" rel="noopener noreferrer">ESM-IF1</a></strong></div></th><td class="num" data-value="52.96388988585966"><span class="metric-value"><strong>52.96</strong></span></td><td class="num" data-value="89.86288686611068"><span class="metric-value"><strong>89.86</strong></span></td></tr>
-<tr><th scope="row"><div class="model-cell"><span class="fam-pill fam-esm">ESM</span><strong><a class="model-source-link" href="https://www.biorxiv.org/content/10.1101/2024.07.01.600583v1" target="_blank" rel="noopener noreferrer">ESM3</a></strong></div></th><td class="num" data-value="48.526519781684634"><span class="metric-value">48.53</span></td><td class="num" data-value="89.60849173738312"><span class="metric-value">89.61</span></td></tr>
-<tr data-variant="3B"><th scope="row"><div class="model-cell"><span class="fam-pill fam-dplm">DPLM</span><strong><a class="model-source-link" href="https://arxiv.org/abs/2410.13782" target="_blank" rel="noopener noreferrer">DPLM2</a></strong></div></th><td class="num" data-value="51.478092051114885"><span class="metric-value">51.48</span></td><td class="num" data-value="88.33564923341005"><span class="metric-value">88.34</span></td></tr>
-<tr><th scope="row"><div class="model-cell"><span class="fam-pill fam-biomatrix">BioMat</span><strong><a class="model-source-link" href="https://arxiv.org/abs/2606.22138" target="_blank" rel="noopener noreferrer">BioMatrix</a></strong></div></th><td class="num" data-value="19.758087431693987"><span class="metric-value">19.76</span></td><td class="num" data-value="57.207103825136606"><span class="metric-value">57.21</span></td></tr>
-</tbody></table>
-</div>
-</details>
     </section>
     <section id="sequence-understanding" class="benchmark-section" aria-labelledby="sequence-understanding-title">
 <h2 id="sequence-understanding-title">Sequence Understanding</h2>
