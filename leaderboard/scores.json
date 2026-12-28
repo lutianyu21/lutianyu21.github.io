@@ -1193,7 +1193,7 @@
       },
       "source": {
         "path": "experiments/arena_sequence_qa/BioMatrix-4B/results.json",
-        "sha256": "9908a84be05380c7eceb63e4648e0cf8f7ea2dc52259bb6c7748d3a7f4e8147f",
+        "sha256": "a91fa1b98d147fc5ec23043dafe666a1000d08df7fe8f852dd8c246f92f25263",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
