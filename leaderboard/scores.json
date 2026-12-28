@@ -693,7 +693,7 @@
     },
     {
       "model": "trion-bdlm",
-      "name": "Trion-BDLM",
+      "name": "Trion1.0-BD",
       "status": "Re-evaluated",
       "family": "Trion",
       "style": "trion",

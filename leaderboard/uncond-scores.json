@@ -2798,7 +2798,7 @@
     },
     {
       "id": "dev.baseline",
-      "name": "Trion1-M(RDM)",
+      "name": "Trion1.0-MD(RDM)",
       "family": "Trion",
       "style": "trion",
       "tag_style": "trion",
@@ -3458,7 +3458,7 @@
     },
     {
       "id": "dev.baseline.naive",
-      "name": "Trion1-M(Naive)",
+      "name": "Trion1.0-MD(Naive)",
       "family": "Trion",
       "style": "trion",
       "tag_style": "trion",
@@ -4206,7 +4206,7 @@
     },
     {
       "id": "dev.baseline.greedy_naive",
-      "name": "Trion1-M(ConfNaive)",
+      "name": "Trion1.0-MD(ConfNaive)",
       "family": "Trion",
       "style": "trion",
       "tag_style": "trion",
@@ -5172,7 +5172,7 @@
   },
   "score_note": "Diversity = |cluster({SD})| / |{SD}|; Score = |cluster({SD})| / |{D}|. Display both as percentages. D: all generated sequences; SD: successful sequences.",
   "biomatrix_protocol_note": "BioMatrix-base / BioMatrix: 500 generations each, exactly 100 samples at each length (100/200/300/400/500 aa). AA20-constrained vLLM decoding, T=1, top_p=1; no post-generation length or quality selection. Base uses a protein-start prefix; SFT uses an explicit target-length instruction and protein-start prefill. ESMFold2-Fast evaluation. These are fixed-length re-evaluations, not exact paper reproduction.",
-  "dev_naive_protocol_note": "Dev Trion1-M(Naive): baseline checkpoint-7000, T=0.6, top_p=1, 500-step full-sequence decoding with random position selection, no remasking, AA20 constraint, and candidate repetition resampling (ratio=0.25, top_p=0.95). 100 sequences at each exact length 100/200/300/400/500 aa. Temperature selected from the sampling sweep; ESMFold2-Fast evaluation.",
+  "dev_naive_protocol_note": "Dev Trion1.0-MD(Naive): baseline checkpoint-7000, T=0.6, top_p=1, 500-step full-sequence decoding with random position selection, no remasking, AA20 constraint, and candidate repetition resampling (ratio=0.25, top_p=0.95). 100 sequences at each exact length 100/200/300/400/500 aa. Temperature selected from the sampling sweep; ESMFold2-Fast evaluation.",
   "ppl_protocol_history": [
     {
       "model": "hugohrban/progen2-base",
