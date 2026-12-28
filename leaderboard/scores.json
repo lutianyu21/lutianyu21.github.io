@@ -1080,7 +1080,7 @@
     },
     {
       "model": "biomatrix",
-      "name": "BioMatrix-4B",
+      "name": "BioMatrix",
       "status": "Re-evaluated",
       "family": "BioMat",
       "style": "biomatrix",
@@ -1192,8 +1192,8 @@
         "Structural Composition": 7
       },
       "source": {
-        "path": "experiments/arena_sequence_qa/BioMatrix-4B/results.json",
-        "sha256": "a91fa1b98d147fc5ec23043dafe666a1000d08df7fe8f852dd8c246f92f25263",
+        "path": "experiments/arena_sequence_qa/BioMatrix/results.json",
+        "sha256": "f4f9db52454f44471f3b4135c8a94b908ba590e7a30bcd3aaa7027acc174fd3e",
         "case_count": 481,
         "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
         "judge_model": "gemini-4-neon",
