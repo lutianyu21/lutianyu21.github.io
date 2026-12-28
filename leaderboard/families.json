@@ -8,7 +8,9 @@
     "Pinal": "WestLake",
     "Rumi": "RumiFold",
     "Rumifold": "RumiFold",
-    "Pallatom": "Pall"
+    "Pallatom": "Pall",
+    "Hunyuan": "Tencent",
+    "HyDeNovo": "Tencent"
   },
   "families": [
     {
@@ -192,6 +194,13 @@
       "fill": "#9a3412",
       "background": "#f3e7e3",
       "text": "#9a3412"
+    },
+    {
+      "label": "Tencent",
+      "id": "tencent",
+      "fill": "#0052d9",
+      "background": "#e8efff",
+      "text": "#0045b5"
     }
   ]
 }

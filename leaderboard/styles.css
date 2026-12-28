@@ -167,3 +167,8 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 .fill-qwen { background:#c026d3; }
 .fam-glm { background:#f3e7e3; color:#9a3412; }
 .fill-glm { background:#9a3412; }
+
+
+/* Tencent: shared family tag and score-bar color across leaderboards. */
+.fam-tencent { background:#e8efff; color:#0045b5; }
+.fill-tencent { background:#0052d9; }

@@ -329,6 +329,125 @@
       "mean_cluster_count": 74
     },
     {
+      "id": "official.hydenovo_1_0",
+      "name": "HyDeNovo-1.0",
+      "family": "Tencent",
+      "family_name": "Tencent",
+      "style": "tencent",
+      "tag_style": "tencent",
+      "control": false,
+      "co_design": true,
+      "generation_task": "co_generation",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "source": "official.hydenovo_1_0.jsonl",
+      "generation_protocol": {
+        "source_revision": "30df54464935dd02e90e17560634560b58b04285",
+        "official_default_unconditional_monomer": true,
+        "batch_size": 1,
+        "retry": 0,
+        "seeds": "42000 + 100 * target_length + sample_index",
+        "function_conditions": null
+      },
+      "source_sha256": "507ba190e2ad0ef9b314770850723fe72764ad6726a523ecb9ada4728c7bd244",
+      "structure_evaluation": "ProteinMPNN v_48_020 best-of-8 redesign; min N/CA/C/O RMSD and same-candidate reference-normalized CA TMus",
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 100,
+          "score": 27,
+          "scores": {
+            "scTM": 0.9917353,
+            "scRMSD": 0.3389193742389096,
+            "helix": 64.3,
+            "sheet": 17.16,
+            "coil": 18.54,
+            "SR": 100.0,
+            "diversity": 27.0
+          },
+          "designability": 100.0,
+          "cluster_count": 27
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 96,
+          "score": 64,
+          "scores": {
+            "scTM": 0.9877044,
+            "scRMSD": 0.5087006626045945,
+            "helix": 65.07,
+            "sheet": 15.695,
+            "coil": 19.235,
+            "SR": 96.0,
+            "diversity": 66.66666666666667
+          },
+          "designability": 96.0,
+          "cluster_count": 64
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 89,
+          "score": 87,
+          "scores": {
+            "scTM": 0.9639707,
+            "scRMSD": 1.1779342915799293,
+            "helix": 59.973333333333336,
+            "sheet": 16.13,
+            "coil": 23.896666666666665,
+            "SR": 89.0,
+            "diversity": 97.75280898876404
+          },
+          "designability": 89.0,
+          "cluster_count": 87
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 90,
+          "score": 89,
+          "scores": {
+            "scTM": 0.9757694,
+            "scRMSD": 1.0419384069825577,
+            "helix": 64.49000000000001,
+            "sheet": 14.799999999999999,
+            "coil": 20.71,
+            "SR": 90.0,
+            "diversity": 98.88888888888889
+          },
+          "designability": 90.0,
+          "cluster_count": 89
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 92,
+          "score": 92,
+          "scores": {
+            "scTM": 0.9763737,
+            "scRMSD": 1.0928007877080343,
+            "helix": 69.928,
+            "sheet": 11.193999999999999,
+            "coil": 18.878,
+            "SR": 92.0,
+            "diversity": 100.0
+          },
+          "designability": 92.0,
+          "cluster_count": 92
+        }
+      },
+      "sample_count": 500,
+      "passing_count": 467,
+      "score": 71.8,
+      "mean_cluster_count": 71.8,
+      "designability": 93.4,
+      "scores": {
+        "scTM": 0.9791107,
+        "scRMSD": 0.8320587046228051,
+        "helix": 64.75226666666667,
+        "sheet": 14.9958,
+        "coil": 20.251933333333334,
+        "SR": 93.4,
+        "diversity": 78.06167290886393
+      }
+    },
+    {
       "id": "official.genie2",
       "name": "Genie2",
       "family_name": "Genie",
