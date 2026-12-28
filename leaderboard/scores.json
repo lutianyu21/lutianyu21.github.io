@@ -1077,6 +1077,128 @@
         "judge_model": "gemini-4-neon",
         "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
       }
+    },
+    {
+      "model": "biomatrix",
+      "name": "BioMatrix-4B",
+      "status": "Re-evaluated",
+      "family": "BioMat",
+      "style": "biomatrix",
+      "score": 19.75051975051975,
+      "scores": [
+        100,
+        15.92982456140351,
+        19.4187675070028,
+        20.74648837439535,
+        5.2631578947368425,
+        14.285714285714286
+      ],
+      "metrics_provisional": false,
+      "coverage": {
+        "expected": 481,
+        "answered": 481,
+        "judged": 481,
+        "unjudged": 0,
+        "correct": 95,
+        "gemini_judged": 470,
+        "manual_adjudicated": 0,
+        "assistant_reviewed": 11
+      },
+      "supplemental_review": {
+        "source": "Codex assistant",
+        "verdicts": [
+          {
+            "canonical_index": 30,
+            "answer": "no",
+            "reasoning": "The response describes binding activities but never identifies the bZIP family."
+          },
+          {
+            "canonical_index": 130,
+            "answer": "yes",
+            "reasoning": "Nucleic acid binding and both positive and negative transcriptional regulation cover both reference categories."
+          },
+          {
+            "canonical_index": 131,
+            "answer": "no",
+            "reasoning": "Generic metal binding omits the required metal, zinc."
+          },
+          {
+            "canonical_index": 229,
+            "answer": "no",
+            "reasoning": "Neither the disulfide-stabilized oligomer nor the CCH1 complex is identified."
+          },
+          {
+            "canonical_index": 244,
+            "answer": "no",
+            "reasoning": "The response claims modifications and lists activities, inconsistent with no predicted PTMs."
+          },
+          {
+            "canonical_index": 255,
+            "answer": "no",
+            "reasoning": "The response does not specify a homotrimer."
+          },
+          {
+            "canonical_index": 256,
+            "answer": "yes",
+            "reasoning": "Virion component is equivalent to localization in the virion."
+          },
+          {
+            "canonical_index": 257,
+            "answer": "no",
+            "reasoning": "A localization is given without any ligand classification."
+          },
+          {
+            "canonical_index": 281,
+            "answer": "no",
+            "reasoning": "The response lists both iron-sulfur cluster binding and metal ion binding without distinguishing the requested small-molecule ligand category from the ion option."
+          },
+          {
+            "canonical_index": 371,
+            "answer": "yes",
+            "reasoning": "Transcription factor activity and regulation of transcription identify a regulator."
+          },
+          {
+            "canonical_index": 406,
+            "answer": "no",
+            "reasoning": "The response explicitly calls the protein an enzyme, contradicting the non-enzymatic reference."
+          }
+        ]
+      },
+      "manual_adjudications": [],
+      "sample_counts": [
+        481,
+        150,
+        152,
+        153,
+        19,
+        7
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 43,
+        "Small molecules binding": 51,
+        "Targeting signals": 20,
+        "Enzyme Classification": 57,
+        "MF Categories": 33,
+        "Cleavage sites": 14,
+        "Oligomerization": 32,
+        "Transmembrane Type": 37,
+        "Primary Loc": 39,
+        "Metal Ion Binding": 34,
+        "Nucleic Acid Binding": 35,
+        "Protein Family": 40,
+        "Superfamily": 10,
+        "Functional Domains": 10,
+        "Hydrophobicity Property": 19,
+        "Structural Composition": 7
+      },
+      "source": {
+        "path": "experiments/arena_sequence_qa/BioMatrix-4B/results.json",
+        "sha256": "9908a84be05380c7eceb63e4648e0cf8f7ea2dc52259bb6c7748d3a7f4e8147f",
+        "case_count": 481,
+        "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
+        "judge_model": "gemini-4-neon",
+        "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
+      }
     }
   ],
   "reference": {
@@ -1101,7 +1223,7 @@
     "duplicates": 0,
     "missing": 0,
     "metrics_provisional": false,
-    "re_evaluated_models": 10,
+    "re_evaluated_models": 11,
     "reported_models": 0
   }
 }
