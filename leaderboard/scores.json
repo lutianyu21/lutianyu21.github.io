@@ -1079,6 +1079,397 @@
       }
     },
     {
+      "model": "trion-mdlm",
+      "name": "Trion1.0-MD",
+      "status": "Re-evaluated",
+      "family": "Trion",
+      "style": "trion",
+      "score": 53.63825363825364,
+      "scores": [
+        100,
+        50.358851674641144,
+        57.53632703081232,
+        56.860548000082886,
+        52.63157894736842,
+        71.42857142857143
+      ],
+      "metrics_provisional": false,
+      "coverage": {
+        "expected": 481,
+        "answered": 481,
+        "judged": 481,
+        "unjudged": 0,
+        "correct": 258,
+        "gemini_judged": 427,
+        "manual_adjudicated": 0,
+        "assistant_reviewed": 54
+      },
+      "supplemental_review": {
+        "source": "Codex assistant",
+        "verdicts": [
+          {
+            "canonical_index": 1,
+            "answer": "yes",
+            "reasoning": "The answer indicates no qualifying ligand or cofactor, matching None.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 4,
+            "answer": "yes",
+            "reasoning": "The response assigns the enzyme category specified by the reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 5,
+            "answer": "no",
+            "reasoning": "The answer denies binding or selects none, whereas the reference specifies a small-molecule ligand.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 18,
+            "answer": "yes",
+            "reasoning": "Zinc ions identify both metal binding and the requested metal.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 19,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 29,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 33,
+            "answer": "yes",
+            "reasoning": "The answer indicates no qualifying ligand or cofactor, matching None.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 56,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 57,
+            "answer": "yes",
+            "reasoning": "The answer indicates no qualifying ligand or cofactor, matching None.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 62,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 64,
+            "answer": "no",
+            "reasoning": "The answer denies binding or selects none, whereas the reference specifies a small-molecule ligand.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 65,
+            "answer": "yes",
+            "reasoning": "Zinc ions identify both metal binding and the requested metal.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 66,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 67,
+            "answer": "no",
+            "reasoning": "Nucleus alone omits the required membrane localization.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 95,
+            "answer": "no",
+            "reasoning": "The answer denies binding or selects none, whereas the reference specifies a small-molecule ligand.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 99,
+            "answer": "yes",
+            "reasoning": "The answer explicitly excludes both DNA and RNA binding, matching None.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 100,
+            "answer": "no",
+            "reasoning": "Homodimer alone omits the observed monomeric state.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 105,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 106,
+            "answer": "no",
+            "reasoning": "The answer denies binding or selects none, whereas the reference specifies a small-molecule ligand.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 114,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 116,
+            "answer": "no",
+            "reasoning": "The response selects none and fails to identify the lipid ligand.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 130,
+            "answer": "no",
+            "reasoning": "Only nucleic acid binding is given. The regulatory function is missing.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 132,
+            "answer": "no",
+            "reasoning": "The response selects RNA binding where DNA binding is required.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 164,
+            "answer": "no",
+            "reasoning": "The negative answer misses the ion specified in the reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 212,
+            "answer": "yes",
+            "reasoning": "Zinc ions identify both metal binding and the requested metal.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 213,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 216,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 219,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 222,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 225,
+            "answer": "no",
+            "reasoning": "Receptor differs from the required Other category.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 243,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 247,
+            "answer": "yes",
+            "reasoning": "The response identifies RNA binding as specified by the reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 256,
+            "answer": "no",
+            "reasoning": "Cytoplasm differs from the reference localization in the virion.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 257,
+            "answer": "no",
+            "reasoning": "The answer denies binding or selects none, whereas the reference specifies a small-molecule ligand.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 264,
+            "answer": "yes",
+            "reasoning": "The response assigns the enzyme category specified by the reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 269,
+            "answer": "no",
+            "reasoning": "The negative answer misses the ion specified in the reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 291,
+            "answer": "no",
+            "reasoning": "The answer denies nucleic acid binding despite the DNA-binding reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 297,
+            "answer": "yes",
+            "reasoning": "The answer indicates no qualifying ligand or cofactor, matching None.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 306,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 355,
+            "answer": "no",
+            "reasoning": "Transferase conflicts with the non-enzymatic reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 362,
+            "answer": "no",
+            "reasoning": "Transferase and oxidoreductase are different enzyme classes.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 365,
+            "answer": "no",
+            "reasoning": "The answer denies binding or selects none, whereas the reference specifies a small-molecule ligand.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 372,
+            "answer": "yes",
+            "reasoning": "The transcriptional regulator classification matches Regulator.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 373,
+            "answer": "yes",
+            "reasoning": "The answer indicates no qualifying ligand or cofactor, matching None.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 386,
+            "answer": "yes",
+            "reasoning": "The answer indicates no qualifying ligand or cofactor, matching None.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 415,
+            "answer": "no",
+            "reasoning": "The answer denies nucleic acid binding despite the DNA-binding reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 419,
+            "answer": "yes",
+            "reasoning": "The response identifies the requested DNA-binding specificity.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 420,
+            "answer": "yes",
+            "reasoning": "The stated nuclear localization matches the reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 431,
+            "answer": "yes",
+            "reasoning": "The response identifies RNA binding as specified by the reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 442,
+            "answer": "no",
+            "reasoning": "Enzyme differs from the required Other category.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 451,
+            "answer": "no",
+            "reasoning": "The response claims DNA binding while the reference specifies no nucleic acid binding.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 475,
+            "answer": "yes",
+            "reasoning": "The response identifies RNA binding as specified by the reference.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 476,
+            "answer": "no",
+            "reasoning": "Neither the final THH1 label nor the YTH1 explanation gives the YTHDF family and YTHDF1 subfamily.",
+            "confidence": 100
+          },
+          {
+            "canonical_index": 480,
+            "answer": "yes",
+            "reasoning": "The response identifies RNA binding as specified by the reference.",
+            "confidence": 100
+          }
+        ]
+      },
+      "manual_adjudications": [],
+      "sample_counts": [
+        481,
+        150,
+        152,
+        153,
+        19,
+        7
+      ],
+      "answered_fine_category_counts": {
+        "Post-translational Modifications (PTMs)": 43,
+        "Small molecules binding": 51,
+        "Targeting signals": 20,
+        "Enzyme Classification": 57,
+        "MF Categories": 33,
+        "Cleavage sites": 14,
+        "Oligomerization": 32,
+        "Transmembrane Type": 37,
+        "Primary Loc": 39,
+        "Metal Ion Binding": 34,
+        "Nucleic Acid Binding": 35,
+        "Protein Family": 40,
+        "Superfamily": 10,
+        "Functional Domains": 10,
+        "Hydrophobicity Property": 19,
+        "Structural Composition": 7
+      },
+      "source": {
+        "path": "experiments/arena_sequence_qa/Trion-MDLM/results.json",
+        "sha256": "12951a13fc993c1c68edbf3ffac96aead3434f2b5b319f576581c7cfd78b2d99",
+        "case_count": 481,
+        "judge_protocol": "tokenplan-generalqa-gemini4neon-v1",
+        "judge_model": "gemini-4-neon",
+        "protocol_sha256": "e63fda3e2d0ba874efb02ff3b051e88feba9efdd5fc449daedb920ff1dfa54e0"
+      }
+    },
+    {
       "model": "biomatrix",
       "name": "BioMatrix",
       "status": "Re-evaluated",
@@ -1223,7 +1614,7 @@
     "duplicates": 0,
     "missing": 0,
     "metrics_provisional": false,
-    "re_evaluated_models": 11,
+    "re_evaluated_models": 12,
     "reported_models": 0
   }
 }
