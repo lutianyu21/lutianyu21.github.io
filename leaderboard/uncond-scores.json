@@ -499,7 +499,7 @@
     },
     {
       "id": "native.rcsb",
-      "name": "RCSB",
+      "name": "RCSB(Mono)",
       "family": "Native",
       "style": "native",
       "control": true,
@@ -512,153 +512,148 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 329,
-      "passing_count": 439,
-      "score": 65.8,
+      "cluster_count": 288,
+      "passing_count": 491,
+      "score": 57.6,
       "scores": {
-        "plddt_overall": 85.31493773460389,
-        "ptm": 0.8201845872402191,
-        "ppl": 5.753223882061146,
-        "repeat": 2.017504264017056,
-        "rep2": 36.89309321496218,
-        "rep5": 0.2744848750238345,
-        "seq_diversity": 74.94305239179954
+        "plddt_overall": 91.34180503487588,
+        "ptm": 0.9171406042575836,
+        "ppl": 5.318865585387686,
+        "repeat": 1.3893949697574666,
+        "rep2": 35.676883657069624,
+        "rep5": 0.12936669977098472,
+        "seq_diversity": 58.65580448065173
       },
-      "source": "native.rcsb.jsonl",
-      "source_sha256": "adb3ca0a19ca1182b057f6a6803afb19c1b3e782f4b2c9b890813142a68b1ce9",
-      "sampling_note": "500-aa target bin: 79 sequences of length 500, 11 of 499, 10 of 501; other target lengths exact.",
+      "source": "native.rcsb.mono.jsonl",
+      "source_sha256": "c1f573e82db9cf920f42e489cb4fbc57eac37ab32562d9dcdd2fb2577183a9cf",
+      "sampling_note": "Exactly the 500 native full-chain sequences in B-uncond RCSB(Mono), preserving identities and target-length groups; no ProteinMPNN redesign or cropping. Monomeric assembly metadata, complete backbone, DSSP coil <50%, helix <100%, frozen length-conditioned radius-of-gyration filter. Actual length ranges: 90–110, 188–211, 289–311, 361–416, 416–510 aa.",
       "tag_style": "native",
-      "diversity_by_length": {
-        "100": {
-          "sample_count": 100,
-          "passing_count": 64,
-          "cluster_count": 53
-        },
-        "200": {
-          "sample_count": 100,
-          "passing_count": 97,
-          "cluster_count": 76
-        },
-        "300": {
-          "sample_count": 100,
-          "passing_count": 97,
-          "cluster_count": 84
-        },
-        "400": {
-          "sample_count": 100,
-          "passing_count": 92,
-          "cluster_count": 59
-        },
-        "500": {
-          "sample_count": 100,
-          "passing_count": 89,
-          "cluster_count": 59
-        }
-      },
+      "qualified_cluster_count": 288,
+      "pass_rate": 98.2,
+      "ppl_evaluator": "Profluent-Bio/progen3-3b",
+      "source_path": "trion/experiments/arena_sequence_uncond/Native/rcsb/results.jsonl",
+      "sample_count": 500,
+      "ppl_results_source": "trion/outputs/inference/rcsb_monomer_suncond_1223/results.json",
       "results_by_length": {
         "100": {
           "sample_count": 100,
-          "passing_count": 64,
-          "score": 53,
+          "passing_count": 94,
+          "cluster_count": 66,
+          "qualified_cluster_count": 66,
+          "pass_rate": 94,
+          "score": 66,
           "scores": {
-            "plddt_overall": 72.7909095287323,
-            "ptm": 0.6426011644303798,
-            "ppl": 8.067737246003592,
-            "repeat": 2.38,
-            "rep2": 18.242424242424242,
-            "rep5": 0.1770833333333327,
-            "seq_diversity": 82.8125
-          },
-          "qualified_cluster_count": 53,
-          "pass_rate": 64,
-          "cluster_count": 53
+            "plddt_overall": 81.80149126052856,
+            "ptm": 0.7857035720348358,
+            "ppl": 6.525141976798504,
+            "repeat": 1.5486426610542627,
+            "rep2": 17.8264817487095,
+            "rep5": 0.01994047619047612,
+            "seq_diversity": 70.2127659574468
+          }
         },
         "200": {
           "sample_count": 100,
-          "passing_count": 97,
-          "score": 76,
+          "passing_count": 99,
+          "cluster_count": 60,
+          "qualified_cluster_count": 60,
+          "pass_rate": 99,
+          "score": 60,
           "scores": {
-            "plddt_overall": 87.69356197118759,
-            "ptm": 0.853897296488285,
-            "ppl": 6.796300527200584,
-            "repeat": 2.42,
-            "rep2": 29.8643216080402,
-            "rep5": 0.4285714285714278,
-            "seq_diversity": 78.35051546391753
-          },
-          "qualified_cluster_count": 76,
-          "pass_rate": 97,
-          "cluster_count": 76
+            "plddt_overall": 92.40480795502663,
+            "ptm": 0.9399104237556457,
+            "ppl": 7.230154448688725,
+            "repeat": 1.4641908746037768,
+            "rep2": 30.312988766055298,
+            "rep5": 0.4070351758793969,
+            "seq_diversity": 60.60606060606061
+          }
         },
         "300": {
           "sample_count": 100,
-          "passing_count": 97,
-          "score": 84,
+          "passing_count": 98,
+          "cluster_count": 45,
+          "qualified_cluster_count": 45,
+          "pass_rate": 98,
+          "score": 45,
           "scores": {
-            "plddt_overall": 89.28827166557312,
-            "ptm": 0.8828129786252975,
-            "ppl": 5.331465063715687,
-            "repeat": 1.73,
-            "rep2": 39.55518394648829,
-            "rep5": 0.4797297297297305,
-            "seq_diversity": 86.5979381443299
-          },
-          "qualified_cluster_count": 84,
-          "pass_rate": 97,
-          "cluster_count": 84
+            "plddt_overall": 93.9394560456276,
+            "ptm": 0.9542199206352234,
+            "ppl": 4.300557176575929,
+            "repeat": 0.9427288220397312,
+            "rep2": 36.5245734943515,
+            "rep5": 0.0630366632355448,
+            "seq_diversity": 45.91836734693877
+          }
         },
         "400": {
           "sample_count": 100,
-          "passing_count": 92,
-          "score": 59,
+          "passing_count": 100,
+          "cluster_count": 57,
+          "qualified_cluster_count": 57,
+          "pass_rate": 100,
+          "score": 57,
           "scores": {
-            "plddt_overall": 88.61597922444344,
-            "ptm": 0.8667771558463574,
-            "ppl": 4.406412572081072,
-            "repeat": 1.7575,
-            "rep2": 45.34335839598997,
-            "rep5": 0.13383838383838265,
-            "seq_diversity": 64.1304347826087
-          },
-          "qualified_cluster_count": 59,
-          "pass_rate": 92,
-          "cluster_count": 59
+            "plddt_overall": 94.17680019140244,
+            "ptm": 0.954357842206955,
+            "ppl": 4.067567326698567,
+            "repeat": 1.6349815531098175,
+            "rep2": 44.754853032061426,
+            "rep5": 0.10491561765436118,
+            "seq_diversity": 57
+          }
         },
         "500": {
           "sample_count": 100,
-          "passing_count": 89,
-          "score": 59,
+          "passing_count": 100,
+          "cluster_count": 63,
+          "qualified_cluster_count": 63,
+          "pass_rate": 100,
+          "score": 63,
           "scores": {
-            "plddt_overall": 88.18596628308296,
-            "ptm": 0.8548343408107758,
-            "ppl": 4.164204001304797,
-            "repeat": 1.8000213200852804,
-            "rep2": 51.460177881868155,
-            "rep5": 0.15320149964629892,
-            "seq_diversity": 66.29213483146067
-          },
-          "qualified_cluster_count": 59,
-          "pass_rate": 89,
-          "cluster_count": 59
-        }
-      },
-      "qualified_cluster_count": 329,
-      "pass_rate": 87.8,
-      "ppl_history": {
-        "progen2": {
-          "overall": 7.071015860579844,
-          "by_length": {
-            "100": 9.915727643900384,
-            "200": 7.849810334224124,
-            "300": 6.719761452866278,
-            "400": 5.461891234344549,
-            "500": 5.407888637563887
+            "plddt_overall": 94.38646972179413,
+            "ptm": 0.9515112626552582,
+            "ppl": 4.4709069981767025,
+            "repeat": 1.3564309379797443,
+            "rep2": 48.9655212441704,
+            "rep5": 0.0519055658951445,
+            "seq_diversity": 63
           }
         }
       },
-      "ppl_evaluator": "Profluent-Bio/progen3-3b",
-      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Native/native.rcsb.jsonl"
+      "diversity_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 94,
+          "cluster_count": 66
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 99,
+          "cluster_count": 60
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 98,
+          "cluster_count": 45
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 100,
+          "cluster_count": 57
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 100,
+          "cluster_count": 63
+        }
+      },
+      "paired_backbone_source": "trion/experiments/arena_backbone_uncond/Native/rcsb-mono/results.jsonl",
+      "metric_reuse": {
+        "sequence_identity_verified": true,
+        "reused": 7,
+        "new": 493
+      }
     },
     {
       "id": "official.prompteina",
