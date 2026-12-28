@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Protein Benchmark Leaderboard · Tianyu Lu</title>
-  <meta name="description" content="Protein benchmark leaderboards for unconditional generation, sequence understanding, folding and inverse folding.">
+  <meta name="description" content="Protein benchmark leaderboards for unconditional generation, sequence understanding, monomer folding and monomer inverse folding.">
   <link rel="stylesheet" href="styles.css?v=tencent-gold-20261228">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -176,7 +176,7 @@ body { font-size:18px; }
       <a href="#text-to-sequence" aria-label="T2S: De Novo Sequence Design" title="De Novo Sequence Design">T2S</a>
       <a href="#structure-uncond" aria-label="B: Unconditional Structure Generation" title="Unconditional Structure Generation">B</a>
       <a href="#folding" aria-label="S2B: Monomer Folding" title="Monomer Folding">S2B</a>
-      <a href="#inverse-folding" aria-label="B2S: Inverse Folding" title="Inverse Folding">B2S</a>
+      <a href="#inverse-folding" aria-label="B2S: Monomer Inverse Folding" title="Monomer Inverse Folding">B2S</a>
       <a href="#sequence-understanding" aria-label="S2T: Sequence Understanding" title="Sequence Understanding">S2T</a>
     </nav>
     <section aria-labelledby="sequence-uncond-title" class="benchmark-section" id="sequence-uncond">
@@ -320,7 +320,7 @@ body { font-size:18px; }
 
     <section aria-labelledby="inverse-folding-title" class="benchmark-section" id="inverse-folding">
 <div class="generation-heading">
-<h2 id="inverse-folding-title">Inverse Folding</h2>
+<h2 id="inverse-folding-title">Monomer Inverse Folding</h2>
 <div class="length-selector folding-year-selector"><div class="folding-timeline">
 <div class="folding-year-nodes" data-family="cameo">
 <button aria-label="CAMEO2208 183 cases" aria-pressed="false" data-view="cameo2208" style="--node:3" type="button">CAMEO2208</button>
@@ -334,7 +334,7 @@ body { font-size:18px; }
 <button aria-label="PDB25 2025" aria-pressed="false" data-view="pdb-2025" style="--node:6" type="button">PDB25</button>
 <button aria-label="PDB26 2026" aria-pressed="false" data-view="pdb-2026" style="--node:7" type="button">PDB26</button>
 </div>
-<label class="sr-only" for="inverse-folding-year">Inverse Folding benchmark</label>
+<label class="sr-only" for="inverse-folding-year">Monomer Inverse Folding benchmark</label>
 <input aria-controls="inverse-folding-table" aria-valuetext="PDBdate" id="inverse-folding-year" max="8" min="0" step="1" type="range" value="0"/>
 <div class="folding-year-nodes" data-family="casp">
 <button aria-label="CASP14 2020" aria-pressed="false" data-view="casp14" style="--node:1" type="button">CASP14</button>
@@ -345,9 +345,9 @@ body { font-size:18px; }
 </div></div>
 </div>
 <span aria-live="polite" class="sr-only" id="inverse-folding-edition-label">PDB</span>
-<div aria-label="Inverse Folding metrics, scroll horizontally on small screens" class="table-wrap" role="region" tabindex="0">
+<div aria-label="Monomer Inverse Folding metrics, scroll horizontally on small screens" class="table-wrap" role="region" tabindex="0">
 <table class="leaderboard-table structure-table" data-edition="PDB" id="inverse-folding-table" aria-describedby="inverse-folding-protocol-note">
-<caption class="sr-only" id="inverse-folding-caption">PDB inverse folding metrics</caption>
+<caption class="sr-only" id="inverse-folding-caption">PDB Monomer Inverse Folding metrics</caption>
 <colgroup class="aligned-score-columns"><col class="rank-column"/><col class="model-column"/><col class="score-column"/></colgroup>
 <thead><tr>
 <th class="num" scope="col">#</th>
