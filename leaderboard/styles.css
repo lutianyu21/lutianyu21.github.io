@@ -170,5 +170,5 @@ a:focus-visible,.table-wrap:focus-visible { outline:2px solid var(--blue); outli
 
 
 /* Tencent: shared family tag and score-bar color across leaderboards. */
-.fam-tencent { background:#e8efff; color:#0045b5; }
-.fill-tencent { background:#0052d9; }
+.fam-tencent { background:#fff8cc; color:#735c00; }
+.fill-tencent { background:#c7a008; }

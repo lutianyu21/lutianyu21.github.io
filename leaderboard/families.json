@@ -198,9 +198,9 @@
     {
       "label": "Tencent",
       "id": "tencent",
-      "fill": "#0052d9",
-      "background": "#e8efff",
-      "text": "#0045b5"
+      "fill": "#c7a008",
+      "background": "#fff8cc",
+      "text": "#735c00"
     }
   ]
 }
