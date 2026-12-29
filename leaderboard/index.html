@@ -169,6 +169,10 @@ body { font-size:18px; }
     #task-radar svg { display:block; width:100%; max-width:600px; margin:auto; font:700 19px var(--sans); }
     #task-radar .axis-name { fill:#667085; }
     #task-radar figcaption { min-width:0; }
+    .radar-selection { display:flex; align-items:center; justify-content:space-between; margin:4px 0 6px; color:#64748b; font-size:.92rem; }
+    .radar-selection button { font:inherit; font-weight:700; background:none; color:var(--blue); border:0; padding:8px; cursor:pointer; }
+    .radar-selection button:disabled { color:#94a3b8; cursor:default; }
+    .radar-legend button[aria-pressed="true"]::after { content:"✓"; color:var(--accent); margin-left:auto; font-weight:700; }
     .radar-legend { display:flex; flex-direction:column; gap:6px; list-style:none; margin:0 0 20px; padding:0; }
     .radar-legend button { display:flex; align-items:center; gap:14px; width:100%; min-height:42px; border:0; border-radius:8px; padding:6px 8px; background:transparent; font:inherit; cursor:pointer; }
     .radar-legend button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
@@ -204,7 +208,8 @@ body { font-size:18px; }
     <figure id="task-radar" data-families="baker esm dplm biomatrix" aria-label="Task scores" hidden>
       <svg viewBox="0 0 440 412" role="img" aria-labelledby="radar-title radar-desc"></svg>
       <figcaption>
-        <p class="sub">Hover to highlight a family. Click or tap to pin it, then select it again to clear.</p>
+        <p class="sub">Select multiple families to compare. Hover to preview or select again to remove.</p>
+        <div class="radar-selection"><span role="status" aria-live="polite">0 selected</span><button type="button" disabled>Clear all</button></div>
         <ul class="radar-legend" aria-label="Chart legend"></ul>
         <p class="sub">CASP16 for S2B and B2S. Overall for grouped tasks. Each point shows the highest primary score in its family, excluding controls. Only DPLM scores are connected. Other families show individual scores where available.</p>
       </figcaption>
@@ -1368,25 +1373,43 @@ body { font-size:18px; }
     return {...candidates[0], candidates};
   }
   const connectedFamily = 'dplm';
-  let pinned = null;
+  const pinned = new Set();
+  const clear = figure.querySelector('.radar-selection button');
+  const count = figure.querySelector('.radar-selection span');
   function draw() {
     const list = figure.querySelector('.radar-legend');
     list.replaceChildren();
     let hovered = null, focused = null;
     const highlight = () => {
-      const active = hovered || focused || pinned;
+      const preview = hovered || focused;
+      const active = pinned.size > 0 || !!preview;
+      clear.disabled = pinned.size === 0;
+      const status = pinned.size + ' selected';
+      if (count.textContent !== status) count.textContent = status;
       for (const {family, button, marks} of series) {
-        const selected = active === family;
-        button.setAttribute('aria-pressed',String(pinned === family));
+        const selected = pinned.has(family) || preview === family;
+        button.setAttribute('aria-pressed',String(pinned.has(family)));
         for (const node of [button, ...marks]) {
           node.classList.toggle('is-active',selected);
           node.classList.toggle('is-muted',!!active && !selected);
         }
-        // Draw highlighted points last when two families have identical scores.
-        if (selected) for (const node of marks) {
+      }
+      // Keep the preview above the pinned markers at coincident scores.
+      const order = [...pinned].filter(f => f !== preview);
+      if (preview) order.push(preview);
+      for (const family of order) {
+        for (const node of series.find(s => s.family === family).marks) {
           if (node.localName !== 'polygon') svg.append(node);
         }
       }
+    };
+    clear.onclick = () => {
+      pinned.clear();
+      hovered = focused = null;
+      highlight();
+    };
+    figure.onkeydown = e => {
+      if (e.key === 'Escape') clear.onclick();
     };
     const series = figure.dataset.families.trim().split(/\s+/).map((family,index) => {
       const item = document.createElement('li');
@@ -1414,12 +1437,10 @@ body { font-size:18px; }
       });
       button.addEventListener('blur', () => { focused = null; highlight(); });
       button.addEventListener('click', () => {
-        pinned = pinned === family ? null : family;
+        if (pinned.has(family)) pinned.delete(family);
+        else pinned.add(family);
         hovered = focused = null;
         highlight();
-      });
-      button.addEventListener('keydown', e => {
-        if (e.key === 'Escape') { pinned = hovered = focused = null; highlight(); }
       });
       list.append(item);
       const baseColor = getComputedStyle(tag).color;
@@ -1481,7 +1502,9 @@ body { font-size:18px; }
       });
       for (const node of marks) node.style.setProperty('--accent',baseColor);
     }
-    if (!series.some(s => s.family === pinned)) pinned = null;
+    for (const family of pinned) {
+      if (!series.some(s => s.family === family)) pinned.delete(family);
+    }
     highlight();
     figure.hidden = false;
   }
