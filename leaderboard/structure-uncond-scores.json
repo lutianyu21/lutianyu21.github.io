@@ -108,7 +108,7 @@
       "name": "Genie3",
       "family_name": "Genie",
       "control": false,
-      "score": 86.0,
+      "score": 86,
       "passing_count": 474,
       "scores": {
         "scTM": 0.9679978,
@@ -133,7 +133,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 95,
-          "score": 56.0,
+          "score": 56,
           "scores": {
             "scTM": 0.9644502,
             "scRMSD": 0.7828101673863561,
@@ -149,7 +149,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 92,
-          "score": 88.0,
+          "score": 88,
           "scores": {
             "scTM": 0.9770902,
             "scRMSD": 0.8962245582761138,
@@ -165,7 +165,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 95.0,
+          "score": 95,
           "scores": {
             "scTM": 0.970408,
             "scRMSD": 1.1693640754014518,
@@ -181,14 +181,14 @@
         "400": {
           "sample_count": 100,
           "passing_count": 95,
-          "score": 95.0,
+          "score": 95,
           "scores": {
             "scTM": 0.9607178,
             "scRMSD": 1.4345617234157555,
             "helix": 82.61749970912933,
             "sheet": 0.11749999690800907,
             "coil": 17.265000293962657,
-            "diversity": 100.0,
+            "diversity": 100,
             "SR": 95
           },
           "designability": 95,
@@ -197,14 +197,14 @@
         "500": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 96.0,
+          "score": 96,
           "scores": {
             "scTM": 0.9673228,
             "scRMSD": 1.334397981126518,
             "helix": 82.87000006437302,
             "sheet": 0.09200000111013651,
             "coil": 17.037999934516847,
-            "diversity": 100.0,
+            "diversity": 100,
             "SR": 96
           },
           "designability": 96,
@@ -223,7 +223,7 @@
       "name": "RFD4",
       "family_name": "Baker",
       "control": false,
-      "score": 74.0,
+      "score": 74,
       "passing_count": 465,
       "scores": {
         "scTM": 0.97277422,
@@ -243,7 +243,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 97,
-          "score": 24.0,
+          "score": 24,
           "scores": {
             "scTM": 0.9786834,
             "scRMSD": 0.5089534317629073,
@@ -259,7 +259,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 86,
-          "score": 70.0,
+          "score": 70,
           "scores": {
             "scTM": 0.9482855,
             "scRMSD": 1.3823662147578006,
@@ -275,7 +275,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 91,
-          "score": 86.0,
+          "score": 86,
           "scores": {
             "scTM": 0.9679652,
             "scRMSD": 1.0799063073765611,
@@ -291,7 +291,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 93,
-          "score": 92.0,
+          "score": 92,
           "scores": {
             "scTM": 0.9777001,
             "scRMSD": 1.022956063230992,
@@ -307,14 +307,14 @@
         "500": {
           "sample_count": 100,
           "passing_count": 98,
-          "score": 98.0,
+          "score": 98,
           "scores": {
             "scTM": 0.9912369,
             "scRMSD": 0.6917395571243339,
             "helix": 68.47,
             "sheet": 11.696,
             "coil": 19.834,
-            "diversity": 100.0,
+            "diversity": 100,
             "SR": 98
           },
           "designability": 98,
@@ -361,10 +361,10 @@
             "helix": 64.3,
             "sheet": 17.16,
             "coil": 18.54,
-            "SR": 100.0,
-            "diversity": 27.0
+            "SR": 100,
+            "diversity": 27
           },
-          "designability": 100.0,
+          "designability": 100,
           "cluster_count": 27
         },
         "200": {
@@ -377,10 +377,10 @@
             "helix": 65.07,
             "sheet": 15.695,
             "coil": 19.235,
-            "SR": 96.0,
+            "SR": 96,
             "diversity": 66.66666666666667
           },
-          "designability": 96.0,
+          "designability": 96,
           "cluster_count": 64
         },
         "300": {
@@ -393,10 +393,10 @@
             "helix": 59.973333333333336,
             "sheet": 16.13,
             "coil": 23.896666666666665,
-            "SR": 89.0,
+            "SR": 89,
             "diversity": 97.75280898876404
           },
-          "designability": 89.0,
+          "designability": 89,
           "cluster_count": 87
         },
         "400": {
@@ -409,10 +409,10 @@
             "helix": 64.49000000000001,
             "sheet": 14.799999999999999,
             "coil": 20.71,
-            "SR": 90.0,
+            "SR": 90,
             "diversity": 98.88888888888889
           },
-          "designability": 90.0,
+          "designability": 90,
           "cluster_count": 89
         },
         "500": {
@@ -425,10 +425,10 @@
             "helix": 69.928,
             "sheet": 11.193999999999999,
             "coil": 18.878,
-            "SR": 92.0,
-            "diversity": 100.0
+            "SR": 92,
+            "diversity": 100
           },
-          "designability": 92.0,
+          "designability": 92,
           "cluster_count": 92
         }
       },
@@ -477,7 +477,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 57.0,
+          "score": 57,
           "scores": {
             "scTM": 0.9577711,
             "scRMSD": 0.8482171133955635,
@@ -493,7 +493,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 98,
-          "score": 81.0,
+          "score": 81,
           "scores": {
             "scTM": 0.9734328,
             "scRMSD": 0.8945358177073934,
@@ -509,7 +509,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 92,
-          "score": 87.0,
+          "score": 87,
           "scores": {
             "scTM": 0.9697578,
             "scRMSD": 1.1551489920145734,
@@ -525,7 +525,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 84,
-          "score": 82.0,
+          "score": 82,
           "scores": {
             "scTM": 0.9592637,
             "scRMSD": 1.6526325346265125,
@@ -541,14 +541,14 @@
         "500": {
           "sample_count": 100,
           "passing_count": 45,
-          "score": 45.0,
+          "score": 45,
           "scores": {
             "scTM": 0.8798785,
             "scRMSD": 4.4565333933591305,
             "helix": 65.81399962306023,
             "sheet": 2.4719999888911843,
             "coil": 31.71400038804859,
-            "diversity": 100.0,
+            "diversity": 100,
             "SR": 45
           },
           "designability": 45,
@@ -589,14 +589,14 @@
         "100": {
           "sample_count": 100,
           "passing_count": 100,
-          "score": 44.0,
+          "score": 44,
           "scores": {
             "scTM": 0.9835254,
             "scRMSD": 0.47837460895462486,
             "helix": 60.95,
             "sheet": 12.07,
             "coil": 26.979999999999997,
-            "diversity": 44.0,
+            "diversity": 44,
             "SR": 100
           },
           "designability": 100,
@@ -605,7 +605,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 99,
-          "score": 56.0,
+          "score": 56,
           "scores": {
             "scTM": 0.9875676,
             "scRMSD": 0.5774481931898883,
@@ -621,14 +621,14 @@
         "300": {
           "sample_count": 100,
           "passing_count": 100,
-          "score": 74.0,
+          "score": 74,
           "scores": {
             "scTM": 0.9923446,
             "scRMSD": 0.5557222709541845,
             "helix": 76.45333333333333,
             "sheet": 3.733333333333334,
             "coil": 19.813333333333333,
-            "diversity": 74.0,
+            "diversity": 74,
             "SR": 100
           },
           "designability": 100,
@@ -637,7 +637,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 97,
-          "score": 64.0,
+          "score": 64,
           "scores": {
             "scTM": 0.9896968,
             "scRMSD": 0.7046547134087,
@@ -653,7 +653,7 @@
         "500": {
           "sample_count": 100,
           "passing_count": 83,
-          "score": 70.0,
+          "score": 70,
           "scores": {
             "scTM": 0.9466968,
             "scRMSD": 2.4884894691381843,
@@ -704,7 +704,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 99,
-          "score": 43.0,
+          "score": 43,
           "scores": {
             "scTM": 0.9768001,
             "scRMSD": 0.5766671739946497,
@@ -720,7 +720,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 99,
-          "score": 98.0,
+          "score": 98,
           "scores": {
             "scTM": 0.9863693,
             "scRMSD": 0.6285561992593554,
@@ -736,14 +736,14 @@
         "300": {
           "sample_count": 100,
           "passing_count": 93,
-          "score": 93.0,
+          "score": 93,
           "scores": {
             "scTM": 0.9659103,
             "scRMSD": 1.2506218188363234,
             "helix": 62.949999999999996,
             "sheet": 14.233333333333334,
             "coil": 22.816666666666666,
-            "diversity": 100.0,
+            "diversity": 100,
             "SR": 93
           },
           "designability": 93,
@@ -752,14 +752,14 @@
         "400": {
           "sample_count": 100,
           "passing_count": 25,
-          "score": 25.0,
+          "score": 25,
           "scores": {
             "scTM": 0.6880918,
             "scRMSD": 9.779848275287394,
             "helix": 60.5425,
             "sheet": 14.045,
             "coil": 25.412499999999998,
-            "diversity": 100.0,
+            "diversity": 100,
             "SR": 25
           },
           "designability": 25,
@@ -768,14 +768,14 @@
         "500": {
           "sample_count": 100,
           "passing_count": 2,
-          "score": 2.0,
+          "score": 2,
           "scores": {
             "scTM": 0.3899164,
             "scRMSD": 20.182403536892686,
             "helix": 59.682,
             "sheet": 12.120000000000001,
             "coil": 28.198,
-            "diversity": 100.0,
+            "diversity": 100,
             "SR": 2
           },
           "designability": 2,
@@ -813,14 +813,14 @@
         "100": {
           "sample_count": 100,
           "passing_count": 100,
-          "score": 24.0,
+          "score": 24,
           "scores": {
             "scTM": 0.9900164,
             "scRMSD": 0.3690530557184793,
             "helix": 62.74999999999999,
             "sheet": 13.22,
             "coil": 24.03,
-            "diversity": 24.0,
+            "diversity": 24,
             "SR": 100
           },
           "designability": 100,
@@ -829,14 +829,14 @@
         "200": {
           "sample_count": 100,
           "passing_count": 100,
-          "score": 34.0,
+          "score": 34,
           "scores": {
             "scTM": 0.9917144,
             "scRMSD": 0.459576688294237,
             "helix": 68,
             "sheet": 8.075000000000001,
             "coil": 23.925,
-            "diversity": 34.0,
+            "diversity": 34,
             "SR": 100
           },
           "designability": 100,
@@ -845,7 +845,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 99,
-          "score": 39.0,
+          "score": 39,
           "scores": {
             "scTM": 0.9914652,
             "scRMSD": 0.5297527514766822,
@@ -861,7 +861,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 31.0,
+          "score": 31,
           "scores": {
             "scTM": 0.9814919,
             "scRMSD": 0.9087032862972572,
@@ -877,7 +877,7 @@
         "500": {
           "sample_count": 100,
           "passing_count": 93,
-          "score": 83.0,
+          "score": 83,
           "scores": {
             "scTM": 0.9692108,
             "scRMSD": 1.6654046555336488,
@@ -1357,14 +1357,14 @@
         "100": {
           "sample_count": 100,
           "passing_count": 100,
-          "score": 38.0,
+          "score": 38,
           "scores": {
             "scTM": 0.9748387000000001,
             "scRMSD": 0.652923432131608,
             "helix": 35.37050302626442,
             "sheet": 25.809629141154268,
             "coil": 38.81986783258131,
-            "diversity": 38.0,
+            "diversity": 38,
             "SR": 100
           },
           "designability": 100,
@@ -1373,7 +1373,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 94,
-          "score": 39.0,
+          "score": 39,
           "scores": {
             "scTM": 0.9788966,
             "scRMSD": 0.8979904166694151,
@@ -1389,7 +1389,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 25.0,
+          "score": 25,
           "scores": {
             "scTM": 0.9814416,
             "scRMSD": 0.958963947665654,
@@ -1405,7 +1405,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 28.0,
+          "score": 28,
           "scores": {
             "scTM": 0.9813511,
             "scRMSD": 1.0137874215087048,
@@ -1421,7 +1421,7 @@
         "500": {
           "sample_count": 100,
           "passing_count": 91,
-          "score": 34.0,
+          "score": 34,
           "scores": {
             "scTM": 0.9831449,
             "scRMSD": 1.0719971614113428,
@@ -1521,7 +1521,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 57,
-          "score": 16.0,
+          "score": 16,
           "scores": {
             "scTM": 0.8276747,
             "scRMSD": 3.104892292286359,
@@ -1537,7 +1537,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 73,
-          "score": 34.0,
+          "score": 34,
           "scores": {
             "scTM": 0.9262753,
             "scRMSD": 2.1558658192260283,
@@ -1553,7 +1553,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 82,
-          "score": 37.0,
+          "score": 37,
           "scores": {
             "scTM": 0.9579262,
             "scRMSD": 1.5362311717532435,
@@ -1569,7 +1569,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 88,
-          "score": 43.0,
+          "score": 43,
           "scores": {
             "scTM": 0.9753007,
             "scRMSD": 1.4631223484597178,
@@ -1585,7 +1585,7 @@
         "500": {
           "sample_count": 100,
           "passing_count": 83,
-          "score": 26.0,
+          "score": 26,
           "scores": {
             "scTM": 0.9665044,
             "scRMSD": 2.0580831306056773,
@@ -1637,7 +1637,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 55,
-          "score": 32.0,
+          "score": 32,
           "scores": {
             "scTM": 0.8261804,
             "scRMSD": 2.6121926913492617,
@@ -1653,7 +1653,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 53,
-          "score": 32.0,
+          "score": 32,
           "scores": {
             "scTM": 0.8603632,
             "scRMSD": 3.647767643970941,
@@ -1669,7 +1669,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 63,
-          "score": 33.0,
+          "score": 33,
           "scores": {
             "scTM": 0.9048639,
             "scRMSD": 2.895906971726575,
@@ -1685,7 +1685,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 48,
-          "score": 28.0,
+          "score": 28,
           "scores": {
             "scTM": 0.8999603,
             "scRMSD": 3.71790395667427,
@@ -1701,7 +1701,7 @@
         "500": {
           "sample_count": 100,
           "passing_count": 24,
-          "score": 14.0,
+          "score": 14,
           "scores": {
             "scTM": 0.8655681,
             "scRMSD": 5.675226136970221,
@@ -1788,14 +1788,14 @@
         "100": {
           "sample_count": 100,
           "passing_count": 50,
-          "score": 40.0,
+          "score": 40,
           "scores": {
             "scTM": 0.8232394,
             "scRMSD": 3.453457515528039,
             "helix": 46.410000000000004,
             "sheet": 17.47,
             "coil": 36.120000000000005,
-            "diversity": 80.0,
+            "diversity": 80,
             "SR": 50
           },
           "designability": 50,
@@ -1804,7 +1804,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 31,
-          "score": 29.0,
+          "score": 29,
           "scores": {
             "scTM": 0.796357,
             "scRMSD": 6.258500075590165,
@@ -1820,14 +1820,14 @@
         "300": {
           "sample_count": 100,
           "passing_count": 27,
-          "score": 27.0,
+          "score": 27,
           "scores": {
             "scTM": 0.83179,
             "scRMSD": 6.536307775042768,
             "helix": 44.016666666666666,
             "sheet": 17.923333333333332,
             "coil": 38.06,
-            "diversity": 100.0,
+            "diversity": 100,
             "SR": 27
           },
           "designability": 27,
@@ -1836,7 +1836,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 22,
-          "score": 21.0,
+          "score": 21,
           "scores": {
             "scTM": 0.8246033,
             "scRMSD": 7.775647869897342,
@@ -1852,14 +1852,14 @@
         "500": {
           "sample_count": 100,
           "passing_count": 20,
-          "score": 17.0,
+          "score": 17,
           "scores": {
             "scTM": 0.8149847,
             "scRMSD": 7.899078279321708,
             "helix": 36.96,
             "sheet": 22.75,
             "coil": 40.29,
-            "diversity": 85.0,
+            "diversity": 85,
             "SR": 20
           },
           "designability": 20,
@@ -2002,7 +2002,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 99,
-          "score": 37.0,
+          "score": 37,
           "scores": {
             "scTM": 0.9798811,
             "scRMSD": 0.5295092432350854,
@@ -2018,7 +2018,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 92,
-          "score": 18.0,
+          "score": 18,
           "scores": {
             "scTM": 0.968314,
             "scRMSD": 1.0624783253216719,
@@ -2034,7 +2034,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 13.0,
+          "score": 13,
           "scores": {
             "scTM": 0.9667555,
             "scRMSD": 1.3055501536629703,
@@ -2050,7 +2050,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 67,
-          "score": 19.0,
+          "score": 19,
           "scores": {
             "scTM": 0.9055853,
             "scRMSD": 2.981592986740758,
@@ -2066,7 +2066,7 @@
         "500": {
           "sample_count": 100,
           "passing_count": 45,
-          "score": 25.0,
+          "score": 25,
           "scores": {
             "scTM": 0.8896683,
             "scRMSD": 3.7314804533997066,
@@ -2112,7 +2112,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 47,
-          "score": 25.0,
+          "score": 25,
           "scores": {
             "scTM": 0.7979257,
             "scRMSD": 3.6036965133978875,
@@ -2128,7 +2128,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 60,
-          "score": 23.0,
+          "score": 23,
           "scores": {
             "scTM": 0.8727672,
             "scRMSD": 3.2535645417408188,
@@ -2144,7 +2144,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 58,
-          "score": 30.0,
+          "score": 30,
           "scores": {
             "scTM": 0.8992922,
             "scRMSD": 3.7847271311107713,
@@ -2160,7 +2160,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 33,
-          "score": 20.0,
+          "score": 20,
           "scores": {
             "scTM": 0.8416892,
             "scRMSD": 6.9606556897828336,
@@ -2176,14 +2176,14 @@
         "500": {
           "sample_count": 100,
           "passing_count": 22,
-          "score": 11.0,
+          "score": 11,
           "scores": {
             "scTM": 0.8128813,
             "scRMSD": 9.859097767734532,
             "helix": 45.788000000000004,
             "sheet": 15.136,
             "coil": 39.076,
-            "diversity": 50.0,
+            "diversity": 50,
             "SR": 22
           },
           "designability": 22,
@@ -2222,7 +2222,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 31,
-          "score": 22.0,
+          "score": 22,
           "scores": {
             "scTM": 0.7332339,
             "scRMSD": 5.026622475054087,
@@ -2238,7 +2238,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 39,
-          "score": 25.0,
+          "score": 25,
           "scores": {
             "scTM": 0.8194603,
             "scRMSD": 4.736184964242133,
@@ -2254,7 +2254,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 31,
-          "score": 23.0,
+          "score": 23,
           "scores": {
             "scTM": 0.8380229,
             "scRMSD": 5.775749442554259,
@@ -2270,7 +2270,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 34,
-          "score": 16.0,
+          "score": 16,
           "scores": {
             "scTM": 0.837478,
             "scRMSD": 7.484360821462504,
@@ -2286,7 +2286,7 @@
         "500": {
           "sample_count": 100,
           "passing_count": 19,
-          "score": 12.0,
+          "score": 12,
           "scores": {
             "scTM": 0.8381821,
             "scRMSD": 7.229086992816333,
@@ -2386,7 +2386,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 59,
-          "score": 37.0,
+          "score": 37,
           "scores": {
             "scTM": 0.8315764999999999,
             "scRMSD": 2.580873496251161,
@@ -2402,7 +2402,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 44,
-          "score": 23.0,
+          "score": 23,
           "scores": {
             "scTM": 0.7979372,
             "scRMSD": 4.526783884822475,
@@ -2418,7 +2418,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 19,
-          "score": 11.0,
+          "score": 11,
           "scores": {
             "scTM": 0.7439707,
             "scRMSD": 6.599341075599508,
@@ -2434,14 +2434,14 @@
         "400": {
           "sample_count": 100,
           "passing_count": 1,
-          "score": 1.0,
+          "score": 1,
           "scores": {
             "scTM": 0.6212607,
             "scRMSD": 11.559124025074148,
             "helix": 71.2525,
             "sheet": 8.815000000000001,
             "coil": 19.9325,
-            "diversity": 100.0,
+            "diversity": 100,
             "SR": 1
           },
           "designability": 1,
@@ -2450,7 +2450,7 @@
         "500": {
           "sample_count": 100,
           "passing_count": 0,
-          "score": 0.0,
+          "score": 0,
           "scores": {
             "scTM": 0.5266542,
             "scRMSD": 15.415225037469181,
@@ -2510,7 +2510,7 @@
         "100": {
           "sample_count": 100,
           "passing_count": 98,
-          "score": 18.0,
+          "score": 18,
           "scores": {
             "scTM": 0.978316,
             "scRMSD": 0.5749232808604376,
@@ -2526,7 +2526,7 @@
         "200": {
           "sample_count": 100,
           "passing_count": 96,
-          "score": 7.0,
+          "score": 7,
           "scores": {
             "scTM": 0.9565357,
             "scRMSD": 1.2097502122640824,
@@ -2542,7 +2542,7 @@
         "300": {
           "sample_count": 100,
           "passing_count": 90,
-          "score": 11.0,
+          "score": 11,
           "scores": {
             "scTM": 0.9465713,
             "scRMSD": 1.7646781068383415,
@@ -2558,7 +2558,7 @@
         "400": {
           "sample_count": 100,
           "passing_count": 86,
-          "score": 13.0,
+          "score": 13,
           "scores": {
             "scTM": 0.9478424,
             "scRMSD": 2.3636219074408444,
@@ -2574,7 +2574,7 @@
         "500": {
           "sample_count": 100,
           "passing_count": 84,
-          "score": 22.0,
+          "score": 22,
           "scores": {
             "scTM": 0.9283606,
             "scRMSD": 3.0697911247008465,
@@ -2594,7 +2594,7 @@
     },
     {
       "id": "official.esm3_open_cot",
-      "name": "ESM3-open",
+      "name": "ESM3-open(CoT)",
       "variant_label": "SS → structure CoT",
       "family_name": "ESM",
       "family": "ESM",
@@ -2608,14 +2608,14 @@
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "sample_count": 500,
       "passing_count": 95,
-      "score": 9.0,
+      "score": 9,
       "results_by_length": {
         "100": {
           "sample_count": 100,
           "passing_count": 42,
           "cluster_count": 17,
-          "score": 17.0,
-          "designability": 42.0,
+          "score": 17,
+          "designability": 42,
           "scores": {
             "scTM": 0.7718207,
             "scRMSD": 3.7864305069307744,
@@ -2630,8 +2630,8 @@
           "sample_count": 100,
           "passing_count": 32,
           "cluster_count": 15,
-          "score": 15.0,
-          "designability": 32.0,
+          "score": 15,
+          "designability": 32,
           "scores": {
             "scTM": 0.7040746,
             "scRMSD": 7.563624893148193,
@@ -2646,8 +2646,8 @@
           "sample_count": 100,
           "passing_count": 11,
           "cluster_count": 8,
-          "score": 8.0,
-          "designability": 11.0,
+          "score": 8,
+          "designability": 11,
           "scores": {
             "scTM": 0.5957651,
             "scRMSD": 12.103454324932473,
@@ -2662,8 +2662,8 @@
           "sample_count": 100,
           "passing_count": 8,
           "cluster_count": 3,
-          "score": 3.0,
-          "designability": 8.0,
+          "score": 3,
+          "designability": 8,
           "scores": {
             "scTM": 0.5169294,
             "scRMSD": 18.140077404690118,
@@ -2678,13 +2678,13 @@
           "sample_count": 100,
           "passing_count": 2,
           "cluster_count": 2,
-          "score": 2.0,
-          "designability": 2.0,
+          "score": 2,
+          "designability": 2,
           "scores": {
             "scTM": 0.3998119,
             "scRMSD": 23.146372336251012,
             "SR": 2,
-            "diversity": 100.0,
+            "diversity": 100,
             "helix": null,
             "sheet": null,
             "coil": null
@@ -2708,7 +2708,7 @@
         "coil": null
       },
       "designability": 19,
-      "mean_cluster_count": 9.0
+      "mean_cluster_count": 9
     },
     {
       "id": "official.esm3_open",
@@ -2739,79 +2739,79 @@
           "sample_count": 100,
           "passing_count": 20,
           "cluster_count": 11,
-          "score": 11.0,
-          "designability": 20.0,
+          "score": 11,
+          "designability": 20,
           "scores": {
             "scTM": 0.6500449,
             "scRMSD": 6.071310457226467,
             "helix": 62.97979797979798,
             "sheet": 11.272727272727273,
             "coil": 25.747474747474747,
-            "SR": 20.0,
-            "diversity": 55.0
+            "SR": 20,
+            "diversity": 55
           }
         },
         "200": {
           "sample_count": 100,
           "passing_count": 5,
           "cluster_count": 5,
-          "score": 5.0,
-          "designability": 5.0,
+          "score": 5,
+          "designability": 5,
           "scores": {
             "scTM": 0.5592832,
             "scRMSD": 11.57539924459309,
             "helix": 58.38693467336683,
             "sheet": 9.487437185929648,
             "coil": 32.12562814070352,
-            "SR": 5.0,
-            "diversity": 100.0
+            "SR": 5,
+            "diversity": 100
           }
         },
         "300": {
           "sample_count": 100,
           "passing_count": 2,
           "cluster_count": 2,
-          "score": 2.0,
-          "designability": 2.0,
+          "score": 2,
+          "designability": 2,
           "scores": {
             "scTM": 0.4891829,
             "scRMSD": 16.082357053244678,
             "helix": 51.90969899665552,
             "sheet": 9.678929765886288,
             "coil": 38.41137123745819,
-            "SR": 2.0,
-            "diversity": 100.0
+            "SR": 2,
+            "diversity": 100
           }
         },
         "400": {
           "sample_count": 100,
           "passing_count": 2,
           "cluster_count": 1,
-          "score": 1.0,
-          "designability": 2.0,
+          "score": 1,
+          "designability": 2,
           "scores": {
             "scTM": 0.4372863,
             "scRMSD": 20.87273743443581,
             "helix": 51.91979949874687,
             "sheet": 6.93734335839599,
             "coil": 41.14285714285714,
-            "SR": 2.0,
-            "diversity": 50.0
+            "SR": 2,
+            "diversity": 50
           }
         },
         "500": {
           "sample_count": 100,
           "passing_count": 0,
           "cluster_count": 0,
-          "score": 0.0,
-          "designability": 0.0,
+          "score": 0,
+          "designability": 0,
           "scores": {
             "scTM": 0.3255641,
             "scRMSD": 26.088672556100768,
             "helix": 44.53306613226452,
             "sheet": 6.933867735470941,
             "coil": 48.53306613226453,
-            "SR": 0.0,
+            "SR": 0,
             "diversity": null
           }
         }
@@ -2862,5 +2862,15 @@
     "score": "K (number of clusters among designable structures); Overall = arithmetic mean of the five K values",
     "overall": "equal-weight arithmetic average of the five length metrics, including score; not sum or pooled clustering. If a per-length diversity is undefined, Overall diversity is null (no dropping bins).",
     "limitations": "Historical N/CA/C/O RMSD except Genie2/Genie3 CA-only; preserves existing filter and is not an exact reproduction of LAProteina CA-only designability. Existing DSSP/P-SEA reused; no new DSSP or novelty."
-  }
+  },
+  "display_groups": [
+    {
+      "id": "esm3_open",
+      "primary_model": "official.esm3_open_cot",
+      "comparison_models": [
+        "official.esm3_open"
+      ],
+      "ranking_setting": "CoT"
+    }
+  ]
 }
