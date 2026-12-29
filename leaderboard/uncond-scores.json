@@ -4842,7 +4842,7 @@
     },
     {
       "id": "offcial.esm3_open",
-      "name": "ESM3",
+      "name": "ESM3-open",
       "family": "ESM",
       "style": "esm",
       "control": false,

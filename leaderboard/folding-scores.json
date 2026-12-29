@@ -6040,7 +6040,7 @@
       "casp_evaluation_protocol": "arena_dream_casp_v1"
     },
     {
-      "name": "ESM3",
+      "name": "ESM3-open",
       "casp_domain_results_sha256": "baaf90a7c67b46b229be6eb9379a37c14ac6cce3faa385b4beb08f2db61950cd",
       "casp_evaluation_protocol": "arena_dream_casp_v1"
     },
