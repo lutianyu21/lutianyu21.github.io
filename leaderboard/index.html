@@ -200,7 +200,7 @@ body { font-size:18px; }
       <svg viewBox="0 0 440 412" role="img" aria-labelledby="radar-title radar-desc"></svg>
       <figcaption>
         <ul class="radar-legend" aria-label="Chart legend"></ul>
-        <p class="sub">CASP16 for S2B and B2S. Overall for grouped tasks. Missing scores plot at 0.</p>
+        <p class="sub">CASP16 for S2B and B2S. Overall for grouped tasks. Missing tasks are skipped; adjacent available points are connected.</p>
       </figcaption>
     </figure>
     <nav class="benchmark-tabs" aria-label="Benchmark sections">
@@ -1065,7 +1065,7 @@ body { font-size:18px; }
       item.style.setProperty('--series',color);
       item.setAttribute('aria-label',tag.textContent + (diamond ? ': dashed line, diamond markers' : ': solid line, circle markers'));
       const results = axes.map(([, , selector]) => bestScore(selector, family));
-      return {family, name:tag.textContent, diamond, color, results, scores:results.map(r => r?.score ?? 0)};
+      return {family, name:tag.textContent, diamond, color, results, scores:results.map(r => r?.score ?? null)};
     });
     svg.replaceChildren();
     function add(name, attrs, text) {
@@ -1076,10 +1076,10 @@ body { font-size:18px; }
       return node;
     }
     add('title',{id:'radar-title'},'Best score by task and family');
-    add('desc',{id:'radar-desc'},series.map(({name,results}) => name + ' ' + axes.map(([code],i) => code + ' ' + (results[i]?.score.toFixed(2) ?? 'unavailable, plotted at zero')).join(', ')).join('. '));
+    add('desc',{id:'radar-desc'},series.map(({name,results}) => name + ' ' + axes.map(([code],i) => code + ' ' + (results[i]?.score.toFixed(2) ?? 'unavailable, skipped')).join(', ')).join('. '));
     const point = (i,r) => [220+r*Math.cos(i*Math.PI/4),206-r*Math.sin(i*Math.PI/4)];
     const radius = value => 153*Math.pow(value/100,0.65);
-    const points = values => values.map((v,i)=>point(i,radius(v)).join(',')).join(' ');
+    const points = values => values.flatMap((v,i) => v === null ? [] : [point(i,radius(v)).join(',')]).join(' ');
     for (const tick of [100,80,60,40,20]) {
       add('polygon',{points:points(axes.map(()=>tick)),fill:tick===100?'#f8fbff':'none',stroke:tick===100?'#8da5ba':'#c4d2df','stroke-width':tick===100?1.6:1});
     }
@@ -1090,7 +1090,9 @@ body { font-size:18px; }
       add('text',{x,y:y+6,class:'axis-name','text-anchor':'middle'},code);
     });
     for (const {family,color,scores,diamond} of series) {
-      add('polygon',{'data-series':family,points:points(scores),fill:color,'fill-opacity':0.08,stroke:color,'stroke-width':diamond?3:4,'stroke-dasharray':diamond?'6 4':'none','stroke-linejoin':'round'});
+      const count = scores.filter(v => v !== null).length;
+      if (count < 2) continue;
+      add(count > 2 ? 'polygon' : 'polyline',{'data-series':family,points:points(scores),fill:count > 2 ? color : 'none','fill-opacity':0.08,stroke:color,'stroke-width':diamond?3:4,'stroke-dasharray':diamond?'6 4':'none','stroke-linejoin':'round'});
     }
     for (const tick of [20,40,60,80,100]) {
       const [x,y]=point(0.5,radius(tick)*Math.cos(Math.PI/8));
@@ -1100,7 +1102,7 @@ body { font-size:18px; }
     const labels = [];
     for (const {family,color,scores,diamond,results} of series) {
       scores.forEach((v,i) => {
-        if (!v) return;
+        if (v === null) return;
         const [cx,cy] = point(i,radius(v));
         const style = {fill:color,stroke:'white','stroke-width':2};
         const marker = diamond
@@ -1109,7 +1111,7 @@ body { font-size:18px; }
         const tip = document.createElementNS(svg.namespaceURI,'title');
         tip.textContent = results[i].model + ' · ' + v.toFixed(2);
         marker.append(tip);
-        if (scores[(i+7)%8] || scores[(i+1)%8]) return;
+        if (scores[(i+7)%8] !== null || scores[(i+1)%8] !== null) return;
         const x = cx + (i===2 || i===6 ? 12 : 0);
         const y = cy + (i===2 || i===6 ? 5 : -12);
         if (labels.some(([a,b]) => Math.abs(a-x)<46 && Math.abs(b-y)<18)) return;
