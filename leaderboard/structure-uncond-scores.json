@@ -2838,6 +2838,313 @@
       "selection": "Minimum available-reference N/CA/C/O RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
       "metric_note": "Original terminal O is absent and excluded from RMSD (4L-1 reference atoms); not imputed. PDB ALA labels are placeholders, not sampled sequences. Original DSSP reused. ESM3-open 1.4B, official SDK default structure-track sampler, 20 steps; not the 98B paper setting.",
       "restoration_results": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/esm3_backbone_restore_1229/results.json"
+    },
+    {
+      "id": "official.biomatrix_budget500",
+      "name": "BioMatrix†",
+      "family_name": "BioMat",
+      "family": "BioMat",
+      "style": "biomatrix",
+      "tag_style": "biomatrix",
+      "control": false,
+      "co_design": false,
+      "generation_task": "structure_only",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_count": 321,
+      "attempt_count": 500,
+      "passing_count": 95,
+      "score": 16.0,
+      "results_by_length": {
+        "100": {
+          "sample_count": 56,
+          "sample_budget": 100,
+          "passing_count": 13,
+          "cluster_count": 11,
+          "score": 11.0,
+          "designability": 23.214285714285715,
+          "scores": {
+            "scTM": 0.6516919642857143,
+            "scRMSD": 6.387621586986335,
+            "helix": 48.0343900491886,
+            "sheet": 13.579873337922516,
+            "coil": 38.38573661288888,
+            "SR": 23.214285714285715,
+            "diversity": 84.61538461538461
+          }
+        },
+        "200": {
+          "sample_count": 98,
+          "sample_budget": 100,
+          "passing_count": 29,
+          "cluster_count": 24,
+          "score": 24.0,
+          "designability": 29.591836734693878,
+          "scores": {
+            "scTM": 0.6466274489795918,
+            "scRMSD": 8.99325590738045,
+            "helix": 41.53333055322536,
+            "sheet": 16.639630758393064,
+            "coil": 41.82703868838157,
+            "SR": 29.591836734693878,
+            "diversity": 82.75862068965517
+          }
+        },
+        "300": {
+          "sample_count": 93,
+          "sample_budget": 100,
+          "passing_count": 30,
+          "cluster_count": 25,
+          "score": 25.0,
+          "designability": 32.25806451612903,
+          "scores": {
+            "scTM": 0.6679644086021506,
+            "scRMSD": 10.151369308642957,
+            "helix": 41.54388359860674,
+            "sheet": 15.556484711748169,
+            "coil": 42.89963168964509,
+            "SR": 32.25806451612903,
+            "diversity": 83.33333333333333
+          }
+        },
+        "400": {
+          "sample_count": 55,
+          "sample_budget": 100,
+          "passing_count": 20,
+          "cluster_count": 17,
+          "score": 17.0,
+          "designability": 36.36363636363637,
+          "scores": {
+            "scTM": 0.6710450909090909,
+            "scRMSD": 11.028440506705666,
+            "helix": 40.839360420195405,
+            "sheet": 15.350480625305588,
+            "coil": 43.81015895449901,
+            "SR": 36.36363636363637,
+            "diversity": 85.0
+          }
+        },
+        "500": {
+          "sample_count": 19,
+          "sample_budget": 100,
+          "passing_count": 3,
+          "cluster_count": 3,
+          "score": 3.0,
+          "designability": 15.789473684210526,
+          "scores": {
+            "scTM": 0.6102057894736842,
+            "scRMSD": 13.044422203540803,
+            "helix": 37.19909364968732,
+            "sheet": 16.146669707695747,
+            "coil": 46.65423664261694,
+            "SR": 15.789473684210526,
+            "diversity": 100.0
+          }
+        }
+      },
+      "source": "experiments/arena_backbone_uncond/BioMat/biomatrix-natural/results.jsonl",
+      "source_sha256": "b797252e2e3931a09d5ea9354ccc6fcb2e94e206222e95075be2fcf7046f798e",
+      "scRMSD_atoms": "N/CA/C/O (O reconstructed)",
+      "secondary_method": "DSSP",
+      "results": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/biomatrix_buncond_paired_1229/natural/results.json",
+      "generation_protocol": {
+        "model": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/model_zoo/QizhiPei/BioMatrix-4B-SFT",
+        "decoder_model": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/model_zoo/Mahdip72/gcp-vqvae-large",
+        "decoder_code": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/thirdparty/BioMatrix/gcp_vqvae/thirdparty/vq_encoder_decoder",
+        "decoder_commit": "953892be5c34d2e015498c58aeab261fe75d9fca",
+        "prompt": "Generate a protein backbone structure.",
+        "count": 500,
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "batch_size": 16,
+        "max_new_tokens": 1536,
+        "decoder_max_length": 1280,
+        "seed": 38,
+        "attention": "sdpa",
+        "precision": "bf16",
+        "length_control": "none: natural end-of-structure; no forced length, cropping, sequence or functional conditioning",
+        "temperature_provenance": "Explicit local setting; exact uncond temperature is not disclosed in the paper",
+        "paper": "https://arxiv.org/html/2606.22138v1#S7.SS2.SSS4",
+        "sampling": "First 500 attempts, half-open bins [50,150,250,350,450,550), first 100 per bin, no replacement/cropping/quality selection",
+        "prompt_provenance": "Local task-only instruction; exact published evaluation prompt unavailable",
+        "implementation": "Hugging Face Transformers, not the paper vLLM runtime",
+        "enable_thinking": false
+      },
+      "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+      "length_mode": "natural_eos_budget500_cap100",
+      "metric_note": "Natural termination bins [50,150,250,350,450,550); first 500 attempts, cap 100/bin, no replacement. Per-bin SR denominator is the accepted sample count, matching sequence pass_rate; Score remains K for the 100-slot budget. Overall is mean of five bin metrics, no pooled clustering.",
+      "scores": {
+        "scTM": 0.6495069404500463,
+        "scRMSD": 9.921021902651242,
+        "SR": 27.443459402591103,
+        "diversity": 87.14146772767462,
+        "helix": 41.83001165418069,
+        "sheet": 15.454627828213017,
+        "coil": 42.7153605176063
+      },
+      "designability": 27.443459402591103,
+      "mean_cluster_count": 16.0,
+      "secondary_structure_protocol": {
+        "tool": "MDTraj DSSP",
+        "version": "1.10.3",
+        "simplified": false,
+        "helix": "H/G/I",
+        "sheet": "E/B",
+        "coil": "T/S/space",
+        "denominator": "all residues; no unassigned residues",
+        "source": "O-reconstructed evaluation reference; original N/CA/C unchanged",
+        "aggregation": "per-protein then per-length mean; Overall mean of five bins",
+        "force_reference_checks": 5
+      }
+    },
+    {
+      "id": "official.biomatrix",
+      "name": "BioMatrix",
+      "family_name": "BioMat",
+      "family": "BioMat",
+      "style": "biomatrix",
+      "tag_style": "biomatrix",
+      "control": false,
+      "co_design": false,
+      "generation_task": "structure_only",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_count": 500,
+      "attempt_count": 500,
+      "passing_count": 17,
+      "score": 3.0,
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "sample_budget": 100,
+          "passing_count": 2,
+          "cluster_count": 2,
+          "score": 2.0,
+          "designability": 2.0,
+          "scores": {
+            "scTM": 0.4502707,
+            "scRMSD": 9.95253361146604,
+            "helix": 35.53,
+            "sheet": 11.06,
+            "coil": 53.410000000000004,
+            "SR": 2.0,
+            "diversity": 100.0
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "sample_budget": 100,
+          "passing_count": 2,
+          "cluster_count": 2,
+          "score": 2.0,
+          "designability": 2.0,
+          "scores": {
+            "scTM": 0.468876,
+            "scRMSD": 13.618753729130658,
+            "helix": 37.515,
+            "sheet": 12.83,
+            "coil": 49.655,
+            "SR": 2.0,
+            "diversity": 100.0
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "sample_budget": 100,
+          "passing_count": 8,
+          "cluster_count": 7,
+          "score": 7.0,
+          "designability": 8.0,
+          "scores": {
+            "scTM": 0.4771595,
+            "scRMSD": 15.90239914535505,
+            "helix": 35.54666666666667,
+            "sheet": 15.126666666666667,
+            "coil": 49.32666666666667,
+            "SR": 8.0,
+            "diversity": 87.5
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "sample_budget": 100,
+          "passing_count": 4,
+          "cluster_count": 3,
+          "score": 3.0,
+          "designability": 4.0,
+          "scores": {
+            "scTM": 0.4089308,
+            "scRMSD": 20.748552438022806,
+            "helix": 35.1125,
+            "sheet": 12.4725,
+            "coil": 52.415,
+            "SR": 4.0,
+            "diversity": 75.0
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "sample_budget": 100,
+          "passing_count": 1,
+          "cluster_count": 1,
+          "score": 1.0,
+          "designability": 1.0,
+          "scores": {
+            "scTM": 0.3501914,
+            "scRMSD": 26.540022771071712,
+            "helix": 31.57,
+            "sheet": 12.518,
+            "coil": 55.912,
+            "SR": 1.0,
+            "diversity": 100.0
+          }
+        }
+      },
+      "source": "experiments/arena_backbone_uncond/BioMat/biomatrix-force/results.jsonl",
+      "source_sha256": "19e697630e03d7a7b4a9024758df829ca865de244d2799be280b675a354cf8cc",
+      "scRMSD_atoms": "N/CA/C/O (O reconstructed)",
+      "secondary_method": "DSSP",
+      "results": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/biomatrix_buncond_paired_1229/force/results.json",
+      "generation_protocol": {
+        "model": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/model_zoo/QizhiPei/BioMatrix-4B-SFT",
+        "decoder_model": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/model_zoo/Mahdip72/gcp-vqvae-large",
+        "decoder_code": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/thirdparty/BioMatrix/gcp_vqvae/thirdparty/vq_encoder_decoder",
+        "decoder_commit": "953892be5c34d2e015498c58aeab261fe75d9fca",
+        "prompt": "Generate a protein backbone structure with exactly {length} residues.",
+        "count": 500,
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "top_k": 0,
+        "batch_size": 16,
+        "max_new_tokens": 500,
+        "decoder_max_length": 1280,
+        "seed": 38,
+        "attention": "sdpa",
+        "precision": "bf16",
+        "length_control": "Exactly L structure tokens from the 4096-token structure vocabulary; early EOS disallowed; no post-generation length selection or cropping",
+        "temperature_provenance": "Explicit local setting; exact uncond temperature is not disclosed in the paper",
+        "paper": "https://arxiv.org/html/2606.22138v1#S7.SS2.SSS4",
+        "sampling": "100 independent draws at each exact length 100/200/300/400/500",
+        "prompt_provenance": "Local task-only instruction; exact published evaluation prompt unavailable",
+        "implementation": "Hugging Face Transformers, not the paper vLLM runtime",
+        "enable_thinking": false,
+        "model_kind": "sft",
+        "length_mode": "exact",
+        "prefix": "<|prot_3d_start|>"
+      },
+      "selection": "min N/CA/C/O Kabsch RMSD across 8 candidates; reference-length-normalized CA TMus from same candidate",
+      "length_mode": "force_exact",
+      "metric_note": "Exact length, 100 designs per length; reused validated generation and all 4000 refolds from 2026-12-01.",
+      "scores": {
+        "scTM": 0.43108568,
+        "scRMSD": 17.352452339009254,
+        "SR": 3.4,
+        "diversity": 92.5,
+        "helix": 35.054833333333335,
+        "sheet": 12.801433333333334,
+        "coil": 52.14373333333334
+      },
+      "designability": 3.4,
+      "mean_cluster_count": 3.0
     }
   ],
   "length_views": {
@@ -2853,7 +3160,8 @@
     "rcsb_500": "100 complete chains per target; actual ranges 90–110/188–211/289–311/361–416/416–510 aa. Maximum allowed deviation ±100 aa; no cropping."
   },
   "metric_notes": {
-    "†": "† Cα-only scRMSD (Genie2/Genie3); their designability filter uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA."
+    "†": "† Cα-only scRMSD (Genie2/Genie3); their designability filter uses the same Cα RMSD threshold. Genie2/Genie3 secondary structure: P-SEA.",
+    "BioMatrix†": "Natural termination, first 500 attempts, accepted length bins capped at 100 each; paired with forced exact length. Rank by natural setting; Overall mean of five length metrics."
   },
   "native_control_note": "Native AF-SP / AF-ESM: 100 complete, uncropped chains per length from existing AFDB/ESM predictions; ProteinMPNN best-of-8 with ESMFold2, N/CA/C/O scRMSD. Native controls do not receive numeric ranks.",
   "rcsb_control_note": "RCSB(Mono): 500 complete original deposited monomeric chains, 100 per target length (100/200/300/400/500 aa). Exact monomeric assembly metadata; DSSP coil <50%, helix <100%; frozen length-conditioned radius-of-gyration filter. No cropping or missing-coordinate filling; exact sequence deduplication, no score-based selection. One-to-one nearest-length assignment within ±100 aa. Actual length ranges: 90–110, 188–211, 289–311, 361–416, 416–510 aa; the 500 group includes shorter chains. ProteinMPNN best-of-8 / ESMFold2-Fast, minimum N/CA/C/O scRMSD with same-candidate scTM; DSSP. Operationalized DPLM2 code filters, not an exact reproduction of the paper Native set. Native control, Ctrl.",
@@ -2883,6 +3191,14 @@
         "official.esm3_open"
       ],
       "ranking_setting": "CoT"
+    },
+    {
+      "id": "biomatrix",
+      "primary_model": "official.biomatrix_budget500",
+      "comparison_models": [
+        "official.biomatrix"
+      ],
+      "ranking_setting": "natural termination"
     }
   ]
 }
