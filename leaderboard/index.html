@@ -180,11 +180,11 @@ body { font-size:18px; }
     .radar-legend li { display:flex; align-items:center; gap:14px; }
     .radar-legend .fam-pill { font-size:1rem; padding:2px 8px; }
     .radar-key { position:relative; display:inline-block; width:48px; height:0; border-top:2px solid var(--series); flex:none; }
-    .radar-key::after { content:""; position:absolute; left:19px; top:-6px; width:8px; height:8px; background:var(--series); border:1.5px solid white; border-radius:50%; box-sizing:content-box; }
+    .radar-key::after { content:""; position:absolute; left:20.5px; top:-4.5px; width:5px; height:5px; background:var(--series); border:1px solid white; border-radius:50%; box-sizing:content-box; }
     .radar-key.square { border-top:2px dotted var(--series); }
     .radar-key.square::after { border-radius:0; }
     .radar-key.diamond { border-top:2px dashed var(--series); }
-    .radar-key.diamond::after { border-radius:1px; transform:rotate(45deg); top:-6px; }
+    .radar-key.diamond::after { border-radius:1px; transform:rotate(45deg); top:-4.5px; }
     @media(max-width:740px) {
       #task-radar:not([hidden]) { grid-template-columns:minmax(0,540px); gap:8px; margin:14px auto; }
       #task-radar figcaption { padding:0 4px; }
@@ -1246,10 +1246,10 @@ body { font-size:18px; }
       scores.forEach((v,i) => {
         if (v === null) return;
         const [cx,cy] = point(i,radius(v));
-        const style = {fill:color,stroke:'white','stroke-width':1.5};
+        const style = {fill:color,stroke:'white','stroke-width':0.7};
         const marker = diamond || square
-          ? add('rect',{x:cx-4,y:cy-4,width:8,height:8,transform:diamond ? 'rotate(45 '+cx+' '+cy+')' : '',...style})
-          : add('circle',{cx,cy,r:4.5,...style});
+          ? add('rect',{x:cx-2.25,y:cy-2.25,width:4.5,height:4.5,transform:diamond ? 'rotate(45 '+cx+' '+cy+')' : '',...style})
+          : add('circle',{cx,cy,r:2.5,...style});
         const tip = document.createElementNS(svg.namespaceURI,'title');
         tip.textContent = results[i].model + ' · ' + v.toFixed(2);
         marker.append(tip);
