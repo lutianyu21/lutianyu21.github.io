@@ -219,7 +219,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
         <p class="sub">Select multiple families to compare. Hover to preview or select again to remove.</p>
         <div class="radar-selection"><span role="status" aria-live="polite">0 selected</span><button type="button" disabled>Clear all</button></div>
         <ul class="radar-legend" aria-label="Chart legend"></ul>
-        <p class="sub">0–100 · 10 points per ring · Unavailable scores are plotted at 0.</p>
+        <p class="sub">Each axis starts at 0. Hover over a task to see its range.</p>
       </figcaption>
     </figure>
     <nav class="benchmark-tabs" aria-label="Benchmark sections">
@@ -1393,7 +1393,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     ['S2B','Folding','#folding-view-casp16'],
     ['B2S','Inverse folding','#inverse-folding-view-casp16']
   ];
-  function bestScore(selector, family) {
+  function rankedScores(selector) {
     const source = document.querySelector(selector);
     const rows = (source?.content || source)?.querySelectorAll('tr') || [];
     const candidates = [];
@@ -1401,7 +1401,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       if (row.dataset.control === 'true' || row.classList.contains('control-row')) continue;
       // Only the primary family and score participate, even when controls share the row.
       const primary = row.cells[1]?.querySelector('.fam-pill');
-      if (!primary?.classList.contains('fam-' + family) || primary.classList.contains('fam-ctrl')) continue;
+      if (!primary || primary.classList.contains('fam-ctrl')) continue;
       const cell = row.querySelector('td[data-metric="Score"]') || row.cells[2];
       const major = cell?.querySelector('.setting-line[data-setting-value]');
       const raw = (major ? major.dataset.settingValue : cell?.dataset.value)?.trim();
@@ -1411,11 +1411,19 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       const model = label.textContent.trim();
       // Ranked base variants have their own primary scores. Dev and control rows are filtered above.
       const variant = selector === '#inverse-folding-view-casp16' && row.dataset.variant;
-      candidates.push({score:Number(raw), model:variant ? model + '-' + variant : model});
+      candidates.push({classes:primary.classList, score:Number(raw), model:variant ? model + '-' + variant : model});
     }
-    if (!candidates.length) return null;
-    candidates.sort((a,b) => b.score - a.score);
-    return {...candidates[0], candidates};
+    return candidates.sort((a,b) => b.score - a.score);
+  }
+  function bestScore(rows, family) {
+    const candidates = rows.filter(row => row.classes.contains('fam-' + family));
+    return candidates.length ? {...candidates[0], candidates} : null;
+  }
+  function axisLimit(rows) {
+    // Zero remains the origin. All ranked rows set the scale, even for families outside the legend.
+    const peak = rows[0]?.score;
+    if (!(peak > 0)) return null;
+    return Math.min(100, 5 * Math.ceil(peak * 1.05 / 5));
   }
   const connectedFamilies = new Set(['dplm', 'biomatrix', 'trion', 'amix']);
   const pinned = new Set();
@@ -1456,6 +1464,8 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     figure.onkeydown = e => {
       if (e.key === 'Escape') clear.onclick();
     };
+    const ranked = axes.map(([, , selector]) => rankedScores(selector));
+    const limits = ranked.map(axisLimit);
     const series = figure.dataset.families.trim().split(/\s+/).map((family,index) => {
       const item = document.createElement('li');
       const mark = document.createElement('span');
@@ -1495,7 +1505,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       item.style.setProperty('--series',color);
       button.style.setProperty('--accent',baseColor);
       button.setAttribute('aria-label',tag.textContent + (connectedFamilies.has(family) ? ': solid line, ' : ': points only, ') + (square ? 'square markers' : diamond ? 'diamond markers' : 'circle markers'));
-      const results = axes.map(([, , selector]) => bestScore(selector, family));
+      const results = ranked.map(rows => bestScore(rows, family));
       return {family, button, baseColor, marks:[], name:tag.textContent, diamond, square, color, results, scores:results.map(r => r?.score ?? 0)};
     });
     svg.replaceChildren();
@@ -1512,8 +1522,8 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       const angle = 2 * Math.PI * i / axes.length;
       return [220 + r * Math.sin(angle), 206 - r * Math.cos(angle)];
     };
-    const radius = value => 153 * value / 100;
-    const points = values => values.map((v,i) => point(i,radius(v)).join(',')).join(' ');
+    const radius = (i,value) => limits[i] ? 153 * value / limits[i] : 0;
+    const points = values => values.map((v,i) => point(i,radius(i,v)).join(',')).join(' ');
     for (let tick=10; tick>=1; tick--) {
       add('polygon',{points:axes.map((_,i) => point(i,153*tick/10).join(',')).join(' '),fill:tick===10?'#ffffff':'none',stroke:tick===10?'#cbd2da':'#e5e9ee','stroke-width':tick===10?1:0.8});
     }
@@ -1523,7 +1533,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       const [x,y] = point(i,181);
       const label = add('text',{x,y:y+6,class:'axis-name','text-anchor':'middle'},code);
       const hint = document.createElementNS(svg.namespaceURI,'title');
-      hint.textContent = title;
+      hint.textContent = title + (limits[i] ? ' · 0–' + limits[i] : ranked[i].length ? ' · All scores are zero' : ' · No scores yet');
       label.setAttribute('aria-label',hint.textContent);
       label.append(hint);
     });
@@ -1536,7 +1546,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       scores.forEach((v,i) => {
         // Missing scores share the centre marker. Only measured scores get individual tooltips.
         if (!results[i]) return;
-        const [cx,cy] = point(i,radius(v));
+        const [cx,cy] = point(i,radius(i,v));
         const style = {fill:color,stroke:'white','stroke-width':0.7};
         const marker = diamond || square
           ? add('rect',{x:cx-2.25,y:cy-2.25,width:4.5,height:4.5,transform:diamond ? 'rotate(45 '+cx+' '+cy+')' : '',...style})
