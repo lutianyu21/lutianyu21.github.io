@@ -2621,9 +2621,9 @@
             "scRMSD": 3.7864305069307744,
             "SR": 42,
             "diversity": 40.476190476190474,
-            "helix": null,
-            "sheet": null,
-            "coil": null
+            "helix": 49.96969696969697,
+            "sheet": 18.555555555555557,
+            "coil": 31.47474747474747
           }
         },
         "200": {
@@ -2637,9 +2637,9 @@
             "scRMSD": 7.563624893148193,
             "SR": 32,
             "diversity": 46.875,
-            "helix": null,
-            "sheet": null,
-            "coil": null
+            "helix": 55.09045226130653,
+            "sheet": 11.78894472361809,
+            "coil": 33.120603015075375
           }
         },
         "300": {
@@ -2653,9 +2653,9 @@
             "scRMSD": 12.103454324932473,
             "SR": 11,
             "diversity": 72.72727272727273,
-            "helix": null,
-            "sheet": null,
-            "coil": null
+            "helix": 52.27759197324414,
+            "sheet": 10.31438127090301,
+            "coil": 37.408026755852845
           }
         },
         "400": {
@@ -2669,9 +2669,9 @@
             "scRMSD": 18.140077404690118,
             "SR": 8,
             "diversity": 37.5,
-            "helix": null,
-            "sheet": null,
-            "coil": null
+            "helix": 51.75939849624061,
+            "sheet": 8.235588972431076,
+            "coil": 40.00501253132832
           }
         },
         "500": {
@@ -2685,30 +2685,42 @@
             "scRMSD": 23.146372336251012,
             "SR": 2,
             "diversity": 100,
-            "helix": null,
-            "sheet": null,
-            "coil": null
+            "helix": 51.388777555110224,
+            "sheet": 6.3867735470941875,
+            "coil": 42.22444889779559
           }
         }
       },
       "source": "official.esm3_open_cot.jsonl",
-      "source_sha256": "7f932b0bbaa579e82f432d636fc14c00ac00007931ad93ed4d636fcd5010c6c5",
+      "source_sha256": "cfe84c91c8614da6e693f6445bccc031978cc927e57815bbd2f250d388734c0d",
       "scRMSD_atoms": "N/CA/C/O (available reference atoms)",
-      "secondary_method": "not_requested",
+      "secondary_method": "DSSP",
       "selection": "min Kabsch RMSD over all available reference N/CA/C/O; same-candidate reference-length-normalized CA TMus",
-      "metric_note": "LSD SS → structure protocol, both temperatures 0.7; other decoding choices recorded explicitly. Terminal O absent and excluded. DSSP not requested.",
+      "metric_note": "LSD SS → structure protocol, both temperatures 0.7; other decoding choices recorded explicitly. Terminal O absent and excluded. DSSP on original backbone; terminal residue lacks O and is unassigned, excluded from composition denominator as in Direct.",
       "results": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/cpt_uncond/esm3_open_ss_cot_1229/results.json",
       "scores": {
         "scTM": 0.59768034,
         "scRMSD": 12.947991893190514,
         "SR": 19,
         "diversity": 59.51569264069264,
-        "helix": null,
-        "sheet": null,
-        "coil": null
+        "helix": 52.0971834511197,
+        "sheet": 11.056248813920384,
+        "coil": 36.84656773495992
       },
       "designability": 19,
-      "mean_cluster_count": 9
+      "mean_cluster_count": 9,
+      "dssp_results": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/esm3_cot_dssp_1229/results.json",
+      "dssp_protocol": {
+        "tool": "MDTraj DSSP",
+        "version": "1.10.3",
+        "simplified": false,
+        "helix": "H/G/I",
+        "sheet": "E/B",
+        "coil": "T/S/space",
+        "denominator": "DSSP-assigned residues; one terminal NA per structure excluded, matching Direct",
+        "source": "original generated structure; no O imputation, coordinate edits, refold or resampling",
+        "aggregation": "per-protein fractions, per-length arithmetic mean, Overall arithmetic mean of five lengths"
+      }
     },
     {
       "id": "official.esm3_open",
