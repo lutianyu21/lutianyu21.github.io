@@ -219,7 +219,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
         <p class="sub">Select multiple families to compare. Hover to preview or select again to remove.</p>
         <div class="radar-selection"><span role="status" aria-live="polite">0 selected</span><button type="button" disabled>Clear all</button></div>
         <ul class="radar-legend" aria-label="Chart legend"></ul>
-        <p class="sub">Each axis starts at 0. Hover over a task to see its range.</p>
+        <p class="sub">T2S uses IPR only. Each axis starts at 0. Hover over a task to see its range.</p>
       </figcaption>
     </figure>
     <nav class="benchmark-tabs" aria-label="Benchmark sections">
@@ -1386,7 +1386,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   const svg = figure.querySelector('svg');
   // Clockwise from noon, using fixed views independent of table controls.
   const axes = [
-    ['T2S','Sequence design','#t2s-table tbody[data-t2s-view="overall"]'],
+    ['T2S','Sequence design (IPR)','#t2s-table tbody[data-t2s-view="ipr"]'],
     ['S2T','Sequence QA','#lb-table tbody'],
     ['B2T','Structure QA','#structure-understanding tbody'],
     ['T2B','Structure design','#text-to-structure tbody'],
