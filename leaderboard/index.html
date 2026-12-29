@@ -1406,7 +1406,7 @@ body { font-size:18px; }
     candidates.sort((a,b) => b.score - a.score);
     return {...candidates[0], candidates};
   }
-  const connectedFamily = 'dplm';
+  const connectedFamilies = new Set(['dplm', 'biomatrix']);
   const pinned = new Set();
   const clear = figure.querySelector('.radar-selection button');
   const count = figure.querySelector('.radar-selection span');
@@ -1451,7 +1451,7 @@ body { font-size:18px; }
       const square = family === 'biomatrix';
       const diamond = !square && index % 2 === 1;
       mark.className = 'radar-key' + (square ? ' square' : diamond ? ' diamond' : '');
-      if (family !== connectedFamily) mark.classList.add('points-only');
+      if (!connectedFamilies.has(family)) mark.classList.add('points-only');
       mark.setAttribute('aria-hidden','true');
       const tag = document.createElement('span');
       tag.className = 'fam-pill fam-' + family;
@@ -1483,7 +1483,7 @@ body { font-size:18px; }
       const color = 'rgb(' + rgb.map(v => Math.round(v * 0.50 + 255 * 0.50)).join(',') + ')';
       item.style.setProperty('--series',color);
       button.style.setProperty('--accent',baseColor);
-      button.setAttribute('aria-label',tag.textContent + (family === connectedFamily ? ': solid line, ' : ': points only, ') + (square ? 'square markers' : diamond ? 'diamond markers' : 'circle markers'));
+      button.setAttribute('aria-label',tag.textContent + (connectedFamilies.has(family) ? ': solid line, ' : ': points only, ') + (square ? 'square markers' : diamond ? 'diamond markers' : 'circle markers'));
       const results = axes.map(([, , selector]) => bestScore(selector, family));
       return {family, button, baseColor, marks:[], name:tag.textContent, diamond, square, color, results, scores:results.map(r => r?.score ?? null)};
     });
@@ -1510,7 +1510,7 @@ body { font-size:18px; }
       add('text',{x,y:y+6,class:'axis-name','text-anchor':'middle'},code);
     });
     for (const {family,color,scores,marks} of series) {
-      if (family !== connectedFamily || scores.filter(v => v !== null).length < 3) continue;
+      if (!connectedFamilies.has(family) || scores.filter(v => v !== null).length < 3) continue;
       marks.push(add('polygon',{'data-series':family,points:points(scores),fill:color,'fill-opacity':0.025,stroke:color,'stroke-width':2,'stroke-linejoin':'round'}));
     }
     add('circle',{cx:220,cy:206,r:2.5,fill:'#b5bdc8',stroke:'white','stroke-width':1});
