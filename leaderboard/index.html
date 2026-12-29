@@ -219,7 +219,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
         <p class="sub">Select multiple families to compare. Hover to preview or select again to remove.</p>
         <div class="radar-selection"><span role="status" aria-live="polite">0 selected</span><button type="button" disabled>Clear all</button></div>
         <ul class="radar-legend" aria-label="Chart legend"></ul>
-        <p class="sub">Best primary score per family, excluding controls · CASP16 for S2B/B2S · Overall for grouped tasks</p>
+        <p class="sub">Each axis uses its own scale. Hover over a task to see its range.</p>
       </figcaption>
     </figure>
     <nav class="benchmark-tabs" aria-label="Benchmark sections">
@@ -1403,7 +1403,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       if (row.dataset.control === 'true' || row.classList.contains('control-row')) continue;
       // Only the primary family and score participate, even when controls share the row.
       const primary = row.cells[1]?.querySelector('.fam-pill');
-      if (!primary?.classList.contains('fam-' + family) || primary.classList.contains('fam-ctrl')) continue;
+      if (!primary || primary.classList.contains('fam-ctrl') || (family && !primary.classList.contains('fam-' + family))) continue;
       const cell = row.querySelector('td[data-metric="Score"]') || row.cells[2];
       const major = cell?.querySelector('.setting-line[data-setting-value]');
       const raw = (major ? major.dataset.settingValue : cell?.dataset.value)?.trim();
@@ -1412,7 +1412,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       label.querySelectorAll('.sr-only').forEach(el => el.remove());
       const model = label.textContent.trim();
       // Unconditional generation stores variants separately in its Overall template.
-      if (source.content && /^(Amix2-AR|Trion1\.0-MD)/.test(model)) continue;
+      if (family && source.content && /^(Amix2-AR|Trion1\.0-MD)/.test(model)) continue;
       const variant = selector === '#inverse-folding-view-casp16' && row.dataset.variant;
       candidates.push({score:Number(raw), model:variant ? model + '-' + variant : model});
     }
@@ -1512,16 +1512,34 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     add('title',{id:'radar-title'},'Best score by task and family');
     add('desc',{id:'radar-desc'},series.map(({name,results}) => name + ' ' + axes.map(([code],i) => code + ' ' + (results[i]?.score.toFixed(2) ?? 'unavailable, skipped')).join(', ')).join('. '));
     const point = (i,r) => [220+r*Math.cos(i*Math.PI/4),206-r*Math.sin(i*Math.PI/4)];
-    const radius = value => 153*value/100;
-    const points = values => values.flatMap((v,i) => v === null ? [] : [point(i,radius(v)).join(',')]).join(' ');
-    for (let tick=100; tick>=10; tick-=10) {
-      add('polygon',{points:points(axes.map(()=>tick)),fill:tick===100?'#ffffff':'none',stroke:tick===100?'#cbd2da':'#e5e9ee','stroke-width':tick===100?1:0.8});
+    // Each axis uses all ranked primary scores, including families outside the legend.
+    // Leave a small margin so the lowest marker stays clear of the shared centre.
+    const ranges = axes.map(([, , selector]) => {
+      const rows = bestScore(selector, null)?.candidates;
+      if (!rows?.length) return null;
+      const lo = rows[rows.length - 1].score, hi = rows[0].score;
+      const pad = (hi - lo) * 0.1 || 1;
+      return {min: Math.max(0, Math.floor(lo - pad)), max: Math.min(100, Math.ceil(hi + pad))};
+    });
+    function radius(i, value) {
+      const range = ranges[i];
+      if (!range || range.max <= range.min) return 0;
+      return 153 * (value - range.min) / (range.max - range.min);
+    }
+    const points = values => values.flatMap((v,i) => v === null ? [] : [point(i,radius(i,v)).join(',')]).join(' ');
+    for (let tick=10; tick>=1; tick--) {
+      add('polygon',{points:axes.map((_,i) => point(i,153*tick/10).join(',')).join(' '),fill:tick===10?'#ffffff':'none',stroke:tick===10?'#cbd2da':'#e5e9ee','stroke-width':tick===10?1:0.8});
     }
     axes.forEach(([code,title],i) => {
       const [x2,y2] = point(i,153);
       add('line',{x1:220,y1:206,x2,y2,stroke:'#e5e9ee','stroke-width':0.8});
       const [x,y] = point(i,181);
-      add('text',{x,y:y+6,class:'axis-name','text-anchor':'middle'},code);
+      const label = add('text',{x,y:y+6,class:'axis-name','text-anchor':'middle'},code);
+      const range = ranges[i];
+      const hint = document.createElementNS(svg.namespaceURI,'title');
+      hint.textContent = title + (range ? ' · ' + range.min + '–' + range.max : ' · No scores yet');
+      label.setAttribute('aria-label',hint.textContent);
+      label.append(hint);
     });
     for (const {family,color,scores,marks} of series) {
       if (!connectedFamilies.has(family) || scores.filter(v => v !== null).length < 3) continue;
@@ -1531,7 +1549,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     for (const {family,color,scores,square,diamond,results,marks,baseColor} of series) {
       scores.forEach((v,i) => {
         if (v === null) return;
-        const [cx,cy] = point(i,radius(v));
+        const [cx,cy] = point(i,radius(i,v));
         const style = {fill:color,stroke:'white','stroke-width':0.7};
         const marker = diamond || square
           ? add('rect',{x:cx-2.25,y:cy-2.25,width:4.5,height:4.5,transform:diamond ? 'rotate(45 '+cx+' '+cy+')' : '',...style})
@@ -1562,7 +1580,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   observer.observe(figure,{attributes:true,attributeFilter:['data-families']});
   for (const [, , selector] of axes) {
     const source = document.querySelector(selector);
-    if (source) observer.observe(source.content || source,{subtree:true,childList:true,attributes:true,attributeFilter:['data-value']});
+    if (source) observer.observe(source.content || source,{subtree:true,childList:true,attributes:true,attributeFilter:['data-value','data-setting-value','data-control']});
   }
 })();
 </script>
