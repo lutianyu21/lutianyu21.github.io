@@ -171,20 +171,18 @@ body { font-size:18px; }
 }
 </style>
   <style id="task-radar-style">
-    #task-radar:not([hidden]) { display:grid; grid-template-columns:minmax(0,460px) minmax(330px,414px); gap:clamp(16px,5vw,68px); justify-content:center; align-items:center; margin:20px auto; }
+    #task-radar:not([hidden]) { display:grid; grid-template-columns:minmax(0,460px) minmax(180px,260px); gap:clamp(16px,5vw,68px); justify-content:center; align-items:center; margin:20px auto; }
     #task-radar svg { display:block; width:100%; max-width:460px; margin:auto; font:700 19px var(--sans); }
     #task-radar .axis-name { fill:#36526c; }
     #task-radar .scale { font-size:13px; fill:#637689; paint-order:stroke; stroke:white; stroke-width:4px; stroke-linejoin:round; }
     #task-radar figcaption { min-width:0; }
-    .radar-scores { width:100%; margin:0 0 12px; border-collapse:collapse; table-layout:fixed; line-height:1.2; }
-    .radar-scores :is(th,td) { text-align:center; white-space:normal; padding:5px 2px; border-bottom:1px dashed var(--rule); background:transparent; }
-    .radar-scores tr > th:first-child { text-align:left; width:19%; font-size:1rem; }
-    .radar-scores .fam-pill { font-size:1rem; padding:2px 8px; }
-    .radar-scores i { display:inline-block; vertical-align:middle; width:10px; height:10px; background:var(--series); border-radius:50%; margin-right:7px; }
-    .radar-scores i.diamond { border-radius:1px; transform:rotate(45deg); }
-    .radar-scores b { font-size:1rem; font-variant-numeric:tabular-nums; color:var(--series); }
-    .radar-scores small { display:block; color:var(--muted); font-size:.83rem; overflow-wrap:anywhere; }
-    .radar-scores .missing { color:var(--subtle); font-size:.95rem; }
+    .radar-legend { display:flex; flex-direction:column; gap:18px; list-style:none; margin:0 0 20px; padding:0; }
+    .radar-legend li { display:flex; align-items:center; gap:14px; }
+    .radar-legend .fam-pill { font-size:1rem; padding:2px 8px; }
+    .radar-key { position:relative; display:inline-block; width:48px; height:0; border-top:4px solid var(--series); flex:none; }
+    .radar-key::after { content:""; position:absolute; left:18px; top:-7px; width:10px; height:10px; background:var(--series); border:2px solid white; border-radius:50%; box-sizing:content-box; }
+    .radar-key.diamond { border-top:3px dashed var(--series); }
+    .radar-key.diamond::after { border-radius:1px; transform:rotate(45deg); top:-8px; }
     @media(max-width:740px) {
       #task-radar:not([hidden]) { grid-template-columns:minmax(0,420px); gap:8px; margin:14px auto; }
       #task-radar figcaption { padding:0 4px; }
@@ -201,7 +199,7 @@ body { font-size:18px; }
     <figure id="task-radar" data-families="baker esm" aria-label="Task scores" hidden>
       <svg viewBox="0 0 440 412" role="img" aria-labelledby="radar-title radar-desc"></svg>
       <figcaption>
-        <table class="radar-scores" aria-label="Highest ranked score by family in each task"></table>
+        <ul class="radar-legend" aria-label="Chart legend"></ul>
         <p class="sub">CASP16 for S2B and B2S. Overall for grouped tasks. Missing scores plot at 0.</p>
       </figcaption>
     </figure>
@@ -1050,52 +1048,24 @@ body { font-size:18px; }
     return best;
   }
   function draw() {
-    const list = figure.querySelector('.radar-scores');
+    const list = figure.querySelector('.radar-legend');
     list.replaceChildren();
-    const header = list.createTHead().insertRow();
-    const body = list.createTBody();
-    function heading(row, text, scope) {
-      const th = document.createElement('th');
-      th.scope = scope;
-      th.textContent = text;
-      row.append(th);
-      return th;
-    }
-    heading(header,'Task','col');
     const series = figure.dataset.families.trim().split(/\s+/).map((family,index) => {
-      const cell = heading(header,'','col');
-      const mark = document.createElement('i');
-      mark.setAttribute('aria-hidden','true');
+      const item = document.createElement('li');
+      const mark = document.createElement('span');
       const diamond = index % 2 === 1;
-      if (diamond) mark.className = 'diamond';
+      mark.className = 'radar-key' + (diamond ? ' diamond' : '');
+      mark.setAttribute('aria-hidden','true');
       const tag = document.createElement('span');
       tag.className = 'fam-pill fam-' + family;
       tag.textContent = document.querySelector('.leaderboard-table .fam-' + family)?.textContent.trim() || family;
-      cell.append(mark,tag);
+      item.append(mark,tag);
+      list.append(item);
       const color = getComputedStyle(tag).color;
-      cell.style.setProperty('--series',color);
+      item.style.setProperty('--series',color);
+      item.setAttribute('aria-label',tag.textContent + (diamond ? ': dashed line, diamond markers' : ': solid line, circle markers'));
       const results = axes.map(([, , selector]) => bestScore(selector, family));
       return {family, name:tag.textContent, diamond, color, results, scores:results.map(r => r?.score ?? 0)};
-    });
-    axes.forEach(([code,title],i) => {
-      const row = body.insertRow();
-      heading(row,code,'row').title = title;
-      for (const {color,results} of series) {
-        const cell = row.insertCell();
-        const result = results[i];
-        if (!result) {
-          cell.textContent = '0';
-          cell.className = 'missing';
-          cell.title = 'Score unavailable';
-          continue;
-        }
-        cell.style.setProperty('--series',color);
-        const value = document.createElement('b');
-        value.textContent = result.score.toFixed(2);
-        const model = document.createElement('small');
-        model.textContent = result.model;
-        cell.append(value,model);
-      }
     });
     svg.replaceChildren();
     function add(name, attrs, text) {
