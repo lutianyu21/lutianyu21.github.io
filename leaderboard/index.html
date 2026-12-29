@@ -219,7 +219,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
         <p class="sub">Select multiple families to compare. Hover to preview or select again to remove.</p>
         <div class="radar-selection"><span role="status" aria-live="polite">0 selected</span><button type="button" disabled>Clear all</button></div>
         <ul class="radar-legend" aria-label="Chart legend"></ul>
-        <p class="sub">All axes use a 0–100 scale. Each ring represents 10 points.</p>
+        <p class="sub">0–100 · 10 points per ring · Unavailable scores are plotted at 0.</p>
       </figcaption>
     </figure>
     <nav class="benchmark-tabs" aria-label="Benchmark sections">
@@ -1384,16 +1384,14 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
 (() => {
   const figure = document.getElementById('task-radar');
   const svg = figure.querySelector('svg');
-  // Order starts at three o'clock and runs counterclockwise. Use fixed views, independent of table controls.
+  // Clockwise from noon, using fixed views independent of table controls.
   const axes = [
-    ['S2B','Folding','#folding-view-casp16'],
-    ['B2T','Structure QA','#structure-understanding tbody'],
-    ['B','Structure generation','#structure-uncond template[data-length-view="overall"]'],
-    ['T2B','Structure design','#text-to-structure tbody'],
-    ['B2S','Inverse folding','#inverse-folding-view-casp16'],
+    ['T2S','Sequence design','#t2s-table tbody[data-t2s-view="overall"]'],
     ['S2T','Sequence QA','#lb-table tbody'],
-    ['S','Sequence generation','#sequence-uncond template[data-length-view="overall"]'],
-    ['T2S','Sequence design','#t2s-table tbody[data-t2s-view="overall"]']
+    ['B2T','Structure QA','#structure-understanding tbody'],
+    ['T2B','Structure design','#text-to-structure tbody'],
+    ['S2B','Folding','#folding-view-casp16'],
+    ['B2S','Inverse folding','#inverse-folding-view-casp16']
   ];
   function bestScore(selector, family) {
     const source = document.querySelector(selector);
@@ -1498,7 +1496,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       button.style.setProperty('--accent',baseColor);
       button.setAttribute('aria-label',tag.textContent + (connectedFamilies.has(family) ? ': solid line, ' : ': points only, ') + (square ? 'square markers' : diamond ? 'diamond markers' : 'circle markers'));
       const results = axes.map(([, , selector]) => bestScore(selector, family));
-      return {family, button, baseColor, marks:[], name:tag.textContent, diamond, square, color, results, scores:results.map(r => r?.score ?? null)};
+      return {family, button, baseColor, marks:[], name:tag.textContent, diamond, square, color, results, scores:results.map(r => r?.score ?? 0)};
     });
     svg.replaceChildren();
     function add(name, attrs, text) {
@@ -1509,10 +1507,13 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       return node;
     }
     add('title',{id:'radar-title'},'Best score by task and family');
-    add('desc',{id:'radar-desc'},series.map(({name,results}) => name + ' ' + axes.map(([code],i) => code + ' ' + (results[i]?.score.toFixed(2) ?? 'unavailable, skipped')).join(', ')).join('. '));
-    const point = (i,r) => [220+r*Math.cos(i*Math.PI/4),206-r*Math.sin(i*Math.PI/4)];
+    add('desc',{id:'radar-desc'},series.map(({name,results}) => name + ' ' + axes.map(([code],i) => code + ' ' + (results[i]?.score.toFixed(2) ?? 'unavailable, plotted at 0')).join(', ')).join('. '));
+    const point = (i,r) => {
+      const angle = 2 * Math.PI * i / axes.length;
+      return [220 + r * Math.sin(angle), 206 - r * Math.cos(angle)];
+    };
     const radius = value => 153 * value / 100;
-    const points = values => values.flatMap((v,i) => v === null ? [] : [point(i,radius(v)).join(',')]).join(' ');
+    const points = values => values.map((v,i) => point(i,radius(v)).join(',')).join(' ');
     for (let tick=10; tick>=1; tick--) {
       add('polygon',{points:axes.map((_,i) => point(i,153*tick/10).join(',')).join(' '),fill:tick===10?'#ffffff':'none',stroke:tick===10?'#cbd2da':'#e5e9ee','stroke-width':tick===10?1:0.8});
     }
@@ -1527,13 +1528,14 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       label.append(hint);
     });
     for (const {family,color,scores,marks} of series) {
-      if (!connectedFamilies.has(family) || scores.filter(v => v !== null).length < 3) continue;
+      if (!connectedFamilies.has(family) || !scores.some(v => v > 0)) continue;
       marks.push(add('polygon',{'data-series':family,points:points(scores),fill:color,'fill-opacity':0.025,stroke:color,'stroke-width':2,'stroke-linejoin':'round'}));
     }
     add('circle',{cx:220,cy:206,r:2.5,fill:'#b5bdc8',stroke:'white','stroke-width':1});
     for (const {family,color,scores,square,diamond,results,marks,baseColor} of series) {
       scores.forEach((v,i) => {
-        if (v === null) return;
+        // Missing scores share the centre marker. Only measured scores get individual tooltips.
+        if (!results[i]) return;
         const [cx,cy] = point(i,radius(v));
         const style = {fill:color,stroke:'white','stroke-width':0.7};
         const marker = diamond || square
