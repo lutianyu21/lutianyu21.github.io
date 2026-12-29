@@ -2591,6 +2591,123 @@
       "clustering_source_results_sha256": "f8054b8d1602e2be9bb3e6274b8f7de27b4249335168cb3779d514bea7173fb8",
       "designability": 90.8,
       "mean_cluster_count": 14.2
+    },
+    {
+      "id": "official.esm3_open",
+      "name": "ESM3-open",
+      "family_name": "ESM",
+      "family": "ESM",
+      "style": "esm",
+      "tag_style": "esm",
+      "control": false,
+      "co_design": false,
+      "generation_task": "structure_only",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; no native generated sequence",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_count": 500,
+      "passing_count": 29,
+      "score": 3.8,
+      "scores": {
+        "scTM": 0.49227228,
+        "scRMSD": 16.138095349120164,
+        "helix": 53.945859456166346,
+        "sheet": 8.862061063682027,
+        "coil": 37.19207948015163,
+        "SR": 5.8,
+        "diversity": null
+      },
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 20,
+          "cluster_count": 11,
+          "score": 11.0,
+          "designability": 20.0,
+          "scores": {
+            "scTM": 0.6500449,
+            "scRMSD": 6.071310457226467,
+            "helix": 62.97979797979798,
+            "sheet": 11.272727272727273,
+            "coil": 25.747474747474747,
+            "SR": 20.0,
+            "diversity": 55.0
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 5,
+          "cluster_count": 5,
+          "score": 5.0,
+          "designability": 5.0,
+          "scores": {
+            "scTM": 0.5592832,
+            "scRMSD": 11.57539924459309,
+            "helix": 58.38693467336683,
+            "sheet": 9.487437185929648,
+            "coil": 32.12562814070352,
+            "SR": 5.0,
+            "diversity": 100.0
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 2,
+          "cluster_count": 2,
+          "score": 2.0,
+          "designability": 2.0,
+          "scores": {
+            "scTM": 0.4891829,
+            "scRMSD": 16.082357053244678,
+            "helix": 51.90969899665552,
+            "sheet": 9.678929765886288,
+            "coil": 38.41137123745819,
+            "SR": 2.0,
+            "diversity": 100.0
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 2,
+          "cluster_count": 1,
+          "score": 1.0,
+          "designability": 2.0,
+          "scores": {
+            "scTM": 0.4372863,
+            "scRMSD": 20.87273743443581,
+            "helix": 51.91979949874687,
+            "sheet": 6.93734335839599,
+            "coil": 41.14285714285714,
+            "SR": 2.0,
+            "diversity": 50.0
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 0,
+          "cluster_count": 0,
+          "score": 0.0,
+          "designability": 0.0,
+          "scores": {
+            "scTM": 0.3255641,
+            "scRMSD": 26.088672556100768,
+            "helix": 44.53306613226452,
+            "sheet": 6.933867735470941,
+            "coil": 48.53306613226453,
+            "SR": 0.0,
+            "diversity": null
+          }
+        }
+      },
+      "designability": 5.8,
+      "mean_cluster_count": 3.8,
+      "source": "official.esm3_open.jsonl",
+      "source_sha256": "11afe190a150d3b001490d3dbee4a6a684a3029d15bf558aeb42de35842ccd8e",
+      "clustering_source_results_sha256": "11afe190a150d3b001490d3dbee4a6a684a3029d15bf558aeb42de35842ccd8e",
+      "scRMSD_atoms": "N/CA/C/O (available reference atoms)",
+      "secondary_method": "DSSP",
+      "selection": "Minimum available-reference N/CA/C/O RMSD of eight ProteinMPNN/ESMFold2 candidates; same-candidate scTM",
+      "metric_note": "Original terminal O is absent and excluded from RMSD (4L-1 reference atoms); not imputed. PDB ALA labels are placeholders, not sampled sequences. Original DSSP reused. ESM3-open 1.4B, official SDK default structure-track sampler, 20 steps; not the 98B paper setting.",
+      "restoration_results": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/esm3_backbone_restore_1229/results.json"
     }
   ],
   "length_views": {
