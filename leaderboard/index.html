@@ -1345,7 +1345,7 @@ body { font-size:18px; }
   function bestScore(selector, family) {
     const source = document.querySelector(selector);
     const rows = (source?.content || source)?.querySelectorAll('tr') || [];
-    let best = null;
+    const candidates = [];
     for (const row of rows) {
       if (row.dataset.control === 'true' || row.classList.contains('control-row')) continue;
       // Only the primary family and score participate, even when controls share the row.
@@ -1360,9 +1360,12 @@ body { font-size:18px; }
       const model = label.textContent.trim();
       // Unconditional generation stores variants separately in its Overall template.
       if (source.content && /^(Amix2-AR|Trion1\.0-MD)/.test(model)) continue;
-      if (!best || Number(raw) > best.score) best = {score:Number(raw), model};
+      const variant = selector === '#inverse-folding-view-casp16' && row.dataset.variant;
+      candidates.push({score:Number(raw), model:variant ? model + '-' + variant : model});
     }
-    return best;
+    if (!candidates.length) return null;
+    candidates.sort((a,b) => b.score - a.score);
+    return {...candidates[0], candidates};
   }
   const connectedFamily = 'dplm';
   let pinned = null;
@@ -1465,7 +1468,13 @@ body { font-size:18px; }
           ? add('rect',{x:cx-2.25,y:cy-2.25,width:4.5,height:4.5,transform:diamond ? 'rotate(45 '+cx+' '+cy+')' : '',...style})
           : add('circle',{cx,cy,r:2.5,...style});
         const tip = document.createElementNS(svg.namespaceURI,'title');
-        tip.textContent = results[i].model + ' · ' + v.toFixed(2);
+        const result = results[i];
+        const details = axes[i][0] === 'B2S'
+          ? ['B2S · CASP16', ...result.candidates.map(({model,score}) =>
+              model + ' · ' + score.toFixed(2) + (score === result.score ? ' (family best)' : ''))].join('\n')
+          : result.model + ' · ' + v.toFixed(2);
+        marker.setAttribute('aria-label',details);
+        tip.textContent = details;
         marker.append(tip);
         marker.setAttribute('data-series',family);
         marks.push(marker);
