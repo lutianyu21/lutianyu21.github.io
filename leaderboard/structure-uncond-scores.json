@@ -2593,6 +2593,124 @@
       "mean_cluster_count": 14.2
     },
     {
+      "id": "official.esm3_open_cot",
+      "name": "ESM3-open",
+      "variant_label": "SS → structure CoT",
+      "family_name": "ESM",
+      "family": "ESM",
+      "style": "esm",
+      "tag_style": "esm",
+      "control": false,
+      "co_design": false,
+      "generation_task": "structure_only",
+      "generation_protocol": "SS → structure CoT; T=0.7 constant; each track L steps",
+      "structure_evaluation": "ProteinMPNN best-of-8 redesign; no native generated sequence",
+      "folding_engine": "esmfold2-fast-reference-3x50-v1",
+      "sample_count": 500,
+      "passing_count": 95,
+      "score": 9.0,
+      "results_by_length": {
+        "100": {
+          "sample_count": 100,
+          "passing_count": 42,
+          "cluster_count": 17,
+          "score": 17.0,
+          "designability": 42.0,
+          "scores": {
+            "scTM": 0.7718207,
+            "scRMSD": 3.7864305069307744,
+            "SR": 42,
+            "diversity": 40.476190476190474,
+            "helix": null,
+            "sheet": null,
+            "coil": null
+          }
+        },
+        "200": {
+          "sample_count": 100,
+          "passing_count": 32,
+          "cluster_count": 15,
+          "score": 15.0,
+          "designability": 32.0,
+          "scores": {
+            "scTM": 0.7040746,
+            "scRMSD": 7.563624893148193,
+            "SR": 32,
+            "diversity": 46.875,
+            "helix": null,
+            "sheet": null,
+            "coil": null
+          }
+        },
+        "300": {
+          "sample_count": 100,
+          "passing_count": 11,
+          "cluster_count": 8,
+          "score": 8.0,
+          "designability": 11.0,
+          "scores": {
+            "scTM": 0.5957651,
+            "scRMSD": 12.103454324932473,
+            "SR": 11,
+            "diversity": 72.72727272727273,
+            "helix": null,
+            "sheet": null,
+            "coil": null
+          }
+        },
+        "400": {
+          "sample_count": 100,
+          "passing_count": 8,
+          "cluster_count": 3,
+          "score": 3.0,
+          "designability": 8.0,
+          "scores": {
+            "scTM": 0.5169294,
+            "scRMSD": 18.140077404690118,
+            "SR": 8,
+            "diversity": 37.5,
+            "helix": null,
+            "sheet": null,
+            "coil": null
+          }
+        },
+        "500": {
+          "sample_count": 100,
+          "passing_count": 2,
+          "cluster_count": 2,
+          "score": 2.0,
+          "designability": 2.0,
+          "scores": {
+            "scTM": 0.3998119,
+            "scRMSD": 23.146372336251012,
+            "SR": 2,
+            "diversity": 100.0,
+            "helix": null,
+            "sheet": null,
+            "coil": null
+          }
+        }
+      },
+      "source": "official.esm3_open_cot.jsonl",
+      "source_sha256": "7f932b0bbaa579e82f432d636fc14c00ac00007931ad93ed4d636fcd5010c6c5",
+      "scRMSD_atoms": "N/CA/C/O (available reference atoms)",
+      "secondary_method": "not_requested",
+      "selection": "min Kabsch RMSD over all available reference N/CA/C/O; same-candidate reference-length-normalized CA TMus",
+      "metric_note": "LSD SS → structure protocol, both temperatures 0.7; other decoding choices recorded explicitly. Terminal O absent and excluded. DSSP not requested.",
+      "results": "/mnt/shared-storage-gpfs2/ai4scifm-gpfs02/lutianyu/trion/outputs/inference/cpt_uncond/esm3_open_ss_cot_1229/results.json",
+      "scores": {
+        "scTM": 0.59768034,
+        "scRMSD": 12.947991893190514,
+        "SR": 19,
+        "diversity": 59.51569264069264,
+        "helix": null,
+        "sheet": null,
+        "coil": null
+      },
+      "designability": 19,
+      "mean_cluster_count": 9.0
+    },
+    {
       "id": "official.esm3_open",
       "name": "ESM3-open",
       "family_name": "ESM",
