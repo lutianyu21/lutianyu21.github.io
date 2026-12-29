@@ -213,7 +213,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   </div></header>
   <main>
     <h1>Protein benchmark leaderboard</h1>
-    <figure id="task-radar" data-families="baker esm dplm biomatrix trion" aria-label="Task scores" hidden>
+    <figure id="task-radar" data-families="baker esm dplm biomatrix trion amix" aria-label="Task scores" hidden>
       <svg viewBox="0 0 440 412" role="img" aria-labelledby="radar-title radar-desc"></svg>
       <figcaption>
         <p class="sub">Select multiple families to compare. Hover to preview or select again to remove.</p>
@@ -1411,8 +1411,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       const label = (row.cells[1].querySelector('strong') || row.cells[1]).cloneNode(true);
       label.querySelectorAll('.sr-only').forEach(el => el.remove());
       const model = label.textContent.trim();
-      // Unconditional generation stores variants separately in its Overall template.
-      if (source.content && /^(Amix2-AR|Trion1\.0-MD)/.test(model)) continue;
+      // Ranked base variants have their own primary scores. Dev and control rows are filtered above.
       const variant = selector === '#inverse-folding-view-casp16' && row.dataset.variant;
       candidates.push({score:Number(raw), model:variant ? model + '-' + variant : model});
     }
@@ -1420,7 +1419,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     candidates.sort((a,b) => b.score - a.score);
     return {...candidates[0], candidates};
   }
-  const connectedFamilies = new Set(['dplm', 'biomatrix']);
+  const connectedFamilies = new Set(['dplm', 'biomatrix', 'trion', 'amix']);
   const pinned = new Set();
   const clear = figure.querySelector('.radar-selection button');
   const count = figure.querySelector('.radar-selection span');
