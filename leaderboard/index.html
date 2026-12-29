@@ -170,8 +170,19 @@ body { font-size:18px; }
     #task-radar .axis-name { fill:#667085; }
     #task-radar .scale { font-size:9.5px; font-weight:500; fill:#667085; paint-order:stroke; stroke:white; stroke-width:4px; stroke-linejoin:round; }
     #task-radar figcaption { min-width:0; }
-    .radar-legend { display:flex; flex-direction:column; gap:18px; list-style:none; margin:0 0 20px; padding:0; }
-    .radar-legend li { display:flex; align-items:center; gap:14px; }
+    .radar-legend { display:flex; flex-direction:column; gap:6px; list-style:none; margin:0 0 20px; padding:0; }
+    .radar-legend button { display:flex; align-items:center; gap:14px; width:100%; min-height:42px; border:0; border-radius:8px; padding:6px 8px; background:transparent; font:inherit; cursor:pointer; }
+    .radar-legend button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+    .radar-legend button.is-active { background:#f1f5f9; --series:var(--accent); }
+    .radar-legend button[aria-pressed="true"] { box-shadow:inset 3px 0 var(--accent); }
+    #task-radar [data-series] { opacity:.78; }
+    #task-radar .is-muted { opacity:.15; }
+    #task-radar button.is-muted { opacity:.6; }
+    #task-radar [data-series].is-active { opacity:1; fill:var(--accent); }
+    #task-radar polygon.is-active { stroke:var(--accent); stroke-width:2.4; fill-opacity:.065; }
+    @media (prefers-reduced-motion:no-preference) {
+      #task-radar [data-series], .radar-legend button { transition:opacity .14s ease, fill .14s ease, stroke .14s ease, background-color .14s ease; }
+    }
     .radar-legend .fam-pill { font-size:1rem; padding:2px 8px; }
     .radar-key { position:relative; display:inline-block; width:48px; height:0; border-top:2px solid var(--series); flex:none; }
     .radar-key::after { content:""; position:absolute; left:20.5px; top:-4.5px; width:5px; height:5px; background:var(--series); border:1px solid white; border-radius:50%; box-sizing:content-box; }
@@ -194,6 +205,7 @@ body { font-size:18px; }
     <figure id="task-radar" data-families="baker esm dplm biomatrix" aria-label="Task scores" hidden>
       <svg viewBox="0 0 440 412" role="img" aria-labelledby="radar-title radar-desc"></svg>
       <figcaption>
+        <p class="sub">Hover to highlight a family. Click or tap to pin it, then select it again to clear.</p>
         <ul class="radar-legend" aria-label="Chart legend"></ul>
         <p class="sub">CASP16 for S2B and B2S. Overall for grouped tasks. Each point shows the highest primary score in its family, excluding controls. Only DPLM scores are connected. Other families show individual scores where available.</p>
       </figcaption>
@@ -1329,9 +1341,26 @@ body { font-size:18px; }
     return best;
   }
   const connectedFamily = 'dplm';
+  let pinned = null;
   function draw() {
     const list = figure.querySelector('.radar-legend');
     list.replaceChildren();
+    let hovered = null, focused = null;
+    const highlight = () => {
+      const active = hovered || focused || pinned;
+      for (const {family, button, marks} of series) {
+        const selected = active === family;
+        button.setAttribute('aria-pressed',String(pinned === family));
+        for (const node of [button, ...marks]) {
+          node.classList.toggle('is-active',selected);
+          node.classList.toggle('is-muted',!!active && !selected);
+        }
+        // Draw highlighted points last when two families have identical scores.
+        if (selected) for (const node of marks) {
+          if (node.localName !== 'polygon') svg.append(node);
+        }
+      }
+    };
     const series = figure.dataset.families.trim().split(/\s+/).map((family,index) => {
       const item = document.createElement('li');
       const mark = document.createElement('span');
@@ -1343,16 +1372,38 @@ body { font-size:18px; }
       const tag = document.createElement('span');
       tag.className = 'fam-pill fam-' + family;
       tag.textContent = document.querySelector('.leaderboard-table .fam-' + family)?.textContent.trim() || family;
-      item.append(mark,tag);
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.append(mark,tag);
+      item.append(button);
+      button.addEventListener('pointerenter', e => {
+        if (e.pointerType === 'touch') return;
+        hovered = family;
+        highlight();
+      });
+      button.addEventListener('pointerleave', () => { hovered = null; highlight(); });
+      button.addEventListener('focus', () => {
+        if (button.matches(':focus-visible')) { focused = family; highlight(); }
+      });
+      button.addEventListener('blur', () => { focused = null; highlight(); });
+      button.addEventListener('click', () => {
+        pinned = pinned === family ? null : family;
+        hovered = focused = null;
+        highlight();
+      });
+      button.addEventListener('keydown', e => {
+        if (e.key === 'Escape') { pinned = hovered = focused = null; highlight(); }
+      });
       list.append(item);
       const baseColor = getComputedStyle(tag).color;
       // Lighten the canonical family hue for a softer chart palette.
       const rgb = baseColor.match(/[\d.]+/g).slice(0,3).map(Number);
       const color = 'rgb(' + rgb.map(v => Math.round(v * 0.50 + 255 * 0.50)).join(',') + ')';
       item.style.setProperty('--series',color);
-      item.setAttribute('aria-label',tag.textContent + (family === connectedFamily ? ': solid line, ' : ': points only, ') + (square ? 'square markers' : diamond ? 'diamond markers' : 'circle markers'));
+      button.style.setProperty('--accent',baseColor);
+      button.setAttribute('aria-label',tag.textContent + (family === connectedFamily ? ': solid line, ' : ': points only, ') + (square ? 'square markers' : diamond ? 'diamond markers' : 'circle markers'));
       const results = axes.map(([, , selector]) => bestScore(selector, family));
-      return {family, name:tag.textContent, diamond, square, color, results, scores:results.map(r => r?.score ?? null)};
+      return {family, button, baseColor, marks:[], name:tag.textContent, diamond, square, color, results, scores:results.map(r => r?.score ?? null)};
     });
     svg.replaceChildren();
     function add(name, attrs, text) {
@@ -1376,16 +1427,16 @@ body { font-size:18px; }
       const [x,y] = point(i,181);
       add('text',{x,y:y+6,class:'axis-name','text-anchor':'middle'},code);
     });
-    for (const {family,color,scores} of series) {
+    for (const {family,color,scores,marks} of series) {
       if (family !== connectedFamily || scores.filter(v => v !== null).length < 3) continue;
-      add('polygon',{'data-series':family,points:points(scores),fill:color,'fill-opacity':0.025,stroke:color,'stroke-width':2,'stroke-linejoin':'round'});
+      marks.push(add('polygon',{'data-series':family,points:points(scores),fill:color,'fill-opacity':0.025,stroke:color,'stroke-width':2,'stroke-linejoin':'round'}));
     }
     for (let tick=10; tick<=100; tick+=10) {
       const [x,y]=point(1.5,radius(tick)*Math.cos(Math.PI/8));
       add('text',{x,y:y+3,class:'scale','text-anchor':'middle'},tick);
     }
     add('circle',{cx:220,cy:206,r:2.5,fill:'#b5bdc8',stroke:'white','stroke-width':1});
-    for (const {family,color,scores,square,diamond,results} of series) {
+    for (const {family,color,scores,square,diamond,results,marks,baseColor} of series) {
       scores.forEach((v,i) => {
         if (v === null) return;
         const [cx,cy] = point(i,radius(v));
@@ -1396,8 +1447,13 @@ body { font-size:18px; }
         const tip = document.createElementNS(svg.namespaceURI,'title');
         tip.textContent = results[i].model + ' · ' + v.toFixed(2);
         marker.append(tip);
+        marker.setAttribute('data-series',family);
+        marks.push(marker);
       });
+      for (const node of marks) node.style.setProperty('--accent',baseColor);
     }
+    if (!series.some(s => s.family === pinned)) pinned = null;
+    highlight();
     figure.hidden = false;
   }
   draw();
