@@ -181,6 +181,8 @@ body { font-size:18px; }
     .radar-legend .fam-pill { font-size:1rem; padding:2px 8px; }
     .radar-key { position:relative; display:inline-block; width:48px; height:0; border-top:2px solid var(--series); flex:none; }
     .radar-key::after { content:""; position:absolute; left:19px; top:-6px; width:8px; height:8px; background:var(--series); border:1.5px solid white; border-radius:50%; box-sizing:content-box; }
+    .radar-key.square { border-top:2px dotted var(--series); }
+    .radar-key.square::after { border-radius:0; }
     .radar-key.diamond { border-top:2px dashed var(--series); }
     .radar-key.diamond::after { border-radius:1px; transform:rotate(45deg); top:-6px; }
     @media(max-width:740px) {
@@ -196,7 +198,7 @@ body { font-size:18px; }
   </div></header>
   <main>
     <h1>Protein benchmark leaderboard</h1>
-    <figure id="task-radar" data-families="baker esm dplm" aria-label="Task scores" hidden>
+    <figure id="task-radar" data-families="baker esm dplm biomatrix" aria-label="Task scores" hidden>
       <svg viewBox="0 0 440 412" role="img" aria-labelledby="radar-title radar-desc"></svg>
       <figcaption>
         <ul class="radar-legend" aria-label="Chart legend"></ul>
@@ -1172,8 +1174,9 @@ body { font-size:18px; }
     const series = figure.dataset.families.trim().split(/\s+/).map((family,index) => {
       const item = document.createElement('li');
       const mark = document.createElement('span');
-      const diamond = index % 2 === 1;
-      mark.className = 'radar-key' + (diamond ? ' diamond' : '');
+      const square = family === 'biomatrix';
+      const diamond = !square && index % 2 === 1;
+      mark.className = 'radar-key' + (square ? ' square' : diamond ? ' diamond' : '');
       mark.setAttribute('aria-hidden','true');
       const tag = document.createElement('span');
       tag.className = 'fam-pill fam-' + family;
@@ -1185,9 +1188,9 @@ body { font-size:18px; }
       const rgb = baseColor.match(/[\d.]+/g).slice(0,3).map(Number);
       const color = 'rgb(' + rgb.map(v => Math.round(v * 0.68 + 255 * 0.32)).join(',') + ')';
       item.style.setProperty('--series',color);
-      item.setAttribute('aria-label',tag.textContent + (diamond ? ': dashed line, diamond markers' : ': solid line, circle markers'));
+      item.setAttribute('aria-label',tag.textContent + (square ? ': dotted line, square markers' : diamond ? ': dashed line, diamond markers' : ': solid line, circle markers'));
       const results = axes.map(([, , selector]) => bestScore(selector, family));
-      return {family, name:tag.textContent, diamond, color, results, scores:results.map(r => r?.score ?? null)};
+      return {family, name:tag.textContent, diamond, square, color, results, scores:results.map(r => r?.score ?? null)};
     });
     svg.replaceChildren();
     function add(name, attrs, text) {
@@ -1211,10 +1214,10 @@ body { font-size:18px; }
       const [x,y] = point(i,181);
       add('text',{x,y:y+6,class:'axis-name','text-anchor':'middle'},code);
     });
-    for (const {family,color,scores,diamond} of series) {
+    for (const {family,color,scores,square,diamond} of series) {
       const count = scores.filter(v => v !== null).length;
       if (count < 2) continue;
-      add(count > 2 ? 'polygon' : 'polyline',{'data-series':family,points:points(scores),fill:count > 2 ? color : 'none','fill-opacity':0.035,stroke:color,'stroke-width':2,'stroke-dasharray':diamond?'6 4':'none','stroke-linejoin':'round'});
+      add(count > 2 ? 'polygon' : 'polyline',{'data-series':family,points:points(scores),fill:count > 2 ? color : 'none','fill-opacity':0.035,stroke:color,'stroke-width':2,'stroke-dasharray':square?'2 3':diamond?'6 4':'none','stroke-linejoin':'round'});
     }
     for (const tick of [20,40,60,80,100]) {
       const [x,y]=point(0.5,radius(tick)*Math.cos(Math.PI/8));
@@ -1222,13 +1225,13 @@ body { font-size:18px; }
     }
     add('circle',{cx:220,cy:206,r:2.5,fill:'#b5bdc8',stroke:'white','stroke-width':1});
     const labels = [];
-    for (const {family,color,scores,diamond,results} of series) {
+    for (const {family,color,scores,square,diamond,results} of series) {
       scores.forEach((v,i) => {
         if (v === null) return;
         const [cx,cy] = point(i,radius(v));
         const style = {fill:color,stroke:'white','stroke-width':1.5};
-        const marker = diamond
-          ? add('rect',{x:cx-4,y:cy-4,width:8,height:8,transform:'rotate(45 '+cx+' '+cy+')',...style})
+        const marker = diamond || square
+          ? add('rect',{x:cx-4,y:cy-4,width:8,height:8,transform:diamond ? 'rotate(45 '+cx+' '+cy+')' : '',...style})
           : add('circle',{cx,cy,r:4.5,...style});
         const tip = document.createElementNS(svg.namespaceURI,'title');
         tip.textContent = results[i].model + ' · ' + v.toFixed(2);
