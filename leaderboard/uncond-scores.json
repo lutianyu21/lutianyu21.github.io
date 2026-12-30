@@ -5964,7 +5964,7 @@
   "display_formulas": {
     "D": "Sequences within length bin c",
     "SD": "Samples in bin c with pLDDT > 70, pTM > 0.5 and Repeat < 0.1",
-    "diversity": "mean_{c ∈ {C}, {SD}_c ≠ ∅} (|cluster({SD}_c)| / |{SD}_c|)",
+    "diversity": "mean_{bins with successes} (|cluster({SD}_c)| / |{SD}_c|)",
     "score": "mean_{c in C} (|cluster({SD}_c)| / 100 slots)",
     "empty_SD": "Per bin, Score is zero and Diversity is null. Overall Diversity averages defined bins only.",
     "C": "Selected target length bins, equally weighted",
