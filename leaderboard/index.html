@@ -175,7 +175,10 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   <style id="task-radar-style">
     #task-radar:not([hidden]) { display:grid; grid-template-columns:minmax(0,600px) minmax(180px,260px); gap:clamp(16px,5vw,68px); justify-content:center; align-items:center; margin:20px auto; }
     #task-radar svg { display:block; width:100%; max-width:600px; margin:auto; font:700 19px var(--sans); }
-    #task-radar .axis-name { fill:#667085; }
+    #task-radar .axis-name { fill:#435064; }
+    #task-radar .axis-view { font-size:13px; cursor:help; }
+    #task-radar .axis-view:is(:hover,:focus) { fill:var(--blue); }
+    #task-radar .axis-detail { min-height:3em; }
     #task-radar figcaption { min-width:0; }
     .radar-selection { display:flex; align-items:center; justify-content:space-between; margin:4px 0 6px; color:#64748b; font-size:.92rem; }
     .radar-selection button { font:inherit; font-weight:700; background:none; color:var(--blue); border:0; padding:8px; cursor:pointer; }
@@ -203,6 +206,10 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     @media(max-width:740px) {
       #task-radar:not([hidden]) { grid-template-columns:minmax(0,540px); gap:8px; margin:14px auto; }
       #task-radar figcaption { padding:0 4px; }
+      .radar-legend { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); margin-bottom:8px; }
+      .radar-legend button { gap:6px; padding:4px; }
+      .radar-key { width:30px; }
+      .radar-key::after { left:11.5px; }
     }
   </style>
 </head>
@@ -214,12 +221,12 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   <main>
     <h1>Protein benchmark leaderboard</h1>
     <figure id="task-radar" data-families="baker esm dplm biomatrix trion amix" aria-label="Task scores" hidden>
-      <svg viewBox="0 0 440 412" role="img" aria-labelledby="radar-title radar-desc"></svg>
+      <svg viewBox="0 0 500 478" role="img" aria-labelledby="radar-title radar-desc"></svg>
       <figcaption>
         <p class="sub">Select multiple families to compare. Hover to preview or select again to remove.</p>
         <div class="radar-selection"><span role="status" aria-live="polite">0 selected</span><button type="button" disabled>Clear all</button></div>
         <ul class="radar-legend" aria-label="Chart legend"></ul>
-        <p class="sub">T2S uses IPR only. Each axis starts at 0. Hover over a task to see its range.</p>
+        <p class="sub axis-detail" aria-live="polite"></p>
       </figcaption>
     </figure>
     <nav class="benchmark-tabs" aria-label="Benchmark sections">
@@ -1461,16 +1468,35 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
 (() => {
   const figure = document.getElementById('task-radar');
   const svg = figure.querySelector('svg');
-  // Clockwise from noon, using fixed views independent of table controls.
+  // Triplets run clockwise. The middle axis keeps the original task direction.
+  function foldingAxes(task,id) {
+    const years = [...document.querySelectorAll('#'+id+'-table tbody')]
+      .map(body => Number(body.id.match(/-view-pdb-(\d{4})$/)?.[1])).filter(Number.isFinite);
+    const year = years.length ? Math.max(...years) : null;
+    return [['CAMEO','cameo2208','CAMEO2208'],['CASP16','casp16','CASP16'],
+      ['PDB'+(year ? String(year).slice(-2) : ''),'pdb-'+year,'PDB '+(year || '')]]
+      .map(([label,key,title]) => [task,label,'#'+id+'-view-'+key,'Score',title]);
+  }
+  function designAxes(task,views) {
+    const id = task.toLowerCase();
+    return views.map(([label,key]) => [task,label,'#'+id+'-table tbody[data-'+id+'-view="'+key+'"]']);
+  }
   const axes = [
-    ['T2S','Sequence design (IPR)','#t2s-table tbody[data-t2s-view="ipr"]'],
-    ['S2T','Sequence QA','#lb-table tbody'],
-    ['B2T','Structure QA','#structure-understanding tbody'],
-    ['T2B','Structure design','#text-to-structure tbody[data-t2b-view="overall"]'],
-    ['S2B','Folding','#folding-view-casp16'],
-    ['B2S','Inverse folding','#inverse-folding-view-casp16']
+    ...designAxes('T2S',[['GO','go'],['IPR','ipr'],['IPRxGO','ipr_go']]),
+    ...[...document.querySelectorAll('#lb-table thead th[data-label][title]')]
+      .filter(th => th.cellIndex >= 4)
+      .sort((a,b) => parseInt(b.title) - parseInt(a.title)).slice(0,3)
+      .sort((a,b) => a.cellIndex - b.cellIndex).map(th => {
+        const metric = th.dataset.label.replace('(%)','');
+        return ['S2T',metric.split(' & ').map(word => word[0]).join('&'),'#lb-table tbody',metric,metric+' · '+parseInt(th.title)+' cases'];
+      }),
+    ...[1,2,3].map(n => ['B2T','TBD '+n,'#structure-understanding tbody[data-b2t-view="'+n+'"]']),
+    ...designAxes('T2B',[['CATH','cath'],['SSE','sse'],['CATHxSSE','cath_sse']]),
+    ...foldingAxes('S2B','folding'),
+    ...foldingAxes('B2S','inverse-folding')
   ];
-  function rankedScores(selector) {
+  const axisTitle = ([code,label,,,title]) => code+' · '+(title || label);
+  function rankedScores(selector, metric='Score') {
     const source = document.querySelector(selector);
     const rows = (source?.content || source)?.querySelectorAll('tr') || [];
     const candidates = [];
@@ -1479,15 +1505,15 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       // Only the primary family and score participate, even when controls share the row.
       const primary = row.cells[1]?.querySelector('.fam-pill');
       if (!primary || primary.classList.contains('fam-ctrl')) continue;
-      const cell = row.querySelector('td[data-metric="Score"]') || row.cells[2];
+      const cell = row.querySelector('td[data-metric="'+metric+'"]') || (metric === 'Score' ? row.cells[2] : null);
       const major = cell?.querySelector('.setting-line[data-setting-value]');
       const raw = (major ? major.dataset.settingValue : cell?.dataset.value)?.trim();
-      if (!raw || !Number.isFinite(Number(raw)) || (cell.dataset.metric && cell.dataset.metric !== 'Score')) continue;
+      if (!raw || !Number.isFinite(Number(raw)) || (cell.dataset.metric && cell.dataset.metric !== metric)) continue;
       const label = (row.cells[1].querySelector('strong') || row.cells[1]).cloneNode(true);
       label.querySelectorAll('.sr-only').forEach(el => el.remove());
       const model = label.textContent.trim();
       // Ranked base variants have their own primary scores. Dev and control rows are filtered above.
-      const variant = selector === '#inverse-folding-view-casp16' && row.dataset.variant;
+      const variant = selector.startsWith('#inverse-folding-view-') && row.dataset.variant;
       candidates.push({classes:primary.classList, score:Number(raw), model:variant ? model + '-' + variant : model});
     }
     return candidates.sort((a,b) => b.score - a.score);
@@ -1541,7 +1567,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     figure.onkeydown = e => {
       if (e.key === 'Escape') clear.onclick();
     };
-    const ranked = axes.map(([, , selector]) => rankedScores(selector));
+    const ranked = axes.map(([, , selector,metric]) => rankedScores(selector,metric));
     const limits = ranked.map(axisLimit);
     const series = figure.dataset.families.trim().split(/\s+/).map((family,index) => {
       const item = document.createElement('li');
@@ -1594,31 +1620,44 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       return node;
     }
     add('title',{id:'radar-title'},'Best score by task and family');
-    add('desc',{id:'radar-desc'},series.map(({name,results}) => name + ' ' + axes.map(([code],i) => code + ' ' + (results[i]?.score.toFixed(2) ?? 'unavailable, plotted at 0')).join(', ')).join('. '));
+    add('desc',{id:'radar-desc'},series.map(({name,results}) => name + ' ' + axes.map((axis,i) => axisTitle(axis) + ' ' + (results[i]?.score.toFixed(2) ?? 'unavailable, plotted at 0')).join(', ')).join('. '));
     const point = (i,r) => {
-      const angle = 2 * Math.PI * i / axes.length;
-      return [220 + r * Math.sin(angle), 206 - r * Math.cos(angle)];
+      const angle = 2 * Math.PI * (i-1) / axes.length;
+      return [250 + r * Math.sin(angle), 239 - r * Math.cos(angle)];
     };
     const radius = (i,value) => limits[i] ? 153 * value / limits[i] : 0;
     const points = values => values.map((v,i) => point(i,radius(i,v)).join(',')).join(' ');
     for (let tick=10; tick>=1; tick--) {
       add('polygon',{points:axes.map((_,i) => point(i,153*tick/10).join(',')).join(' '),fill:tick===10?'#ffffff':'none',stroke:tick===10?'#cbd2da':'#e5e9ee','stroke-width':tick===10?1:0.8});
     }
-    axes.forEach(([code,title],i) => {
+    const note = figure.querySelector('.axis-detail');
+    const help = 'Hover or tap an axis for its range. Missing scores plot at zero.';
+    note.textContent = help;
+    axes.forEach((axis,i) => {
+      const [code,label] = axis;
+      const middle = i%3 === 1;
       const [x2,y2] = point(i,153);
-      add('line',{x1:220,y1:206,x2,y2,stroke:'#e5e9ee','stroke-width':0.8});
-      const [x,y] = point(i,181);
-      const label = add('text',{x,y:y+6,class:'axis-name','text-anchor':'middle'},code);
+      add('line',{x1:250,y1:239,x2,y2,stroke:middle?'#c3cdda':'#e0e6ed','stroke-width':middle?1.2:0.8});
+      if (middle) {
+        const start = point(i-1.39,207), end = point(i+1.39,207);
+        add('path',{d:'M'+start+' A207 207 0 0 1 '+end,fill:'none',stroke:'#c3cdda','stroke-width':1.6,'stroke-linecap':'round'});
+        const [x,y] = point(i,224);
+        add('text',{x,y:y+6,class:'axis-name','text-anchor':'middle'},code);
+      }
+      const [x,y] = point(i,180);
+      const node = add('text',{x,y:y+4.5,class:'axis-view','text-anchor':'middle',fill:ranked[i].length?'#475569':'#8794a6',tabindex:0},label);
       const hint = document.createElementNS(svg.namespaceURI,'title');
-      hint.textContent = title + (limits[i] ? ' · 0–' + limits[i] : ranked[i].length ? ' · All scores are zero' : ' · No scores yet');
-      label.setAttribute('aria-label',hint.textContent);
-      label.append(hint);
+      hint.textContent = axisTitle(axis) + (limits[i] ? ' · 0–' + limits[i] : ranked[i].length ? ' · All scores are zero' : ' · No scores yet');
+      node.setAttribute('aria-label',hint.textContent);
+      node.append(hint);
+      node.onpointerenter = node.onfocus = node.onclick = () => { note.textContent = hint.textContent; };
+      node.onpointerleave = node.onblur = () => { note.textContent = help; };
     });
     for (const {family,color,scores,marks} of series) {
       if (!connectedFamilies.has(family) || !scores.some(v => v > 0)) continue;
       marks.push(add('polygon',{'data-series':family,points:points(scores),fill:color,'fill-opacity':0.025,stroke:color,'stroke-width':2,'stroke-linejoin':'round'}));
     }
-    add('circle',{cx:220,cy:206,r:2.5,fill:'#b5bdc8',stroke:'white','stroke-width':1});
+    add('circle',{cx:250,cy:239,r:2.5,fill:'#b5bdc8',stroke:'white','stroke-width':1});
     for (const {family,color,scores,square,diamond,results,marks,baseColor} of series) {
       scores.forEach((v,i) => {
         // Missing scores share the centre marker. Only measured scores get individual tooltips.
@@ -1631,9 +1670,9 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
         const tip = document.createElementNS(svg.namespaceURI,'title');
         const result = results[i];
         const details = axes[i][0] === 'B2S'
-          ? ['B2S · CASP16', ...result.candidates.map(({model,score}) =>
+          ? [axisTitle(axes[i]), ...result.candidates.map(({model,score}) =>
               model + ' · ' + score.toFixed(2) + (score === result.score ? ' (family best)' : ''))].join('\n')
-          : result.model + ' · ' + v.toFixed(2);
+          : axisTitle(axes[i]) + '\n' + result.model + ' · ' + v.toFixed(2);
         marker.setAttribute('aria-label',details);
         tip.textContent = details;
         marker.append(tip);
