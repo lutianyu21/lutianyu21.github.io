@@ -1522,11 +1522,16 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     const candidates = rows.filter(row => row.classes.contains('fam-' + family));
     return candidates.length ? {...candidates[0], candidates} : null;
   }
-  function axisLimit(rows) {
-    // Zero remains the origin. All ranked rows set the scale, even for families outside the legend.
-    const peak = rows[0]?.score;
-    if (!(peak > 0)) return null;
-    return Math.min(100, 5 * Math.ceil(peak * 1.05 / 5));
+  function taskLimits(axes, ranked) {
+    // Rows are sorted descending. Include every ranked family in the shared task scale.
+    const peaks = new Map();
+    axes.forEach(([task], i) => {
+      peaks.set(task, Math.max(peaks.get(task) || 0, ranked[i][0]?.score ?? 0));
+    });
+    return axes.map(([task]) => {
+      const peak = peaks.get(task);
+      return peak > 0 ? Math.min(100, 5 * Math.ceil(peak * 1.05 / 5)) : null;
+    });
   }
   const connectedFamilies = new Set(['dplm', 'biomatrix', 'trion', 'amix']);
   const pinned = new Set();
@@ -1568,7 +1573,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       if (e.key === 'Escape') clear.onclick();
     };
     const ranked = axes.map(([, , selector,metric]) => rankedScores(selector,metric));
-    const limits = ranked.map(axisLimit);
+    const limits = taskLimits(axes, ranked);
     const series = figure.dataset.families.trim().split(/\s+/).map((family,index) => {
       const item = document.createElement('li');
       const mark = document.createElement('span');
@@ -1631,7 +1636,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       add('polygon',{points:axes.map((_,i) => point(i,153*tick/10).join(',')).join(' '),fill:tick===10?'#ffffff':'none',stroke:tick===10?'#cbd2da':'#e5e9ee','stroke-width':tick===10?1:0.8});
     }
     const note = figure.querySelector('.axis-detail');
-    const help = 'Hover or tap an axis for its range. Missing scores plot at zero.';
+    const help = 'Each task shares one scale. Hover or tap an axis for its range. Missing scores plot at zero.';
     note.textContent = help;
     axes.forEach((axis,i) => {
       const [code,label] = axis;
@@ -1647,7 +1652,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       const [x,y] = point(i,180);
       const node = add('text',{x,y:y+4.5,class:'axis-view','text-anchor':'middle',fill:ranked[i].length?'#475569':'#8794a6',tabindex:0},label);
       const hint = document.createElementNS(svg.namespaceURI,'title');
-      hint.textContent = axisTitle(axis) + (limits[i] ? ' · 0–' + limits[i] : ranked[i].length ? ' · All scores are zero' : ' · No scores yet');
+      hint.textContent = axisTitle(axis) + (limits[i] ? ' · 0–' + limits[i] : '') + (!ranked[i].length ? ' · No scores yet' : !limits[i] ? ' · All scores are zero' : '');
       node.setAttribute('aria-label',hint.textContent);
       node.append(hint);
       node.onpointerenter = node.onfocus = node.onclick = () => { note.textContent = hint.textContent; };
