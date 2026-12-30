@@ -1525,8 +1525,8 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   function axisLimit(rows) {
     // Scores are sorted descending across all ranked families on this axis.
     const peak = rows[0]?.score ?? 0;
-    // Place the top ranked score at 98% of the radius, capped at the metric maximum.
-    return peak > 0 ? Math.min(100, peak / 0.98) : null;
+    // Place the top ranked score at 95% of the radius, capped at the metric maximum.
+    return peak > 0 ? Math.min(100, peak / 0.95) : null;
   }
   const connectedFamilies = new Set(['dplm', 'biomatrix', 'trion', 'amix']);
   const pinned = new Set();
