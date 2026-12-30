@@ -620,15 +620,15 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
 </table></div>
 <div class="metric-formulas" id="t2b-metric-formulas" aria-label="Metric calculations">
 <p class="sub metric-key">Core has 164 cases with 10 requests each. CATH covers 38 cases, SSE covers 54 and CATH × SSE covers 72. Reference reports property checks on native chains. A dash marks unavailable or inapplicable values.</p>
-<p class="sub metric-key">N counts all requests. S counts designs matching length and all requested properties with scTM &gt; 70% and scRMSD(bb) &lt; 2 Å. K sums Foldseek clusters of successful designs within each case.</p>
-<p class="sub metric-equation"><strong>Score</strong> = 100 × K / N</p>
+<p class="sub metric-key">N counts all requests. S counts designs matching length and all requested properties with scTM &gt; 70% and scRMSD(bb) &lt; 2 Å. A case is solved when at least one of its 10 requests succeeds. Novelty is reported separately.</p>
+<p class="sub metric-equation"><strong>Score</strong> = 100 × solved cases / all cases in the selected view</p>
 <p class="sub metric-equation"><strong>SR</strong> = 100 × S / N</p>
 <p class="sub metric-equation"><strong>scTM</strong> = mean over designs of TM-score(design, refold)</p>
 <p class="sub metric-equation"><strong>scRMSD(bb)</strong> = mean over designs of backbone RMSD(design, refold) in Å</p>
 <p class="sub metric-equation"><strong>Acc</strong> = percentage of CATH requests with the correct GearNet class or architecture label</p>
 <p class="sub metric-equation"><strong>Spearman</strong> = sample-weighted mean of task-level ρ between requested and DSSP counts, computed separately for each SSE type and task group</p>
 <p class="sub metric-equation"><strong>Novelty</strong> = 100 × mean over successful designs of (1 − highest TM-score against the native reference library)</p>
-<p class="sub metric-equation"><strong>Diversity</strong> = 100 × K / S when S &gt; 0</p>
+<p class="sub metric-equation"><strong>Diversity</strong> = 100 × K / S when S &gt; 0, where K sums Foldseek cluster counts across cases after clustering successful designs within each case</p>
 </div></section>
 
     <section aria-labelledby="folding-title" class="benchmark-section" id="folding">
