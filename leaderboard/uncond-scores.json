@@ -25,7 +25,7 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 445,
+      "cluster_count": 452,
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -54,7 +54,7 @@
         }
       },
       "passing_count": 455,
-      "score": 89,
+      "score": 90.4,
       "scores": {
         "plddt_overall": 88.86558318734168,
         "ptm": 0.8837575631141663,
@@ -62,7 +62,7 @@
         "repeat": 4.704833333333333,
         "rep2": 61.05816141135345,
         "rep5": 2.8861536741721068,
-        "seq_diversity": 97.8021978021978
+        "seq_diversity": 99.33280528773932
       },
       "source": "official.la_proteina_ld1.jsonl",
       "source_sha256": "adfc10cdbbf9fe1036c36c54ee2b13446471334d35c80241a0d362ffca9d673c",
@@ -154,7 +154,7 @@
           "cluster_count": 81
         }
       },
-      "qualified_cluster_count": 445,
+      "qualified_cluster_count": 452,
       "pass_rate": 91,
       "ppl_history": {
         "progen2": {
@@ -170,7 +170,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.la_proteina_ld1.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.la_proteina_ld1.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 89,
+          "seq_diversity": 97.8021978021978,
+          "cluster_count": 445,
+          "qualified_cluster_count": 445,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.la_proteina_ld2",
@@ -188,7 +200,7 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 441,
+      "cluster_count": 463,
       "diversity_by_length": {
         "100": {
           "sample_count": 100,
@@ -217,7 +229,7 @@
         }
       },
       "passing_count": 476,
-      "score": 88.2,
+      "score": 92.6,
       "scores": {
         "plddt_overall": 91.55117433071136,
         "ptm": 0.908694101691246,
@@ -225,7 +237,7 @@
         "repeat": 3.5899666666666663,
         "rep2": 57.82455798198151,
         "rep5": 1.9664187805316837,
-        "seq_diversity": 92.6470588235294
+        "seq_diversity": 97.36343022057308
       },
       "source": "official.la_proteina_ld2.jsonl",
       "source_sha256": "d23d9e8bf258d9557db237b2b9d3e01b2e1a55a98f22fed1767d94747426fbcc",
@@ -317,7 +329,7 @@
           "cluster_count": 88
         }
       },
-      "qualified_cluster_count": 441,
+      "qualified_cluster_count": 463,
       "pass_rate": 95.2,
       "ppl_history": {
         "progen2": {
@@ -333,7 +345,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.la_proteina_ld2.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.la_proteina_ld2.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 88.2,
+          "seq_diversity": 92.6470588235294,
+          "cluster_count": 441,
+          "qualified_cluster_count": 441,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.rfd4_proteina",
@@ -495,7 +519,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.rfd4_proteina.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.rfd4_proteina.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 70.4,
+          "seq_diversity": 100,
+          "cluster_count": 352,
+          "qualified_cluster_count": 352,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.prompteina",
@@ -513,11 +549,11 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 327,
-      "qualified_cluster_count": 327,
+      "cluster_count": 336,
+      "qualified_cluster_count": 336,
       "passing_count": 435,
       "pass_rate": 87,
-      "score": 65.4,
+      "score": 67.2,
       "scores": {
         "plddt_overall": 84.96186404824257,
         "ptm": 0.8483897895216942,
@@ -525,7 +561,7 @@
         "repeat": 3.6020999999999996,
         "rep2": 53.6815361382693,
         "rep5": 7.86599196711524,
-        "seq_diversity": 75.17241379310344
+        "seq_diversity": 77.55302073016632
       },
       "source": "official.prompteina.jsonl",
       "source_sha256": "2ec41b1bb3f5e2c4891963c26ae74f3a757522e542949f17a45c50a85993da95",
@@ -663,7 +699,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.prompteina.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/BakerLab/official.prompteina.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 65.4,
+          "seq_diversity": 75.17241379310344,
+          "cluster_count": 327,
+          "qualified_cluster_count": 327,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.dplm2.1",
@@ -680,9 +728,9 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 325,
+      "cluster_count": 338,
       "passing_count": 414,
-      "score": 65,
+      "score": 67.6,
       "scores": {
         "plddt_overall": 87.50764076709747,
         "ptm": 0.8242855485975742,
@@ -690,7 +738,7 @@
         "repeat": 2.8276666666666666,
         "rep2": 43.85095969056862,
         "rep5": 1.104052101805558,
-        "seq_diversity": 78.5024154589372
+        "seq_diversity": 83.69549441786283
       },
       "source": "official.dplm2-1.jsonl",
       "source_sha256": "3b8087115dafc756a8e74361999b9588a9e67b6bc4f026fd104c47f574567415",
@@ -808,7 +856,7 @@
           "cluster_count": 66
         }
       },
-      "qualified_cluster_count": 325,
+      "qualified_cluster_count": 338,
       "pass_rate": 82.8,
       "sequence_origin": "Native jointly generated sequence and structure; sequence evaluated without ProteinMPNN redesign",
       "generation_task": "co_generation",
@@ -826,7 +874,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm2-1.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm2-1.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 65,
+          "seq_diversity": 78.5024154589372,
+          "cluster_count": 325,
+          "qualified_cluster_count": 325,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.genie3",
@@ -839,9 +899,9 @@
       "source_sha256": "9e4eeac18ff8d4e9b7f8387b764834011f07e2c049bcb138cd49ebf6e71bea5e",
       "folding_engine": "unspecified-in-source",
       "passing_count": 324,
-      "cluster_count": 319,
-      "qualified_cluster_count": 319,
-      "score": 63.8,
+      "cluster_count": 321,
+      "qualified_cluster_count": 321,
+      "score": 64.2,
       "pass_rate": 64.8,
       "scores": {
         "plddt_overall": 79.06124280691147,
@@ -850,7 +910,7 @@
         "repeat": 6.331766666666666,
         "rep2": 60.79149615929681,
         "rep5": 2.118640616797298,
-        "seq_diversity": 98.45679012345678
+        "seq_diversity": 99.17830398704714
       },
       "results_by_length": {
         "100": {
@@ -988,7 +1048,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Genie/official.genie3.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/Genie/official.genie3.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 63.8,
+          "seq_diversity": 98.45679012345678,
+          "cluster_count": 319,
+          "qualified_cluster_count": 319,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.chroma",
@@ -1010,10 +1082,10 @@
         "overall": 500
       },
       "passing_count": 305,
-      "cluster_count": 302,
-      "qualified_cluster_count": 302,
+      "cluster_count": 305,
+      "qualified_cluster_count": 305,
       "pass_rate": 61,
-      "score": 60.4,
+      "score": 61,
       "scores": {
         "plddt_overall": 71.98705253601074,
         "ptm": 0.6381277374327182,
@@ -1021,7 +1093,7 @@
         "repeat": 2.9668,
         "rep2": 50.25292414848165,
         "rep5": 0.6268917119435555,
-        "seq_diversity": 99.01639344262296
+        "seq_diversity": 100
       },
       "source": "results.jsonl",
       "source_path": "trion/experiments/arena_sequence_uncond/Chroma/chroma/results.jsonl",
@@ -1142,7 +1214,19 @@
             "seq_diversity": 100
           }
         }
-      }
+      },
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 60.4,
+          "seq_diversity": 99.01639344262296,
+          "cluster_count": 302,
+          "qualified_cluster_count": 302,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "native.uniref50",
@@ -1304,7 +1388,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Native/native.uniref50.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/Native/native.uniref50.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 60,
+          "seq_diversity": 100,
+          "cluster_count": 300,
+          "qualified_cluster_count": 300,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "native.rcsb",
@@ -1321,9 +1417,9 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 288,
+      "cluster_count": 291,
       "passing_count": 491,
-      "score": 57.6,
+      "score": 58.2,
       "scores": {
         "plddt_overall": 91.34180503487588,
         "ptm": 0.9171406042575836,
@@ -1331,13 +1427,13 @@
         "repeat": 1.3893949697574666,
         "rep2": 35.676883657069624,
         "rep5": 0.12936669977098472,
-        "seq_diversity": 58.65580448065173
+        "seq_diversity": 59.34743878208924
       },
       "source": "native.rcsb.mono.jsonl",
       "source_sha256": "c1f573e82db9cf920f42e489cb4fbc57eac37ab32562d9dcdd2fb2577183a9cf",
       "sampling_note": "Exactly the 500 native full-chain sequences in B-uncond RCSB(Mono), preserving identities and target-length groups; no ProteinMPNN redesign or cropping. Monomeric assembly metadata, complete backbone, DSSP coil <50%, helix <100%, frozen length-conditioned radius-of-gyration filter. Actual length ranges: 90–110, 188–211, 289–311, 361–416, 416–510 aa.",
       "tag_style": "native",
-      "qualified_cluster_count": 288,
+      "qualified_cluster_count": 291,
       "pass_rate": 98.2,
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "source_path": "trion/experiments/arena_sequence_uncond/Native/rcsb/results.jsonl",
@@ -1462,7 +1558,19 @@
         "sequence_identity_verified": true,
         "reused": 7,
         "new": 493
-      }
+      },
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 57.6,
+          "seq_diversity": 58.65580448065173,
+          "cluster_count": 288,
+          "qualified_cluster_count": 288,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "native.swissprot",
@@ -1479,9 +1587,9 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 285,
+      "cluster_count": 283,
       "passing_count": 399,
-      "score": 57,
+      "score": 56.6,
       "scores": {
         "plddt_overall": 87.13434001207352,
         "ptm": 0.79286023914814,
@@ -1489,7 +1597,7 @@
         "repeat": 1.9055,
         "rep2": 38.711663112167344,
         "rep5": 0.3577313140389177,
-        "seq_diversity": 71.42857142857143
+        "seq_diversity": 67.46906093304328
       },
       "source": "native.swissprot.jsonl",
       "source_sha256": "45f3782df6f7f2778de5d45552bc13d86b39bdf1272fafc209dde55790386114",
@@ -1608,7 +1716,7 @@
           "cluster_count": 58
         }
       },
-      "qualified_cluster_count": 285,
+      "qualified_cluster_count": 283,
       "pass_rate": 79.8,
       "ppl_history": {
         "progen2": {
@@ -1624,7 +1732,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Native/native.swissprot.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/Native/native.swissprot.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 57,
+          "seq_diversity": 71.42857142857143,
+          "cluster_count": 285,
+          "qualified_cluster_count": 285,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.progen3_natural_eos",
@@ -1685,11 +1805,11 @@
         "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
         "clustering": "easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1; independently for each bin",
         "bin_score": "100*K/100 = K",
-        "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100."
+        "overall_score": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage."
       },
-      "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
-      "score_denominator": 445,
-      "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
+      "score_protocol": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
+      "score_denominator": 500,
+      "diversity_protocol": "Mean of per-length successful cluster count / successful sample count, displayed as a percentage. Exclude bins without successes. Null if all bins lack successes.",
       "cluster_protocol": "laproteina_seq_success_v1",
       "collection_counts": {
         "outside_bins": 48,
@@ -1821,13 +1941,13 @@
       "passing_count": 217,
       "cluster_count": 214,
       "qualified_cluster_count": 214,
-      "score": 48.08988764044944,
+      "score": 42.8,
       "pass_rate": 59.94475138121547,
       "scores": {
         "plddt_overall": 77.74040193804171,
         "ptm": 0.6562294096653578,
         "ppl": 5.275704919614007,
-        "seq_diversity": 98.61751152073732,
+        "seq_diversity": 98.98717948717949,
         "repeat": 3.1123447093520626,
         "rep2": 44.92860636488191,
         "rep5": 0.5980295795536003
@@ -1858,6 +1978,20 @@
             "macro_score": "Mean of five bin K values; distinct from independent pooled Overall"
           },
           "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins"
+        },
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 48.08988764044944,
+          "seq_diversity": 98.61751152073732,
+          "cluster_count": 214,
+          "qualified_cluster_count": 214,
+          "score_denominator": 445,
+          "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+          "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
+          "generation_protocol": {
+            "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100."
+          }
         }
       ],
       "ppl_history": {
@@ -1934,11 +2068,11 @@
         "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
         "clustering": "easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1; independently for each bin",
         "bin_score": "100*K/100 = K",
-        "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100."
+        "overall_score": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage."
       },
-      "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
-      "score_denominator": 399,
-      "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
+      "score_protocol": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
+      "score_denominator": 500,
+      "diversity_protocol": "Mean of per-length successful cluster count / successful sample count, displayed as a percentage. Exclude bins without successes. Null if all bins lack successes.",
       "cluster_protocol": "laproteina_seq_success_v1",
       "collection_counts": {
         "accepted": 387,
@@ -2070,13 +2204,13 @@
       "passing_count": 195,
       "cluster_count": 188,
       "qualified_cluster_count": 188,
-      "score": 47.11779448621554,
+      "score": 37.6,
       "pass_rate": 50.3875968992248,
       "scores": {
         "plddt_overall": 70.32730111447987,
         "ptm": 0.5986910443294461,
         "ppl": 8.860699943278362,
-        "seq_diversity": 96.41025641025641,
+        "seq_diversity": 96.63105242096839,
         "repeat": 1.7535048632989205,
         "rep2": 38.15445133132211,
         "rep5": 0.3052562842539103
@@ -2108,6 +2242,20 @@
             "macro_score": "Mean of five bin K values; distinct from independent pooled Overall"
           },
           "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins"
+        },
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 47.11779448621554,
+          "seq_diversity": 96.41025641025641,
+          "cluster_count": 188,
+          "qualified_cluster_count": 188,
+          "score_denominator": 399,
+          "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+          "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
+          "generation_protocol": {
+            "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100."
+          }
         }
       ],
       "ppl_history": {
@@ -2273,15 +2421,15 @@
       },
       "sample_count": 500,
       "passing_count": 305,
-      "cluster_count": 217,
-      "qualified_cluster_count": 217,
-      "score": 43.4,
+      "cluster_count": 234,
+      "qualified_cluster_count": 234,
+      "score": 46.8,
       "pass_rate": 61,
       "scores": {
         "plddt_overall": 87.12008396983147,
         "ptm": 0.7710139423012733,
         "ppl": 4.187151686346251,
-        "seq_diversity": 71.14754098360656,
+        "seq_diversity": 77.00716263392319,
         "repeat": 8.479633333333334,
         "rep2": 48.867361628746494,
         "rep5": 10.843883493134646
@@ -2299,7 +2447,19 @@
         }
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
-      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json"
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 43.4,
+          "seq_diversity": 71.14754098360656,
+          "cluster_count": 217,
+          "qualified_cluster_count": 217,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.dplm2_3b",
@@ -2316,9 +2476,9 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 213,
+      "cluster_count": 233,
       "passing_count": 307,
-      "score": 42.6,
+      "score": 46.6,
       "scores": {
         "plddt_overall": 83.4013713479042,
         "ptm": 0.7218038886636495,
@@ -2326,7 +2486,7 @@
         "repeat": 20.1039,
         "rep2": 57.0701771016898,
         "rep5": 20.956358143109295,
-        "seq_diversity": 69.38110749185668
+        "seq_diversity": 73.95241154938884
       },
       "source": "official.dplm2_3b.jsonl",
       "source_sha256": "8f7a847af8cd074fd42068b750332e56a69c5b94b68f4fffa4bcdb9dc990bc5a",
@@ -2444,7 +2604,7 @@
           "cluster_count": 40
         }
       },
-      "qualified_cluster_count": 213,
+      "qualified_cluster_count": 233,
       "pass_rate": 61.4,
       "ppl_history": {
         "progen2": {
@@ -2460,7 +2620,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm2_3b.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm2_3b.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 42.6,
+          "seq_diversity": 69.38110749185668,
+          "cluster_count": 213,
+          "qualified_cluster_count": 213,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.dplm1_3b",
@@ -2477,9 +2649,9 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 213,
+      "cluster_count": 227,
       "passing_count": 385,
-      "score": 42.6,
+      "score": 45.4,
       "scores": {
         "plddt_overall": 86.12947934865952,
         "ptm": 0.7328143844902515,
@@ -2487,7 +2659,7 @@
         "repeat": 4.863266666666666,
         "rep2": 48.5883584359313,
         "rep5": 10.514617652693689,
-        "seq_diversity": 55.324675324675326
+        "seq_diversity": 59.29112125838792
       },
       "source": "official.dplm1_3b.jsonl",
       "source_sha256": "1b5383e5a046bfadee37646e51f7af7bc886b5031df82aff71bf81e2e4ed4f3f",
@@ -2605,7 +2777,7 @@
           "cluster_count": 53
         }
       },
-      "qualified_cluster_count": 213,
+      "qualified_cluster_count": 227,
       "pass_rate": 77,
       "ppl_history": {
         "progen2": {
@@ -2621,7 +2793,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm1_3b.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/DPLM/official.dplm1_3b.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 42.6,
+          "seq_diversity": 55.324675324675326,
+          "cluster_count": 213,
+          "qualified_cluster_count": 213,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.progen3",
@@ -2782,7 +2966,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/ProGen/official.progen3.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/ProGen/official.progen3.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 28.4,
+          "seq_diversity": 100,
+          "cluster_count": 142,
+          "qualified_cluster_count": 142,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "ctrl.dplm1_3b.greedy_naive",
@@ -2799,9 +2995,9 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 141,
+      "cluster_count": 145,
       "passing_count": 246,
-      "score": 28.2,
+      "score": 29,
       "scores": {
         "plddt_overall": 71.15992800593376,
         "ptm": 0.5409877338856459,
@@ -2809,7 +3005,7 @@
         "repeat": 3.2120333333333333,
         "rep2": 41.92939326276087,
         "rep5": 2.260494265736201,
-        "seq_diversity": 57.31707317073171
+        "seq_diversity": 60.13726624252941
       },
       "source": "ctrl.dplm1_3b.greedy.jsonl",
       "source_sha256": "5339ee09c7a445a005c15179d3ccc9da9ec52ff566d0d00f54bdf16cb2be4c39",
@@ -2927,7 +3123,7 @@
           "cluster_count": 53
         }
       },
-      "qualified_cluster_count": 141,
+      "qualified_cluster_count": 145,
       "pass_rate": 49.2,
       "ppl_history": {
         "progen2": {
@@ -2943,7 +3139,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Ctrl/ctrl.dplm1_3b.greedy.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/Ctrl/ctrl.dplm1_3b.greedy.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 28.2,
+          "seq_diversity": 57.31707317073171,
+          "cluster_count": 141,
+          "qualified_cluster_count": 141,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.hydenovo_1_0",
@@ -3091,7 +3299,7 @@
       },
       "sample_count": 500,
       "passing_count": 118,
-      "score": 20.8,
+      "score": 22.8,
       "scores": {
         "ptm": 0.8612754312753678,
         "ppl": 5.96213025513421,
@@ -3099,11 +3307,23 @@
         "rep2": 79.79719025727073,
         "rep5": 22.85333548956821,
         "plddt_overall": 87.46105825304986,
-        "seq_diversity": 88.13559322033899
+        "seq_diversity": 96.48470770421991
       },
-      "qualified_cluster_count": 104,
-      "cluster_count": 104,
-      "pass_rate": 23.6
+      "qualified_cluster_count": 114,
+      "cluster_count": 114,
+      "pass_rate": 23.6,
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 20.8,
+          "seq_diversity": 88.13559322033899,
+          "cluster_count": 104,
+          "qualified_cluster_count": 104,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "dev.baseline",
@@ -3158,7 +3378,7 @@
         "repeat": 15.167533333333333,
         "rep2": 52.564461478334735,
         "rep5": 16.104453518019188,
-        "seq_diversity": 95.14563106796116
+        "seq_diversity": 96.91428571428571
       },
       "source": "dev.baseline.jsonl",
       "source_sha256": "0c6a706b4364e0e1b6dc0e091cb3a80ca97b08c9e1b675cf9341ee7485ed2536",
@@ -3268,7 +3488,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Dev/dev.baseline.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/Dev/dev.baseline.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 19.6,
+          "seq_diversity": 95.14563106796116,
+          "cluster_count": 98,
+          "qualified_cluster_count": 98,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "ctrl.dplm1_3b.naive",
@@ -3285,9 +3517,9 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 94,
+      "cluster_count": 98,
       "passing_count": 171,
-      "score": 18.8,
+      "score": 19.6,
       "scores": {
         "plddt_overall": 64.41804144382476,
         "ptm": 0.45730264300107953,
@@ -3295,7 +3527,7 @@
         "repeat": 2.6410333333333336,
         "rep2": 39.53656663100524,
         "rep5": 0.6443381951734487,
-        "seq_diversity": 54.97076023391813
+        "seq_diversity": 59.03185076572173
       },
       "source": "ctrl.dplm1_3b.naive.jsonl",
       "source_sha256": "7693cff8d771b243b70cfc0fca9048159b001ea961ec87f49e9c43ef6f75987c",
@@ -3413,7 +3645,7 @@
           "cluster_count": 18
         }
       },
-      "qualified_cluster_count": 94,
+      "qualified_cluster_count": 98,
       "pass_rate": 34.2,
       "ppl_history": {
         "progen2": {
@@ -3429,7 +3661,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Ctrl/ctrl.dplm1_3b.naive.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/Ctrl/ctrl.dplm1_3b.naive.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 18.8,
+          "seq_diversity": 54.97076023391813,
+          "cluster_count": 94,
+          "qualified_cluster_count": 94,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.progen2",
@@ -3446,9 +3690,9 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 92,
+      "cluster_count": 97,
       "passing_count": 98,
-      "score": 18.4,
+      "score": 19.4,
       "scores": {
         "plddt_overall": 65.07395952343941,
         "ptm": 0.3487666628807783,
@@ -3456,7 +3700,7 @@
         "repeat": 6.373033333333334,
         "rep2": 48.61660372701288,
         "rep5": 5.023612944292668,
-        "seq_diversity": 93.87755102040816
+        "seq_diversity": 98.94736842105263
       },
       "source": "official.progen2.jsonl",
       "source_sha256": "6fb4686ad20a087e2ef893480e0c5f8925557c33000bef2ffd740f58a69ed9f6",
@@ -3574,7 +3818,7 @@
           "cluster_count": 18
         }
       },
-      "qualified_cluster_count": 92,
+      "qualified_cluster_count": 97,
       "pass_rate": 19.6,
       "ppl_history": {
         "progen2": {
@@ -3590,7 +3834,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/ProGen/official.progen2.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/ProGen/official.progen2.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 18.4,
+          "seq_diversity": 93.87755102040816,
+          "cluster_count": 92,
+          "qualified_cluster_count": 92,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "official.biomatrix",
@@ -3737,15 +3993,15 @@
       "cluster_protocol": "laproteina_seq_success_v1",
       "sample_count": 500,
       "passing_count": 95,
-      "cluster_count": 92,
-      "qualified_cluster_count": 92,
-      "score": 18.4,
+      "cluster_count": 95,
+      "qualified_cluster_count": 95,
+      "score": 19,
       "pass_rate": 19,
       "scores": {
         "plddt_overall": 57.037331342697144,
         "ptm": 0.34597223630547524,
         "ppl": 12.686957401957109,
-        "seq_diversity": 96.84210526315789,
+        "seq_diversity": 100,
         "repeat": 3.321466666666667,
         "rep2": 39.19318163913407,
         "rep5": 1.494171503704914
@@ -3763,7 +4019,19 @@
         }
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
-      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json"
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 18.4,
+          "seq_diversity": 96.84210526315789,
+          "cluster_count": 92,
+          "qualified_cluster_count": 92,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "dev.baseline.naive",
@@ -3943,7 +4211,19 @@
         }
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
-      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json"
+      "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 15.8,
+          "seq_diversity": 98.75,
+          "cluster_count": 79,
+          "qualified_cluster_count": 79,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "ctrl.dplm2_3b.conf_naive",
@@ -4107,7 +4387,19 @@
         "rep2": 55.6726574721773,
         "rep5": 1.8732159739936238,
         "seq_diversity": 100
-      }
+      },
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 15.6,
+          "seq_diversity": 100,
+          "cluster_count": 78,
+          "qualified_cluster_count": 78,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "ctrl.amix2_ar_budget500",
@@ -4155,16 +4447,16 @@
         "generation": "Original causal Qwen3 checkpoint; BF16 SDPA KV cache, full vocabulary; T=1 top_p=1, no repetition penalty; stop on sampled </protein> or native EOS, safety cap 2048 new tokens. No length instruction or AA mask.",
         "budget": "Exactly 500 generation attempts, global attempt_index ascending; per-attempt seed=123+attempt_index; no replacements",
         "selection": "First 100 complete AA20 sequences in each half-open bin [50,150),[150,250),[250,350),[350,450),[450,550); invalid, truncated, out-of-range and overflow attempts consume budget",
-        "score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+        "score": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
         "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
         "clustering": "laproteina_seq_success_v1; easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1",
         "comparison": "Same checkpoint, prompt, sampling temperature and backend as original fixed-length run; removes AA20 mask and fixed token count.",
-        "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+        "overall_score": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
         "format_validation": "Balanced internal <motif>...</motif> wrappers around AA20 residues are valid; remove wrappers and retain all residues in order. Unmatched tags, prose, unknown residues and other markup remain invalid. All 500 original outputs rechecked; zero selection changes."
       },
-      "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
-      "score_denominator": 312,
-      "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
+      "score_protocol": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
+      "score_denominator": 500,
+      "diversity_protocol": "Mean of per-length successful cluster count / successful sample count, displayed as a percentage. Exclude bins without successes. Null if all bins lack successes.",
       "cluster_protocol": "laproteina_seq_success_v1",
       "collection_counts": {
         "attempted": 500,
@@ -4306,15 +4598,15 @@
       },
       "sample_count": 287,
       "passing_count": 52,
-      "cluster_count": 42,
-      "qualified_cluster_count": 42,
-      "score": 13.461538461538462,
+      "cluster_count": 43,
+      "qualified_cluster_count": 43,
+      "score": 8.6,
       "pass_rate": 18.118466898954704,
       "scores": {
         "plddt_overall": 57.454067610807485,
         "ptm": 0.39294653898890575,
         "ppl": 13.283735760199738,
-        "seq_diversity": 80.76923076923077,
+        "seq_diversity": 89.87012987012987,
         "repeat": 2.4133871924609633,
         "rep2": 38.615461541289854,
         "rep5": 0.3887874983814765
@@ -4336,6 +4628,21 @@
             "comparison": "Same checkpoint, prompt, sampling temperature and backend as original fixed-length run; removes AA20 mask and fixed token count."
           },
           "diversity_protocol": "Overall Diversity is independent pooled successful-sequence clustering; score is macro across bins"
+        },
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 13.461538461538462,
+          "seq_diversity": 80.76923076923077,
+          "cluster_count": 42,
+          "qualified_cluster_count": 42,
+          "score_denominator": 312,
+          "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+          "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
+          "generation_protocol": {
+            "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+            "score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100."
+          }
         }
       ],
       "ppl_history": {
@@ -4399,11 +4706,11 @@
         "generation": "Amix2-CPT2 step 81000, BD3LM BF16, prompt <|endoftext|><protein>, no AA20 restriction, T=0.8 top_k=20 top_p=0.9. Stop at first </protein> or EOS in finalized blocks. Safety cap 1024. 128 scheduled steps across 32 blocks of 32 (4 per block).",
         "budget": "Exactly 500 generation attempts, global attempt_index ascending; per-attempt seed=123+attempt_index; no replacements",
         "selection": "First 100 complete AA20 sequences in each half-open bin [50,150),[150,250),[250,350),[350,450),[450,550); invalid, truncated, out-of-range and overflow attempts consume budget",
-        "score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+        "score": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
         "success_filter": "plddt>70 and ptm>0.5 and repeat<0.1",
         "clustering": "laproteina_seq_success_v1; easy-linclust --min-seq-id 0.1 -c 0.7 --cov-mode 1",
         "comparison": "Fixed-length BD uses 8–32 steps per block and AA20 restriction. Difference does not isolate stopping.",
-        "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+        "overall_score": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
         "format_validation": "Strip balanced non-nested motif tags, retain AA20 tokens. Reject other markup, non-AA20 tokens and empty outputs.",
         "ppl": {
           "model": "Profluent-Bio/progen3-3b",
@@ -4428,9 +4735,9 @@
           "display": "Mean per-sequence value multiplied by 100."
         }
       },
-      "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
-      "score_denominator": 494,
-      "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
+      "score_protocol": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
+      "score_denominator": 500,
+      "diversity_protocol": "Mean of per-length successful cluster count / successful sample count, displayed as a percentage. Exclude bins without successes. Null if all bins lack successes.",
       "cluster_protocol": "laproteina_seq_success_v1",
       "collection_counts": {
         "attempted": 500,
@@ -4573,7 +4880,7 @@
       "passing_count": 14,
       "cluster_count": 14,
       "qualified_cluster_count": 14,
-      "score": 2.834008097165992,
+      "score": 2.8,
       "pass_rate": 29.166666666666668,
       "scores": {
         "plddt_overall": 67.32612686039823,
@@ -4586,7 +4893,24 @@
       },
       "tag_style": "amix",
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
-      "ppl_results_source": "trion/outputs/inference/amix2_bd_natural_budget500_1024_1229/results.json"
+      "ppl_results_source": "trion/outputs/inference/amix2_bd_natural_budget500_1024_1229/results.json",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 2.834008097165992,
+          "seq_diversity": 100,
+          "cluster_count": 14,
+          "qualified_cluster_count": 14,
+          "score_denominator": 494,
+          "score_protocol": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+          "diversity_protocol": "Independent pooled successful-sequence cluster count for Overall; independent clustering within each length bin.",
+          "generation_protocol": {
+            "overall_score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100.",
+            "score": "Overall Score = 100*K/N_eff; K is independent pooled successful-sequence cluster count; N_eff = first 500 attempts minus outside_bins minus bin_cap_reached. Truncated and invalid attempts remain failures. Length-bin scores retain fixed denominator 100."
+          }
+        }
+      ]
     },
     {
       "id": "offcial.amix2_bd",
@@ -4599,9 +4923,9 @@
       "source_sha256": "d3cf2b0ce47e3f990c5ab5f58a9a803471bb75698fb4fa53542038dc4edc3bd2",
       "folding_engine": "esmfold2-fast-reference-3x50-v1",
       "passing_count": 59,
-      "cluster_count": 58,
-      "qualified_cluster_count": 58,
-      "score": 11.6,
+      "cluster_count": 59,
+      "qualified_cluster_count": 59,
+      "score": 11.8,
       "pass_rate": 11.8,
       "scores": {
         "plddt_overall": 67.7666764318943,
@@ -4610,7 +4934,7 @@
         "repeat": 22.669266666666665,
         "rep2": 64.99467634526333,
         "rep5": 22.68610796033031,
-        "seq_diversity": 98.30508474576271
+        "seq_diversity": 100
       },
       "results_by_length": {
         "100": {
@@ -4748,7 +5072,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Amix/offcial.amix2_bd.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/Amix/offcial.amix2_bd.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 11.6,
+          "seq_diversity": 98.30508474576271,
+          "cluster_count": 58,
+          "qualified_cluster_count": 58,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "ctrl.amix2_ar",
@@ -4765,9 +5101,9 @@
         "500": 100,
         "overall": 500
       },
-      "cluster_count": 56,
+      "cluster_count": 59,
       "passing_count": 62,
-      "score": 11.2,
+      "score": 11.8,
       "scores": {
         "plddt_overall": 53.43648527264595,
         "ptm": 0.30493739011883736,
@@ -4775,7 +5111,7 @@
         "repeat": 2.6169333333333333,
         "rep2": 39.46577730249245,
         "rep5": 0.5734574428698854,
-        "seq_diversity": 90.3225806451613
+        "seq_diversity": 95.71428571428572
       },
       "source": "official.amix2_ar.jsonl",
       "source_sha256": "07353da48e11f0e2199219ea36306f59798165b834238a7760c5d8c4343faec9",
@@ -4894,7 +5230,7 @@
         }
       },
       "tag_style": "amix",
-      "qualified_cluster_count": 56,
+      "qualified_cluster_count": 59,
       "pass_rate": 12.4,
       "ppl_history": {
         "progen2": {
@@ -4910,7 +5246,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Amix/official.amix2_ar.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/Amix/official.amix2_ar.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 11.2,
+          "seq_diversity": 90.3225806451613,
+          "cluster_count": 56,
+          "qualified_cluster_count": 56,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "dev.baseline.greedy_naive",
@@ -5073,7 +5421,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/Dev/dev.baseline.greedy_naive.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/Dev/dev.baseline.greedy_naive.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 5.4,
+          "seq_diversity": 100,
+          "cluster_count": 27,
+          "qualified_cluster_count": 27,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "offcial.esm3_open",
@@ -5234,7 +5594,19 @@
       },
       "ppl_evaluator": "Profluent-Bio/progen3-3b",
       "ppl_results_source": "trion/outputs/inference/progen3_ppl_rescore_1210_nonpool/results.json",
-      "source_path": "trion/experiments/cpt_uncond/sequence/ESM/offcial.esm3_open.jsonl"
+      "source_path": "trion/experiments/cpt_uncond/sequence/ESM/offcial.esm3_open.jsonl",
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 3.4,
+          "seq_diversity": 100,
+          "cluster_count": 17,
+          "qualified_cluster_count": 17,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     },
     {
       "id": "ctrl.dplm2_3b.naive",
@@ -5398,7 +5770,19 @@
         "rep2": 42.12490405691575,
         "rep5": 0.052753019717305456,
         "seq_diversity": 100
-      }
+      },
+      "score_history": [
+        {
+          "date": "2026-12-30",
+          "aggregation": "pooled_successes",
+          "score": 1,
+          "seq_diversity": 100,
+          "cluster_count": 5,
+          "qualified_cluster_count": 5,
+          "score_denominator": 500
+        }
+      ],
+      "score_denominator": 500
     }
   ],
   "status": "results_available",
@@ -5462,7 +5846,7 @@
       "label": "Diversity(%)",
       "direction": "higher",
       "unit": "percent",
-      "description": "Successful-sequence cluster count divided by successful-sequence count, displayed as a percentage; null when no successful sequences.",
+      "description": "Mean of per-length successful cluster count / successful sample count, displayed as a percentage. Exclude bins without successes. Null if all bins lack successes.",
       "scale": [
         0,
         100
@@ -5478,7 +5862,7 @@
       100
     ],
     "unit": "percent",
-    "formula": "100 * number of clusters among successful sequences / number of all generated sequences",
+    "formula": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
     "thresholds": {
       "plddt": {
         "operator": ">",
@@ -5495,7 +5879,7 @@
     },
     "combination": "and"
   },
-  "aggregation": "Overall pools successful sequences across lengths for Score and Diversity. Length views cluster independently. pLDDT, pTM, PPL, Repeat, Rep2 and Rep5 use the unweighted mean of per-length sample means.",
+  "aggregation": "Overall averages unrounded length-bin metrics with equal weight. Cluster successes independently within each length. Zero-success bins contribute zero to Score and are omitted from Diversity.",
   "folding_protocol": {
     "engine": "per-model",
     "metrics": [
@@ -5521,11 +5905,12 @@
     "version": "18.8cc5c",
     "quality": "plddt > 70 and ptm > 0.5 and repeat < 0.1",
     "population": "successful sequences only",
-    "diversity": "Successful-sequence cluster count / successful-sequence count, displayed as a percentage; null when no successful sequences.",
-    "score": "100 * successful cluster count / all generated sequences",
-    "aggregation": "Overall clusters all successful sequences together; length views independently cluster successful sequences in each bin",
+    "diversity": "Mean of per-length successful cluster count / successful sample count, displayed as a percentage. Exclude bins without successes. Null if all bins lack successes.",
+    "score": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage.",
+    "aggregation": "Overall averages unrounded length-bin metrics with equal weight. Cluster successes independently within each length. Zero-success bins contribute zero to Score and are omitted from Diversity.",
     "reference": "https://arxiv.org/html/2507.09466v2#A4.SS1",
-    "scope": "LAProteina sequence clustering settings; existing leaderboard success filter retained"
+    "scope": "LAProteina sequence clustering settings; existing leaderboard success filter retained",
+    "cluster_count": "Sum of independent per-length counts. Historical pooled counts are in score_history."
   },
   "ppl_protocol": {
     "model": "Profluent-Bio/progen3-3b",
@@ -5557,10 +5942,10 @@
       "400",
       "500"
     ],
-    "aggregation": "Overall pools successful sequences across lengths for Score and Diversity. Length views cluster independently. pLDDT, pTM, PPL, Repeat, Rep2 and Rep5 use the unweighted mean of per-length sample means.",
+    "aggregation": "Overall averages unrounded length-bin metrics with equal weight. Cluster successes independently within each length. Zero-success bins contribute zero to Score and are omitted from Diversity.",
     "rcsb_500": "Includes lengths 499–501 aa."
   },
-  "score_note": "Diversity = |cluster({SD})| / |{SD}|; Score = |cluster({SD})| / |{D}|. Display both as percentages. D: all generated sequences; SD: successful sequences.",
+  "score_note": "Mean of the five per-length successful cluster counts divided by 100 slots per bin, displayed as a percentage. Mean of per-length successful cluster count / successful sample count, displayed as a percentage. Exclude bins without successes. Null if all bins lack successes.",
   "biomatrix_protocol_note": "BioMatrix-base / BioMatrix: 500 generations each, exactly 100 samples at each length (100/200/300/400/500 aa). AA20-constrained vLLM decoding, T=1, top_p=1; no post-generation length or quality selection. Base uses a protein-start prefix; SFT uses an explicit target-length instruction and protein-start prefill. ESMFold2-Fast evaluation. These are fixed-length re-evaluations, not exact paper reproduction.",
   "dev_naive_protocol_note": "Dev Trion1.0-MD(Naive): baseline checkpoint-7000, T=0.6, top_p=1, 500-step full-sequence decoding with random position selection, no remasking, AA20 constraint, and candidate repetition resampling (ratio=0.25, top_p=0.95). 100 sequences at each exact length 100/200/300/400/500 aa. Temperature selected from the sampling sweep; ESMFold2-Fast evaluation.",
   "ppl_protocol_history": [
@@ -5577,11 +5962,11 @@
   "dplm2_controls_note": "DPLM2(ConfNaive): disable remasking, retain native stochastic confidence position ranking. DPLM2(Naive): additionally use uniformly random pending positions. Both retain native stochastic token sampling, 500 steps, temperature annealing 2.0 to 0.1, top-p 0.95; 100 samples per length 100/200/300/400/500. Grouped with DPLM2; co-generation rows are not these controls.",
   "dplm2_native_clustering_note": "Existing native leaderboard clustering is retained (K=213, Score=42.6). The diagnostic rerun clusters the same 307 successful sequences into K=211 (Score=42.2); original sequences and folding/PPL/repetition metrics are unchanged. No native re-publication is included in this control-only update.",
   "display_formulas": {
-    "D": "All generated sequences in the selected view",
-    "SD": "Sequences in D with pLDDT > 70, pTM > 0.5, Repeat < 0.1",
-    "diversity": "|cluster({SD})| / |{SD}|",
-    "score": "|cluster({SD})| / |{D}|",
-    "empty_SD": "Diversity is null; Score is zero",
+    "D": "Sequences within length bin c",
+    "SD": "Samples in bin c with pLDDT > 70, pTM > 0.5 and Repeat < 0.1",
+    "diversity": "mean_{c in C, |{SD}_c| > 0} (|cluster({SD}_c)| / |{SD}_c|)",
+    "score": "mean_{c in C} (|cluster({SD}_c)| / 100 slots)",
+    "empty_SD": "Per bin, Score is zero and Diversity is null. Overall Diversity averages defined bins only.",
     "C": "Selected target length bins, equally weighted",
     "mean": "mean_{c in C} mean_{d in D_c} metric(d)"
   }
