@@ -220,7 +220,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   </div></header>
   <main>
     <h1>Protein benchmark leaderboard</h1>
-    <figure id="task-radar" data-families="baker esm dplm biomatrix trion amix" aria-label="Task scores" hidden>
+    <figure id="task-radar" data-families="baker dplm biomatrix trion amix" aria-label="Task scores" hidden>
       <svg viewBox="0 0 500 478" role="img" aria-labelledby="radar-title radar-desc"></svg>
       <figcaption>
         <p class="sub">Select multiple families to compare. Hover to preview or select again to remove.</p>
@@ -1569,11 +1569,11 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     };
     const ranked = axes.map(([, , selector,metric]) => rankedScores(selector,metric));
     const limits = ranked.map(axisLimit);
-    const series = figure.dataset.families.trim().split(/\s+/).map((family,index) => {
+    const series = figure.dataset.families.trim().split(/\s+/).map(family => {
       const item = document.createElement('li');
       const mark = document.createElement('span');
       const square = family === 'biomatrix';
-      const diamond = !square && index % 2 === 1;
+      const diamond = family === 'amix';
       mark.className = 'radar-key' + (square ? ' square' : diamond ? ' diamond' : '');
       if (!connectedFamilies.has(family)) mark.classList.add('points-only');
       mark.setAttribute('aria-hidden','true');
