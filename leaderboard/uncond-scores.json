@@ -1824,13 +1824,13 @@
       "score": 48.08988764044944,
       "pass_rate": 59.94475138121547,
       "scores": {
-        "plddt_overall": 77.5846016588132,
-        "ptm": 0.6581136740291316,
-        "ppl": 5.349714498549863,
+        "plddt_overall": 77.74040193804171,
+        "ptm": 0.6562294096653578,
+        "ppl": 5.275704919614007,
         "seq_diversity": 98.61751152073732,
-        "repeat": 2.9407070076521213,
-        "rep2": 42.61186595407665,
-        "rep5": 0.44995218931618425
+        "repeat": 3.1123447093520626,
+        "rep2": 44.92860636488191,
+        "rep5": 0.5980295795536003
       },
       "score_history": [
         {
@@ -2073,13 +2073,13 @@
       "score": 47.11779448621554,
       "pass_rate": 50.3875968992248,
       "scores": {
-        "plddt_overall": 69.7787718717442,
-        "ptm": 0.5900896307109862,
-        "ppl": 8.888193771746574,
+        "plddt_overall": 70.32730111447987,
+        "ptm": 0.5986910443294461,
+        "ppl": 8.860699943278362,
         "seq_diversity": 96.41025641025641,
-        "repeat": 1.7708126493699696,
-        "rep2": 35.12067651265633,
-        "rep5": 0.3370368594925824
+        "repeat": 1.7535048632989205,
+        "rep2": 38.15445133132211,
+        "rep5": 0.3052562842539103
       },
       "tag_style": "biomatrix",
       "score_history": [
@@ -4311,13 +4311,13 @@
       "score": 13.461538461538462,
       "pass_rate": 18.118466898954704,
       "scores": {
-        "plddt_overall": 55.68213502289111,
-        "ptm": 0.360610549224586,
-        "ppl": 14.076836381909676,
+        "plddt_overall": 57.454067610807485,
+        "ptm": 0.39294653898890575,
+        "ppl": 13.283735760199738,
         "seq_diversity": 80.76923076923077,
-        "repeat": 2.335224509264459,
-        "rep2": 31.97776058114648,
-        "rep5": 0.23910547545201868
+        "repeat": 2.4133871924609633,
+        "rep2": 38.615461541289854,
+        "rep5": 0.3887874983814765
       },
       "tag_style": "amix",
       "score_history": [
@@ -4576,12 +4576,12 @@
       "score": 2.834008097165992,
       "pass_rate": 29.166666666666668,
       "scores": {
-        "plddt_overall": 65.52187334746122,
-        "ptm": 0.48252225341275334,
-        "ppl": 9.871476980147623,
-        "repeat": 5.120563058471723,
-        "rep2": 50.85404117924885,
-        "rep5": 0.4306947784323295,
+        "plddt_overall": 67.32612686039823,
+        "ptm": 0.4995776280512413,
+        "ppl": 9.454697366780993,
+        "repeat": 5.31602514233497,
+        "rep2": 54.177906934148965,
+        "rep5": 0.5170613569508318,
         "seq_diversity": 100
       },
       "tag_style": "amix",
@@ -5495,7 +5495,7 @@
     },
     "combination": "and"
   },
-  "aggregation": "Overall pools successful sequences across lengths; length views cluster independently. Diversity = 100 * clusters / successful samples. Score = 100 * clusters / all samples. Other metrics unchanged.",
+  "aggregation": "Overall pools successful sequences across lengths for Score and Diversity. Length views cluster independently. pLDDT, pTM, PPL, Repeat, Rep2 and Rep5 use the unweighted mean of per-length sample means.",
   "folding_protocol": {
     "engine": "per-model",
     "metrics": [
@@ -5557,7 +5557,7 @@
       "400",
       "500"
     ],
-    "aggregation": "Overall pools successful sequences from all lengths for clustering; each length view clusters independently. Other metrics retain their original all-sample means.",
+    "aggregation": "Overall pools successful sequences across lengths for Score and Diversity. Length views cluster independently. pLDDT, pTM, PPL, Repeat, Rep2 and Rep5 use the unweighted mean of per-length sample means.",
     "rcsb_500": "Includes lengths 499–501 aa."
   },
   "score_note": "Diversity = |cluster({SD})| / |{SD}|; Score = |cluster({SD})| / |{D}|. Display both as percentages. D: all generated sequences; SD: successful sequences.",
@@ -5581,6 +5581,8 @@
     "SD": "Sequences in D with pLDDT > 70, pTM > 0.5, Repeat < 0.1",
     "diversity": "|cluster({SD})| / |{SD}|",
     "score": "|cluster({SD})| / |{D}|",
-    "empty_SD": "Diversity is null; Score is zero"
+    "empty_SD": "Diversity is null; Score is zero",
+    "C": "Selected target length bins, equally weighted",
+    "mean": "mean_{c in C} mean_{d in D_c} metric(d)"
   }
 }
