@@ -1522,16 +1522,10 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     const candidates = rows.filter(row => row.classes.contains('fam-' + family));
     return candidates.length ? {...candidates[0], candidates} : null;
   }
-  function taskLimits(axes, ranked) {
-    // Rows are sorted descending. Include every ranked family in the shared task scale.
-    const peaks = new Map();
-    axes.forEach(([task], i) => {
-      peaks.set(task, Math.max(peaks.get(task) || 0, ranked[i][0]?.score ?? 0));
-    });
-    return axes.map(([task]) => {
-      const peak = peaks.get(task);
-      return peak > 0 ? Math.min(100, 5 * Math.ceil(peak * 1.05 / 5)) : null;
-    });
+  function axisLimit(rows) {
+    // Scores are sorted descending across all ranked families on this axis.
+    const peak = rows[0]?.score ?? 0;
+    return peak > 0 ? Math.min(100, 5 * Math.ceil(peak * 1.05 / 5)) : null;
   }
   const connectedFamilies = new Set(['dplm', 'biomatrix', 'trion', 'amix']);
   const pinned = new Set();
@@ -1573,7 +1567,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       if (e.key === 'Escape') clear.onclick();
     };
     const ranked = axes.map(([, , selector,metric]) => rankedScores(selector,metric));
-    const limits = taskLimits(axes, ranked);
+    const limits = ranked.map(axisLimit);
     const series = figure.dataset.families.trim().split(/\s+/).map((family,index) => {
       const item = document.createElement('li');
       const mark = document.createElement('span');
@@ -1625,7 +1619,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       return node;
     }
     add('title',{id:'radar-title'},'Best score by task and family');
-    add('desc',{id:'radar-desc'},series.map(({name,results}) => name + ' ' + axes.map((axis,i) => axisTitle(axis) + ' ' + (results[i]?.score.toFixed(2) ?? 'unavailable, plotted at 0')).join(', ')).join('. '));
+    add('desc',{id:'radar-desc'},'Each axis has its own scale. ' + series.map(({name,results}) => name + ' ' + axes.map((axis,i) => axisTitle(axis) + ' ' + (results[i]?.score.toFixed(2) ?? 'unavailable, plotted at 0')).join(', ')).join('. '));
     const point = (i,r) => {
       const angle = 2 * Math.PI * (i-1) / axes.length;
       return [250 + r * Math.sin(angle), 239 - r * Math.cos(angle)];
@@ -1636,7 +1630,7 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
       add('polygon',{points:axes.map((_,i) => point(i,153*tick/10).join(',')).join(' '),fill:tick===10?'#ffffff':'none',stroke:tick===10?'#cbd2da':'#e5e9ee','stroke-width':tick===10?1:0.8});
     }
     const note = figure.querySelector('.axis-detail');
-    const help = 'Each task shares one scale. Hover or tap an axis for its range. Missing scores plot at zero.';
+    const help = 'Each axis has its own scale. Hover or tap an axis for its range. Missing scores plot at zero.';
     note.textContent = help;
     axes.forEach((axis,i) => {
       const [code,label] = axis;
