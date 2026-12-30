@@ -193,9 +193,9 @@ html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
     #task-radar .is-muted { opacity:.43; }
     #task-radar button.is-muted { opacity:.76; }
     #task-radar [data-series].is-active { opacity:1; --highlight:color-mix(in srgb, var(--accent) 72%, white); fill:var(--highlight); }
-    #task-radar polygon.is-active { stroke:var(--highlight); stroke-width:2.1; fill-opacity:.04; }
+    #task-radar polygon.is-active { stroke:var(--highlight); stroke-width:2.1; fill:var(--accent); fill-opacity:.20; }
     @media (prefers-reduced-motion:no-preference) {
-      #task-radar [data-series], .radar-legend button { transition:opacity .14s ease, fill .14s ease, stroke .14s ease, background-color .14s ease; }
+      #task-radar [data-series], .radar-legend button { transition:opacity .14s ease, fill .14s ease, fill-opacity .14s ease, stroke .14s ease, background-color .14s ease; }
     }
     .radar-legend .fam-pill { font-size:1rem; padding:2px 8px; }
     .radar-key { position:relative; display:inline-block; width:48px; height:0; border-top:2px solid var(--series); flex:none; }
